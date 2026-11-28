@@ -1,13 +1,17 @@
 class HfMcpServer < Formula
   desc "MCP Server for Hugging Face"
   homepage "https://github.com/evalstate/hf-mcp-server"
-  url "https://registry.npmjs.org/@llmindset/hf-mcp-server/-/hf-mcp-server-0.5.0.tgz"
-  sha256 "9064cb03e0e7421398bf42fb4e42f9772a9d2809ddc28043be6c94b6d2f69286"
+  url "https://registry.npmjs.org/@llmindset/hf-mcp-server/-/hf-mcp-server-0.5.1.tgz"
+  sha256 "65e46c888a22b2d2b5690fe992ef6d8c6ceb3258cfb4addb59e89f9963b8c8ab"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "8c257e8fae00cdc6a9c47ea8fc9c3764fc223338247b0d56fd23ef9b5b33a8eb"
+    manifest_sha256 "8b5b3bddbb6fa609bc615614ba6a4df685c9752c1a0fa5b1b946265353cb7402"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "e16e3286fc4c481592601deefb2e1e71aca6b3902a0ce8b0fcc214f5fea0d7c1"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "e16e3286fc4c481592601deefb2e1e71aca6b3902a0ce8b0fcc214f5fea0d7c1"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "e16e3286fc4c481592601deefb2e1e71aca6b3902a0ce8b0fcc214f5fea0d7c1"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "2682c7a9670bea6e7a5d039a14a1f75f24d6ae3afa31e134d7d0ba00fa02b472"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "2682c7a9670bea6e7a5d039a14a1f75f24d6ae3afa31e134d7d0ba00fa02b472"
   end
 
   depends_on "node"
@@ -37,16 +41,14 @@ class HfMcpServer < Formula
     ENV["DEFAULT_HF_TOKEN"] = "hf_testtoken"
 
     output_log = testpath/"output.log"
-    pid = spawn bin/"hf-mcp-server", [:out, :err] => output_log.to_s
-    # The first `node` launch on macOS CI VMs can spend 20+ seconds in dyld
-    90.times do
-      break if output_log.read.include?("Failed to authenticate with Hugging Face API")
+    with_test_process(bin/"hf-mcp-server", [:out, :err] => output_log.to_s) do
+      # The first `node` launch on macOS CI VMs can spend 20+ seconds in dyld
+      90.times do
+        break if output_log.read.include?("Failed to authenticate with Hugging Face API")
 
-      sleep 1
+        sleep 1
+      end
+      assert_match "Failed to authenticate with Hugging Face API", output_log.read
     end
-    assert_match "Failed to authenticate with Hugging Face API", output_log.read
-  ensure
-    Process.kill("TERM", pid)
-    Process.wait(pid)
   end
 end

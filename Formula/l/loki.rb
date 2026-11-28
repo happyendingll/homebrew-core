@@ -1,8 +1,8 @@
 class Loki < Formula
   desc "Horizontally-scalable, highly-available log aggregation system"
   homepage "https://grafana.com/oss/loki"
-  url "https://github.com/grafana/loki/archive/refs/tags/v3.7.10.tar.gz"
-  sha256 "52e1a821de73d634a152e6737f7a4629dae830240015a2d6f244ccaaf3b13357"
+  url "https://github.com/grafana/loki/archive/refs/tags/v3.7.11.tar.gz"
+  sha256 "f4aba5fa2867d60e77f08b0d9e7d65bfae79502bb85c8b56aa22206b2d3cc3d8"
   license "AGPL-3.0-only"
   compatibility_version 1
   head "https://github.com/grafana/loki.git", branch: "main"
@@ -13,8 +13,12 @@ class Loki < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 cellar: :any_skip_relocation, sequoia: "5c6aa2a01a91f5f93b75d8f8278a9e0add0233cd491b9ea5a2cd049e0144a593"
+    manifest_sha256 "72ad2f379d5f3b100473fdb0c76803be09ecb0329727aee0a254521be182f2f2"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "8f4bcbfc301867c159230de2b4e477c26c8df86a608ccea6be58a1ab7b872dba"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "e65c3e4c24028c7658674d20c228cb8308437985859361d2f647d8e5ca68ef8a"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "76c73aeccbd781850cfe28b8bef5e01765fd2a2ce16a42d9aa4d973dff897175"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "fd10238c12e1dab363eb1a49deb82b58983dca474b20f86e2958b8928b9ecb45"
+    sha256 cellar: :any,                 x86_64_linux:      "5d36dd36134c884aa42952f11990ae6d4a51e8dfc3de4073da689a906fdaacc5"
   end
 
   depends_on "go" => :build

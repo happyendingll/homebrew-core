@@ -10,14 +10,14 @@ class Luajit < Formula
   # Get the latest commit with:
   #   `git ls-remote --heads https://github.com/LuaJIT/LuaJIT.git v2.1`
   # This is a rolling release model so take care not to ignore CI failures that may be regressions.
-  url "https://github.com/LuaJIT/LuaJIT/archive/96f7b297326e9fd454b7186c6858b2773f94a0dc.tar.gz"
+  url "https://github.com/LuaJIT/LuaJIT/archive/b82d612fe6d4d9901e63cb9fb9d7ddd201b03180.tar.gz"
   # Use the version scheme `2.1.timestamp` where `timestamp` is the Unix timestamp of the
   # latest commit at the time of updating.
   # `brew livecheck luajit` will generate the correct version for you automatically.
-  version "2.1.1795119671"
-  sha256 "ce9d03b33e4c28492e8dacacf69c6975a0502cf9225957a6b42dc28f92cbbd34"
+  version "2.1.1795877850"
+  sha256 "f3d3ac2702e8fac5e7db30d8ac8092e5180113f769d6f5ae0ac88d1f79c2ae9e"
   license "MIT"
-  compatibility_version 40
+  compatibility_version 42
   head "https://github.com/LuaJIT/LuaJIT.git", branch: "v2.1"
 
   livecheck do
@@ -32,8 +32,12 @@ class Luajit < Formula
   no_autobump! because: :incompatible_version_format
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any, sequoia: "34fa386da413e721a594439a8e84c21711516b25963384a55e369da619fd2e27"
+    manifest_sha256 "36cf0b55ef63b1d4aa71bb22665f14f0a448c9fb20732e472f492e10ebb9cf01"
+    sha256 cellar: :any, arm64_golden_gate: "2f48cd91c9b092238caf5157f828100e8ce9c0adb8e975b9d4e61cbba038c0ac"
+    sha256 cellar: :any, arm64_tahoe:       "c02c6be3b1533e9bd210c4e568565244e70926712844d34ee4959ebbb2f40553"
+    sha256 cellar: :any, arm64_sequoia:     "56d0af8b0c783ead751b593e39cb4cc9c330d6d03e5b703ce6fef60ed2da33af"
+    sha256 cellar: :any, arm64_linux:       "45032f5a9809b86612a06d4a26661083929c8b0198003c319a507fbd45ae3dc5"
+    sha256 cellar: :any, x86_64_linux:      "4a4f4244d31b7ef231a0e8f0822d31de2d79a7ec4cb50e34193d70039d5b70fa"
   end
 
   deny_network_access!

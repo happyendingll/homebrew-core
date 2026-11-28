@@ -1,14 +1,18 @@
 class Act < Formula
   desc "Run your GitHub Actions locally"
   homepage "https://nektosact.com"
-  url "https://github.com/nektos/act/archive/refs/tags/v0.2.98.tar.gz"
-  sha256 "4e572417b47a2bed56663d5a06ce60f6aa90e1cb4f6e103b9cae0dee852a0ca5"
+  url "https://github.com/nektos/act/archive/refs/tags/v0.2.99.tar.gz"
+  sha256 "4dd92764a93c82e8a6a088424677b8eac4f77456e52d3de2b91bb9b21f43232c"
   license "MIT"
   head "https://github.com/nektos/act.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 cellar: :any_skip_relocation, sequoia: "b08f003063a2fa694acc81525c3255666ab8a7bcf3cedf20cd0ec425d7901aec"
+    manifest_sha256 "abf13eabc5ebdb9bccb30692a9739269eb99a21f552ada8ec7bd3f0168f2ffad"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "566e93d083f933aa4dee9c48fb91d71e684e655550f197b4b8631f8332ac3a03"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "54e1c0ec76c032aef7413523785006cc0828572431894af7340a3945d566ff6f"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "c22154f9e4f20c3af6cccc49ed89c1e432497f95d1700499442a6713b7878329"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "f47eda75ac9b9c6144dac104bca7a142434a6c7323ad51c38e1f88cec02373a4"
+    sha256 cellar: :any,                 x86_64_linux:      "56d4fc96de83debc1ceb8212e78d38bce13ff1b73c8fb059c71e16ebdbb769af"
   end
 
   depends_on "go" => :build

@@ -1,8 +1,8 @@
 class Rumdl < Formula
   desc "Markdown Linter and Formatter written in Rust"
   homepage "https://github.com/rvben/rumdl"
-  url "https://github.com/rvben/rumdl/archive/refs/tags/v0.3.7.tar.gz"
-  sha256 "919996ab0fcdb16cfb23dc9219be185ca6caa2c93857029ff25cee2c1f89cefa"
+  url "https://github.com/rvben/rumdl/archive/refs/tags/v0.3.8.tar.gz"
+  sha256 "3bba8e052344e912177b80453029e441069a7361bcb39d27ebb594a433235099"
   license "MIT"
 
   livecheck do
@@ -11,8 +11,12 @@ class Rumdl < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "a5d1b39a35ec6d5d78a5c309e9ae7cc501510494f33a7897ff2d3ebb53b62f32"
+    manifest_sha256 "df15372352f5ddb7edaf6476cebe6f0b8aa489c7b2971e2ce792c4e64c5150cf"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "b8ac0c0e695e6f92fcbc4e643da5c55e2628010b541855a18660f59b15745f2f"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "a3b790cbb65600a23202531a2185321515788211048d3ff2d409e832721e4b39"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "2040bbec6ed3fc9af8c7969e4e5cbd31f0d7dbe20636866280d14fb7f82eff31"
+    sha256 cellar: :any,                 arm64_linux:       "5e0a7789eb86cafd1dd853307959a18bddfef33b10dd69f65fe0a98a5da7d4a7"
+    sha256 cellar: :any,                 x86_64_linux:      "2c21718f5ed516191a48261696ab4ff83a879d2e10c6d14637c109477c1d3075"
   end
 
   depends_on "rust" => :build

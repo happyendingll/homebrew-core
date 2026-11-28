@@ -1,15 +1,19 @@
 class GitDelta < Formula
   desc "Syntax-highlighting pager for git and diff output"
   homepage "https://dandavison.github.io/delta/"
-  url "https://github.com/dandavison/delta/archive/refs/tags/0.22.0.tar.gz"
-  sha256 "71fb0ba85058a8f206f11ea227d2f940f6051c9c81dcb238935e10b0dc82c09c"
+  url "https://github.com/dandavison/delta/archive/refs/tags/0.23.0.tar.gz"
+  sha256 "ee7923901d85343cd44133da35de30ec050fd5c67318c416f8173990535c54fb"
   license "MIT"
   compatibility_version 1
   head "https://github.com/dandavison/delta.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any, sequoia: "866211fed775a065b6f208e54471f4a9efcc4f868df773e4a432b7ba2de31736"
+    manifest_sha256 "78d39012c3d5f64a0bf86a1470e314c4ce3c80e37cbcc1c20479047a5bef787b"
+    sha256 cellar: :any, arm64_golden_gate: "83dc7cf04fef0e7645f660d70dbc66141d8d57c1011699b957f7e4a9c1b9980d"
+    sha256 cellar: :any, arm64_tahoe:       "ad0866614070a36bdc3cc025ecfe302f223a140a8a76ecd36dd52611c145a91e"
+    sha256 cellar: :any, arm64_sequoia:     "b2bf3e36203eaa0bd1b626f8cac55aeffb05d4d87b8df38d0c94365f17036413"
+    sha256 cellar: :any, arm64_linux:       "26b9530c120c54af0fb1f9cef6666caa0086e80535a5c351e724ee2d81a838f5"
+    sha256 cellar: :any, x86_64_linux:      "2e012d02d91649fcd8ac442f9b60a80f5abaafcc55a667ec71fe6581781b6db5"
   end
 
   depends_on "pkgconf" => :build

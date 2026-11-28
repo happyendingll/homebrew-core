@@ -1,14 +1,18 @@
 class Nx < Formula
   desc "Smart, Fast and Extensible Build System"
   homepage "https://nx.dev"
-  url "https://registry.npmjs.org/nx/-/nx-24.0.7.tgz"
-  sha256 "23bd1e8139b85d0b5992a33e13bd422243f677a258c2b891704c4483436d67dc"
+  url "https://registry.npmjs.org/nx/-/nx-24.1.0.tgz"
+  sha256 "9d6a88c36ccae7aad4ddb295f44ce062792ceabb2cc36cc824715ede98544f5b"
   license "MIT"
   version_scheme 1
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any, sequoia: "98b80d81a9fef26f925d695b097fae760e0fada35d52b63aed70809cb2992444"
+    manifest_sha256 "f203398345d3c7f8be2dffcca7ddef6d6eb555d1403261e3be8466fa2766957b"
+    sha256 cellar: :any,                 arm64_golden_gate: "cfbc54e3f1d18a31df896b1449526f62a428d9b9a39998bdb241d6c06ba19891"
+    sha256 cellar: :any,                 arm64_tahoe:       "cfbc54e3f1d18a31df896b1449526f62a428d9b9a39998bdb241d6c06ba19891"
+    sha256 cellar: :any,                 arm64_sequoia:     "cfbc54e3f1d18a31df896b1449526f62a428d9b9a39998bdb241d6c06ba19891"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "44ee583d1e960b63d909172711d011a91347ed00913b8f56b5adff678918fb9e"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "791fcbc375c80631acb01940db0edae20a6c3dd819d0be71213dbcb812f0ded8"
   end
 
   depends_on "node"
