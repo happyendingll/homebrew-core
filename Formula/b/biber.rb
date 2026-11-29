@@ -1,14 +1,17 @@
 class Biber < Formula
   desc "Backend processor for BibLaTeX"
   homepage "https://sourceforge.net/projects/biblatex-biber/"
-  url "https://github.com/plk/biber/archive/refs/tags/v2.22.tar.gz"
-  sha256 "82adcff9e71b4fc02ad6132f9ccd79137ad390e4d3392c7f681a85246c0cdc01"
+  url "https://github.com/plk/biber/archive/refs/tags/v2.23.tar.gz"
+  sha256 "eeef5c5da9b921fdd3d339fda0c365276acf132b8f84930dfaa555944b5305ec"
   license "Artistic-2.0"
-  revision 1
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-3"
-    sha256 cellar: :any, sequoia: "2912d61505ad173d2e092ea8aaaecc4f0cf725bdefe89553fb1ae14e8b2de55f"
+    manifest_sha256 "d379a5eeb33fa5dc1dba02ff6b40546baf137fb212ef9c44bbb977be1510fe55"
+    sha256 cellar: :any, arm64_golden_gate: "d4792c591e6bece651be9fde3001fe8d2e9d3930a5db54c073bf430205c9148d"
+    sha256 cellar: :any, arm64_tahoe:       "ddeb34c14e28ca6919e5e289b59f34fcbf7e51d8052e5d9cb61ffc8509edf3d7"
+    sha256 cellar: :any, arm64_sequoia:     "b3025ef375d030cb1e006d5ea3793887ab41d47be527fa35c9a6e0a0cd862273"
+    sha256 cellar: :any, arm64_linux:       "6c132b979555023ab2850830c00eb3b79c91ab1577990026ab4d74ec796705c6"
+    sha256 cellar: :any, x86_64_linux:      "2496c71496462288ac36be90bb5c376d04292c324c97415ef479ccd0abfda3e8"
   end
 
   depends_on "pkgconf" => :build

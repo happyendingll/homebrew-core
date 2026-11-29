@@ -1,13 +1,17 @@
 class Readsb < Formula
   desc "ADS-B decoder swiss knife"
   homepage "https://github.com/wiedehopf/readsb"
-  url "https://github.com/wiedehopf/readsb/archive/refs/tags/v3.16.21.tar.gz"
-  sha256 "b89c0b9a241384b709a9febfea61533169f4e7b3be5f01b99810e36b751c0a03"
+  url "https://github.com/wiedehopf/readsb/archive/refs/tags/v3.16.22.tar.gz"
+  sha256 "52b29556674c69cdf54893c7c8445b82cbd423bcc1d08144c39117af2ab92810"
   license "GPL-3.0-or-later"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-5"
-    sha256 cellar: :any, sequoia: "cf2175b35a225da7c7f1ca84aab0bef3a08f491a943d2f95c953521f5d1b353e"
+    manifest_sha256 "195f0d2a22840c6287f7f527720d4f2d6cab40f02b13caa36709f051f789a96d"
+    sha256 cellar: :any, arm64_golden_gate: "8da4cd495f58575d18324b9a8aa50fd18aa25d52fbf02d03e34bfd652dc4ce1c"
+    sha256 cellar: :any, arm64_tahoe:       "4bd91218cc03b35352e39bf08edeac015efe5b6d78940f6a5e722b37c01c7cc9"
+    sha256 cellar: :any, arm64_sequoia:     "bfe4773d2ed6298cd48db4a25b9fe627d83d05b1a2f695cac713f5c7c7c3cc88"
+    sha256 cellar: :any, arm64_linux:       "5169d788855d71528f58478f1c5a84ea18a5627752a6a65a6bb9dd66c8e819c9"
+    sha256 cellar: :any, x86_64_linux:      "11a25ef0fb60a106ff417df14c00245eff48bcc50c1a7c99a9e68f17de788b04"
   end
 
   depends_on "pkgconf" => :build

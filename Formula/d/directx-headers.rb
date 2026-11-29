@@ -25,6 +25,8 @@ class DirectxHeaders < Formula
     sha256 "6ff077a364a5f0f96b675d21aa8f053711fbef75bfdb193b44cc10b8475e2294"
   end
 
+  deny_network_access!
+
   def install
     system "meson", "setup", "build", "-Dbuild-test=false", *std_meson_args
     system "meson", "compile", "-C", "build"
@@ -32,7 +34,7 @@ class DirectxHeaders < Formula
   end
 
   test do
-    resource("test.cpp").stage(testpath)
+    resource("test.cpp").stage testpath
 
     ENV.remove_macosxsdk if OS.mac?
 

@@ -42,6 +42,8 @@ class Wxmaxima < Formula
     EOS
   end
 
+  deny_network_access!
+
   def install
     # Disable CMake fixup_bundle to prevent copying dylibs
     inreplace "src/CMakeLists.txt", "fixup_bundle(", "# \\0"

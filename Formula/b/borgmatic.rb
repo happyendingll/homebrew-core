@@ -3,14 +3,18 @@ class Borgmatic < Formula
 
   desc "Simple wrapper script for the Borg backup software"
   homepage "https://torsion.org/borgmatic/"
-  url "https://files.pythonhosted.org/packages/d9/6e/76e1bff53c336ad7d5698fa4abf948faf2d820e9f5c2b99917a14268a9a9/borgmatic-2.2.0.tar.gz"
-  sha256 "2f3a1e8f697b267e64fac9aaec628e68f89075854807436956c64d3b8542af3b"
+  url "https://files.pythonhosted.org/packages/9e/a8/5a9330b0a2d86c4b9d18c43614bf414193f3b7823f6082e493558e964092/borgmatic-2.2.1.tar.gz"
+  sha256 "b43ec682140d4077cf791045dea94a168bedaef7c843eed7c96c80ebbb315b7b"
   license "GPL-3.0-or-later"
   head "https://projects.torsion.org/borgmatic-collective/borgmatic.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-5"
-    sha256 cellar: :any_skip_relocation, sequoia: "e62e766c9e22b52761f0c5e2888dc21406812e141fa73790b3c604a98fb6b5b2"
+    manifest_sha256 "084deb71dc55a8cf3abf3a561d5ad449da1983e422757415870eeb0971355ae5"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "d383ef460a0b6d5945849462c9532ab290e0468afd3e1f1653fff075b3cc07fd"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "f9429dbfb0807af382fa953c6cace14029874ae1d8bfd94dbf401932e76a9192"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "35e37652a856df0d8c99b7f7fd48ad9372ebafe7debe225595dad56808742745"
+    sha256 cellar: :any,                 arm64_linux:       "d7eef1697d1afe354493a9d04b21b224b96c86f5cf047c112f9fe842ab00a2f5"
+    sha256 cellar: :any,                 x86_64_linux:      "a8bc6131a7971bef2821caf0aa52c928f1b341fa379264c54cd70a973535f903"
   end
 
   depends_on "certifi" => :no_linkage
@@ -25,8 +29,8 @@ class Borgmatic < Formula
   end
 
   resource "charset-normalizer" do
-    url "https://files.pythonhosted.org/packages/33/1c/f41d4e74c28ab327ff3acd36053f7ea506c55872d7a90b0fa71aa3ab0c89/charset_normalizer-3.5.2.tar.gz"
-    sha256 "39de2a259fc954455c57274dc94c79d5842774e1247a016aff30bc0efed0f4ef"
+    url "https://files.pythonhosted.org/packages/c2/c3/cae6d3bdefd96a941ffc247c714ac4babc488a69012e11c058f6c17c6c47/charset_normalizer-3.5.3.tar.gz"
+    sha256 "a250888753faa289e2997962fbb17c4960cbdb58575533ca6fceee68c224bdff"
   end
 
   resource "idna" do
@@ -45,8 +49,8 @@ class Borgmatic < Formula
   end
 
   resource "packaging" do
-    url "https://files.pythonhosted.org/packages/7d/fa/3944b40b07da9ce895c0e6303a5ab7d53da063554f534556b134a54d6093/packaging-26.3.tar.gz"
-    sha256 "94edc256424af38762eb31306eed28beb9f0efc50a8837492c9d6fd6004aed79"
+    url "https://files.pythonhosted.org/packages/c3/75/ffb1dc0ed12352139fb4ca0e3fde4325a23e3d0f3f40efe89717bc4f557b/packaging-26.4.tar.gz"
+    sha256 "c4b671c41ddb9bf26e543c37723610d28fb6bf7affc4da17cf048d419d2c062a"
   end
 
   resource "psutil" do

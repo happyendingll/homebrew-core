@@ -2,9 +2,8 @@ class Puzzles < Formula
   desc "Collection of one-player puzzle games"
   homepage "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/"
   # Extract https://www.chiark.greenend.org.uk/~sgtatham/puzzles/puzzles.tar.gz to get the version number
-  url "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/puzzles-20260923.616da16.tar.gz"
-  version "20260923.616da16"
-  sha256 "cc419c8060b4e22be398aa03e30651fbce146eee510645c303fb6f5f1b77b78e"
+  url "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/puzzles-20261129.8291b01.tar.gz"
+  sha256 "6692bd2f089c92a7fa912c5c6de32a595d20eafe422cc130f027c0349192b7e1"
   license "MIT"
   head "https://git.tartarus.org/simon/puzzles.git", branch: "main"
 
@@ -18,8 +17,12 @@ class Puzzles < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles"
-    sha256 cellar: :any_skip_relocation, sequoia: "6eacf1a604fcadd83709f1292a44d5544af8a0a4245cc98de333ded855860f79"
+    manifest_sha256 "d81fb5c3f56355deaae36e2309ce698833787f316686848658963665710bfcf3"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "4bdb4545d4ffe349da92f17373baeb590fe8615c929e45ce6dbdc0e385747a31"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "2098f3eec2142d1dcb2a4e50476fc61175f53d7d18fd41c44818fbe2df7cb911"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "e965828f415d5cbcb428a87020187fe528b9933f2bf167c2ad3b03819a20875c"
+    sha256                               arm64_linux:       "451b5ba87113f54927d9f7a0618cd9e19e4c6dc6e6c8c749629185ed794b3d14"
+    sha256                               x86_64_linux:      "ab440b68d2d4e26d09ed346d99e4697e7966e1334ff833a2a255e01542d212e3"
   end
 
   depends_on "cmake" => :build

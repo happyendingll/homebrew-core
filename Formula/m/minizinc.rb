@@ -4,11 +4,16 @@ class Minizinc < Formula
   url "https://github.com/MiniZinc/libminizinc/archive/refs/tags/2.11.0.tar.gz"
   sha256 "9c88aa270864d78c4f39437533796f5bf60bf71bec78f02685742b2c44aeba26"
   license "MPL-2.0"
+  revision 1
   head "https://github.com/MiniZinc/libminizinc.git", branch: "develop"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 sequoia: "0c0b945ea08717404703f78e058d08ec7e783abe510d67169adbe4db45584a8d"
+    manifest_sha256 "cf30bdd94f164d4eae4c7aa557034b38743a67cf32701d70e3052ea5112a2b2c"
+    sha256 arm64_golden_gate: "2113a431192b4e1c142472a1ac7b668f83569f8e4cf145c04ff5a5f0ea198489"
+    sha256 arm64_tahoe:       "66d9dc7982479c46c7976694cafd1ce33e136295793cf065f41aa331523dbdf2"
+    sha256 arm64_sequoia:     "892a2be39bc381bf0e8610a502c56b1fa1b3b827a63dc2ad1c35cc67157ae47e"
+    sha256 arm64_linux:       "7ebdf661a44160f4bc351d71f631f0862c6c12c9d6094a654cae6714bf87d24e"
+    sha256 x86_64_linux:      "17a4fa65d9c2538a717ebc5428f0a315f92aba5bc19e5e2ae16ca60c6ec05d02"
   end
 
   depends_on "cmake" => :build

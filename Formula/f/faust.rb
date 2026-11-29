@@ -1,8 +1,8 @@
 class Faust < Formula
   desc "Functional programming language for real time signal processing"
   homepage "https://faust.grame.fr"
-  url "https://github.com/grame-cncm/faust/releases/download/2.88.0/faust-2.88.0.tar.gz"
-  sha256 "e4e175cf236924b5b7d4784cbb8c50cc01e211159e169655dd9e6d8f92b871d9"
+  url "https://github.com/grame-cncm/faust/releases/download/2.95.5/faust-2.95.5.tar.gz"
+  sha256 "0ae56172af8b44199b7cecf4ac96fc613a6ead69b8e244bd524464e5e4a1b98e"
   license "GPL-2.0-or-later"
   compatibility_version 1
 
@@ -15,8 +15,12 @@ class Faust < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-2"
-    sha256 sequoia: "013cebe9ff30eb53fb8264930490d357dac5f2e4a4a631aef77cdb736bb7f49e"
+    manifest_sha256 "1bda9f38c326bee6ddcd51cbd7b5a2d20f683ae72809b7fb3fa66fa7c7773787"
+    sha256 cellar: :any, arm64_golden_gate: "0863ecdaa08a11bd7286a62f913fe1dcc47e33d5e846d2b105ebd49f6b0125e1"
+    sha256 cellar: :any, arm64_tahoe:       "a0befc56331d9b0d51cd44d09bf910102c615d12b3ccbe84365d6090051100dc"
+    sha256 cellar: :any, arm64_sequoia:     "19c09b5e36c8398cfddacd76e991905285d5e2e45612612aa5a6626abf0fa963"
+    sha256 cellar: :any, arm64_linux:       "617bee87e13485f93ca0f6d8ac4c4e638feccab50f822b3589e5223cc1b7cafb"
+    sha256 cellar: :any, x86_64_linux:      "822f2c381070f27278c469a3ef389a1750c95b5c8083ffc98e081ad11d713d8e"
   end
 
   depends_on "cmake" => :build

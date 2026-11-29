@@ -1,13 +1,17 @@
 class Cdxgen < Formula
   desc "Creates CycloneDX Software Bill-of-Materials (SBOM) for projects"
   homepage "https://github.com/cdxgen/cdxgen"
-  url "https://registry.npmjs.org/@cdxgen/cdxgen/-/cdxgen-13.8.0.tgz"
-  sha256 "c18f07296aecd7f957f0986a5407919810c4290de0ca011e0da8a97cb82c706a"
+  url "https://registry.npmjs.org/@cdxgen/cdxgen/-/cdxgen-13.9.0.tgz"
+  sha256 "4b35859ecefebb71db08883817c59f5e94209d8682605fcfc2318821c579f718"
   license "Apache-2.0"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 cellar: :any, sequoia: "d32d0da008092148d9d1c372df8fab91685a4d44961413fa6d4957529eda7816"
+    manifest_sha256 "e5d20fe8657f0a629c5e21ee70aefeb3ea0422befb51f00e87c1cef619f75135"
+    sha256               arm64_golden_gate: "185a939aa73b7ccf186a55c48f2c0b457c394f59ccd96b136783f06cb5c1bd0c"
+    sha256               arm64_tahoe:       "d96d07c950fa5238b56a270960da0363a6bb4557c0ce284493e55bb3e47e8df4"
+    sha256               arm64_sequoia:     "0dc6fa86186f59129466c761844aa79f9b5aa27ffc2a3ba0f6f322ec41214746"
+    sha256 cellar: :any, arm64_linux:       "90c857f00bf5be72a665d65c2268fa7ddd59121a430fe5917541ab8bc5961e39"
+    sha256 cellar: :any, x86_64_linux:      "d1a23b02af3cb7a58ed9bf7a26fc2d31b169d47e1de157543e707b40947d7849"
   end
 
   depends_on "dotnet" # for dosai
