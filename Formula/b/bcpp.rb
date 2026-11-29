@@ -11,12 +11,8 @@ class Bcpp < Formula
   end
 
   bottle do
-    manifest_sha256 "99eaee69f711fc5c85e4a92ccbae92415d1cc46409259bacbb3013024d35fc5b"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "ff75f3120d4b93d670d389fdbb7448464a17a90f6bc4f3f63955034044cf034f"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "3f70aa5beec975879de43088f6c936d55e25517e5a5de6160d7d94cfa2289617"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "6a0dbed16ea5f6b78ed7590c07faf84e7a7f21d657bb512184a9c14c9ea8c899"
-    sha256 cellar: :any,                 arm64_linux:       "d753dadfc0142f29ef23d83e6ab61046e8811b3e1080ad73718f44100315fd06"
-    sha256 cellar: :any,                 x86_64_linux:      "8cd39b941b294f9654b4c52807ba941e177f70538420ac3ae0c6790ec99735d0"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any_skip_relocation, sequoia: "bf18bc9c56d53ba2b7207f0f15dc512607da4e89cc7b05697fde4d85241e45ea"
   end
 
   deny_network_access!

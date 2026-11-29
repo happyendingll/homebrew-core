@@ -12,13 +12,8 @@ class Plzip < Formula
   end
 
   bottle do
-    rebuild 1
-    manifest_sha256 "6893056cf3586a2e71cf7408ddd8ad21b928a16cb5ec8324b0e6c7ba77c3164a"
-    sha256 cellar: :any, arm64_golden_gate: "331cd6e7e526dc06708c19559d1cfa3882adeddf0bf1cead770e3c6761a25b71"
-    sha256 cellar: :any, arm64_tahoe:       "250d32de5b3fce4d58159136e7cc68aa9c604bfba12f8a0698c516773817ab6b"
-    sha256 cellar: :any, arm64_sequoia:     "2b207945b1a8f79617b37d2cda4872e16be8271e18bff16342692daa5fe6b5f0"
-    sha256 cellar: :any, arm64_linux:       "af2b780826ee1dbbd6d666f46818888ff7fa1c59d9f5dd1fb572360f4d8479b1"
-    sha256 cellar: :any, x86_64_linux:      "39180c8fc13acf749a8a42b3fa2884e6a9ac5a896a462038d5da9917fa7c9a9d"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any, sequoia: "ee808181d450c9246350878e1ff314a2f8705ab50dc7b2b55ccc3f677ea20d6e"
   end
 
   depends_on "lzlib"

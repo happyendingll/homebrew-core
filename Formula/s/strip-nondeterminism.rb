@@ -12,12 +12,8 @@ class StripNondeterminism < Formula
   end
 
   bottle do
-    manifest_sha256 "42dcda138fd037c31ef1e48adbe1e411b80b949bf73bed5eb5735f1a9cf42f26"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "3e9a05c00065697c154e70d2b455c2fe0bfb2b7796ffa490688054cfffdad264"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "3e9a05c00065697c154e70d2b455c2fe0bfb2b7796ffa490688054cfffdad264"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "3e9a05c00065697c154e70d2b455c2fe0bfb2b7796ffa490688054cfffdad264"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "505c63dc80eb10187c97afd3099a28bf6e9b82cdba56b01f71cc24b1332da923"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "1810c2611cb7be39a234d74533e55052fc9b7ae01858ba0bebb009763dc79db1"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any_skip_relocation, sequoia: "0ac99943d055fd20a151b8e30fa2342a43744d0750a5d9e04659df2e289f55a2"
   end
 
   uses_from_macos "file-formula" => :test
