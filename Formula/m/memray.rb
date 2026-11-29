@@ -8,12 +8,8 @@ class Memray < Formula
   license "Apache-2.0"
 
   bottle do
-    manifest_sha256 "8945389eaa85161ec6e18a303f554c394aed7e79710d12dd3f906aa3e752c71c"
-    sha256 cellar: :any, arm64_golden_gate: "835fb5ebeec7e9bd83edc3d12d77b389d4f224e3bd96aed1823d907e92288f4d"
-    sha256 cellar: :any, arm64_tahoe:       "edd7a81097f43af4e90183d0117aad97ba20e8a929a468318df950b5e38ae15d"
-    sha256 cellar: :any, arm64_sequoia:     "a1de88f591c4a14a73e5ba24e22e602e580f63705f0aab09aff72cdb78f69b3b"
-    sha256 cellar: :any, arm64_linux:       "ec29066af9ada074cc8c2bff04e7ad159882f1078404d072478b7154cc36825b"
-    sha256 cellar: :any, x86_64_linux:      "e0d27884f613287a84379d5abfc8969caf794cf74d46861a068174c05d6dd901"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "fb023381fba20e8ef3d0bd116db0f77f63303af0f16af4758949ae107c5e8543"
   end
 
   depends_on "cmake" => :build

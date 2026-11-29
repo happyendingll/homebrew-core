@@ -7,12 +7,8 @@ class GoArchLint < Formula
   head "https://github.com/fe3dback/go-arch-lint.git", branch: "master"
 
   bottle do
-    manifest_sha256 "702809338407b6d2e0b238822cb7f72bea3defc1eec9517c0db688a3deeffc94"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "8657c3f1c8ee8990f1c45493010934e3f90b670ae4028776d5e54b171e34a8f6"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "8657c3f1c8ee8990f1c45493010934e3f90b670ae4028776d5e54b171e34a8f6"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "8657c3f1c8ee8990f1c45493010934e3f90b670ae4028776d5e54b171e34a8f6"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "bd8199211f0324527343bf0b24295974fe3fa5026a9e0dbc8b32b67a279866dd"
-    sha256 cellar: :any,                 x86_64_linux:      "1e3f2664fda726f4704399dad2ef6ebe0b1ad9003d169ed4cd8839d4baccc3b7"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "90244219f999d9f122fb6ccdbf55fad075789403e4dabb592da09924133da9bd"
   end
 
   depends_on "go"

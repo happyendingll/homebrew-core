@@ -6,12 +6,8 @@ class Qo < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "ebe211a6f306a5f578792a0763ea6723376b520fb110801809e47b3a2c609119"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "7b717759ed9502ce00c3aa0b6f24f96beda1e76521cf4b1791263a25087a8e32"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "7b717759ed9502ce00c3aa0b6f24f96beda1e76521cf4b1791263a25087a8e32"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "7b717759ed9502ce00c3aa0b6f24f96beda1e76521cf4b1791263a25087a8e32"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "972cb595cfebcc65134cf56eb0684ed5400eea85c2a20b5330c220a1bbbc727e"
-    sha256 cellar: :any,                 x86_64_linux:      "5135e96b501c43e9aba7cd196ff6845750adc042061d57787ccb10c390423d15"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "112839c0429f856d8b983b4ecf211fd5f612b6e6a64e08d65107e983274e4782"
   end
 
   depends_on "go" => :build

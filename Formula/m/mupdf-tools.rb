@@ -11,12 +11,8 @@ class MupdfTools < Formula
   end
 
   bottle do
-    manifest_sha256 "ccacdf77caff6118c124c2f379ccdb4d6aa4cc271c54aa091988ca10139a2129"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "96da09b3643b53233668daa4ade4a154646b3d418d6427271ad2a320ebc957cf"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "9a58675e3f283561368170a32214ccf6b26964406c54444800f87a33370e8d7c"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "4283c8747b7caa0d2329be912adad2b25777b468caa1d966ceab14dc86f8c5fb"
-    sha256 cellar: :any,                 arm64_linux:       "45e1ab12afcf438cd8503bcbf4bdc9cd2950db7b8356a50286a7110f1a7bc6c4"
-    sha256 cellar: :any,                 x86_64_linux:      "9a7efcb3d6f3bdb529fc25593972f67dadf623a6f0515c48158d7d6953ca5e8d"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "b99929e2f8ebe7d0649a61e1aa6dd416cc2a7b7034533ff491f694d227b33f65"
   end
 
   conflicts_with "mupdf", because: "mupdf and mupdf-tools install the same binaries"

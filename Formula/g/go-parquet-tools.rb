@@ -7,12 +7,8 @@ class GoParquetTools < Formula
   head "https://github.com/hangxie/parquet-tools.git", branch: "main"
 
   bottle do
-    manifest_sha256 "7582d3061dd680e659684d063c49fb175a4f7bda53d48c1eb6bb7ca649b800cb"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "4cb5820fbb4cfbfcd10d6205404b48ea038118a16caa499c8be207e3d5d7366d"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "4cb5820fbb4cfbfcd10d6205404b48ea038118a16caa499c8be207e3d5d7366d"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "4cb5820fbb4cfbfcd10d6205404b48ea038118a16caa499c8be207e3d5d7366d"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "7695cabda9828e4cd945f13ac8c4d1784233738abd739dfaccd6795ce74eccb6"
-    sha256 cellar: :any,                 x86_64_linux:      "59680991e685923b88ba557ae04549d1bf0418030f487d88b13fb57c421b0a67"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "dbc1776045a0053ae67d69f692531c88f9726806f2679cae62504911bdf1d506"
   end
 
   depends_on "go" => :build

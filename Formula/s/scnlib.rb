@@ -9,13 +9,8 @@ class Scnlib < Formula
   head "https://github.com/eliaskosunen/scnlib.git", branch: "master"
 
   bottle do
-    rebuild 1
-    manifest_sha256 "b10e0c8887e57e5fe1d83a93bcfabbb03096609e72a39564162c611f429aab4f"
-    sha256 cellar: :any, arm64_golden_gate: "90259d8ab7c91c9ac4d9607319865c62d1f90b717bbbd48956120e2e885bfce3"
-    sha256 cellar: :any, arm64_tahoe:       "d65eaaf368f17b9a8f71ea12ea6cae05c03e7a43e8194e92f2581d6d2219d7ea"
-    sha256 cellar: :any, arm64_sequoia:     "e84eb4515aafdfa12f9fb5f0e841391da9078c5c8d2c7efb8b5ee95a75cd11fc"
-    sha256 cellar: :any, arm64_linux:       "3b46096c44c7b0c08bfa823e4b27f68fdf8ac26291afa2ade3b507d2175a4bc1"
-    sha256 cellar: :any, x86_64_linux:      "b21a59627528f203d6ed974ace5e6b57048302213767fabb1d6808a3daf0db83"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "5530d73f4ef05387690c415fc824da405af3fab0735836ea9e71c85e6abddabd"
   end
 
   depends_on "cmake" => :build

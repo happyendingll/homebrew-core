@@ -6,12 +6,8 @@ class IcebergCli < Formula
   license "Apache-2.0"
 
   bottle do
-    manifest_sha256 "2a9e6be72e19883807303a8183fe2aea81635970b2b631c4c82281b004c8b83e"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "92e05be721ef818f0abbcdbdf798ce910fb0997597265293452aef053de5ad8d"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "92e05be721ef818f0abbcdbdf798ce910fb0997597265293452aef053de5ad8d"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "92e05be721ef818f0abbcdbdf798ce910fb0997597265293452aef053de5ad8d"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "047d49a02cfcd8c66fcdbd3236384a997b02b8a7b422d613586f9403059c06f2"
-    sha256 cellar: :any,                 x86_64_linux:      "27c26cc7c109e81c6ea0b4c7e7e13141cffaee79ba24cd13a20ca3adc3a11f66"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "5ff4608c7edf7f58153b4f20e263452c4289b62465c0ed7b5c96e806dfbcd1d1"
   end
 
   depends_on "go" => :build

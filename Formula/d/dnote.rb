@@ -12,12 +12,8 @@ class Dnote < Formula
   end
 
   bottle do
-    manifest_sha256 "4d7e76d8ca15882c7b60d80dbd13874e9b28437c3b89a09ccb85d4406ea70ff8"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "55e8e4e406b2bd714718a2dad07c17c7905eab5bb8fd1919476bd82c1e8f64eb"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "7c01c66cbd20df34fb11c2218e354739ac5b7c8bf604ad2f912b1bdd0d54d1df"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "d35446509a6ad0b4fc59bf74e5bc98ce52447e7c232d7b166c3bc44f754a498f"
-    sha256 cellar: :any,                 arm64_linux:       "ef0fe75fd1d133942668505c4cd64c802b2b45c6b8dfab63c6275af508c38d23"
-    sha256 cellar: :any,                 x86_64_linux:      "2067229c0323e07c133dd84a9b21d9d01fea3c7958b3985d8ddfa120dd85b882"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "9491e74ed5311b877f579ca1961283d68085932e3318a1a57c6e5ec16cd63b05"
   end
 
   depends_on "go" => :build

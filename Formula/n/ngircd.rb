@@ -12,12 +12,8 @@ class Ngircd < Formula
   end
 
   bottle do
-    manifest_sha256 "4739a8bd910240246425127de82889e973bac9cc1bad8dfbf565990aaf8b87b4"
-    sha256 arm64_golden_gate: "56f14ab9a074587f4d39529d62c31d0b2fbd2b256b2e4bda751def6cc9c8c087"
-    sha256 arm64_tahoe:       "2df323d33b0203f8453a37401526db1e5e8dc3c17a6cc7bef50e3e5bf9535d3c"
-    sha256 arm64_sequoia:     "4c8b43195e0a89611d251fe1c2dd0ab2f1df8059e4ba0a09f71a85101d8ceb4c"
-    sha256 arm64_linux:       "65339d1c54a01fa8d145c04fb9a326d6809e1f7a8911fbf0ce0caeabc521b638"
-    sha256 x86_64_linux:      "682b5e11e7a4a93f0878394ac9eb79494a18a42cb1975329931541f8de155513"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 sequoia: "f58580007adf8544d24f7a7b36adf200ae63f7667ac5bf8e5ac2ba38eddb5796"
   end
 
   depends_on "libident"

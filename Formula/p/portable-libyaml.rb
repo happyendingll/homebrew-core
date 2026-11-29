@@ -12,6 +12,11 @@ class PortableLibyaml < PortableFormula
     formula "libyaml"
   end
 
+  bottle do
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "5439f8ed9a5c25f456efe63cd5dddb6f6face935014c51eba57a4179497c40d7"
+  end
+
   deny_network_access!
 
   def install

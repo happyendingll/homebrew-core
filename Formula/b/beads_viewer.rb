@@ -6,12 +6,8 @@ class BeadsViewer < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "e45ef61fd87cb60a058b2b29dad8c246d20c441241ae5332fad37fe7f5421d94"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a512b7189966ff77331c8032028f99bca9b1801b6856147b3db208cbc1aa72b8"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "a512b7189966ff77331c8032028f99bca9b1801b6856147b3db208cbc1aa72b8"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "a512b7189966ff77331c8032028f99bca9b1801b6856147b3db208cbc1aa72b8"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "ee779ac87c50a28d1cc72fa3238cd09394ce384d7e8d969d49ea55aa09f0bdf6"
-    sha256 cellar: :any,                 x86_64_linux:      "0188293ff0d316d661a4698233ae0319a960ab5b4c054db9f34d74fc7495c179"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "9c35bd49333b0f406c639221d90b5a34c4fd85eac709e03d84f66f39dad953a2"
   end
 
   depends_on "go" => :build

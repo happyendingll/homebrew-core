@@ -7,12 +7,8 @@ class Gat < Formula
   head "https://github.com/koki-develop/gat.git", branch: "main"
 
   bottle do
-    manifest_sha256 "c9cc9857eafbf1296f58d864bdc0b36ecddf7ba3b2e8d7675ce4ee7e7009bdc1"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "35cee61de2f8f587cc0971726089bb91b1c8f55b687e9bc7c4312ee5257b6467"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "35cee61de2f8f587cc0971726089bb91b1c8f55b687e9bc7c4312ee5257b6467"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "35cee61de2f8f587cc0971726089bb91b1c8f55b687e9bc7c4312ee5257b6467"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "f6c8dc787871731f6f0e91fe4c6e052f624aeea0617e21ab196c8492833872ad"
-    sha256 cellar: :any,                 x86_64_linux:      "948eb5c56b7412fc909c8572dcd2afd037f2afae33b7133b52e4335e342a437f"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "c20590ac33c8dee0347b0312020f9efbc8db5ef40cb494b03c5b5912354a9bd4"
   end
 
   depends_on "go" => :build

@@ -12,12 +12,8 @@ class Incus < Formula
   end
 
   bottle do
-    manifest_sha256 "c9a523bbbd0d82aff888b25312769b8f7ccde80737cb1ee0888aa248f3f91f65"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "db8bbe9d154b052236d3187cb8693b4b23dd52083a5fe002c9cfce70494b6049"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "db8bbe9d154b052236d3187cb8693b4b23dd52083a5fe002c9cfce70494b6049"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "db8bbe9d154b052236d3187cb8693b4b23dd52083a5fe002c9cfce70494b6049"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "2cae8a515c526215673e8f5c076fcabb79ca39784135cc26b7481d0f2491e461"
-    sha256 cellar: :any,                 x86_64_linux:      "99fb4e5678dc34f77b63ec7ed06ed3111e5435090dfd4aad2d324a89f9957f37"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "364be00f1b7180f5da9c98f16411dc92ac6ec3fc741ff1870ab791c0f8900260"
   end
 
   depends_on "go" => :build

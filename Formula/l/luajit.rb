@@ -32,12 +32,8 @@ class Luajit < Formula
   no_autobump! because: :incompatible_version_format
 
   bottle do
-    manifest_sha256 "36cf0b55ef63b1d4aa71bb22665f14f0a448c9fb20732e472f492e10ebb9cf01"
-    sha256 cellar: :any, arm64_golden_gate: "2f48cd91c9b092238caf5157f828100e8ce9c0adb8e975b9d4e61cbba038c0ac"
-    sha256 cellar: :any, arm64_tahoe:       "c02c6be3b1533e9bd210c4e568565244e70926712844d34ee4959ebbb2f40553"
-    sha256 cellar: :any, arm64_sequoia:     "56d0af8b0c783ead751b593e39cb4cc9c330d6d03e5b703ce6fef60ed2da33af"
-    sha256 cellar: :any, arm64_linux:       "45032f5a9809b86612a06d4a26661083929c8b0198003c319a507fbd45ae3dc5"
-    sha256 cellar: :any, x86_64_linux:      "4a4f4244d31b7ef231a0e8f0822d31de2d79a7ec4cb50e34193d70039d5b70fa"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "17bae6c0ab04b40cf28e225c2d4f6e3f719667c3bbaf909d8aac76cadd912fe3"
   end
 
   deny_network_access!

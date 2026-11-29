@@ -11,12 +11,8 @@ class EntireCli < Formula
   end
 
   bottle do
-    manifest_sha256 "3c3d30d9a11d06618f3bde4a629d832d3937206065eb0b6e1a24be0d1d9f2af9"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "72126b0c42a33caaa228718e9804914270a501850b4bb073bb579657a2a1d5fa"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "72126b0c42a33caaa228718e9804914270a501850b4bb073bb579657a2a1d5fa"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "72126b0c42a33caaa228718e9804914270a501850b4bb073bb579657a2a1d5fa"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "af711cb21990e7501ec1b965cf6c4aa1e76c63eb332d8897f89f2642463124f6"
-    sha256 cellar: :any,                 x86_64_linux:      "02d89e73cf05f0a0e3d42df76c95d48f9d8e8f418a288e26644b3ded063f633f"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "178e8af2b408e6ea3a0fb9517670684ce2371aaea6c815276b5082738068ea7d"
   end
 
   depends_on "go" => :build

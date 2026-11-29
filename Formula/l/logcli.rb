@@ -11,12 +11,8 @@ class Logcli < Formula
   end
 
   bottle do
-    manifest_sha256 "00b4abe32980dc0153b0e96770e10642182970b067672c63c8f42b5e85014b33"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "d5bbd72adfa3c2f69beaa3aada6af031ecc0dd937295ed267178e188b4aa8961"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "b79e71854c142c2782a47ef39bd434fecb4379c4b7d55d37d582f4fa0c4a23a8"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "d6675992ee6f89e79bc7eb296b5393e66c610201aac04adb4ec85bcaf9570d8d"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "0c33029aa7f066e2e1e494312a9bf7c4397b5411e8bfe1c66c8732d29dc299f1"
-    sha256 cellar: :any,                 x86_64_linux:      "40c57f3295dc05a52c023863f0b21db101a029b841696bb63e620456546fb657"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "1b802ffeb79ee78fddb7a5b16ae5543f9684febbc154ccd4a64adfd359b4da67"
   end
 
   depends_on "go" => :build

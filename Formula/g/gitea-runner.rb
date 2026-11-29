@@ -6,12 +6,8 @@ class GiteaRunner < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "0d8b85ea434dce6a6c02c3afae0e3865bfe6b76bf9fcd3b5eb7725940e1deaf9"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "407fc5516bd10b62bd3485984e90fd5a2487ea6f3d50f9b5a3c73bcf3c7cbd8c"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "2515a844877480dc09e66f4be81c23b461f4cab939bc1a9ef4673961b21ea10a"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "12cf843c8fc1122c702d29a013b72da8707b2668a026dbbad826a55d48735225"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "3a263157ab5c55e995965e7a4d093ba90ca36fa11b750e7612f5ddb8a8de094f"
-    sha256 cellar: :any,                 x86_64_linux:      "0a4deaa64654fb1e1cce583d75bd01be84892fb34be8362db66db33885af3cff"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "57e02589caee4fe10a10d0b44669c02a942ac8d7b0fa985d0c04774d7eb5f055"
   end
 
   depends_on "go" => :build

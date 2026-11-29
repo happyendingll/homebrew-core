@@ -6,12 +6,8 @@ class Netbird < Formula
   license "BSD-3-Clause"
 
   bottle do
-    manifest_sha256 "c19b4dd1254968ed672a39f135f6abe721a24ec6a8df2457db4cf0832d884285"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "6cb0615136c5b211f3e24dea1a22ebd1b67a366a2b9ebaed6f0c7e8cbc1c2d8f"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "6cb0615136c5b211f3e24dea1a22ebd1b67a366a2b9ebaed6f0c7e8cbc1c2d8f"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "6cb0615136c5b211f3e24dea1a22ebd1b67a366a2b9ebaed6f0c7e8cbc1c2d8f"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "e48da555d29ab704d4e5bf5ed0841ea962c999d601e00a15556da2ae9148c9be"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "cfe6d11a64613c9901e6915323bdc253641d5bbed2a12fec87bb33107ddefcc5"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "b76cf08469ed27936f0f83ffe289caa39e8f92d3d8ab3382133874ae8df1ec1c"
   end
 
   depends_on "go" => :build

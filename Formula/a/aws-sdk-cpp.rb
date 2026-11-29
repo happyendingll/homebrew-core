@@ -12,12 +12,8 @@ class AwsSdkCpp < Formula
   end
 
   bottle do
-    manifest_sha256 "1e4cc5c7f368dbd4f08c925ce8d416dccf3e633d93fb61094586985b2ff5cad9"
-    sha256 cellar: :any, arm64_golden_gate: "d382c51df1131d52fab9dfa865587d57477c20b2dd45584035473d1dabb0af30"
-    sha256 cellar: :any, arm64_tahoe:       "44030e09e181a85c61a2b0155d191749468c9955d98648722cb5da2d52f2848d"
-    sha256 cellar: :any, arm64_sequoia:     "354e2bcdbd1cde5e155313e3efa37cd61edb867e23995bde91049cc5853137a7"
-    sha256 cellar: :any, arm64_linux:       "d11b94e7973521b5fcf9bf4c5c9188b9c32bbbea37ca41d14d46c3320ef1b2cc"
-    sha256 cellar: :any, x86_64_linux:      "b418de48f52f8b7f3677d2f4937b69ff11090f1809edb15b5f26d52a7a32e5f3"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "d04a4cacf7e1b7e8f6300fae8adfd6643d76e60c144e5ea6367d0b09eb0c6c10"
   end
 
   depends_on "cmake" => :build

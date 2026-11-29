@@ -13,12 +13,8 @@ class Loki < Formula
   end
 
   bottle do
-    manifest_sha256 "72ad2f379d5f3b100473fdb0c76803be09ecb0329727aee0a254521be182f2f2"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "8f4bcbfc301867c159230de2b4e477c26c8df86a608ccea6be58a1ab7b872dba"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "e65c3e4c24028c7658674d20c228cb8308437985859361d2f647d8e5ca68ef8a"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "76c73aeccbd781850cfe28b8bef5e01765fd2a2ce16a42d9aa4d973dff897175"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "fd10238c12e1dab363eb1a49deb82b58983dca474b20f86e2958b8928b9ecb45"
-    sha256 cellar: :any,                 x86_64_linux:      "5d36dd36134c884aa42952f11990ae6d4a51e8dfc3de4073da689a906fdaacc5"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "a46a4e3c014110f1d155aaffe4d9c617ca815b1e0dc1494d444d2f07bf0f0e46"
   end
 
   depends_on "go" => :build

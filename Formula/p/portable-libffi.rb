@@ -12,6 +12,11 @@ class PortableLibffi < PortableFormula
     formula "libffi"
   end
 
+  bottle do
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "0af36d80a5bcb0572c8fdd55d9fc33c652dfb01b11147836baacd496713e4e6e"
+  end
+
   deny_network_access!
 
   def install
