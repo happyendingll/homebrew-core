@@ -13,12 +13,8 @@ class Itk < Formula
   end
 
   bottle do
-    manifest_sha256 "fbc18b4147d3d69e050a37e29069a1d6c3fcfa87faad85f9f753851f5b3cd799"
-    sha256 arm64_golden_gate: "f566d1f8c7a5c6917dcf927634c784eb202bb4619bd18d8b262b25284970dc37"
-    sha256 arm64_tahoe:       "989ef14816990b0066a236c0e0f1eccd168ed05b13cfb10dcb34270f0fa1b851"
-    sha256 arm64_sequoia:     "a8f2921d54d1a2da2dd7fd8e63589e95070993f476333e8d52d2899aedd4c5ca"
-    sha256 arm64_linux:       "42b3f78c6d11998a1103963adbb637088a5e894797085f1ee054e0e117ed3239"
-    sha256 x86_64_linux:      "e4bb905a95eb823a19c5545896682f5d2e58cd8564ab4e48433d9a51bcdca7b9"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 sequoia: "e4ba4b50af844d6c3b3ec4f98e3906561767bb1d9c91d771a6c69fa36bd4f344"
   end
 
   depends_on "cmake" => :build

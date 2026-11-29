@@ -7,12 +7,8 @@ class Nx < Formula
   version_scheme 1
 
   bottle do
-    manifest_sha256 "f203398345d3c7f8be2dffcca7ddef6d6eb555d1403261e3be8466fa2766957b"
-    sha256 cellar: :any,                 arm64_golden_gate: "cfbc54e3f1d18a31df896b1449526f62a428d9b9a39998bdb241d6c06ba19891"
-    sha256 cellar: :any,                 arm64_tahoe:       "cfbc54e3f1d18a31df896b1449526f62a428d9b9a39998bdb241d6c06ba19891"
-    sha256 cellar: :any,                 arm64_sequoia:     "cfbc54e3f1d18a31df896b1449526f62a428d9b9a39998bdb241d6c06ba19891"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "44ee583d1e960b63d909172711d011a91347ed00913b8f56b5adff678918fb9e"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "791fcbc375c80631acb01940db0edae20a6c3dd819d0be71213dbcb812f0ded8"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "a559e6ac5424dcbfee201eb748a684d4b992093cf8d317766cc8e4f291e81d3d"
   end
 
   depends_on "node"

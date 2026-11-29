@@ -10,12 +10,8 @@ class Deepline < Formula
   end
 
   bottle do
-    manifest_sha256 "816f29843c3f5da5e21c6247bbb9f4d508717363281f7bb956751b30ecb3918e"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "7f23375e41bc0e03b781d33d3ed26fe9ea91b3553613375bb42c1f6a5f806e1d"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "7f23375e41bc0e03b781d33d3ed26fe9ea91b3553613375bb42c1f6a5f806e1d"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "7f23375e41bc0e03b781d33d3ed26fe9ea91b3553613375bb42c1f6a5f806e1d"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "476a00359fed9168b918ff96236bdd8bd2dc4d9451773ac8b2760e8c311fc286"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "2e4f2739fa197959614fe6c9b6d49c5e69729b50c0ca970dd567ea32e4a542fb"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "ab70a6b4df08b738c713b8c2e9c81f7d09d9d38b5d1709a704bfc35a4025d71d"
   end
 
   depends_on "node"

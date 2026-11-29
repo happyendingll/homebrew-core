@@ -11,12 +11,8 @@ class Jcode < Formula
   end
 
   bottle do
-    manifest_sha256 "e557c540d007846da856be672ab91e63034e74f1e1ef93f7e9d097fd64e6072f"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "6715e33b96927821a4a00c6d4c6970f1c37e5c13ea7edb279c784c949b517bc9"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "bbb38d79b65f257db4b556bba7a971ab0b124bb6ec48a059c978fb5211b2863e"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "b7346d03cbc8442b4f96eef97b13443b17c4ce9f38737ce46e599eaed5621aeb"
-    sha256 cellar: :any,                 arm64_linux:       "7490d0b4bda193458474b13b633a311e31bcaace963d57501cfab28d98762344"
-    sha256 cellar: :any,                 x86_64_linux:      "59a82d9c7a1fb6463b0743f228ad9561d732a8e3db164928fe3e77259b96c821"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "b266f82111a03132ae4e85c0110782e09e45cdfac68a58642d2318f5160d15e4"
   end
 
   depends_on "cmake" => :build

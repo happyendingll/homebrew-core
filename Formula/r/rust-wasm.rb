@@ -11,12 +11,8 @@ class RustWasm < Formula
   end
 
   bottle do
-    manifest_sha256 "df33da3d3c23c2cab857efce363d5c0c8a8f7383a9bfe448970db74804641d9a"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "1e032192f122a18cf76cdc72571fd4207f89128861030e7f39b0f09766e4c0a7"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "1e032192f122a18cf76cdc72571fd4207f89128861030e7f39b0f09766e4c0a7"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "1e032192f122a18cf76cdc72571fd4207f89128861030e7f39b0f09766e4c0a7"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "429f5c598fb4950037676afd805c7212d8058fe2904f73409af487dd2e1ccb25"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "b20ba89a314e549d691be68daa03d45f2af4478b94b1e82799367c285c3adc25"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "cbbad21059b2d31dcfc6749885fca4d410f09b4cd0c9fb88f44b3e836e0bf5c8"
   end
 
   depends_on "wasmtime" => :test

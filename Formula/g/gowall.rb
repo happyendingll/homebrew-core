@@ -8,12 +8,8 @@ class Gowall < Formula
   head "https://github.com/Achno/gowall.git", branch: "main"
 
   bottle do
-    manifest_sha256 "e9d7d26ae2a687cab10bd89787b5cad562f0cbc92b015ac19df211b560b822c5"
-    sha256 cellar: :any, arm64_golden_gate: "f55468bfe8a4d160d2ebb9478282186acf0379d6cf451066ecde523f73a335dc"
-    sha256 cellar: :any, arm64_tahoe:       "6ca6dedb15953b65022ccf281006fa59fbd54e6f785660ddbd9c7af7b0e0c403"
-    sha256 cellar: :any, arm64_sequoia:     "740c8fecb39b822a8245dac3e148df96af9b4903781041516f55461744e5ded6"
-    sha256 cellar: :any, arm64_linux:       "6dedd32341f341fc135f725c45de511ae1d1dc993d59a3544d8f8ba66beb5cdb"
-    sha256 cellar: :any, x86_64_linux:      "0b48e75c1a81724f3f731abda4064f4b59ecc1247cbf21950a82924006c0f9c4"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "ba2b3f5c04128a2446be1c749be000b9712deff0a0701c35954b8d53b544a0a6"
   end
 
   depends_on "go" => :build

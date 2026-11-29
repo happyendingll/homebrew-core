@@ -6,12 +6,8 @@ class CubejsCli < Formula
   license "Apache-2.0"
 
   bottle do
-    manifest_sha256 "7c6b58ceab714648ca3a6c2a9dbf766e653f8ac95a36f681f92f342782248dca"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "0a5b89eb425019bec9ac5164910bf4ac8704f33cdc7f7da86c27baf3cba840a6"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "0a5b89eb425019bec9ac5164910bf4ac8704f33cdc7f7da86c27baf3cba840a6"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "0a5b89eb425019bec9ac5164910bf4ac8704f33cdc7f7da86c27baf3cba840a6"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "d2d6339a8f20ca8a8e94af312362af9cba045814272dec80b892420365c673c2"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "d2d6339a8f20ca8a8e94af312362af9cba045814272dec80b892420365c673c2"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "1598d747f2e6e2a8dc206a02b05c922c5e010c1c592359e65c5541819f048836"
   end
 
   depends_on "node"

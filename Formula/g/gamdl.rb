@@ -8,12 +8,8 @@ class Gamdl < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "8509c62c73b04817219310aa145e2b8027b4d8f40e40cf22bb4e2a966576a31e"
-    sha256 cellar: :any, arm64_golden_gate: "9c9168256337bd2275a8a7c000cdb7ef211aa61eb006d69d3bce67d6d7d2caa4"
-    sha256 cellar: :any, arm64_tahoe:       "5c10cfd7eee51adfb73099c63338ed2f69658b18d5d56554fbda0ab7c63b536f"
-    sha256 cellar: :any, arm64_sequoia:     "3c01ec98a90cca306a3b9e53f70a026df425d018f22e99fc7ec3082d2df669f3"
-    sha256 cellar: :any, arm64_linux:       "92000b0b53e8c6094c128735802a67234b3f4b3acb110800b1c8ff3d166c5ab3"
-    sha256 cellar: :any, x86_64_linux:      "91d02d51ea6a48b016865d1932c0da3a8d7ef2b87d2aadc0bb186f5cfc558764"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "75aaf9c3bf9ab60f8f53724899cfe966334a5e0383c7c7d0012ca07b768d31c2"
   end
 
   depends_on "rust" => :build

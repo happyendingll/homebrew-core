@@ -6,12 +6,8 @@ class Sdrmm < Formula
   license "AGPL-3.0-or-later"
 
   bottle do
-    manifest_sha256 "8064c1315d2592f8d6f3a8a5e6f2dd547019a05a83523aaba41a5c0d492cd65a"
-    sha256 cellar: :any, arm64_golden_gate: "ff5d23bd7e7c9bfccaa30ed9ad4f02cd295f05e2f3b6678560c649cc69345898"
-    sha256 cellar: :any, arm64_tahoe:       "e9cc5c3c48fac3bfbf7bc0a63220a65209dbb8478814eecc138ac4a5cbaee1cd"
-    sha256 cellar: :any, arm64_sequoia:     "0888b6b027fb442bd22d38fabaa3c341942e767e475f1f2546b97e430b08e83d"
-    sha256 cellar: :any, arm64_linux:       "490b46fde66c861100ab7930cef781e6ea8fdb15789c3a986ff8a30941798c40"
-    sha256 cellar: :any, x86_64_linux:      "a9d71fc44bac4194ecb9c830a4e015b94e75eaacb5b84d3f431364b42728ccf9"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "a9363565ad440a70fce570737d45946de491ac6a5663f8fa6499de73140a5602"
   end
 
   depends_on "cmake" => :build

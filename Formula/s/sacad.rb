@@ -7,12 +7,8 @@ class Sacad < Formula
   head "https://github.com/desbma/sacad.git", branch: "master"
 
   bottle do
-    manifest_sha256 "70b3615930e4b0e63b99664490a8a2bdb3f0fa5f9d24a6ff3719edd22f3dbe80"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "44b33c2fdcd19027c9feb6da67c83af8a716e1d401e3c2ae3ab315749819ff9e"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "4ba33ac87c6e1c56a87685ec68e8a68a5c0e1735451c70136e2f996bfb88fc86"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "a571a3b7f8dd7dbf2bd21d9f4edb5564fc21aa8b5ae0b925554658716756c080"
-    sha256 cellar: :any,                 arm64_linux:       "7ae86ae611df4fc809156bbb3f2f2ed67640d9c53bf8d7d68f58b8b7616cd051"
-    sha256 cellar: :any,                 x86_64_linux:      "6a91d53ac177247d94f19f080812fcf58a346b222b8448c56e2fac02261f5411"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "fef3964eda3a987bd2b68033a5393b37a47f10b52aa5f9ad65d99e0c288950f2"
   end
 
   depends_on "rust" => :build

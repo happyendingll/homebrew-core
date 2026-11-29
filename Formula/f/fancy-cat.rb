@@ -7,12 +7,8 @@ class FancyCat < Formula
   revision 8
 
   bottle do
-    manifest_sha256 "9215f12b85752def754216e1515f20980fd7da3c1daac3752b13018f4b463492"
-    sha256 cellar: :any, arm64_golden_gate: "80b0a5bf5b84b49096f78203219000c11567aa29ac78fe6db13848faba3ba27a"
-    sha256 cellar: :any, arm64_tahoe:       "096a5751b097142d9246d2cd2c41bdee6d9eb188d54b7907f1271ee35d6f9924"
-    sha256 cellar: :any, arm64_sequoia:     "bb1dc539a126e83ec22fc690efed1b853aabf5fac60bebf2d1efe29bb661016e"
-    sha256 cellar: :any, arm64_linux:       "5a9c1f66f882c42f42fcdebf7dd3c50a6d22e60554bb52596aaa03b3e0ff8b7f"
-    sha256 cellar: :any, x86_64_linux:      "2d4e96af9c9709fd3e76db9c02c19f71af8a1347ba22ac8a0e107d2dba45275b"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "4a240e3fc8c3223f4ca8f2fcf55936a8bd7a0d83f0cafb6f618221c22456a897"
   end
 
   depends_on "zig@0.15" => :build
