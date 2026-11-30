@@ -8,12 +8,8 @@ class Bat < Formula
   head "https://github.com/sharkdp/bat.git", branch: "master"
 
   bottle do
-    manifest_sha256 "24acef5483a3bf8333ec5f21ec37028d37c1dc3a3985952b9942dd29366d9a6f"
-    sha256 cellar: :any, arm64_golden_gate: "b9e2ba9ad4eb0b63c21c56ffeb7cb28806c7beb14c992d5148de42cc674f783a"
-    sha256 cellar: :any, arm64_tahoe:       "a830de290e2e0b8cb730ca0a249394f53fb0429dbd408377e7ea387c6415a93f"
-    sha256 cellar: :any, arm64_sequoia:     "3e14bff0d40a387aacf1bd6fc470e5470dc08ca0a2d2f7e1957e2ff4e6969c92"
-    sha256 cellar: :any, arm64_linux:       "6e10f6de125adfda98f7f03a3f32bde7f7ffaef901b19993b75ec1330c28f191"
-    sha256 cellar: :any, x86_64_linux:      "f3c86b6b70605347bb3927f5b6037e253de5a130f3a3ba5b877eac68fb7933fe"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "0a494b6d74d36ab792322863d2fa1ebe9b4fb175ceb0c5c60f7bada3e276abf5"
   end
 
   depends_on "pkgconf" => :build
