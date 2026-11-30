@@ -8,12 +8,8 @@ class Minizinc < Formula
   head "https://github.com/MiniZinc/libminizinc.git", branch: "develop"
 
   bottle do
-    manifest_sha256 "cf30bdd94f164d4eae4c7aa557034b38743a67cf32701d70e3052ea5112a2b2c"
-    sha256 arm64_golden_gate: "2113a431192b4e1c142472a1ac7b668f83569f8e4cf145c04ff5a5f0ea198489"
-    sha256 arm64_tahoe:       "66d9dc7982479c46c7976694cafd1ce33e136295793cf065f41aa331523dbdf2"
-    sha256 arm64_sequoia:     "892a2be39bc381bf0e8610a502c56b1fa1b3b827a63dc2ad1c35cc67157ae47e"
-    sha256 arm64_linux:       "7ebdf661a44160f4bc351d71f631f0862c6c12c9d6094a654cae6714bf87d24e"
-    sha256 x86_64_linux:      "17a4fa65d9c2538a717ebc5428f0a315f92aba5bc19e5e2ae16ca60c6ec05d02"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 sequoia: "144631d3fb95b22ef1c33245274ebc77d90ce346078a5529b9a06f1a7bbdcee0"
   end
 
   depends_on "cmake" => :build
