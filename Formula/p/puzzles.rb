@@ -17,12 +17,8 @@ class Puzzles < Formula
   end
 
   bottle do
-    manifest_sha256 "d81fb5c3f56355deaae36e2309ce698833787f316686848658963665710bfcf3"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "4bdb4545d4ffe349da92f17373baeb590fe8615c929e45ce6dbdc0e385747a31"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "2098f3eec2142d1dcb2a4e50476fc61175f53d7d18fd41c44818fbe2df7cb911"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "e965828f415d5cbcb428a87020187fe528b9933f2bf167c2ad3b03819a20875c"
-    sha256                               arm64_linux:       "451b5ba87113f54927d9f7a0618cd9e19e4c6dc6e6c8c749629185ed794b3d14"
-    sha256                               x86_64_linux:      "ab440b68d2d4e26d09ed346d99e4697e7966e1334ff833a2a255e01542d212e3"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "40cb354a0bc852536e7b632c3b8238478fba7a92cf903e52c9537c6ba75448dc"
   end
 
   depends_on "cmake" => :build

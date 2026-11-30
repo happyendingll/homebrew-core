@@ -7,12 +7,8 @@ class Gpk < Formula
   head "https://github.com/neur0map/glazepkg.git", branch: "main"
 
   bottle do
-    manifest_sha256 "e13ff32d98e104cc8a704e2ef5ea902b8ce97457ba991dd8faff5a747e171a71"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "320f58ecc79cd744b3740ec8b7ecfbb477cd2a408cb0efb02cccb7c75571fb40"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "320f58ecc79cd744b3740ec8b7ecfbb477cd2a408cb0efb02cccb7c75571fb40"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "320f58ecc79cd744b3740ec8b7ecfbb477cd2a408cb0efb02cccb7c75571fb40"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "2b020fa99b79bffcac2583ab98b0046d2c824f42d0d940b4706e7a4593be5113"
-    sha256 cellar: :any,                 x86_64_linux:      "dfa51a0cbfdabc6df9e6006a27705d78aa78d07b62c754600f3efc914f831a62"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "c111ad6ebef5e9b594b0da17bd5f7358687fc5876510b63fad8ba3b35a90a79c"
   end
 
   depends_on "go" => :build

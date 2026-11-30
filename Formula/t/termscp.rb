@@ -8,12 +8,8 @@ class Termscp < Formula
   head "https://github.com/veeso/termscp.git", branch: "main"
 
   bottle do
-    manifest_sha256 "1936996c0e2c57bd949620fbcd929b060e5cbdf93aee23b8b4184eb47e5e6ab0"
-    sha256 cellar: :any, arm64_golden_gate: "5ceb1ce1f912b20db2e996c1b947cb78c776bd11e9356fa5ff78376ed0640bfc"
-    sha256 cellar: :any, arm64_tahoe:       "a06e03c870553a33727df80995d0f1aea07a28bb377344dc4b6fc33de7ec23c2"
-    sha256 cellar: :any, arm64_sequoia:     "33cf57a04070e3dc951ce8ad2c89cf0c68524b6d730c363e054394729b4aa33d"
-    sha256 cellar: :any, arm64_linux:       "27077e7d19ce0983f8fb57070b50da46bd9a11913d7991a9f6f0b8201f839140"
-    sha256 cellar: :any, x86_64_linux:      "de59381b028f7c3d8594f60cee2660e6f137231c12b832d0daf6c78a2317f7fd"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "bcf13fc35e8ba8a05ccb892cb3b513fdb437ed478cdbe4257d563dff571b11f8"
   end
 
   depends_on "pkgconf" => :build

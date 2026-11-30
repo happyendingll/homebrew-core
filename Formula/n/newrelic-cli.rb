@@ -12,12 +12,8 @@ class NewrelicCli < Formula
   end
 
   bottle do
-    manifest_sha256 "afa98bdec53bcec3a47691fcb42ac0ea18780fd7c013c0794e47575df2625490"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "acd47ff1cb9aa58aead324a14b5532d5e73cac1463d04f4f4166b09a5a31f003"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "4f3bd22224a0bcd46b056d34821eb3d012c5cfaf8ec0e3f0274ec4f58767d1c7"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "1ef944618086ca32391689b16a4ba3f97f06a08ad82bfa9997aa538be97f2541"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "aa30a30835f6b04bbf2c15f73657c8d47ff0b21ff823b52649cb344182f5969d"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "403065733bd6c94590df1d1c7e60e3232c005e9ec932b72a4a2781ec7b291838"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "86cef9384c29bf4e92d809b4dd0a53efb6e8d3a952c19f0eebf50cdc6d0d7763"
   end
 
   depends_on "go" => :build

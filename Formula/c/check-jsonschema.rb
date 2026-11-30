@@ -9,12 +9,8 @@ class CheckJsonschema < Formula
   head "https://github.com/python-jsonschema/check-jsonschema.git", branch: "main"
 
   bottle do
-    manifest_sha256 "47ada2c3943a4c51d1e798b6e6706ffc7cf6a0c950eeb906b8578b550dcc4534"
-    sha256 cellar: :any, arm64_golden_gate: "fb52fa54614f18f8b208c852f625f4c4001221a736db8ddd14423ea8ac131c1e"
-    sha256 cellar: :any, arm64_tahoe:       "8ca1eae809c7d43fa6f25d017c47c261b30a2fdef9021777c45a8c4502aa5821"
-    sha256 cellar: :any, arm64_sequoia:     "5d33978378cbf4cc721cd1af9f96bfdf30ef3072a3d34eea7a7a36fcf250397a"
-    sha256 cellar: :any, arm64_linux:       "52051bf1128ebfccc03784087d4b428e242168687816d37553ada83106d55c04"
-    sha256 cellar: :any, x86_64_linux:      "74282fd537b2f3d0ffb74d1903844587583233984252cfac2277c5ba75f5d9d4"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "5dfa0ed439ea07ed1895fa64abf5f9ef3173a7219557e28b71e647e50b01285b"
   end
 
   depends_on "rust" => :build # for regress

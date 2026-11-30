@@ -8,12 +8,8 @@ class Helmfile < Formula
   head "https://github.com/helmfile/helmfile.git", branch: "main"
 
   bottle do
-    manifest_sha256 "cd7e1c065a402a6462c932b027df8a4f61c704225379aa33b3f14e81f3fae987"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "e4ba1756522b6e42ebaedada6653b410185621ab5abab4878478a5af25726a8d"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "071a5bdfc021354aae8d9c8783ace4961c41d37879edb561d684dc36d5fd9180"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "8e4e9bb9bc8804f0718eeccbf4c86724a2feeb5da4374e439a0ff4c5f383200c"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "808bebaf86aacd3195d9448e7f9315dfc215a425e5f5c872027445a0bceee424"
-    sha256 cellar: :any,                 x86_64_linux:      "8aae3af876d916a1199dd9b417578383be02bc1203dfb9bd53459e5aa6ad58aa"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "144762a6fe9eecb2600daff884664ff54c4e633d376a24638a337f58907df609"
   end
 
   depends_on "go" => :build

@@ -7,12 +7,8 @@ class Gomi < Formula
   head "https://github.com/babarot/gomi.git", branch: "main"
 
   bottle do
-    manifest_sha256 "e3b005d083f8b6ca36adbafd5ba2ff1121acea7d397aa6a2670e5268917c78a1"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "416fa5a868bdc132cc76995ba1e6c09becde7fb1834fe84d410c4e0ebb72e9a5"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "416fa5a868bdc132cc76995ba1e6c09becde7fb1834fe84d410c4e0ebb72e9a5"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "416fa5a868bdc132cc76995ba1e6c09becde7fb1834fe84d410c4e0ebb72e9a5"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "977e29acb5dd8bc40a68793aea06cabdc15324e539afb9e0b63c2a1b107bbc2f"
-    sha256 cellar: :any,                 x86_64_linux:      "c7f5842422422ea1a7492e9357d851b10b82e6dedfb24cfac8399cd816c693f1"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "9cc8b2aa5cf9efd6b7424644f960934aa477fab2c72b647f6368460ddfdfcf5c"
   end
 
   depends_on "go" => :build

@@ -6,12 +6,8 @@ class TrzszSsh < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "79d46c2b2ceddfa9ee5941b9adc063238f217e3e1210a2fb6d18257cc16d4a5b"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "6534901c33779a98847d5ff76145ef5abcd142109b20b1b031ef281481fb9417"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "6534901c33779a98847d5ff76145ef5abcd142109b20b1b031ef281481fb9417"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "6534901c33779a98847d5ff76145ef5abcd142109b20b1b031ef281481fb9417"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "f1f6be5cdcb9eb92e2928063a899660d19aa638fc824ac38353f51be021a639d"
-    sha256 cellar: :any,                 x86_64_linux:      "4b47fabc6d406e90e1b54c40e24f7477fa147249466abf1a1ebd10c85d9bc59c"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "58d2571f13195703569df43972658a36db5112a31941c6905a6cd20c94a34fa7"
   end
 
   depends_on "go" => :build

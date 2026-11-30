@@ -6,12 +6,8 @@ class Readsb < Formula
   license "GPL-3.0-or-later"
 
   bottle do
-    manifest_sha256 "195f0d2a22840c6287f7f527720d4f2d6cab40f02b13caa36709f051f789a96d"
-    sha256 cellar: :any, arm64_golden_gate: "8da4cd495f58575d18324b9a8aa50fd18aa25d52fbf02d03e34bfd652dc4ce1c"
-    sha256 cellar: :any, arm64_tahoe:       "4bd91218cc03b35352e39bf08edeac015efe5b6d78940f6a5e722b37c01c7cc9"
-    sha256 cellar: :any, arm64_sequoia:     "bfe4773d2ed6298cd48db4a25b9fe627d83d05b1a2f695cac713f5c7c7c3cc88"
-    sha256 cellar: :any, arm64_linux:       "5169d788855d71528f58478f1c5a84ea18a5627752a6a65a6bb9dd66c8e819c9"
-    sha256 cellar: :any, x86_64_linux:      "11a25ef0fb60a106ff417df14c00245eff48bcc50c1a7c99a9e68f17de788b04"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "1f40775feab055204f5d8e26c57b73aa781b89633a07fafa052b2d78ad82eb3f"
   end
 
   depends_on "pkgconf" => :build

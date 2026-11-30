@@ -8,12 +8,8 @@ class Diffoscope < Formula
   license "GPL-3.0-or-later"
 
   bottle do
-    manifest_sha256 "76c13322b8e0ca55b8a6b2c371c0fccad4849aacba9283cf4eed65e83a9fbb2a"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "8065bc5f9da38406b5a67597463ee8397771863ffee92f966a2965e3a551f5bb"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "8065bc5f9da38406b5a67597463ee8397771863ffee92f966a2965e3a551f5bb"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "8065bc5f9da38406b5a67597463ee8397771863ffee92f966a2965e3a551f5bb"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "7f9e4e820f7db5ba94ad17812c7f20254e25eb81ed22887428937c7edc5e07bf"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "7f9e4e820f7db5ba94ad17812c7f20254e25eb81ed22887428937c7edc5e07bf"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "3574f61e9a40a74690265b87f53c215081d71978b45a4b65d8b80df2335382d5"
   end
 
   depends_on "libarchive"

@@ -6,12 +6,8 @@ class Libjuice < Formula
   license "MPL-2.0"
 
   bottle do
-    manifest_sha256 "df71c2ca4aae9f465ba44f80515d00f65946726b2a02fc591d687f9b6fe4a29b"
-    sha256 cellar: :any, arm64_golden_gate: "e47e5dab628f0d54965ebfd36cba37d0c801e5bd06641ca0cdca46be66170410"
-    sha256 cellar: :any, arm64_tahoe:       "f100210f6f2731daaf987cd70218cd3f9fa25588cd503df4b3e7f27f264890ab"
-    sha256 cellar: :any, arm64_sequoia:     "37ecdab16d2eda045c6e8b06ac3ddc257dd1491ed39eb029291cb0ddbaf20c81"
-    sha256 cellar: :any, arm64_linux:       "910a9fc310b2b3d85b1b948ede42af1d125a79c8c9e800d329a2559796846ffe"
-    sha256 cellar: :any, x86_64_linux:      "9cb92d9374c87df863b859dc4ff5f674c8fe68c78f5aba50257954ecb9e5f932"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "6dcc2aaeb10a038d1f3ff43a53ee55fd8a0b68dfd4139ed9cd711c96d6aff27e"
   end
 
   depends_on "cmake" => :build

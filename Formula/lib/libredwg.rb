@@ -7,12 +7,8 @@ class Libredwg < Formula
   license "GPL-3.0-or-later"
 
   bottle do
-    manifest_sha256 "30db1d1d9211599dc9d478275b74731610e6306d2139e10af6505787f7d48c7c"
-    sha256 cellar: :any, arm64_golden_gate: "5aeddca5b226abc1514ae35d58d152c9c2ffaaac29c516fce2414dfe4b6e4b3f"
-    sha256 cellar: :any, arm64_tahoe:       "1f9851ec9c6ca2568d08103a2553384845f2b5b8736844591d14542440cb5293"
-    sha256 cellar: :any, arm64_sequoia:     "1bd96cc918ad05f71961a904a31dc7b9a48b80bc77d4270777a70d3e7e2ffd4f"
-    sha256 cellar: :any, arm64_linux:       "c5c7578acbe6b171297c1f712a1f14f75e0ca5409627f784265e8d2a58dd094c"
-    sha256 cellar: :any, x86_64_linux:      "a2f2aedebac3f625bce765f89cfa3e98e16bfa9365c9f120189a4dced4c3f7c8"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "df865eded467e7969127f12f257ad2f910ba9fb4ee84e9da99013b103ea77874"
   end
 
   depends_on "autoconf" => :build

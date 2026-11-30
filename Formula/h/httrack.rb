@@ -6,12 +6,8 @@ class Httrack < Formula
   license "GPL-3.0-or-later" => { with: "openvpn-openssl-exception" }
 
   bottle do
-    manifest_sha256 "732be85af48dc41183e72c96f33872a1d269d582621c110535163995935def30"
-    sha256 arm64_golden_gate: "fb9f60ac1f4888ea76601466298a243f0f8ea5b0460280112a57909b5a7bffc2"
-    sha256 arm64_tahoe:       "b4c153e3759a733b28efae07a295cd756e928369acda50eb5e052b30ec83c161"
-    sha256 arm64_sequoia:     "7ae308bee7e8081f33f9e9aff409a05660c3efaf5f150b4a01ae80ab218fc99b"
-    sha256 arm64_linux:       "9b77223a61d15e389d9c980b9d1a4a9447d43d482a3da93dc9c235e4979cfea5"
-    sha256 x86_64_linux:      "bc093b06af452f7dd960da035d6b50aea865123c65df5d2791a2b2280d7345f2"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 sequoia: "d23d03c776cfbbffc94194d28e736d88e764419f2d6051d7162ab79b8d2db7bc"
   end
 
   depends_on "openssl@4"

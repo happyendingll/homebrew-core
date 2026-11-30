@@ -28,12 +28,8 @@ class Moon < Formula
   end
 
   bottle do
-    manifest_sha256 "88f33500613650e4cc581d6c199060a732fdab8ee8b57c6886b93ed7bc7be723"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "1a1ce1bb17643dc348593115733d02f6ad53607f3e791e5293caa38a541ce7d1"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "8c8fed11b492293a160a19f260ebb02ac015e84113c5b40e9c5eead3027fb766"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "b1209403d87bc64d054dbf9adb18ffcc67d7baebfdbe02e514179c35fdc5343c"
-    sha256 cellar: :any,                 arm64_linux:       "edb6ddbcf1761c1b089f7ec57eb17637734560cf1cc9549338685500642493e9"
-    sha256 cellar: :any,                 x86_64_linux:      "5978fc5ffe2980ac3354c0db85277d9b7b377243b193594468682cb287c1da93"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "f2dbc1073cc8f4df42c69015441ffb6cc0c9b91fef406bf361da1aeb2f375039"
   end
 
   depends_on "pkgconf" => :build

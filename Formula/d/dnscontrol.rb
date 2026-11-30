@@ -16,12 +16,8 @@ class Dnscontrol < Formula
   end
 
   bottle do
-    manifest_sha256 "079245ed10d490ecb4d10d6320edffe4670669f8145b86a82b970f18d9e49a1b"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "8c712d70e2182015cd6efa701877ebc039a2da02a1c90424b19f4fafab78d319"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "d9da34811a78df58368cfe93f698feefc7d4a933ce0011877631aee9ee455bd7"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "cb480b0e22a4a9d810c5c9b1077989688e62d71533e05260744b908c0d2f870b"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "b5a423b28f56ed3af39d7a5cae4c4290f00c16824fda6145415ed037ab24b6b3"
-    sha256 cellar: :any,                 x86_64_linux:      "e5c8f5622c1bcbb7a2a1bd120bdbe97ca4a48bfdea3f1c5d71e85ccb3e7b66d9"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "5948f444b32fc6d9ced6a5fb1997fcb777d3508f2beb11de58eed5b39ca50b5b"
   end
 
   depends_on "go" => :build

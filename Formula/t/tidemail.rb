@@ -6,12 +6,8 @@ class Tidemail < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "3dec84debd46aeaf31ce1cb6324f5775cf02a5db0043ab11c9a696d419ed15db"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "8af1870060499c5606247f54b20c22223b309c560a6afe5ddd5cd22656fdcae6"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "8af1870060499c5606247f54b20c22223b309c560a6afe5ddd5cd22656fdcae6"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "8af1870060499c5606247f54b20c22223b309c560a6afe5ddd5cd22656fdcae6"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "d2547dd4343581723a73c7dbd23f4a4ad54ac30a4ce87ed3fcec80059624a9f5"
-    sha256 cellar: :any,                 x86_64_linux:      "8a08a2f17413b4a3f01d2a32dce1724a7abbed924dccce9ff2b1986bc40bf25d"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "159a4b164af0b9c32b43b80ef3c84578bac00314cf9c1484fe0e858b67d3027c"
   end
 
   depends_on "go" => :build
