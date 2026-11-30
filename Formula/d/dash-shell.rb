@@ -13,12 +13,8 @@ class DashShell < Formula
   end
 
   bottle do
-    manifest_sha256 "5b5aedffcecb27eb14c903db477adee94a718ccf1eb33c95f47158f4d51a01c3"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "6abf133411ebf24785f43395ee4a44cfef893c571da728f57accd3ae9d299ec6"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "0efdd4314307276a15600e8d21f3cf5010b48ebe24710d4a7c41a080b9bee1b3"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "0680862f9204ab39b103c2c3c2fd0d7edf65d03ac077930f9f5fb4cf5a8f3651"
-    sha256 cellar: :any,                 arm64_linux:       "e60a439b480f28c5bfa9af1bec94b936bc72cc1d9c11ed8e64e7fac71f146556"
-    sha256 cellar: :any,                 x86_64_linux:      "c8e439b511ee8365878c9c6a7f83ccc824e71d910a61edf96531a5ff1da793ae"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any_skip_relocation, sequoia: "af87f3fe75c566950e04be331b9d46e9bbd1da5853bc1c5e44c0be755fbd1f85"
   end
 
   depends_on "autoconf" => :build

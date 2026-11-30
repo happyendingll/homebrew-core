@@ -12,12 +12,8 @@ class Dhcpdump < Formula
   end
 
   bottle do
-    manifest_sha256 "85a7c01cb4989bb3315bee566f240c706215299b865ef43901afc21666e6ce17"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a7d69a89c8a29c92997a089ad18aee50596e1745c7da3163bf3c8fa709e4f252"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "cc46556aa4779777ac76a7923ba5a6a968ea7be1d4080b97dbde0d43c48c9fe0"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "1f483c6619af4d3c6a1ed701ecf07f814f0fc858057af17c6ccc3d513a78b210"
-    sha256 cellar: :any,                 arm64_linux:       "43158fa5aff516742336cf37b5a5516fabfc9dace79804a32bab06c46a9d5457"
-    sha256 cellar: :any,                 x86_64_linux:      "0f97376c1dc29de664ed427907371c7f17a0ee476fad0d86a4815294fe84d9f3"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any_skip_relocation, sequoia: "b944db2182ac940c4215be09f532bed3badfe3bb394e2f65c945f91d2c9cfe46"
   end
 
   uses_from_macos "libpcap"

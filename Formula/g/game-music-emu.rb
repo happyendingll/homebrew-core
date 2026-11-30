@@ -8,12 +8,8 @@ class GameMusicEmu < Formula
   head "https://github.com/libgme/game-music-emu.git", branch: "master"
 
   bottle do
-    manifest_sha256 "d6cec6271517322baf7ef3b2118ce5d5d32b81faa44fb1f0545f3cf00e94538b"
-    sha256 cellar: :any, arm64_golden_gate: "a0763683cdf9358817319602a361950762b4681190d85dbba4f6aa2684ce42d0"
-    sha256 cellar: :any, arm64_tahoe:       "36945554c58a358b3ecbbfd68c9a37933340dd724e123776e44942de9c65eaa0"
-    sha256 cellar: :any, arm64_sequoia:     "76c969c1cc16c0d3dd387c9111c840abc4b0afff5c6dcf36bbb8c551ba8162a9"
-    sha256 cellar: :any, arm64_linux:       "dd340c6e6f2abf334c0ddb0e7b55e0904cee033d1a477c313c4dba993411b4a6"
-    sha256 cellar: :any, x86_64_linux:      "e726df372bad376138ed3992c5b1e204358c353217ea6721d41170415fe4fb23"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any, sequoia: "e291b04c711920903e649f3db48fb6f0ec8841d84f7d1c075fb4c97054182abb"
   end
 
   depends_on "cmake" => :build

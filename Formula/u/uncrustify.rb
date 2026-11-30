@@ -7,12 +7,8 @@ class Uncrustify < Formula
   head "https://github.com/uncrustify/uncrustify.git", branch: "master"
 
   bottle do
-    manifest_sha256 "e6eed0bea0d55dd5df7ae935e7e47e174c8bcb8c13ae80cf1c461f89e782e49f"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "419002ec4194d7315282dca2f00f3df03ba370e7f6b1db4adccdbd24256094b7"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "7c789a9eb041756728c6990bfb629ccc7538d7774c3de6c93501ed23c2eb479b"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "97498e3de7372c9b2693b86a85dbdd617b908f56b6f55094a76086ef46d47033"
-    sha256 cellar: :any,                 arm64_linux:       "cb15e12da8f0ce99631be532567a8a802ad4e1324147a03be1d3e9dbd4f926c2"
-    sha256 cellar: :any,                 x86_64_linux:      "c8a521969be32e94fd413c21cc3564f3dda5563fc7355e05ff1ec756adf9d6ec"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any_skip_relocation, sequoia: "b004a7a37d3971885fe3fe99770c950151155c096c3596af9a90103eda1846d3"
   end
 
   depends_on "cmake" => :build
