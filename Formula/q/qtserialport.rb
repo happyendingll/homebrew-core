@@ -16,12 +16,8 @@ class Qtserialport < Formula
   end
 
   bottle do
-    manifest_sha256 "448075b2041fbfc6cb93f97a736e1820b1a190d03a285d251f2181de76628003"
-    sha256 cellar: :any, arm64_golden_gate: "87dad8f817d2c9f565e1feb3756e0460b5d9c89dd996580c5683d0f5ca65a0cf"
-    sha256 cellar: :any, arm64_tahoe:       "cb0f97dd381c577b3b40b1283e818f0e063d6373f2f0472f55dabdd61fb39d84"
-    sha256 cellar: :any, arm64_sequoia:     "325657e7c0113e3c529e7e33891f2732449e18cec1a51597742084ff79caf5e0"
-    sha256 cellar: :any, arm64_linux:       "6a93fa2e065907710d83fb091f398f6edc9507479e7dc9dea48ef3c232e82261"
-    sha256 cellar: :any, x86_64_linux:      "0a4768029ae3e85d5d835eee0275ffdbc1ce1fd0e1bbd12e0b59207a0c35a620"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "16a23e76820772e6e2e4dcbd6829e5b44aa4d44ebb884f13f9207baef16cd6a5"
   end
 
   depends_on "cmake" => [:build, :test]

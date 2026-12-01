@@ -11,12 +11,8 @@ class QtMysql < Formula
   end
 
   bottle do
-    manifest_sha256 "4f77a67f329e60f36a19594ffbdc14121a90c0ccbaa5eea1cece983148b82e80"
-    sha256 cellar: :any, arm64_golden_gate: "fb619adc6f784df4662641d5d97a2482c20f43feea036d11a3d9ca60803660b8"
-    sha256 cellar: :any, arm64_tahoe:       "f852e6f0d271afc75a588e8d460795321ca8035b4e59bd2f23b7565699b60dce"
-    sha256 cellar: :any, arm64_sequoia:     "c1ba026f5a807fd06df15bab50c63ffef9a2cefaf70c5dd2146b1d07f945d75e"
-    sha256 cellar: :any, arm64_linux:       "9ef0418a67e9e720a9663a1947dfcc4f9bf01da1d94c676d0e24c88636967f67"
-    sha256 cellar: :any, x86_64_linux:      "a7c32f9d11a9a392cca9a3c0694a006895186400e37bc4be6a8ba9aa690027e0"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "eeb3606a53451b855f47271ebee1e1b47f9e363af31bf572f04b945e1db3dfe0"
   end
 
   depends_on "cmake" => [:build, :test]

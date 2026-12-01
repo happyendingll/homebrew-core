@@ -20,12 +20,8 @@ class Qtshadertools < Formula
   end
 
   bottle do
-    manifest_sha256 "6c68e4060611b76ba74d947b0d02ed874e4b7d8396e5d6977eeccaf4128e8af2"
-    sha256 cellar: :any, arm64_golden_gate: "e560d52ecd3ddb6908dfe7261442dbb77302fb280f2947969fae207cf0c5700c"
-    sha256 cellar: :any, arm64_tahoe:       "cd6e7fef62ae754d1afbd6b712aebfd2d9c400e7a9e822bfeb0796d60fba8790"
-    sha256 cellar: :any, arm64_sequoia:     "298acbbcbe17d12a31031e116261bcbd1738a18501066430894bdeca48268ee9"
-    sha256 cellar: :any, arm64_linux:       "17d26b3d897364eeb2a5e49e7731fc6dfbe6edd8f08835eb6617632de9dd4282"
-    sha256 cellar: :any, x86_64_linux:      "5b65bb3a5172b7168f20f2515f644a14de56e3e7550996a8eae0f425bad68934"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "a04760576d75b444fe925aa62f36ec3534aa4a6ec7480598f496045fd57ac382"
   end
 
   depends_on "cmake" => :build

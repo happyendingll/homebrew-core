@@ -11,12 +11,8 @@ class QtPostgresql < Formula
   end
 
   bottle do
-    manifest_sha256 "267a7e669d84c721d16038d43c293a0226aed2a5656de13d224325edcf6ce5ef"
-    sha256 cellar: :any, arm64_golden_gate: "a5f30d79aed31fb2bb9aaf2c55f3c4bc9c63494b89301d5b7b89f00e68c98736"
-    sha256 cellar: :any, arm64_tahoe:       "d070a68dcd8bb1284901ae5fc948b57ba6f76db2c093efda6777ea58a2095c66"
-    sha256 cellar: :any, arm64_sequoia:     "b0af9a69ff669ed9836fef0feff53a85566ac1fec6056b3f82abf1d093fb0d13"
-    sha256 cellar: :any, arm64_linux:       "4bac6583ab1b11e373645dde74d54a91ec4864cf441c88a6a5b9dc8caec8ed11"
-    sha256 cellar: :any, x86_64_linux:      "dc4edd3ca77579db12240e95de0d4fcde9f23f43a50f593080c1854301ffa88b"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "78d00457c3c429cd959ce9234f43fb351ef33187d568b41f479b45f46c8c0535"
   end
 
   depends_on "cmake" => [:build, :test]

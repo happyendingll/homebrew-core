@@ -11,12 +11,8 @@ class QtLibiodbc < Formula
   end
 
   bottle do
-    manifest_sha256 "9695a39f75a8a28e16a9968bb2693be0e1c7b3dd54c65a06aef8ade4daaf3a0f"
-    sha256 cellar: :any, arm64_golden_gate: "bcb23555f532622446b43a197f9ae36fee10bc94b01b4f23d0094937c171a879"
-    sha256 cellar: :any, arm64_tahoe:       "8e4b91446221e1445146e8ebf59497307deaa59fefd756a45b3a6f8077deaf2e"
-    sha256 cellar: :any, arm64_sequoia:     "26d814fde740391f5c73f3482937074d22609165c813f551a987fdb31d16e8c3"
-    sha256 cellar: :any, arm64_linux:       "6b212f80538395529176b60134b6592353e88413000de2d3e8118024e0375623"
-    sha256 cellar: :any, x86_64_linux:      "77e408897f2152f9205ab99f168629b9dd4e582003a801d0780fed1a2ee9ce22"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "55f0b8cabae82efbfba8568603ead972fef086bb990eed13bc0e0f62f4ad24cc"
   end
 
   depends_on "cmake" => [:build, :test]

@@ -11,12 +11,8 @@ class QtMariadb < Formula
   end
 
   bottle do
-    manifest_sha256 "0b3e080e10d55558ae84fc086438a4f68cefd8a8fef242d199e5d8345dd674cc"
-    sha256 cellar: :any, arm64_golden_gate: "071bc10d8ad1b3d4a26c163d3f1cf8c91cc7b9d32d70b42826938f73567cc1ea"
-    sha256 cellar: :any, arm64_tahoe:       "65c40ba73004e67f3db5c2af78559379aca39402c67d6414de7429f94ca9b6aa"
-    sha256 cellar: :any, arm64_sequoia:     "5c53afd34b36360f729929cbbe274fec1c859391a93878d894c384ea9f7c7b6e"
-    sha256 cellar: :any, arm64_linux:       "94b86be0d8fe286c97b74b61169a12b8750871ad67bbea78db9fda40ee3e5310"
-    sha256 cellar: :any, x86_64_linux:      "ac618a0a0bde488f607f1c6dc8b76bab73faea9319fd1bc4e9df707339a690e3"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "cce8f7740aadd6741bd316831a5c65078647ec277d49c053010d19c08973ecf1"
   end
 
   depends_on "cmake" => [:build, :test]

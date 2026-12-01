@@ -16,12 +16,8 @@ class Qtconnectivity < Formula
   end
 
   bottle do
-    manifest_sha256 "c0e7ff343decb3deb69bbd31ba9f323274edd88f6034e853a6f3aedeeabaccb7"
-    sha256 cellar: :any, arm64_golden_gate: "6c60c6f5c30a472a59a36bd1ce83c21097f5275e2985e10f54a572e5ec7837f0"
-    sha256 cellar: :any, arm64_tahoe:       "3173dedc6241b04efeb451e5a3bbeffe2ce1f3065353030cb02c82f5bf37cc41"
-    sha256 cellar: :any, arm64_sequoia:     "715a8becd3817c175c9295f48f06bdb35094dc7acb38491575e53ed6bd421cc1"
-    sha256 cellar: :any, arm64_linux:       "cecd845c9135e77bb90189a085b17472f767dd9d90cc606e7b56b4b96cc49ed5"
-    sha256 cellar: :any, x86_64_linux:      "d23900c0f1e7a1023f61d55933deac8d361616f245b197b1964f06d60a1fc28b"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "4bd935eef0a16846269d3513b5b5c3b1fafc1c98569b7869943ad94f27e45d72"
   end
 
   depends_on "cmake" => [:build, :test]

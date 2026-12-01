@@ -16,12 +16,8 @@ class Qttasktree < Formula
   end
 
   bottle do
-    manifest_sha256 "b342cbf534589146ca9ed08a8c4708974547e8611b12852021858036857b58e5"
-    sha256 cellar: :any, arm64_golden_gate: "7ecfb1bddfdd50e64f25f594fcb70558bcba52c198734bc55241e4b4d4f212cb"
-    sha256 cellar: :any, arm64_tahoe:       "e0e1c5d52d7e5b069a2e4fadbccf0590ca61f7506d3a1f2aa42a3f1902de7d62"
-    sha256 cellar: :any, arm64_sequoia:     "67050923311ad5f6e977886e5fc9b5803a5059bbdc13f7cff0d2ab2c5f5a52ec"
-    sha256 cellar: :any, arm64_linux:       "56110d38426a605af928f2e678a2c4713cd852fe2c258339bd2d4f6e3fe8bc89"
-    sha256 cellar: :any, x86_64_linux:      "0f640de962babcd7a2bc745ad2b2961700da758bf68aef47231eac52f13d97e4"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "6ac75b80abcf5c7c5dfc251d3e5367403e9adb9a9dae78bcea2f5f6254605c1e"
   end
 
   depends_on "cmake" => [:build, :test]

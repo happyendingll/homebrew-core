@@ -7,12 +7,8 @@ class Ocicl < Formula
   revision 1
 
   bottle do
-    manifest_sha256 "ab3773ac019b5f390545fde92d453b0c18bbdb6ead55a7afbf2b7e6a815f172d"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "40e67e08ef7d3850cdc275bacdccb09cb0e8812ebe2f94cfc31febbe29a300d5"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "77510cdcc3359ac86e423ac25953f4b21fc6742c9bfb9c3ada9c5da79c1956b9"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "dd97b03ec419ec603c59c9dd65a81e4ed92cacac4402b4582962f42b8e8ad133"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "ee795ab25a059a02893563bebd908239dccf02e4a68dd0f13b61162f1b163c83"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "f904f3666873885a02b51df241325fd41da1f59631df5aba15fb14e362cea062"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "45523c10dd5d7c77142981ed7897e48af8afb61dbb8a9964d75499f1443d5f1b"
   end
 
   depends_on "sbcl"
