@@ -2,8 +2,8 @@ class Mimirtool < Formula
   desc "CLI for interacting with Grafana Mimir"
   homepage "https://grafana.com/docs/mimir/latest/operators-guide/tools/mimirtool/"
   url "https://github.com/grafana/mimir.git",
-        tag:      "mimir-3.2.6",
-        revision: "634964f9567675883abf003393e9cd1cafcc584e"
+        tag:      "mimir-3.2.7",
+        revision: "8ee7c07863ad0692dea3cc149d2a0d2279e5a330"
   license "AGPL-3.0-only"
   head "https://github.com/grafana/mimir.git", branch: "main"
 
@@ -17,8 +17,12 @@ class Mimirtool < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 cellar: :any_skip_relocation, sequoia: "e3192f24ae53b784f306178d665e4d144d059bc012e18afec22aaa2569436947"
+    manifest_sha256 "2fe219e5f285b69458bcffc5af03dd022caff76425557c1474a9d4b8468b6ae4"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "757b69a3251fb2876acbebaa90bf7948e748385c7d93191f44fbad43d12d377b"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "2bc3be715f536e1eff7823e9e3819420f3fe032a5130b18309865712cdd937cf"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "badd6d02fc05e07df9a0c9dbf161bf98cccbf9ef506c3e47dfb0683ad2fda874"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "df952882aba7959405c23359d81bf8d8edb823eba7923b61b45c133988cd4608"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "10e7a17c362e0288345ed709764b7aa2c81d2dd8b6a0f86c1bdfc043259884a2"
   end
 
   depends_on "go" => :build

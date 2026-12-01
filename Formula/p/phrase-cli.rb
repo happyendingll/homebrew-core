@@ -1,8 +1,8 @@
 class PhraseCli < Formula
   desc "Tool to interact with the Phrase API"
   homepage "https://phrase.com/"
-  url "https://github.com/phrase/phrase-cli/archive/refs/tags/2.76.0.tar.gz"
-  sha256 "0f7a64580be405bec61c7f29ac85aebce463005dd53720edc72cfab9c58c71d8"
+  url "https://github.com/phrase/phrase-cli/archive/refs/tags/2.78.0.tar.gz"
+  sha256 "57f739d42c16026a288ab9d0a752d59a552bf42af01e56e69e0c7e1ba70e109a"
   license "MIT"
 
   livecheck do
@@ -13,8 +13,12 @@ class PhraseCli < Formula
   no_autobump! because: :bumped_by_upstream
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "bb6f4e3edb406f29f1f9b3a0135c92bb10b4bcec8082b581c7a5af3ac9e88852"
+    manifest_sha256 "671f21c8703b64162fcc27fd8425036ee483936a6ed5ec94083ea6669627645a"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "6b473e036b4d16af9b0cf146a88b55f92b62c44b379c51db3b8462f4bd48981b"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "6b473e036b4d16af9b0cf146a88b55f92b62c44b379c51db3b8462f4bd48981b"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "6b473e036b4d16af9b0cf146a88b55f92b62c44b379c51db3b8462f4bd48981b"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "01a4e8eb10a423d99229337f9483c7a48af8d3d8dc5ca23d4302454ebf642e55"
+    sha256 cellar: :any,                 x86_64_linux:      "6d069393bd102ff36cfdd47c8fc8c96cc8b65930303efcefa81737fc4be1a450"
   end
 
   depends_on "go" => :build

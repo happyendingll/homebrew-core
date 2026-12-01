@@ -1,17 +1,16 @@
 class Qtpositioning < Formula
   desc "Provides access to position, satellite info and area monitoring classes"
   homepage "https://www.qt.io/"
-  url "https://download.qt.io/official_releases/qt/6.12/6.12.0/submodules/qtpositioning-everywhere-src-6.12.0.tar.xz"
-  mirror "https://qt.mirror.constant.com/archive/qt/6.12/6.12.0/submodules/qtpositioning-everywhere-src-6.12.0.tar.xz"
-  sha256 "b060d410fac7413b05a0e7938bbf3325f7ad08d7df14af3956270f0696e76763"
+  url "https://download.qt.io/official_releases/qt/6.12/6.12.1/submodules/qtpositioning-everywhere-src-6.12.1.tar.xz"
+  mirror "https://qt.mirror.constant.com/archive/qt/6.12/6.12.1/submodules/qtpositioning-everywhere-src-6.12.1.tar.xz"
+  sha256 "8d8a27660c52c45ad71ab552968c1b073912cd09a4eb864ef67b7d6133e74fef"
   license all_of: [
     { any_of: ["LGPL-3.0-only", "GPL-2.0-only", "GPL-3.0-only"] },
     "BSD-3-Clause", # bundled poly2tri; *.cmake
     "BSL-1.0",      # bundled clipper
     "MIT",          # bundled clip2tri
   ]
-  revision 1
-  compatibility_version 1
+  compatibility_version 2
   head "https://code.qt.io/qt/qtpositioning.git", branch: "dev"
 
   livecheck do
@@ -19,8 +18,12 @@ class Qtpositioning < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-3"
-    sha256 cellar: :any, sequoia: "68c02fc76085e8dd8ad839fef8709b01ead8e95ff759a5f5fcdc491e8decc735"
+    manifest_sha256 "cc39b74e29821651ca3757cd3bfcd4aa6a5b017acd0dd3a042075f7d9ef92406"
+    sha256 cellar: :any, arm64_golden_gate: "fc8dc35c6acd1d2be3c73659d319e527dba58d71ceb8fbc61bf061c4996942f8"
+    sha256 cellar: :any, arm64_tahoe:       "d5761bcada082d655a6aefb78447e70a61f9a2588a8090a36ca20f22fd592304"
+    sha256 cellar: :any, arm64_sequoia:     "195d873863369b7f3b1f30e17e252d42a131ff28b70fee3e12db398d901c515e"
+    sha256 cellar: :any, arm64_linux:       "331fca3b85b7de4f15f084b89354b2a3a75b5073c80e45c1c04cda5742a8573e"
+    sha256 cellar: :any, x86_64_linux:      "974e8ecbefc02cf080d150e5a5272a3fda3144b1a92eeb5e8ba2bd8a17808853"
   end
 
   depends_on "cmake" => [:build, :test]

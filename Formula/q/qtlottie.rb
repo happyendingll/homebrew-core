@@ -1,14 +1,13 @@
 class Qtlottie < Formula
   desc "Display graphics and animations exported by the Bodymovin plugin"
   homepage "https://www.qt.io/"
-  url "https://download.qt.io/official_releases/qt/6.12/6.12.0/submodules/qtlottie-everywhere-src-6.12.0.tar.xz"
-  mirror "https://qt.mirror.constant.com/archive/qt/6.12/6.12.0/submodules/qtlottie-everywhere-src-6.12.0.tar.xz"
-  sha256 "6b8f04c917f2666f8cca4e7804bcabb6edffe151406b89fb28de3bba5a5d997e"
+  url "https://download.qt.io/official_releases/qt/6.12/6.12.1/submodules/qtlottie-everywhere-src-6.12.1.tar.xz"
+  mirror "https://qt.mirror.constant.com/archive/qt/6.12/6.12.1/submodules/qtlottie-everywhere-src-6.12.1.tar.xz"
+  sha256 "90e63b85d853be7a46c05cd46bef6ed21e452aa0de77f509fe372cb165a16d34"
   license all_of: [
     "GPL-3.0-only",
     "BSD-3-Clause", # *.cmake
   ]
-  revision 1
   compatibility_version 1
   head "https://code.qt.io/qt/qtlottie.git", branch: "dev"
 
@@ -17,8 +16,12 @@ class Qtlottie < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-3"
-    sha256 cellar: :any, sequoia: "104d5d1b8f20e10933d001455c758646232ccff4e67bd43f0ddc7f596b7b3b24"
+    manifest_sha256 "78e72d08090fb55cb9aecd960ad9838f55d5e0736d714cc636c5ca6e4bf197d4"
+    sha256 cellar: :any, arm64_golden_gate: "6064e6d0800bf50be4cb60c8bbd2206f05858772e1a7006632347b832a7e044f"
+    sha256 cellar: :any, arm64_tahoe:       "8c870985ba63475c335e6550422ba26c175e45faf6e43eb21ec04542578e8967"
+    sha256 cellar: :any, arm64_sequoia:     "9425a1070671ff3c947eed81d6ad1d009182ff0f098537baf520fa4ee92dc6d6"
+    sha256 cellar: :any, arm64_linux:       "34c5a01ad3616bfdf29ca9826a1c626a951e8f7126f8f6600c7f5b71c1933a87"
+    sha256 cellar: :any, x86_64_linux:      "28e9281e0c9e5b704e5666561ecfb69c866af6d4108308d56419607719a11c0d"
   end
 
   depends_on "cmake" => [:build, :test]

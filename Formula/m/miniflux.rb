@@ -1,13 +1,17 @@
 class Miniflux < Formula
   desc "Minimalist and opinionated feed reader"
   homepage "https://miniflux.app"
-  url "https://github.com/miniflux/v2/archive/refs/tags/2.3.5.tar.gz"
-  sha256 "1cd7bf4b2cf4a366271ee6cfa5994de3337fb13dc934d0eaf02e4b67839828d2"
+  url "https://github.com/miniflux/v2/archive/refs/tags/2.3.6.tar.gz"
+  sha256 "b1d3d1d800402cfe2d9d2d20a037d6c7ff16301f747c0a117f3f12008d71eefc"
   license "Apache-2.0"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-5"
-    sha256 cellar: :any_skip_relocation, sequoia: "73ab675505a4494ebca1d813f44a695df6f2cb421fe1b12c2c1880830fa86af5"
+    manifest_sha256 "89d2bcb958077c0ef181cf854a5b0a66fa068b8321131db09526f5fa92a9a653"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "5476334c90b99a73ec3f4d18dd840d6008b7284064b639d1a84457ac71ab0d7b"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "88af44eaa3d17126554f307139e0a21de51923081ab22a1a4546ff66cac08af3"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "a6d79916238c4822fc0142f8e64569b889d6b70ba8a840811909d00f38320659"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "0e525b1dce361e1ca9dc2c5e4d3886c0d80c91f6d899e147533a643a9f8dd4ca"
+    sha256 cellar: :any,                 x86_64_linux:      "d09cd9bc5a62b352cd97b6cfd9c7fc572bb5bdf8f4220d61fc19a3fa2254ac49"
   end
 
   depends_on "go" => :build

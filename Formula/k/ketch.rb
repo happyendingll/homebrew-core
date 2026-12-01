@@ -1,14 +1,18 @@
 class Ketch < Formula
   desc "Web search and scraping for agents"
   homepage "https://github.com/1broseidon/ketch"
-  url "https://github.com/1broseidon/ketch/archive/refs/tags/v0.21.1.tar.gz"
-  sha256 "026b5022403fb34860074cc3951ee4566f7edaa94d63be58f72e844a6cf74a98"
+  url "https://github.com/1broseidon/ketch/archive/refs/tags/v0.22.0.tar.gz"
+  sha256 "08d46290aa03d44804d1f8793b5867f779776f68b6bc5011a7ef8a967e0b55e6"
   license "MIT"
   head "https://github.com/1broseidon/ketch.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 cellar: :any_skip_relocation, sequoia: "8d6eaebaa314ceb553896f91abe13f4c0287654d4b2db23a17de36e011d1dfbc"
+    manifest_sha256 "0093004e91f31ba68f565a4c9d2a1fd318f40c80cc6528b2141fd1b8c4d0d17e"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "66bd337dfd4559e59b21491594f5084decef57280b9658e7367c4c2fc8136f39"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "66bd337dfd4559e59b21491594f5084decef57280b9658e7367c4c2fc8136f39"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "66bd337dfd4559e59b21491594f5084decef57280b9658e7367c4c2fc8136f39"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "b5a7b0d1117bc8ee4bcaece99829be1527da336fbd54754879dc36a67563bb69"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "370fea22826bbedd49c0b0a8630dcd33b305adb3b75a5ab55f24c97af307a3d9"
   end
 
   depends_on "go" => :build

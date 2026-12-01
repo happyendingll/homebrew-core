@@ -1,14 +1,13 @@
 class Qttasktree < Formula
   desc "General purpose library for asynchronous task execution"
   homepage "https://www.qt.io/"
-  url "https://download.qt.io/official_releases/qt/6.12/6.12.0/submodules/qttasktree-everywhere-src-6.12.0.tar.xz"
-  mirror "https://qt.mirror.constant.com/archive/qt/6.12/6.12.0/submodules/qttasktree-everywhere-src-6.12.0.tar.xz"
-  sha256 "d28cac0d1fc2d87fbc8fd70d4f956a79b2d37a039df2766e9ff0f69635596b5e"
+  url "https://download.qt.io/official_releases/qt/6.12/6.12.1/submodules/qttasktree-everywhere-src-6.12.1.tar.xz"
+  mirror "https://qt.mirror.constant.com/archive/qt/6.12/6.12.1/submodules/qttasktree-everywhere-src-6.12.1.tar.xz"
+  sha256 "444dd860f83da3fadc69fd7d552307ee86f906ada46838c5b7538069784e7eef"
   license all_of: [
     { any_of: ["LGPL-3.0-only", "GPL-2.0-only", "GPL-3.0-only"] },
     "BSD-3-Clause", # *.cmake
   ]
-  revision 1
   compatibility_version 1
   head "https://code.qt.io/qt/qttasktree.git", branch: "dev"
 
@@ -17,8 +16,12 @@ class Qttasktree < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-3"
-    sha256 cellar: :any, sequoia: "fd8314f77a69dbaf4dbd705d33541fa3fa4babb2b568f6d64615977d2d69b097"
+    manifest_sha256 "b342cbf534589146ca9ed08a8c4708974547e8611b12852021858036857b58e5"
+    sha256 cellar: :any, arm64_golden_gate: "7ecfb1bddfdd50e64f25f594fcb70558bcba52c198734bc55241e4b4d4f212cb"
+    sha256 cellar: :any, arm64_tahoe:       "e0e1c5d52d7e5b069a2e4fadbccf0590ca61f7506d3a1f2aa42a3f1902de7d62"
+    sha256 cellar: :any, arm64_sequoia:     "67050923311ad5f6e977886e5fc9b5803a5059bbdc13f7cff0d2ab2c5f5a52ec"
+    sha256 cellar: :any, arm64_linux:       "56110d38426a605af928f2e678a2c4713cd852fe2c258339bd2d4f6e3fe8bc89"
+    sha256 cellar: :any, x86_64_linux:      "0f640de962babcd7a2bc745ad2b2961700da758bf68aef47231eac52f13d97e4"
   end
 
   depends_on "cmake" => [:build, :test]

@@ -1,8 +1,8 @@
 class PetscComplex < Formula
   desc "Portable, Extensible Toolkit for Scientific Computation (complex)"
   homepage "https://petsc.org/"
-  url "https://web.cels.anl.gov/projects/petsc/download/release-snapshots/petsc-3.26.1.tar.gz"
-  sha256 "a4dc46c1b4403545ac2274741ce10801366c4a9a7b2683b678d18f6663b93496"
+  url "https://web.cels.anl.gov/projects/petsc/download/release-snapshots/petsc-3.26.2.tar.gz"
+  sha256 "991dfb273ffa2c31d0730c5066ef1a733ffb6bd8c865474ca8bf107caf1d34ca"
   license "BSD-2-Clause"
   compatibility_version 1
 
@@ -11,8 +11,12 @@ class PetscComplex < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-5"
-    sha256 sequoia: "966b3bf534e77a73e15c52eb4b82d875f66f9d2ec9a6861a71bb32f1024c3cdf"
+    manifest_sha256 "9bdb670ed71bf554dac643ee1ddf26f5b80d122265070a123ab5d504b92b5adc"
+    sha256 arm64_golden_gate: "fc1fdc048eb831ecd355219e927e5cc956d97775f05b3c985646bba13a7a0315"
+    sha256 arm64_tahoe:       "6744890b06d4d75001200b7144b5d516cccc1e4496e5dbc1a96607bd28319d9c"
+    sha256 arm64_sequoia:     "b359a5ae4017261a4dffe9c4cdba50c791e3f782a81ae3a916b68066478d6300"
+    sha256 arm64_linux:       "a0029a5bdec676b29b5ec96837a2ec8c6f2b8397917f5e404bcb69d44a995a7e"
+    sha256 x86_64_linux:      "ed39520bc0ecae7dbdf3a42680e9d39b3b96bfd43240f2ac8f6ab98e5d2c47ef"
   end
 
   depends_on "fftw"

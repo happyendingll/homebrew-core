@@ -1,17 +1,16 @@
 class Qtdeclarative < Formula
   desc "QML, Qt Quick and several related modules"
   homepage "https://www.qt.io/"
-  url "https://download.qt.io/official_releases/qt/6.12/6.12.0/submodules/qtdeclarative-everywhere-src-6.12.0.tar.xz"
-  mirror "https://qt.mirror.constant.com/archive/qt/6.12/6.12.0/submodules/qtdeclarative-everywhere-src-6.12.0.tar.xz"
-  sha256 "311f3a2603e1973bb59baef9dfa740a376de713157d4782ee043681e889c9260"
+  url "https://download.qt.io/official_releases/qt/6.12/6.12.1/submodules/qtdeclarative-everywhere-src-6.12.1.tar.xz"
+  mirror "https://qt.mirror.constant.com/archive/qt/6.12/6.12.1/submodules/qtdeclarative-everywhere-src-6.12.1.tar.xz"
+  sha256 "91853e52d7ba958bfd85ea46b5efcf4a3b28b02e7bcd0e7c97a7b797ed6d1ecc"
   license all_of: [
     { any_of: ["LGPL-3.0-only", "GPL-2.0-only", "GPL-3.0-only"] },
     { "GPL-3.0-only" => { with: "Qt-GPL-exception-1.0" } }, # qml
     "BSD-2-Clause", # masm
     "BSD-3-Clause", # *.cmake
   ]
-  revision 1
-  compatibility_version 1
+  compatibility_version 2
   head "https://code.qt.io/qt/qtdeclarative.git", branch: "dev"
 
   livecheck do
@@ -19,8 +18,12 @@ class Qtdeclarative < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-3"
-    sha256 cellar: :any, sequoia: "6b1116e1846e8161aba8a3274bdf10d4915f1bc3582e3dac8fa4dbfb145ea080"
+    manifest_sha256 "fec83123acddee47763baad30b519ff8d51e3c42a1c27b322b26ff031941592a"
+    sha256 cellar: :any, arm64_golden_gate: "8df460a01b69d405d229906d30bec083f924eb37211f4357279efdba44e925a6"
+    sha256 cellar: :any, arm64_tahoe:       "2df10b1cb377b1fb5104b9ef37dad32d3021623f8cd573f8937e6da346a42203"
+    sha256 cellar: :any, arm64_sequoia:     "614d24e8c9cf52b6be2d1ca0a4755f386125810e6a64c41a337e018a7010fafb"
+    sha256 cellar: :any, arm64_linux:       "ecde657c400f0d723e801ecc57797fa4397ebf8d4ebba4031655ae332fdc41ba"
+    sha256 cellar: :any, x86_64_linux:      "e055b9bf89335432234519c3a1ef62ddd622ebec67d3a3670ba36b600f590645"
   end
 
   depends_on "cmake" => :build

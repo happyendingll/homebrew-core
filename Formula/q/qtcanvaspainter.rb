@@ -1,17 +1,16 @@
 class Qtcanvaspainter < Formula
   desc "Accelerated 2D painting solution for Qt Quick and QRhi-based render targets"
   homepage "https://www.qt.io/"
-  url "https://download.qt.io/official_releases/qt/6.12/6.12.0/submodules/qtcanvaspainter-everywhere-src-6.12.0.tar.xz"
-  mirror "https://qt.mirror.constant.com/archive/qt/6.12/6.12.0/submodules/qtcanvaspainter-everywhere-src-6.12.0.tar.xz"
-  sha256 "09c0747c3bef7c58e3154346ca5fe2702ab09f7ad4083243e6d20307245119e2"
+  url "https://download.qt.io/official_releases/qt/6.12/6.12.1/submodules/qtcanvaspainter-everywhere-src-6.12.1.tar.xz"
+  mirror "https://qt.mirror.constant.com/archive/qt/6.12/6.12.1/submodules/qtcanvaspainter-everywhere-src-6.12.1.tar.xz"
+  sha256 "61689df289faeef4a832f4ed6ee8b2e408f0a577101e61070daa42c54c22ce3d"
   license all_of: [
     "GPL-3.0-only",
     { "GPL-3.0-only" => { with: "Qt-GPL-exception-1.0" } }, # qcshadergen
     "BSD-3-Clause", # *.cmake
     "Zlib", # nanovg
   ]
-  revision 1
-  compatibility_version 1
+  compatibility_version 2
   head "https://code.qt.io/qt/qtcanvaspainter.git", branch: "dev"
 
   livecheck do
@@ -19,8 +18,12 @@ class Qtcanvaspainter < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-3"
-    sha256 cellar: :any, sequoia: "319855cb54d4ecefad045cfe0814df0a0eb057f1ee5b2c96db715ac410586e93"
+    manifest_sha256 "b348cbd768d3ef1020735c639336aaa2f6f9fd3ecc7870724cd6c84931f5aa33"
+    sha256 cellar: :any, arm64_golden_gate: "d48f1a4b9469c0bba9a2b7cc43ac40d696d9fcb24fda3304b30729c0c2db8d37"
+    sha256 cellar: :any, arm64_tahoe:       "4f43cf990ff2204ba976fa8348065171cf6f8e4d99f3fc3d9d40c21bc059a8a0"
+    sha256 cellar: :any, arm64_sequoia:     "d0d36d801d797c9c642a4639c1f4311d6af9c5433169b13d568cdc7e60047c5d"
+    sha256 cellar: :any, arm64_linux:       "b1b2ccba1a2113a46297045a6aae5badaec6f50343b906169915578e525ca999"
+    sha256 cellar: :any, x86_64_linux:      "5a22d35bbcc48f013aaaa289378df8bf90425c356166f18763ca801803d0112a"
   end
 
   depends_on "cmake" => [:build, :test]

@@ -240,6 +240,8 @@ class V8 < Formula
     end
   end
 
+  deny_network_access!
+
   def install
     resources.each { |r| r.stage(buildpath/r.name) }
 

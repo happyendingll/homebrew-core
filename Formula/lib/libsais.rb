@@ -1,14 +1,18 @@
 class Libsais < Formula
   desc "Fast linear time suffix array, lcp array and bwt construction"
   homepage "https://github.com/IlyaGrebnov/libsais"
-  url "https://github.com/IlyaGrebnov/libsais/archive/refs/tags/v2.12.2.tar.gz"
-  sha256 "9a3ab90beb94ef4d9cf633f39f3d45fe355401dcffcda067a4e330895afc20d7"
+  url "https://github.com/IlyaGrebnov/libsais/archive/refs/tags/v2.12.3.tar.gz"
+  sha256 "ebb0c2ef810290642fa16dbea1824608cb42b46447bdadb24a6b252ee7153b2a"
   license "Apache-2.0"
   head "https://github.com/IlyaGrebnov/libsais.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-5"
-    sha256 cellar: :any, sequoia: "5fdf88e988319f747494859b9bee036af1a147460019d6bece409f4d9933829a"
+    manifest_sha256 "b34034372cf5e978acc35a5c23ccea2bbfe656828537e9a9bcb2dd2a3fa77242"
+    sha256 cellar: :any, arm64_golden_gate: "22eb7ba57865e445f4dd9fe1ce437f8c13e81aa640362702bb89bc007397c541"
+    sha256 cellar: :any, arm64_tahoe:       "30f93566d0a72660b837a2d4dd112e94b949eb641d93c0e3fb98e89c4e67563e"
+    sha256 cellar: :any, arm64_sequoia:     "407c88160182609e868fc435d7ff56121e576ccea205da544568da1120e10c24"
+    sha256 cellar: :any, arm64_linux:       "268d0d11abd1b631b6a33ec7dc5387ded4ad3dc1e4258dc78b3ba07e0ee5ccb1"
+    sha256 cellar: :any, x86_64_linux:      "e75633284032718275547fe78f7adcef93ad7aedf75c776b881231c0e94f512e"
   end
 
   depends_on "cmake" => :build

@@ -1,15 +1,14 @@
 class Qtdatavis3d < Formula
   desc "Provides functionality for 3D visualization"
   homepage "https://www.qt.io/"
-  url "https://download.qt.io/official_releases/qt/6.12/6.12.0/submodules/qtdatavis3d-everywhere-src-6.12.0.tar.xz"
-  mirror "https://qt.mirror.constant.com/archive/qt/6.12/6.12.0/submodules/qtdatavis3d-everywhere-src-6.12.0.tar.xz"
-  sha256 "5f79b948eb1e81ff7f69e335b075c1b48953d88f5d97970b537e348dbbaa98dc"
+  url "https://download.qt.io/official_releases/qt/6.12/6.12.1/submodules/qtdatavis3d-everywhere-src-6.12.1.tar.xz"
+  mirror "https://qt.mirror.constant.com/archive/qt/6.12/6.12.1/submodules/qtdatavis3d-everywhere-src-6.12.1.tar.xz"
+  sha256 "dddb1c9a752c18ef4d23937076c0322e89bfedd8a9b6c90081c0b9fb5d58fba9"
   license all_of: [
     "GPL-3.0-only",
     "BSD-3-Clause", # *.cmake
   ]
-  revision 1
-  compatibility_version 1
+  compatibility_version 2
   head "https://code.qt.io/qt/qtdatavis3d.git", branch: "dev"
 
   livecheck do
@@ -17,8 +16,12 @@ class Qtdatavis3d < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-3"
-    sha256 cellar: :any, sequoia: "0df6c9ae7e6196ca2061e8d59f864aee8a2b23059579bac06e0c82552b7e8a59"
+    manifest_sha256 "7d1dcc6b9b4e1befc22151c3885b580de600e29c3442e6636d5ee965f658bb2b"
+    sha256 cellar: :any, arm64_golden_gate: "17a04a49e10404112949ae1b068b288cb1fe643b2790fff691ff5f9a68762711"
+    sha256 cellar: :any, arm64_tahoe:       "5c8be4a268ac3798945c70232c0b643d30a628570428fad2f269b8b400130770"
+    sha256 cellar: :any, arm64_sequoia:     "7b1597de34418b077c410afeac95bf53da761a1f055bdb60032cf32a09df89a9"
+    sha256 cellar: :any, arm64_linux:       "e5b5e5f822c8205fde844f6f970abbde2da7205f86baca63f2c887d04daf7207"
+    sha256 cellar: :any, x86_64_linux:      "71bf7500920603a1c9d417d7117110af39e9eb6631cc411a9c9f04f8f454d866"
   end
 
   depends_on "cmake" => [:build, :test]

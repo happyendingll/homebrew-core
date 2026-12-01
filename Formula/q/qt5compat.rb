@@ -1,15 +1,14 @@
 class Qt5compat < Formula
   desc "Qt 5 Core APIs that were removed in Qt 6"
   homepage "https://www.qt.io/"
-  url "https://download.qt.io/official_releases/qt/6.12/6.12.0/submodules/qt5compat-everywhere-src-6.12.0.tar.xz"
-  mirror "https://qt.mirror.constant.com/archive/qt/6.12/6.12.0/submodules/qt5compat-everywhere-src-6.12.0.tar.xz"
-  sha256 "78cf1c283795312a7fa31c73eb7f7f556b48374adc484f10ad5a3c0bcb59264e"
+  url "https://download.qt.io/official_releases/qt/6.12/6.12.1/submodules/qt5compat-everywhere-src-6.12.1.tar.xz"
+  mirror "https://qt.mirror.constant.com/archive/qt/6.12/6.12.1/submodules/qt5compat-everywhere-src-6.12.1.tar.xz"
+  sha256 "32f47f68de1299d48faf02858be66fd708ee1273b1579e4fad474e7e728318b5"
   license all_of: [
     { any_of: ["LGPL-3.0-only", "GPL-2.0-only", "GPL-3.0-only"] },
     "BSD-2-Clause", # src/core5/codecs
     "BSD-3-Clause", # *.cmake
   ]
-  revision 2
   compatibility_version 1
   head "https://code.qt.io/qt/qt5compat.git", branch: "dev"
 
@@ -18,8 +17,12 @@ class Qt5compat < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-4"
-    sha256 cellar: :any, sequoia: "f496a885adc00d8513ee4769e12393a9cbd0961a75d9d029a2f66ca7c9a395b5"
+    manifest_sha256 "e00105b594fb417d8a86d73eb6d86b61c41f971cf78cbdbf3fe95c00f725f2fb"
+    sha256 cellar: :any, arm64_golden_gate: "b16f1619f15f3ac9aeaafdb6af48438de81f01e2c6d64dae350d2cc39ff2120c"
+    sha256 cellar: :any, arm64_tahoe:       "24a3e43100200b108f527b843f463b9ac7c1768558e4905769d7865bdda33368"
+    sha256 cellar: :any, arm64_sequoia:     "847399d3787f58b82f96412530d9534d4e7e83567b00a9a28e6c2199bea88fa4"
+    sha256 cellar: :any, arm64_linux:       "4206876426ca4caadfb8e5bfa90568b38ad9caf9c88446da5efcaa1b2c549767"
+    sha256 cellar: :any, x86_64_linux:      "ae4012925e7b54fdac2f44b628689ebcbb06ace18fd2b8ed6b749a16a16a157c"
   end
 
   depends_on "cmake" => [:build, :test]

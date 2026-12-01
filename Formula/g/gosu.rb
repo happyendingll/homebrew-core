@@ -1,14 +1,18 @@
 class Gosu < Formula
   desc "Pragmatic language for the JVM"
   homepage "https://gosu-lang.github.io/"
-  url "https://github.com/gosu-lang/gosu-lang/archive/refs/tags/v1.18.15.tar.gz"
-  sha256 "eba04c833a3e11d61381c633d12caaca56f6a9f913467a82c56b89e9177c30e8"
+  url "https://github.com/gosu-lang/gosu-lang/archive/refs/tags/v1.18.16.tar.gz"
+  sha256 "e09c4f519dfda9a2402474a61b9e7014f110480fbb19159e935ce65a49dda88f"
   license "Apache-2.0"
   head "https://github.com/gosu-lang/gosu-lang.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 cellar: :any_skip_relocation, sequoia: "c888df6ad83c1fba2a685c0ae6b567be59c2ee8a699f1da95ee4a26a192a4129"
+    manifest_sha256 "dcaee10cf423bb69e04ea01b0f138210762bacd58acaa5ed9ef785fdea278393"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "ad97cf7ae02d8c60c4c794ee75b30a50d34391da8c191790afcbe7b047881a2f"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "5f9735feb800ee69f2287323d005e0806bcfd6da27bf80fbe268bd3ae471f5fb"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "ef0f44aa68901b76c3eebadfb3d2df415b95312651acf884ecd6d8de3cee4c69"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "9396fdb918388f546001afa68a9a70e61d224cd656d4c552a11bae93768ea959"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "7933843370e8efb56e892df0af63e56079fce682e2d297bb384839d39b1abc0c"
   end
 
   depends_on "maven" => :build

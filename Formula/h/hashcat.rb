@@ -1,9 +1,9 @@
 class Hashcat < Formula
   desc "World's fastest and most advanced password recovery utility"
   homepage "https://hashcat.net/hashcat/"
-  url "https://hashcat.net/files/hashcat-8.0.0.tar.gz"
-  mirror "https://github.com/hashcat/hashcat/archive/refs/tags/v8.0.0.tar.gz"
-  sha256 "d6a7533e1e250a236a8b99d0b725cdd76d8fdce744c7eeacb2bf42210fe4761b"
+  url "https://hashcat.net/files/hashcat-8.1.0.tar.gz"
+  mirror "https://github.com/hashcat/hashcat/archive/refs/tags/v8.1.0.tar.gz"
+  sha256 "df61912cf9d94dd336af9349a864716761fd9ecb3a807e2f0ac56c1b36a3309c"
   license all_of: [
     "MIT",
     "LZMA-SDK-9.22", # deps/LZMA-SDK/
@@ -18,8 +18,12 @@ class Hashcat < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-4"
-    sha256 sequoia: "eb4d5b8b3f8e1e9052e647912547c7d75dc06cb786f2a47e657f69abd12068a5"
+    manifest_sha256 "42f7c9c3d6d96e91034de640958aac173efe9f8324d5dde7634089e80eb68f99"
+    sha256 arm64_golden_gate: "aab71ad80446dfa6c5c24c2e25be49dbd1501c4e2a8ef7f0917e92eab42a4d81"
+    sha256 arm64_tahoe:       "ba85fb3ae583040d012a7950a40b3bfa4741864d2f226d53bfc3b068c0e49e2a"
+    sha256 arm64_sequoia:     "69619ce1a12d74e5d28d1d3f6ff475a88ddee431014ed63e7b99fa39f20d3418"
+    sha256 arm64_linux:       "99014eff4b8ed1f44e568d16aef3fe223b889b8646ff6d026743fa5961224466"
+    sha256 x86_64_linux:      "2321386d50c21ab63cf664f8e731a43a7b0482fc1fb6cf4392250f55b5b72ffb"
   end
 
   uses_from_macos "python"

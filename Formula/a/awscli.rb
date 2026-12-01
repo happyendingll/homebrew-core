@@ -3,15 +3,19 @@ class Awscli < Formula
 
   desc "Official Amazon AWS command-line interface"
   homepage "https://aws.amazon.com/cli/"
-  url "https://github.com/aws/aws-cli/archive/refs/tags/2.42.5.tar.gz"
-  sha256 "4e14c6d14c00dd58a96f22a4ab9e9ce33838f3e5ef35828f5017452e9283950b"
+  url "https://github.com/aws/aws-cli/archive/refs/tags/2.42.7.tar.gz"
+  sha256 "3c561d9ee1894bfb3315bc15f077b7f2627bebcb7eb1e67f73c840356cfcc6a0"
   license "Apache-2.0"
   compatibility_version 1
   head "https://github.com/aws/aws-cli.git", branch: "v2"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any, sequoia: "0e9d3af8777156f9efd33190a5a979ea87e8f004e083d43f9d9651ecefef942a"
+    manifest_sha256 "c810e24d944652982cd9ec902525a4860c74080f9937fa9b19dfa3ced9438936"
+    sha256 cellar: :any, arm64_golden_gate: "341d97231e939cef1c257acc4e2b7c74913b6f1789b93c23d562475374ba8df9"
+    sha256 cellar: :any, arm64_tahoe:       "460e96f9775e0eeaa6aa264efde6ef4075529ba82684491be6b67471da876cfe"
+    sha256 cellar: :any, arm64_sequoia:     "f923e62af645fc48179c9fe3de1366061c72788571d5ca46ebcb78490df86d21"
+    sha256 cellar: :any, arm64_linux:       "30368197e923806e9ac96b4a988eae581b5aa39c94d8ee75dbbb49aa08a5f597"
+    sha256 cellar: :any, x86_64_linux:      "116e3dbf19cefc92dde7fdd41b1123b83b36273af0771e01cbe59676673c0bbd"
   end
 
   depends_on "aws-c-auth"

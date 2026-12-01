@@ -1,15 +1,14 @@
 class Qtserialport < Formula
   desc "Provides classes to interact with hardware and virtual serial ports"
   homepage "https://www.qt.io/"
-  url "https://download.qt.io/official_releases/qt/6.12/6.12.0/submodules/qtserialport-everywhere-src-6.12.0.tar.xz"
-  mirror "https://qt.mirror.constant.com/archive/qt/6.12/6.12.0/submodules/qtserialport-everywhere-src-6.12.0.tar.xz"
-  sha256 "ba8886a54eee466e57c9fa1341255cc09c462c84baab3ee7b19d67cdbcbd71c3"
+  url "https://download.qt.io/official_releases/qt/6.12/6.12.1/submodules/qtserialport-everywhere-src-6.12.1.tar.xz"
+  mirror "https://qt.mirror.constant.com/archive/qt/6.12/6.12.1/submodules/qtserialport-everywhere-src-6.12.1.tar.xz"
+  sha256 "ee05511d4993438b6b2babd8df8f8fae8c5e7aab563090dd81f1f0be9bbb3374"
   license all_of: [
     { any_of: ["LGPL-3.0-only", "GPL-2.0-only", "GPL-3.0-only"] },
     "BSD-3-Clause", # *.cmake
   ]
-  revision 1
-  compatibility_version 1
+  compatibility_version 2
   head "https://code.qt.io/qt/qtserialport.git", branch: "dev"
 
   livecheck do
@@ -17,8 +16,12 @@ class Qtserialport < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-3"
-    sha256 cellar: :any, sequoia: "38b4281580a93b8c7c3037410a754c26e9446a7d88e3c2726b6f74b16c5cab3b"
+    manifest_sha256 "448075b2041fbfc6cb93f97a736e1820b1a190d03a285d251f2181de76628003"
+    sha256 cellar: :any, arm64_golden_gate: "87dad8f817d2c9f565e1feb3756e0460b5d9c89dd996580c5683d0f5ca65a0cf"
+    sha256 cellar: :any, arm64_tahoe:       "cb0f97dd381c577b3b40b1283e818f0e063d6373f2f0472f55dabdd61fb39d84"
+    sha256 cellar: :any, arm64_sequoia:     "325657e7c0113e3c529e7e33891f2732449e18cec1a51597742084ff79caf5e0"
+    sha256 cellar: :any, arm64_linux:       "6a93fa2e065907710d83fb091f398f6edc9507479e7dc9dea48ef3c232e82261"
+    sha256 cellar: :any, x86_64_linux:      "0a4768029ae3e85d5d835eee0275ffdbc1ce1fd0e1bbd12e0b59207a0c35a620"
   end
 
   depends_on "cmake" => [:build, :test]

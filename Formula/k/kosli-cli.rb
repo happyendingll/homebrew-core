@@ -1,8 +1,8 @@
 class KosliCli < Formula
   desc "CLI for managing Kosli"
   homepage "https://docs.kosli.com"
-  url "https://github.com/kosli-dev/cli/archive/refs/tags/v2.60.0.tar.gz"
-  sha256 "7fd555e53413d965c1aca743e1bdc89565e00f0f99bcbbc26e77ee76ff11b145"
+  url "https://github.com/kosli-dev/cli/archive/refs/tags/v2.61.0.tar.gz"
+  sha256 "63ffda261964b74a5ecf5a59e09fa3c2840d7f7e90a75484224b640182bfa68b"
   license "MIT"
   head "https://github.com/kosli-dev/cli.git", branch: "main"
 
@@ -12,8 +12,12 @@ class KosliCli < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "0b960544258e3204b58a996233f5464997d59c368c77fcea8e2c1be4668ec8ce"
+    manifest_sha256 "1d4e1b14fb8de7f5d7232c4bfcbfda9f58a64bc603e66ee26c4651848901e6bb"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "751e6e8b76b9057a78925a0119e3bdb2430898060ed924f5fb6f9025023b7aff"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "cf2fcfdd6ed2f2ad99d54013cdd0e1b4cbbd7e6ad437cb92d0c63a9f62cb3408"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "c813c831bd63beabeaa3c7e45780c45f34ebe637c7ea311de9d1938b63c675ec"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "1df5923eb5b8e8e78cbb0b3a06e67ee5637af0e5f3b58670c66eb11c0076ea27"
+    sha256 cellar: :any,                 x86_64_linux:      "4f85dcf8fa331c820e347a069017c160e6d7ffe3e80a1ab6530761d516675392"
   end
 
   depends_on "go" => :build

@@ -1,8 +1,8 @@
 class Pocketbase < Formula
   desc "Open source backend for your next project in 1 file"
   homepage "https://pocketbase.io/"
-  url "https://ganigeorgiev.com/api/git/pocketbase/pocketbase/archive?rev=refs/tags/v0.42.3"
-  sha256 "35e6d0ba99995a37380ce966ff1c7aa95aa193940c8917151ed2c76280e87e29"
+  url "https://ganigeorgiev.com/api/git/pocketbase/pocketbase/archive?rev=refs/tags/v0.43.0"
+  sha256 "3802293fc86c5527ae105780c7e52fa3234405b120cfc1f7abe3170a70230b5f"
   license "MIT"
 
   livecheck do
@@ -11,8 +11,12 @@ class Pocketbase < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 cellar: :any_skip_relocation, sequoia: "ec1cfd007a584531d77485721f56b284bc3c59bf100a8c9127c1327939299463"
+    manifest_sha256 "e5245056214ccd7b31e66afbab53267701fee5e0014e0436fc95bfaae18dec1d"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "6668ffde605a269067cfe7ac3e0a1b78ed95d5b73f9f6c367b43bcd35e4d9438"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "6668ffde605a269067cfe7ac3e0a1b78ed95d5b73f9f6c367b43bcd35e4d9438"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "6668ffde605a269067cfe7ac3e0a1b78ed95d5b73f9f6c367b43bcd35e4d9438"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "407a83998f6b563a1d5aa2e175bc331f1ded1467e8b89451e6e520117a2c408e"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "f4899860e7292b5a47d9673e7f678b5c4346f738e65f9091cce1925a11eb9fc9"
   end
 
   depends_on "go" => :build

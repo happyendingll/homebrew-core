@@ -1,16 +1,15 @@
 class Qtscxml < Formula
   desc "Provides functionality to create state machines from SCXML files"
   homepage "https://www.qt.io/"
-  url "https://download.qt.io/official_releases/qt/6.12/6.12.0/submodules/qtscxml-everywhere-src-6.12.0.tar.xz"
-  mirror "https://qt.mirror.constant.com/archive/qt/6.12/6.12.0/submodules/qtscxml-everywhere-src-6.12.0.tar.xz"
-  sha256 "adc04875b383256bcd5a412f6f249d363495ea037913ca8c96d723442be38383"
+  url "https://download.qt.io/official_releases/qt/6.12/6.12.1/submodules/qtscxml-everywhere-src-6.12.1.tar.xz"
+  mirror "https://qt.mirror.constant.com/archive/qt/6.12/6.12.1/submodules/qtscxml-everywhere-src-6.12.1.tar.xz"
+  sha256 "d86c009901920732e7e579b2bf50e6d6b9e9b64c6f70b75e494eb68b98fd95d5"
   license all_of: [
     { any_of: ["LGPL-3.0-only", "GPL-2.0-only", "GPL-3.0-only"] },
     { "GPL-3.0-only" => { with: "Qt-GPL-exception-1.0" } }, # qscxmlc
     "BSD-3-Clause", # *.cmake
   ]
-  revision 1
-  compatibility_version 1
+  compatibility_version 2
   head "https://code.qt.io/qt/qtscxml.git", branch: "dev"
 
   livecheck do
@@ -18,8 +17,12 @@ class Qtscxml < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-3"
-    sha256 cellar: :any, sequoia: "c1e81810b6a4cb8e368b582238e932002e17eef91f86df90f9871b6d93a735a7"
+    manifest_sha256 "add1d80cd40b502c72146d20cc8e2cd1a64a4a173d4ea73c016b8592472cf481"
+    sha256 cellar: :any, arm64_golden_gate: "289606f8ec34d920f409b7ded9dd20c515380fd7a11a5047d1b04afcf9328fbe"
+    sha256 cellar: :any, arm64_tahoe:       "4e35e520e8f54160eb8533ce7e5d893d56fcc833a30e507de3a117c4f4ca6955"
+    sha256 cellar: :any, arm64_sequoia:     "29b3cbb99739e6bf612bfd0b27dfb7fda3c5881a81b0c8da6b06f3c2e08f8736"
+    sha256 cellar: :any, arm64_linux:       "b5fc4f3e28008ec9b81533d768820d2c59707679f065265d4bd1feb6517b207a"
+    sha256 cellar: :any, x86_64_linux:      "c03090a2dad7cf1176d439402333c3859c97e2b74352130b05c0b54f50183e24"
   end
 
   depends_on "cmake" => [:build, :test]

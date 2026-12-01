@@ -1,15 +1,14 @@
 class Qtsvg < Formula
   desc "Classes for displaying the contents of SVG files"
   homepage "https://www.qt.io/"
-  url "https://download.qt.io/official_releases/qt/6.12/6.12.0/submodules/qtsvg-everywhere-src-6.12.0.tar.xz"
-  mirror "https://qt.mirror.constant.com/archive/qt/6.12/6.12.0/submodules/qtsvg-everywhere-src-6.12.0.tar.xz"
-  sha256 "e4ab39534ec97987b1b9b60ef7f4d3253d5912a69f8c713a01753174a4029331"
+  url "https://download.qt.io/official_releases/qt/6.12/6.12.1/submodules/qtsvg-everywhere-src-6.12.1.tar.xz"
+  mirror "https://qt.mirror.constant.com/archive/qt/6.12/6.12.1/submodules/qtsvg-everywhere-src-6.12.1.tar.xz"
+  sha256 "6a7157a9a0556a129ae6582c7fbe57a0d6c0b83083cfcbd38d5d4a93b30c46e1"
   license all_of: [
     { any_of: ["LGPL-3.0-only", "GPL-2.0-only", "GPL-3.0-only"] },
     "BSD-3-Clause", # *.cmake
   ]
-  revision 1
-  compatibility_version 1
+  compatibility_version 2
   head "https://code.qt.io/qt/qtsvg.git", branch: "dev"
 
   livecheck do
@@ -17,8 +16,12 @@ class Qtsvg < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-3"
-    sha256 cellar: :any, sequoia: "a3dac3a9ca5680a40007f821f2175454a5eedef8be11deea22b27d23fc2fcd6a"
+    manifest_sha256 "5079fdb063cfdd7982b006ac5bd797652e4e98bdaebea87e8361a7a9c42a2116"
+    sha256 cellar: :any, arm64_golden_gate: "b8a9d513bad07e0a488a3c5a4cb39b716e50db246a37b2aa9f48976bf9159006"
+    sha256 cellar: :any, arm64_tahoe:       "098ead6d141523f131664829fd28902ac5007ab30a93e672ea0c96b990d7e396"
+    sha256 cellar: :any, arm64_sequoia:     "be3d646dbaf44f87987cc2fa5bf6f04368578d1cb324589e6ca935f7101848db"
+    sha256 cellar: :any, arm64_linux:       "d027b18a92b44bf5a1c7ee6ed6f77361c8431ad48ca11f20ada3b94cc5651aad"
+    sha256 cellar: :any, x86_64_linux:      "5460dbfbff86e47f312d62fe6fe1064ed5862d32c46ef383ab05575b9df7aa49"
   end
 
   depends_on "cmake" => [:build, :test]

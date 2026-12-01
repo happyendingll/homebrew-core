@@ -1,8 +1,8 @@
 class Crowdin < Formula
   desc "Command-line tool that allows to manage your resources with crowdin.com"
   homepage "https://support.crowdin.com/cli-tool/"
-  url "https://github.com/crowdin/crowdin-cli/archive/refs/tags/5.6.0.tar.gz"
-  sha256 "7092ca11e203904ee37a976c09ec99e31c09524ad0aa767d04433344d6f1306a"
+  url "https://github.com/crowdin/crowdin-cli/archive/refs/tags/5.6.1.tar.gz"
+  sha256 "e8e7ee50c9fb739996d837c0e3c9a84e25708e29ddcc63615dcf8eb94b724335"
   license "MIT"
 
   livecheck do
@@ -11,8 +11,12 @@ class Crowdin < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-5"
-    sha256 cellar: :any_skip_relocation, sequoia: "ade23548e34479c91730ea90c96df850b14f644edfbec18db1478a6d05585801"
+    manifest_sha256 "63d86d114da0de1573e2448a37e5d7b835157e5fb926e67f15466206d6c8b4dc"
+    sha256 arm64_golden_gate: "c432f690ed32d80c06a7941e3723f567667bc0e8180b3918511bd81edc668369"
+    sha256 arm64_tahoe:       "3f64e57a01b41f42e3da497fa66f50e348d7ee641f26e0401f36aed6307480cd"
+    sha256 arm64_sequoia:     "e1ce23878667a8c56e79473f105baa69d22655e634ee1de4bce1160c9c5e3c6f"
+    sha256 arm64_linux:       "f68a87ed2d2e3f05f78a3b5fdd694056d4915816e19d4092130ad0b20d8f12db"
+    sha256 x86_64_linux:      "4397bd502b0424bf3f3772e2c59b4caa85624324e0dad34b346c11725c51ac4a"
   end
 
   depends_on "bun" => :build

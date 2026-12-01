@@ -35,6 +35,8 @@ class VulkanValidationlayers < Formula
     depends_on "wayland" => :build
   end
 
+  deny_network_access!
+
   def install
     args = [
       "-DGLSLANG_INSTALL_DIR=#{Formula["glslang"].prefix}",
@@ -45,6 +47,7 @@ class VulkanValidationlayers < Formula
       "-DCMAKE_INSTALL_RPATH=#{rpath(target: formula_opt_lib("vulkan-loader"))}",
       "-DBUILD_TESTS=OFF",
       "-DUSE_ROBIN_HOOD_HASHING=OFF",
+      "-DUPDATE_DEPS=OFF",
     ]
     if OS.linux?
       args += [

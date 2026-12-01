@@ -2,14 +2,18 @@ class Teku < Formula
   desc "Java Implementation of the Ethereum 2.0 Beacon Chain"
   homepage "https://docs.teku.consensys.net/"
   url "https://github.com/ConsenSys/teku.git",
-      tag:      "26.11.0",
-      revision: "ee3fd196a5767c3a2fb205841b502b603c2d872f"
+      tag:      "26.11.1",
+      revision: "f5d11d6c2c8e8f80f97c2165e52c5ef03a1bb8d5"
   license "Apache-2.0"
   head "https://github.com/ConsenSys/teku.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "24a2778e65e77957eebd336a00d69b9f6fa22b87c5ec1c65db8314e8538d792a"
+    manifest_sha256 "73e0fe553cf6fd2853a90f9633e6dff901ac52a145ff40560881aef338a68a31"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "827b140c35ac3a436fc02b1ec14b2019ae25dbca10c798f27fe745a22a19988a"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "827b140c35ac3a436fc02b1ec14b2019ae25dbca10c798f27fe745a22a19988a"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "827b140c35ac3a436fc02b1ec14b2019ae25dbca10c798f27fe745a22a19988a"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "6c81189adfad2090ebac6f378e784485fa63f0025e6680214078e1089a31ed65"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "6c81189adfad2090ebac6f378e784485fa63f0025e6680214078e1089a31ed65"
   end
 
   depends_on "gradle" => :build

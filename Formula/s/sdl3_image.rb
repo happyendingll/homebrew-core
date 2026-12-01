@@ -1,10 +1,9 @@
 class Sdl3Image < Formula
   desc "Library for loading images as SDL surfaces and textures"
   homepage "https://github.com/libsdl-org/SDL_image"
-  url "https://github.com/libsdl-org/SDL_image/releases/download/release-3.4.8/SDL3_image-3.4.8.tar.gz"
-  sha256 "e8223b424bc7541cf84ffff5cf7e4f24ec3711c60462cb1bd6dc1d7bd7f25477"
+  url "https://github.com/libsdl-org/SDL_image/releases/download/release-3.4.10/SDL3_image-3.4.10.tar.gz"
+  sha256 "081f583c499b34e0b573d84b7e13cdb6f74328eb35510e1a38504f22a20f7ebb"
   license "Zlib"
-  revision 1
   compatibility_version 1
   head "https://github.com/libsdl-org/SDL_image.git", branch: "main"
 
@@ -14,8 +13,12 @@ class Sdl3Image < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 cellar: :any, sequoia: "19a170d8afba396fe9365bd3c669b815ef8e914fae6d17d55249a2e419f5e16c"
+    manifest_sha256 "704f087feaa8749b4d24ef5c13f588b623efb1ddf622781f35490b21985ad4e6"
+    sha256 cellar: :any, arm64_golden_gate: "f09704590a25428c1d9397727bae9768f34b666210cfa5bcaefa73b9959193b4"
+    sha256 cellar: :any, arm64_tahoe:       "c4bbe62a895a69a9f1245e727faf9d8781901e4eb1857d84d62faa29fdaf93c3"
+    sha256 cellar: :any, arm64_sequoia:     "08990332c822a03d69eba0c97c65fbbc2af1fb878f67ddf4caa40d6f3c4d7a87"
+    sha256 cellar: :any, arm64_linux:       "a3128b1cfa03d436e3ea59e22039a0c56b8ad6cdb15a4b1929508db3a0477ba9"
+    sha256 cellar: :any, x86_64_linux:      "c9d0957e2d5873ae77bf8657c5fd166182d1b2e665378cb29f4ed45f2d8fde2d"
   end
 
   depends_on "cmake" => :build

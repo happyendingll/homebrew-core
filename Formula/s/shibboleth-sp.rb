@@ -1,10 +1,9 @@
 class ShibbolethSp < Formula
   desc "Shibboleth 2 Service Provider daemon"
   homepage "https://wiki.shibboleth.net/confluence/display/SHIB2"
-  url "https://shibboleth.net/downloads/service-provider/3.6.0/shibboleth-sp-3.6.0.tar.bz2"
-  sha256 "17e071191db795b21e89d7793fd4603e2d1375d7ee8ff002a54c5d2c8ce77a2f"
+  url "https://shibboleth.net/downloads/service-provider/3.6.1/shibboleth-sp-3.6.1.tar.bz2"
+  sha256 "e5d1095194e4059b4a941fb59f78a0f94624c9273639fd6a04854f0381dc2714"
   license "Apache-2.0"
-  revision 1
 
   livecheck do
     url "https://shibboleth.net/downloads/service-provider/latest/"
@@ -12,8 +11,12 @@ class ShibbolethSp < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-3"
-    sha256 sequoia: "f7367881c16b3196072f9016568f73d5ed14e1fad0988130b742d91c6f4dedc5"
+    manifest_sha256 "8709edb8c28847feee4ea343197a73fd7aa66d9263af030f9172a4f0aea4a9e7"
+    sha256 arm64_golden_gate: "627edc5ffb14ff1ed7fb40ddabb89dd3bd738e906100f324dc9d1bd29d7b14ce"
+    sha256 arm64_tahoe:       "01c638d28bd5fd7c4fe767d08c632388725e08135e45d8961a53fb2abd45619e"
+    sha256 arm64_sequoia:     "c2f7d467ddafde78822df11df5d5bd96dbe8bed1988780bf9eacfe0299ca7f7e"
+    sha256 arm64_linux:       "c01a94ac46504987e5a702c614c7c22436d16a300c033770c018ff19545773ab"
+    sha256 x86_64_linux:      "5522fc097662d52bbb1714946e30652fdfe29b44211bdfb52227f0a1fa68c3df"
   end
 
   depends_on "pkgconf" => :build

@@ -1,14 +1,18 @@
 class Rustnet < Formula
   desc "Cross-platform network monitoring terminal UI with deep packet inspection"
   homepage "https://github.com/domcyrus/rustnet"
-  url "https://github.com/domcyrus/rustnet/archive/refs/tags/v1.7.0.tar.gz"
-  sha256 "9d3f6509da06f832c04c5accc7b777c18f3de8b32c885137c9a1346990694dda"
+  url "https://github.com/domcyrus/rustnet/archive/refs/tags/v1.8.0.tar.gz"
+  sha256 "86f4566f02f9266a33c24ed667d15f6f645a810d670f44fe59c113d98d9edd9e"
   license "Apache-2.0"
   head "https://github.com/domcyrus/rustnet.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
-    sha256 cellar: :any_skip_relocation, sequoia: "fa654c3a34716c7a7364eb623eb409483b8c1e9dc1df44f95c0f602093fa958d"
+    manifest_sha256 "28d2a446a6a7a4c5a2fe9e4f659918ced3ab72ad631e9eed13da117b6c5c050a"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "f240bd9eb77276a09a3b0d91fc52841a11d90af3d9787a978c0552bd5a6186fc"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "11a7fa04c5fcef4589db393555054d4829347d67a1c48510fd56a6e6b52ff593"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "0acc6abe6d41104933275d8ae7c3ff77b2d26bb44bad79dcb02cd922463d3d4c"
+    sha256 cellar: :any,                 arm64_linux:       "780fd3499b108657c1a2f40e3583ebcac0fc80b24b57eabd70b35ec656dbb4cb"
+    sha256 cellar: :any,                 x86_64_linux:      "f954fa72b6e481eb4bb77d8f2ade79ae7343a70275630b3dc16e23913476e49e"
   end
 
   depends_on "rust" => :build

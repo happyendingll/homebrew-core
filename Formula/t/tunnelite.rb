@@ -1,15 +1,18 @@
 class Tunnelite < Formula
   desc "Secure tunneling to local applications"
   homepage "https://tunnelite.com"
-  url "https://github.com/cristipufu/tunnelite/archive/refs/tags/v1.3.2.tar.gz"
-  sha256 "384af1fbac09b5cda738127b55cd178deb5e43bd7dbb90e7f2e73f458212e726"
+  url "https://github.com/cristipufu/tunnelite/archive/refs/tags/v1.4.0.tar.gz"
+  sha256 "9aed032b15e9d72effeae5f14cb93738e02df0e02c4191327e1d43a79aaea77e"
   license "MIT"
-  revision 1
   head "https://github.com/cristipufu/tunnelite.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 cellar: :any_skip_relocation, sequoia: "36c92ccfec6cd94ea2f741cc2659a4f0734e155d0be823ebfcc063fc0205af9d"
+    manifest_sha256 "16053d807721308c731424aa32d2d0b5616d773ecc579f3abf393289b062cb35"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "f6d00aae061f5fbedb6bbb00b272eac2fa4dd0380fad27a40953050d2b6c5183"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "47e531f4184aede3cd9fd169c4fb1a9c07600cf42b00d20a514dace4b1880ec2"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "c49193587aa25896e43b8623264bd512f3a6270a27911ef9f0ec2f48a34c2aa8"
+    sha256 cellar: :any,                 arm64_linux:       "af59df5aeb75bf01f3654d0df5ed2c9eff3f6ad17d0cb5643e16c2de11fc7f83"
+    sha256 cellar: :any,                 x86_64_linux:      "853b9853b02ce48756a6790a6678a02937e0318396aa2779e306589ee8a07bb7"
   end
 
   depends_on "dotnet@10"
