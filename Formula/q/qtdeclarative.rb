@@ -18,12 +18,8 @@ class Qtdeclarative < Formula
   end
 
   bottle do
-    manifest_sha256 "fec83123acddee47763baad30b519ff8d51e3c42a1c27b322b26ff031941592a"
-    sha256 cellar: :any, arm64_golden_gate: "8df460a01b69d405d229906d30bec083f924eb37211f4357279efdba44e925a6"
-    sha256 cellar: :any, arm64_tahoe:       "2df10b1cb377b1fb5104b9ef37dad32d3021623f8cd573f8937e6da346a42203"
-    sha256 cellar: :any, arm64_sequoia:     "614d24e8c9cf52b6be2d1ca0a4755f386125810e6a64c41a337e018a7010fafb"
-    sha256 cellar: :any, arm64_linux:       "ecde657c400f0d723e801ecc57797fa4397ebf8d4ebba4031655ae332fdc41ba"
-    sha256 cellar: :any, x86_64_linux:      "e055b9bf89335432234519c3a1ef62ddd622ebec67d3a3670ba36b600f590645"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "40cb692e1bc55b8c745c7b876807b761212a6d769617cac2c1520535272303c9"
   end
 
   depends_on "cmake" => :build
