@@ -12,12 +12,8 @@ class Libtrng < Formula
   end
 
   bottle do
-    manifest_sha256 "4173769e51ccdc37f9fa43dba7c28877031ff41c11089ea6b9364607897732e2"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "9ad8eb3f19c8dc29bb9f758860cb7e80df00e4f915768f957008f7c17c23bf8b"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "e225e9dbdb674b7df89e1ee91b37c53425cac70c1e0ae56f596fdb3829376023"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "e1314b8790c896a73804ff2ef2f5d8fc88f43b2c69155474775ce7a9ef539d25"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "9fbedc37f1f62bc49ba4b0b6150a117a35dee8555d50d91edb51d581eeb54caa"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "3ed618a26d9bfffd279f08053d46b640de2dc79c616c0296d31a5be6cc19d18a"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any_skip_relocation, sequoia: "ab15bf091aab2e455587dbd58f8f8948de79d1e672bcd3a50a739b624c62918a"
   end
 
   depends_on "cmake" => :build

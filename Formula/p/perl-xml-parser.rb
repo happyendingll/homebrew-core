@@ -8,12 +8,8 @@ class PerlXmlParser < Formula
   head "https://github.com/cpan-authors/XML-Parser.git", branch: "main"
 
   bottle do
-    manifest_sha256 "341ddc7119c980f5055e4aa3b487239fdb44fa73dcce1edec5d6ee52502ac677"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "5163bd8530b266bb2865050eb772fedf353c1c424e41ef1bb4f3e58154bac696"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "4efd16bc7bcc9f26dcb481137de0ea666a8259237dad21f920c9cc242247a82f"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "2e76480096754be7673d93aeae4d5c1eb9ba94ff9b1bca317ae94a6abb8e3597"
-    sha256 cellar: :any,                 arm64_linux:       "895256ec23c3426af538d17bfd01be9983fa5b47c663c498d706c8bb7d0a26e0"
-    sha256 cellar: :any,                 x86_64_linux:      "57af28821e8a030dda4b2ef7add9f9b59430a98dcdd317cc34461cd52be3da13"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any_skip_relocation, sequoia: "a3fd01ae8e031ff272ccc18f8d80f5742f4c1d43815d71463ce6f4013c02b6d6"
   end
 
   depends_on "perl" # macOS Perl already has the XML::Parser module

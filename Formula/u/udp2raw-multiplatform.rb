@@ -6,12 +6,8 @@ class Udp2rawMultiplatform < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "de64e18b896e02fb6105e2ed5025230f3b118de04c2f0960518ad5062ce379ca"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "db2b26d6a705b6acd8023313cad92930468142655041699e090585e2168491f9"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "7426d9cd35c0b23e2437191ecf894ae96189db177639df72d3776bfce5f3e7c7"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "c9e2e693ce34bf020ca04f2427e700a48e6062d4f4f7ce5a08ba5f0c1d2d3c4f"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "18d82106ba5d378d53bd251e24d042a1d321d91dc2b391d56a4f00d3357bf61c"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "46d3f2545213c4b4fa28811b9f2a46a816490a8f6ae84b2ce2a4f45bc498caca"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any_skip_relocation, sequoia: "12cce63dba484267387f837469256fa38d65bd35011fb64a74706bcc236b6fda"
   end
 
   uses_from_macos "libpcap"
