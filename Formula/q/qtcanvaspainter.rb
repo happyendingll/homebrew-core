@@ -18,12 +18,8 @@ class Qtcanvaspainter < Formula
   end
 
   bottle do
-    manifest_sha256 "b348cbd768d3ef1020735c639336aaa2f6f9fd3ecc7870724cd6c84931f5aa33"
-    sha256 cellar: :any, arm64_golden_gate: "d48f1a4b9469c0bba9a2b7cc43ac40d696d9fcb24fda3304b30729c0c2db8d37"
-    sha256 cellar: :any, arm64_tahoe:       "4f43cf990ff2204ba976fa8348065171cf6f8e4d99f3fc3d9d40c21bc059a8a0"
-    sha256 cellar: :any, arm64_sequoia:     "d0d36d801d797c9c642a4639c1f4311d6af9c5433169b13d568cdc7e60047c5d"
-    sha256 cellar: :any, arm64_linux:       "b1b2ccba1a2113a46297045a6aae5badaec6f50343b906169915578e525ca999"
-    sha256 cellar: :any, x86_64_linux:      "5a22d35bbcc48f013aaaa289378df8bf90425c356166f18763ca801803d0112a"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "35b2035023273621490f1ba7154c022a2ac6c5356cf2c8b755c91866326cfae9"
   end
 
   depends_on "cmake" => [:build, :test]

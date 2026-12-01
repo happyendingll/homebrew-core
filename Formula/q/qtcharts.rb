@@ -16,12 +16,8 @@ class Qtcharts < Formula
   end
 
   bottle do
-    manifest_sha256 "4c915d3d6a204841e9b641c4c83b69911fa32863248ad72ff7a127fe35fd3076"
-    sha256 cellar: :any, arm64_golden_gate: "0573adf34f75b3482d37ee06ce3f64ece256da5eda226d76ec9c5b8125e0a868"
-    sha256 cellar: :any, arm64_tahoe:       "3ac078a401efae6acbd0d9bca0f9e5bf94397e519d8d5c224cbd6c6973dd6744"
-    sha256 cellar: :any, arm64_sequoia:     "9ce7ad025d4b75f89cda390d4b2a779799069a4d9f3640a98aa27d8fec4b1069"
-    sha256 cellar: :any, arm64_linux:       "6a6a62121d938dad97b26c133e36bc5f9d25ea7c3ead6d19ce9dd3b6f35fa3e2"
-    sha256 cellar: :any, x86_64_linux:      "b225f150ec582d95896da9a7ed6f907c9e3e5fbf4c093a1e44b4c84cec2b224d"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "1e778a0ca42470bb73e9e157f279f1739e39323f40283639744ae698ac6c7db6"
   end
 
   depends_on "cmake" => [:build, :test]

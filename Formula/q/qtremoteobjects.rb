@@ -17,12 +17,8 @@ class Qtremoteobjects < Formula
   end
 
   bottle do
-    manifest_sha256 "1cfad6836b5e0948e3b446071033755f78df1d5b79d82c949cedfa906e556e3f"
-    sha256 cellar: :any, arm64_golden_gate: "5cdcc2d60f7be5f4c6d844ca7624de629d8c4e4072c6b5bc07824d6e1aac8ff7"
-    sha256 cellar: :any, arm64_tahoe:       "209967fe020ec2547b9fb1a2d225357fa9c6cfc75ef457018a8b7eede79f40e3"
-    sha256 cellar: :any, arm64_sequoia:     "caac8487fc33e39a3e2e027c5f8252e394db4ad0220827246a202144699f7625"
-    sha256 cellar: :any, arm64_linux:       "154c44dc8a0062cd31b8123835d5a87d40996d331edbf3aa27520e4a5a498ab9"
-    sha256 cellar: :any, x86_64_linux:      "f58dedfc863fbca0876625dfcc77679339e3708edec4fdf7c92fbe424be81e43"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "a27f4dd5a6cfb7fd5e724fc8aeebe290eac6054c36cfd70bd03aa4a11ca485d3"
   end
 
   depends_on "cmake" => [:build, :test]

@@ -16,12 +16,8 @@ class Qtquicktimeline < Formula
   end
 
   bottle do
-    manifest_sha256 "9daca2e8c43f9b8980de8cf4cc263178504d24e66dfff273b2503178ac115ac2"
-    sha256 cellar: :any, arm64_golden_gate: "26288bf0781370529089b2fefdef83453b653bb7c0ec5e4fdfa53e6b71e213a3"
-    sha256 cellar: :any, arm64_tahoe:       "31cbd31ed6ebbacd2885d5ee54bae4f11f8638204914ddc19d2779072fb32f22"
-    sha256 cellar: :any, arm64_sequoia:     "72ab8fe47fe159fdb2b60e034a534e6b250d95171ea8c9d950cb5240a323c8b3"
-    sha256 cellar: :any, arm64_linux:       "75cbc7a10d04001e16ab31d1e3d965fd3886c44cc58d817b4bebce3116c232ab"
-    sha256 cellar: :any, x86_64_linux:      "57bb39a0283416015c1a9b597929287a26c665ecee1a7315c30a5ca88938856e"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "3d4d041673e8ed62e85786c6fcc02162ccfb0bfd257f883bea698bd7659e8e02"
   end
 
   depends_on "cmake" => :build

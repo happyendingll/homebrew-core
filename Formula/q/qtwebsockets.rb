@@ -16,12 +16,8 @@ class Qtwebsockets < Formula
   end
 
   bottle do
-    manifest_sha256 "5500e5d0d7f296f9595fe8bcbb49dca84a4e0b87ad5beae482c3b133ecaf2d93"
-    sha256 cellar: :any, arm64_golden_gate: "656246aa5061fbfd95f6535a5f922cf69dc236be9e033efca40d225ddac4ee33"
-    sha256 cellar: :any, arm64_tahoe:       "defa3a574f6143def9eea4edf228b675a642c25a8d28a9da8e522e2a7cd893d1"
-    sha256 cellar: :any, arm64_sequoia:     "2966681637c9d94470c9e4073c210543209f933a5e204a1aabba2fb68116e515"
-    sha256 cellar: :any, arm64_linux:       "3fec7ad5f4563afaf9441c5512a421b936728d5acc1329663ac93bd4c1752332"
-    sha256 cellar: :any, x86_64_linux:      "4b1436787f1dba8e8224cc0d0948afa52ed345081097635fe44b7a43d66fc1ab"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "85ad2f735dcb389e4c09ecc33153ca9fd641310da1d5a6b817ee355bdb623366"
   end
 
   depends_on "cmake" => [:build, :test]

@@ -16,12 +16,8 @@ class Qtsensors < Formula
   end
 
   bottle do
-    manifest_sha256 "50d6ff71a0ee1cdca76c9885c97fce676a0b3c2f7d626cc7caa4d7994af1f525"
-    sha256 cellar: :any, arm64_golden_gate: "90ba0614e490838034f0944105dda2658a999800285b9d5e190eda5144855bee"
-    sha256 cellar: :any, arm64_tahoe:       "6154a41fa12821bf767335db7b9aae7fe1c63e1b15064a0f674ffd5f5655356f"
-    sha256 cellar: :any, arm64_sequoia:     "32bbc4c48ab35afdf06792b82ddd732b687f11a7f2b1ae55fda677e370d52791"
-    sha256 cellar: :any, arm64_linux:       "ce18fae5981311f29df0e6da0d4e417c78a93b243215971defbed2eda2e44ae6"
-    sha256 cellar: :any, x86_64_linux:      "007831787b081e2e7a8889c9bdfbfaa037310b32f4e1af24410002cd5a4a08c9"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "50a51a9d13c5f920188f1abfe581868180ac98583ceebebc8e345a8ac84d29c3"
   end
 
   depends_on "cmake" => [:build, :test]
