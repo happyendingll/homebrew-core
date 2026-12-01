@@ -7,12 +7,8 @@ class Selene < Formula
   head "https://github.com/Kampfkarren/selene.git", branch: "main"
 
   bottle do
-    manifest_sha256 "f617154bc2fa609351347f596819d270ffe892a78e1a6e5ebdfd9dd2d138069b"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "69b3dd13650ec07466387370616409240df847f673545b5abf5754dbc3e05a84"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "860e5759a047458ff9c855be9a843531969f7724c5a5864994777d99e2a0391c"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "e2d9d356e96d61444c6356bbdb1dc29b4bfbb41fedcf3243ccbaa7c2ce2b1f71"
-    sha256 cellar: :any,                 arm64_linux:       "c1460c7a7db61352d1ca1bc21e5538361d46c0ca7d861b8f3180ca46ecd230c3"
-    sha256 cellar: :any,                 x86_64_linux:      "73ec4e5726a798556d03b42d7f9b72a3858887ca56cfbfbe17f822e151b4048f"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "d05e91d619eec3a1dc9429f9177294b8fe382015dadca1b9bd42baee0656eec4"
   end
 
   depends_on "rust" => :build

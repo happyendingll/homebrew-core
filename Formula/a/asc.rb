@@ -7,12 +7,8 @@ class Asc < Formula
   head "https://github.com/rorkai/App-Store-Connect-CLI.git", branch: "main"
 
   bottle do
-    manifest_sha256 "36ecb75c8a12e185a7e8c4aa1b7bb2734bac5b8c6884639d7d5c0ebceba2db13"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "ecc3fefe5a777f430ca48a0d9e40e4d37e1a483fc159558968a50c362262f31f"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "981aeaf322bfe084ac2edc9b5f27e60cd98677f6776bc377a890d03e5c26c5b6"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "1e12acd9a4f5f0bc21cc54df95b7e82f38b5a4eb5c5f67195e599431c1ec48bd"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "99ee3b28008d1d659c0393a3c8b88c05046e218228922615db3d0e53d6aa6e79"
-    sha256 cellar: :any,                 x86_64_linux:      "01f0bd504dbe4a844432d1299ac65025d5d3c44a7dfb040307e239e6cc640dc5"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "5bf850261cd3d148cb9b2d7703e551e1e988a78a3b20a809192c15661f658f98"
   end
 
   depends_on "go" => :build

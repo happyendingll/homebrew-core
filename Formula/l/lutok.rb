@@ -13,12 +13,8 @@ class Lutok < Formula
   end
 
   bottle do
-    manifest_sha256 "74badabf3afd1fa4cee68f89c5d5e8d992bd3f45d4560ee81b4201b5bd92952c"
-    sha256 cellar: :any, arm64_golden_gate: "822aa20e6e7f5f22070e8c3478d4b75444f56b1c39b2771f3a3cb94b3e48d25a"
-    sha256 cellar: :any, arm64_tahoe:       "27cf74055b3a16efe5394262bff61dd9b72ceb3275f6135533fe0c2538030181"
-    sha256 cellar: :any, arm64_sequoia:     "9e175638bc78fd7ef76893bd256a8a80fabd8d001aaee785b14c8e06011828a5"
-    sha256 cellar: :any, arm64_linux:       "7e1ef29bd167f2e7597715d4204160b3241dcf3b28e15f64335a5c64251332f1"
-    sha256 cellar: :any, x86_64_linux:      "501b6c2c0832d4ba04f92fb6b6fc4bcb0428c16622388c8db9f22a9731776ea9"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "150169328b307d47b082737c2e9001bb8980c2a3bd7acffb5dd52d6be942ddd2"
   end
 
   depends_on "autoconf" => :build

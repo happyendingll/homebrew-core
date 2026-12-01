@@ -9,12 +9,8 @@ class Gptme < Formula
   head "https://github.com/ErikBjare/gptme.git", branch: "master"
 
   bottle do
-    manifest_sha256 "b93572d6cc86ea8fca21182411d1991df8ce0d0c216786af11733b5b710ff293"
-    sha256 cellar: :any, arm64_golden_gate: "3ddb602a1deb855c2f4eda1e927b6e0cd143dbac4190b58136a1aff652b6428a"
-    sha256 cellar: :any, arm64_tahoe:       "7571f493c606692b503ec9f3a38b5ce398124116b230933fed69549715b8d596"
-    sha256 cellar: :any, arm64_sequoia:     "c5b38c67580ce619f83eba0226afa6bcf234f4d89df100e108e2f4d5e60e5b4c"
-    sha256 cellar: :any, arm64_linux:       "5079233da53a82fc741c821b0d153c8962148d27c9f778fd5f60010d95275c5c"
-    sha256 cellar: :any, x86_64_linux:      "2449ca82004ca134474700d9582bfae90724abfeca875ea7136a86a48b0cadba"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "2e4b86c15ba0eb357862cbc316ba0f794975c87996880cf9784052f2696b98a9"
   end
 
   depends_on "rust" => :build # for jitter

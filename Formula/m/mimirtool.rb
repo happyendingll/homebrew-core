@@ -17,12 +17,8 @@ class Mimirtool < Formula
   end
 
   bottle do
-    manifest_sha256 "2fe219e5f285b69458bcffc5af03dd022caff76425557c1474a9d4b8468b6ae4"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "757b69a3251fb2876acbebaa90bf7948e748385c7d93191f44fbad43d12d377b"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "2bc3be715f536e1eff7823e9e3819420f3fe032a5130b18309865712cdd937cf"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "badd6d02fc05e07df9a0c9dbf161bf98cccbf9ef506c3e47dfb0683ad2fda874"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "df952882aba7959405c23359d81bf8d8edb823eba7923b61b45c133988cd4608"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "10e7a17c362e0288345ed709764b7aa2c81d2dd8b6a0f86c1bdfc043259884a2"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "7eb3e073dbac8c0af01620c8f1f489d0d6baa3727aa5a16aceb40efe2e9bd655"
   end
 
   depends_on "go" => :build

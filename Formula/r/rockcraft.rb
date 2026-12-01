@@ -16,12 +16,8 @@ class Rockcraft < Formula
   end
 
   bottle do
-    manifest_sha256 "28cfc1e7cc8f77ea26ebb84ceee698481322c396f5b9eb8107a8812435c52cd3"
-    sha256 cellar: :any, arm64_golden_gate: "0a65b049cd70de0064055ad8130a8ce3120aefa33c15a5419cdbefeede292e29"
-    sha256 cellar: :any, arm64_tahoe:       "32931234ecdcc37d1051a8f4fab05bb0f4b5ebd753b85ef4a44e380f1e257980"
-    sha256 cellar: :any, arm64_sequoia:     "a907ad282f1371050a42041d9b9175414cf27976dcd62116f185afcb18b2f147"
-    sha256 cellar: :any, arm64_linux:       "aa7f0f9449468f2c33999219038c4f49e993cfdb43a839ab4ccb2a07d2a2c01d"
-    sha256 cellar: :any, x86_64_linux:      "add65c068633f73fef6a6f33bf394b03e77d8f4d103dc68a5b31bb1667cb9d26"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "1a05e77ea59e42e5bcd8ad6547edcbeb4377fab7e1c5d8c7268cf97e1ebc5a92"
   end
 
   depends_on "certifi" => :no_linkage

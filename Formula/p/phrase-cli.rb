@@ -13,12 +13,8 @@ class PhraseCli < Formula
   no_autobump! because: :bumped_by_upstream
 
   bottle do
-    manifest_sha256 "671f21c8703b64162fcc27fd8425036ee483936a6ed5ec94083ea6669627645a"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "6b473e036b4d16af9b0cf146a88b55f92b62c44b379c51db3b8462f4bd48981b"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "6b473e036b4d16af9b0cf146a88b55f92b62c44b379c51db3b8462f4bd48981b"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "6b473e036b4d16af9b0cf146a88b55f92b62c44b379c51db3b8462f4bd48981b"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "01a4e8eb10a423d99229337f9483c7a48af8d3d8dc5ca23d4302454ebf642e55"
-    sha256 cellar: :any,                 x86_64_linux:      "6d069393bd102ff36cfdd47c8fc8c96cc8b65930303efcefa81737fc4be1a450"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "8db7b3ae6559ebe0736b63f23ec12429c2108776f8b60139f02bc91e7cc69ebd"
   end
 
   depends_on "go" => :build

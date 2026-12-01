@@ -6,12 +6,8 @@ class Celero < Formula
   license "Apache-2.0"
 
   bottle do
-    manifest_sha256 "34e2e314adbe4eedbc519e3f12299c22de5cb59f4699860f26975192ea11c99e"
-    sha256 cellar: :any, arm64_golden_gate: "13234332507813ce6ca697c3e29cfbfae9bb0f968c55868088fabacda02c682c"
-    sha256 cellar: :any, arm64_tahoe:       "033c14ed7ae9951211dd6df5e954e8448df5a188500ac98c6730cb603956b146"
-    sha256 cellar: :any, arm64_sequoia:     "ad391694b44de357d82b137789054d342973477b394bdd014f6a1065cbbeb0a8"
-    sha256 cellar: :any, arm64_linux:       "6d8c5c8425196fea01f612d184bb581f3e943c47720e256f3704949027936ce1"
-    sha256 cellar: :any, x86_64_linux:      "276c7c5caa6488589ae6d0513fe9102b6dbf91abb03c7e78057be3793d4cc0f3"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "19b94d9395ddcc1cae58e478535ccb2cb2001110d493a453af8f93591ca5aba6"
   end
 
   depends_on "cmake" => :build

@@ -11,12 +11,8 @@ class Pocketbase < Formula
   end
 
   bottle do
-    manifest_sha256 "e5245056214ccd7b31e66afbab53267701fee5e0014e0436fc95bfaae18dec1d"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "6668ffde605a269067cfe7ac3e0a1b78ed95d5b73f9f6c367b43bcd35e4d9438"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "6668ffde605a269067cfe7ac3e0a1b78ed95d5b73f9f6c367b43bcd35e4d9438"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "6668ffde605a269067cfe7ac3e0a1b78ed95d5b73f9f6c367b43bcd35e4d9438"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "407a83998f6b563a1d5aa2e175bc331f1ded1467e8b89451e6e520117a2c408e"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "f4899860e7292b5a47d9673e7f678b5c4346f738e65f9091cce1925a11eb9fc9"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "6af4ba95d295a6ae84b71eb19b5a6f59d33dd93a216e3fa7c54169a0df438eaf"
   end
 
   depends_on "go" => :build

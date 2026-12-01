@@ -9,12 +9,8 @@ class SshVault < Formula
   no_autobump! because: :bumped_by_upstream
 
   bottle do
-    manifest_sha256 "416ae75db41e7319587e98d7c485c9700808fe0b96b29ea6740c0906d7c0db70"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "1ceed36e5b8ce4c3c42eb11cb64a4de6047d57a9d538172e2c1947079789b600"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "9f1135e7b82254c5bc5694b600c5c8d67a011734067e213bb218c8c766b6891c"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "15981640c524c3281a0eaea1ce229f08d2d4575029db602cbb2fa3f5e8227348"
-    sha256 cellar: :any,                 arm64_linux:       "3b8d2996078eefc48af51e6682c4b74549f7af5c21c7ff2becb30fe04f6090e2"
-    sha256 cellar: :any,                 x86_64_linux:      "2a8e6d76d8c22de935b8961784e5c5e621b7da103a9156d0b07b4c3f06a737d2"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "e821112d74b44cd250242aaf44952022d52864c454918840da0dac993bc765f9"
   end
 
   depends_on "rust" => :build

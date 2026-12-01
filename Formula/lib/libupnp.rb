@@ -11,12 +11,8 @@ class Libupnp < Formula
   end
 
   bottle do
-    manifest_sha256 "ccbc7e983dad8d4d666c81cd7d25ffacb6d1941790324ab68e3c06b7c24a3dbd"
-    sha256 cellar: :any, arm64_golden_gate: "234bd31f99fb927252ce2bf2decb74ab5004ba9349bc5208f763e142c97990ed"
-    sha256 cellar: :any, arm64_tahoe:       "252f21fd60580f97f97085d7c0e6a17f6077088a0002739d6372386fb8b219e6"
-    sha256 cellar: :any, arm64_sequoia:     "6a81c4407139387b6fad9bfb97e4f3216160198cabd66d3c3f80880f2dc24d29"
-    sha256 cellar: :any, arm64_linux:       "472c0df801ddd286194df075d540e76fc1b7103d397db0f5012896c50e63a0b1"
-    sha256 cellar: :any, x86_64_linux:      "00757bfef2e23bf57e820820c8bc0a958453f7762759ed775ef2d063a26a933c"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "fab81e75b540b879d787c29a272ad31674d31446f91d26219acd2ff599a83693"
   end
 
   depends_on "cmake" => :build

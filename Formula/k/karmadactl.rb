@@ -7,12 +7,8 @@ class Karmadactl < Formula
   head "https://github.com/karmada-io/karmada.git", branch: "master"
 
   bottle do
-    manifest_sha256 "07b046eff0d0d8b6ac83e6fb5effc6bdaf0bdde6bca90ad002325a22fa2b124b"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "014cfd896b928f211f31d587e69b1651744c44ab3892fb9473f14e07451320e3"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "55bcf51c9ca73f250598fc79cf882a6a9a1b16020efa08eed67c5e92cac1fa4a"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "ad96670520a82bb131c01be9f2186ec5c0ae24b41828dd6c4ec583424d91c738"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "2db70ce2c2c824e74d967f05696ab30fac84a742f76beefb7dfb65065cc8580b"
-    sha256 cellar: :any,                 x86_64_linux:      "1329d38520d4038d7c8eaa516d26cc0b5d149d65d26e23b067cdb33b1e9b69dc"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "add6eb1c67a7145581fed61efa6ca0398633e1ccc9ef98601a922066a6a0110d"
   end
 
   depends_on "go" => :build

@@ -7,12 +7,8 @@ class Moor < Formula
   head "https://github.com/walles/moor.git", branch: "master"
 
   bottle do
-    manifest_sha256 "a8a45ee2db088ef8fe2db2a928c5b5db375763fd69805331870aca2d5044592d"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "c99579aebf6e30a6094e8501cbe128f16328274d6fcbb333f9c7b29182fb626a"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "c99579aebf6e30a6094e8501cbe128f16328274d6fcbb333f9c7b29182fb626a"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "c99579aebf6e30a6094e8501cbe128f16328274d6fcbb333f9c7b29182fb626a"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "364074128945b0e3fff3fd0f8ece94d99e836b28bef20b4fe065fd761d9ae250"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "55308c3e7251b92aa31d6360cad2d934239d5acbfe8b850fd11b9a3debe3e522"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "00e703bc0c86deb383e4604851f780d3a5d209762ad0b646a1dd14f462af27ab"
   end
 
   depends_on "go" => :build

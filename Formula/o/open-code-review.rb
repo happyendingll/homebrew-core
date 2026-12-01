@@ -7,12 +7,8 @@ class OpenCodeReview < Formula
   head "https://github.com/alibaba/open-code-review.git", branch: "main"
 
   bottle do
-    manifest_sha256 "65950fa00a20a737cf4f94b79c93396889ae6e36928275b7890cfd53304ba3b1"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "f98fe7c3747c6c464e93c74a90d6fa3e15d957bc5eee1a5cb8aa529fa6891bfe"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "f98fe7c3747c6c464e93c74a90d6fa3e15d957bc5eee1a5cb8aa529fa6891bfe"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "f98fe7c3747c6c464e93c74a90d6fa3e15d957bc5eee1a5cb8aa529fa6891bfe"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "a774c70601994db6b567cceff6de90e96abde0583b43055054d7fc0b52ad56b7"
-    sha256 cellar: :any,                 x86_64_linux:      "bd5cb3d76f04fd81d7c51bd5a6a3af4bbb6bbfd95de95b53df9ae6a9e3e6af4c"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "0ccda0994c8478087853e67e9be72babe3f0a6b76f21abbad879dc80da8ad815"
   end
 
   depends_on "go" => :build

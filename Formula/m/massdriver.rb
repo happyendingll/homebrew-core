@@ -15,12 +15,8 @@ class Massdriver < Formula
   end
 
   bottle do
-    manifest_sha256 "ff5e19ba01f2d97c5c05f37628a7b3dce241b0b529f7a6e1595911a92f57b36b"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "83bcdd98c02c805c8f3f863d67abcad36c8bfe3be28b92b1d1ecc7638e5b184f"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "83bcdd98c02c805c8f3f863d67abcad36c8bfe3be28b92b1d1ecc7638e5b184f"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "83bcdd98c02c805c8f3f863d67abcad36c8bfe3be28b92b1d1ecc7638e5b184f"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "9bc408e55017a6f19c9abf7a229d141d0ed1db14f986bc3e2dc02e1c9884402c"
-    sha256 cellar: :any,                 x86_64_linux:      "a1f765a55100ad9e5a8ceab676fba57297997f8a25577cce9e17fc30db9b72cb"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "69ab8993beeca309048df72ad96fc0131851913342f218b3adf789e9630318ac"
   end
 
   depends_on "go" => :build

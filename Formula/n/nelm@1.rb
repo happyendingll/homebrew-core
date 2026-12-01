@@ -15,12 +15,8 @@ class NelmAT1 < Formula
   end
 
   bottle do
-    manifest_sha256 "a9f71f6e3ae6a7574d2474a91954ca9203d5731688f7c3bf885f61653743ee5c"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "b2e848d6688a524276a626ba9d7c69a484b3d741c992d40dcb6df06358f40eba"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "e7cd1249ad08bcbeb502ff1f0b6992148d7b86d6c83cd79077df11755c66fb2f"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "67b282d77da72082bc3e22d391f877280bf0c1961524b4e848880cd744ccfdcc"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "70cb76ffa687cf1f70efe458d550cd9aeb13b5c0fbbb4e2ba4e9f75b9efb7e1a"
-    sha256 cellar: :any,                 x86_64_linux:      "44f30d6cab5f19f194ca27e7b5de70b7413020299bebaf0cd546e586ebd00b51"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "4d18dc555422c57dd644b80799ba6ffabe17e6efeaaa56e3cddc9820d03e5ca3"
   end
 
   keg_only :versioned_formula

@@ -11,12 +11,8 @@ class PetscComplex < Formula
   end
 
   bottle do
-    manifest_sha256 "9bdb670ed71bf554dac643ee1ddf26f5b80d122265070a123ab5d504b92b5adc"
-    sha256 arm64_golden_gate: "fc1fdc048eb831ecd355219e927e5cc956d97775f05b3c985646bba13a7a0315"
-    sha256 arm64_tahoe:       "6744890b06d4d75001200b7144b5d516cccc1e4496e5dbc1a96607bd28319d9c"
-    sha256 arm64_sequoia:     "b359a5ae4017261a4dffe9c4cdba50c791e3f782a81ae3a916b68066478d6300"
-    sha256 arm64_linux:       "a0029a5bdec676b29b5ec96837a2ec8c6f2b8397917f5e404bcb69d44a995a7e"
-    sha256 x86_64_linux:      "ed39520bc0ecae7dbdf3a42680e9d39b3b96bfd43240f2ac8f6ab98e5d2c47ef"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 sequoia: "bc4eee14b0eb2a62cd257c00b955fc4ea8c1d83467b800e38147019d88f47f37"
   end
 
   depends_on "fftw"

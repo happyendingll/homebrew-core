@@ -18,12 +18,8 @@ class Hashcat < Formula
   end
 
   bottle do
-    manifest_sha256 "42f7c9c3d6d96e91034de640958aac173efe9f8324d5dde7634089e80eb68f99"
-    sha256 arm64_golden_gate: "aab71ad80446dfa6c5c24c2e25be49dbd1501c4e2a8ef7f0917e92eab42a4d81"
-    sha256 arm64_tahoe:       "ba85fb3ae583040d012a7950a40b3bfa4741864d2f226d53bfc3b068c0e49e2a"
-    sha256 arm64_sequoia:     "69619ce1a12d74e5d28d1d3f6ff475a88ddee431014ed63e7b99fa39f20d3418"
-    sha256 arm64_linux:       "99014eff4b8ed1f44e568d16aef3fe223b889b8646ff6d026743fa5961224466"
-    sha256 x86_64_linux:      "2321386d50c21ab63cf664f8e731a43a7b0482fc1fb6cf4392250f55b5b72ffb"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 sequoia: "cf03a4878bdf3473546125d37a99e95017b22d74c448a6841e5f20f67d8ee4af"
   end
 
   uses_from_macos "python"

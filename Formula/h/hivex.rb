@@ -11,12 +11,8 @@ class Hivex < Formula
   end
 
   bottle do
-    manifest_sha256 "3df9236d2dc932c825ffe54808e960c118db7d4280dbf7bd3c47c76dc2d6a8d2"
-    sha256 cellar: :any, arm64_golden_gate: "ec313383f3abcfd9db18115aab2ec3c08bb9a32b5d53a8de5203cb309b5df0b3"
-    sha256 cellar: :any, arm64_tahoe:       "6ec959283aab6130e734d11baa35e53914136472ab4ae739647e58132b8b83ec"
-    sha256 cellar: :any, arm64_sequoia:     "b17a4231f2db752ddb3c1a746a31f3b32cb0491ee0c71a12bebfa24647f64c9a"
-    sha256               arm64_linux:       "911797b90560b9830fc0cb1dacd380d95f4eadfc9aa4200d8692a22197278d41"
-    sha256               x86_64_linux:      "c2db3c6b4d8a0221b11e1b1322a5e2b18262ad0c749f8e1ae234c40ca726b29b"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "35184d4728376174e3cbdb0bf7f6fe4c245a9b8d9c5666e8d968ada27e9949d5"
   end
 
   depends_on "pkgconf" => :build

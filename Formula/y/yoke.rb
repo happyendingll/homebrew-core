@@ -9,12 +9,8 @@ class Yoke < Formula
   head "https://github.com/yokecd/yoke.git", branch: "main"
 
   bottle do
-    manifest_sha256 "57fa574b313056181c070476db98cb8dbaa1aa1aeeb345c03ee144f11522592c"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "51160ae3592fad5a39c86afecbe121fc1aff11e84b8613b6bb0fedf09676ea1d"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "73f1162caf4a23b83d0de87acae51a9263220ff166caaf484875e413e68de109"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "a0d7e418fad467165307b36d12bc3e42700edaf8dc13b088eb40878ff6fb3150"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "0e8bb8524df0432c7aee71c20ab69f8b0cae2989ef6f60add816a857730f5e47"
-    sha256 cellar: :any,                 x86_64_linux:      "28184c0a37d6dfad3fb0c65348a78d0732a75c2053e2747990f344a3544f399e"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "76bcdd37258fddb2d64bb78798d4945043ebccc09d41633bb31f36e788310bb5"
   end
 
   depends_on "go" => :build

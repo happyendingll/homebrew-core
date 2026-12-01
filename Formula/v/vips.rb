@@ -12,12 +12,8 @@ class Vips < Formula
   end
 
   bottle do
-    manifest_sha256 "75ae4095e39864c945bc8dc917b274dc78e52ed4996c8557114ce0afd19a09ad"
-    sha256 arm64_golden_gate: "0a65719b77c41a6f527c29107f25e4a4d80e89dff547422f2b873a698af75fe4"
-    sha256 arm64_tahoe:       "916c64ae51a3dee9ba366824b7fe1482b6b4ac72e2788ef90acc334fee8c7232"
-    sha256 arm64_sequoia:     "b0593e4c6277d7988ab99c98968e2a7dfdbcddb4f6bc6f59168120e761501e2a"
-    sha256 arm64_linux:       "eaf61c4c6aa9a50888b42bf34be236f261adb287fdd0e53de018caab2a7010aa"
-    sha256 x86_64_linux:      "7f315526fd67778ee59c297a1b9d3222b5f477d0db233a245c779c44e4ff5e03"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 sequoia: "35f0068dc15cbd4ee9940813d92e693618c52d88d598965643405a19e7afed02"
   end
 
   depends_on "gettext" => :build

@@ -12,12 +12,8 @@ class Hdf5Mpi < Formula
   end
 
   bottle do
-    manifest_sha256 "f20380efe0c6d34ee4b7d58e22004cb78eb9cfacc866e71d3679d48970fee279"
-    sha256 cellar: :any, arm64_golden_gate: "d8286312ff6868766a3eb44b6e4ca5f875f4b2615dadd3c294243192159b4bc8"
-    sha256 cellar: :any, arm64_tahoe:       "1a6afc6dad63c3542623cfd1c80bf84d6e822be7f9be2f176bda9f33f40bc5b9"
-    sha256 cellar: :any, arm64_sequoia:     "faa59df2afaa78f7bf5b5e55957875cc1fec12a33bde0c9fdf57eb157e79f968"
-    sha256 cellar: :any, arm64_linux:       "5a769a53d4c463fddedeb17516f240d48fd6cb32406e7e0799fe8a0c372026c1"
-    sha256 cellar: :any, x86_64_linux:      "5efe48612ceda0792b7119254afb197a5c84d68f901eb1efb355ea489815d4ee"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "164b49d5768f3fc52fa53f6e1093461b7066fff30767ab7b18ec23878d6887f3"
   end
 
   depends_on "cmake" => :build

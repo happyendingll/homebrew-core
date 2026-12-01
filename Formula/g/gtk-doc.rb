@@ -16,12 +16,8 @@ class GtkDoc < Formula
   end
 
   bottle do
-    manifest_sha256 "93106c6a41f751cc92005e4a416fd867b8cd49fc379a2500238797962382ad06"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "6863b7077f689bc75e6c37ea7a9dc5e5fd660cad4a1bde7be37c6df6779439d6"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "7846bac6c284abdd01a7f0ba1b6a4b79f3f08629259034d78977dd447b97aca2"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "4aeadf8dea3bc567c86812b01b8ba2153a6e86c8b8e4c2df330f8d6cff80dad8"
-    sha256 cellar: :any,                 arm64_linux:       "529ad78b63b3023611e887c97f78929a6225ca25a06f8b06a42d7348fbd81de2"
-    sha256 cellar: :any,                 x86_64_linux:      "7df86f5643b6c6e2c66e3fe4c5458ee2b9c0da1fbc99b8390fe1daea35557feb"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "01b385810ba08aa7190d9d1df4a266590b03a6569385c78bc8d6aa129cde5d9d"
   end
 
   depends_on "meson" => :build

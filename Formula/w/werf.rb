@@ -15,12 +15,8 @@ class Werf < Formula
   end
 
   bottle do
-    manifest_sha256 "84193d610b2a992c58ea8c85851355335136e6b2ced0a7768073ac17c9709ddb"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "88c333cbe678f9ad42d35500c09c577ec2f33c7d3ac737813bd0014f1f357a75"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "73b45fbcb41bc1f757d75f1e603ba09a72d2800cd6c68cbf912e0c86afe6de65"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "69e6b3aab49810460446d23171a44f71c3a5a5772ed0f43787715981bd405a16"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "2ff0bc1ceead94dae7207e370ce291b27345502b434b865524e9f13ec81e6ae8"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "a3286d3c3fd6e9edcbce568fd74822170b520fbd46a191d27cd497582bf8163f"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "543b5fd9bfaf162aaa980f8cc3c18447c67e1ebd73740ec4f261be56ed8ba84a"
   end
 
   depends_on "go" => :build

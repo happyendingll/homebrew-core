@@ -8,12 +8,8 @@ class Teku < Formula
   head "https://github.com/ConsenSys/teku.git", branch: "master"
 
   bottle do
-    manifest_sha256 "73e0fe553cf6fd2853a90f9633e6dff901ac52a145ff40560881aef338a68a31"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "827b140c35ac3a436fc02b1ec14b2019ae25dbca10c798f27fe745a22a19988a"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "827b140c35ac3a436fc02b1ec14b2019ae25dbca10c798f27fe745a22a19988a"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "827b140c35ac3a436fc02b1ec14b2019ae25dbca10c798f27fe745a22a19988a"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "6c81189adfad2090ebac6f378e784485fa63f0025e6680214078e1089a31ed65"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "6c81189adfad2090ebac6f378e784485fa63f0025e6680214078e1089a31ed65"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "4484172ee0d298be374b286ab8a32777ac18ab8a80e608d5bcb6e48583f48421"
   end
 
   depends_on "gradle" => :build

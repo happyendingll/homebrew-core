@@ -7,12 +7,8 @@ class Sbomasm < Formula
   head "https://github.com/interlynk-io/sbomasm.git", branch: "main"
 
   bottle do
-    manifest_sha256 "760cb374a9797276a181698c2498917c1184034a759bea350ef3f64bbda120d7"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "3aa6458b002f53835019384a25f2ddfb602361b458eb4dae0d633346f7a81cc2"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "3aa6458b002f53835019384a25f2ddfb602361b458eb4dae0d633346f7a81cc2"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "3aa6458b002f53835019384a25f2ddfb602361b458eb4dae0d633346f7a81cc2"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "a5679dd3ba96182d5a31017308c9bcb76d4dcfa1e9076cf83d9c1d3c9ecdf371"
-    sha256 cellar: :any,                 x86_64_linux:      "3dbeb6f0c98603813067c75685ef17290eb8f5f55443da51606bfc468f887080"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "7ac983fccf7cc801704e402726dc2c39d7be335b9fafc1680272eea48e919bd6"
   end
 
   depends_on "go" => :build

@@ -7,12 +7,8 @@ class Freerdp < Formula
   head "https://github.com/FreeRDP/FreeRDP.git", branch: "master"
 
   bottle do
-    manifest_sha256 "694b84e481cf6e5aeca8745938fe49f3ac30538c5db08bca519739cc08510c93"
-    sha256 arm64_golden_gate: "e4b4737b0bd6a7ca5712525393e4c89560c33f81f6948b02f579c17bca9a0a16"
-    sha256 arm64_tahoe:       "c912ad504b145b8d7b52ced48f3a650f69cc581888e712f0ba767514e4041a14"
-    sha256 arm64_sequoia:     "0c07db8a08ab21f2f4dd3d119dcb354c6f845a5b202f613681f38add1fd73848"
-    sha256 arm64_linux:       "547c1810882cbde4c390bae54942bab666da3d8709626a5ed47c3736b14f4429"
-    sha256 x86_64_linux:      "ba5461f516714cb88f9496190681852531a8f8f89a98c25fecc2253fe9bd0579"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 sequoia: "fb3bbd41d33f89e11b68f64eb1181ad279865f626f71a6ef52306f15def15354"
   end
 
   depends_on "cmake" => :build

@@ -15,12 +15,8 @@ class Qsv < Formula
   end
 
   bottle do
-    manifest_sha256 "77ad658be5fa1183c36f681116135c71fa5019437a7f2408892991bd02cabec7"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "1cdd14e63513a8b302abc9445c08eae202a891097c5bc7a84d8a73b1e215d909"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "abdc0ad575298dea2748baae6d0d04733d0e732d33f1411c125eec3e5f5449e4"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "ca8b9d01aa3224f74b665eaa6898d8bf9521173e45cd68b5aece645421b398bf"
-    sha256 cellar: :any,                 arm64_linux:       "4e6834c198da984c9376b7411ecb8aa0bdc4e15874c71b9965ca5205f5449c19"
-    sha256 cellar: :any,                 x86_64_linux:      "af50d30093a495dfba5e8ea06b4f5bd9df47fb454c160a75b044a292acc613ab"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "b25015ce26592dedb10b020d92446bd4c7859952298bee7356391177fa726990"
   end
 
   depends_on "cmake" => :build # for libz-ng-sys

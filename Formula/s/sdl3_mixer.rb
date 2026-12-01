@@ -13,12 +13,8 @@ class Sdl3Mixer < Formula
   end
 
   bottle do
-    manifest_sha256 "3cb3e75f678d3ffffd4431548b46bbd8ee8c91c53b75a779a5f17929e9ed72c5"
-    sha256 cellar: :any, arm64_golden_gate: "8b9cc5d120c6d2f915056459d6997917fc38b11f7072e0cff40666763fadf9a6"
-    sha256 cellar: :any, arm64_tahoe:       "55dad5acc344852a5c617c59f23bccb26b193edae7eeb7163765582038618471"
-    sha256 cellar: :any, arm64_sequoia:     "29ac161f6319ad1c78e4861e75529212e1ea3cf504d2263e28c1d0fc1a52ddfd"
-    sha256 cellar: :any, arm64_linux:       "5bc2f8aa1cfaacf1f7b287731c69f3164062e1af0843cbbc77b47e2bb4d4dd0d"
-    sha256 cellar: :any, x86_64_linux:      "3d0d0afd9c7e49b4bdfbb450a0f30db1db60706dbfa64152f0a3541e8f73ea3c"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "960a697f712151631bcc5dcaea26c58384da24dbc426ebc1eea948ad2fc5dcc6"
   end
 
   depends_on "cmake" => :build

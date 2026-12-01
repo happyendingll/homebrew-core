@@ -16,12 +16,8 @@ class Nelm < Formula
   end
 
   bottle do
-    manifest_sha256 "a25d6f143bf5b01154c50d186ebc88aebe628964acd5b5ebb34e38f1ac326a52"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "99f3be58191b7d5329a2da35c7efb5001ce782f05d5313222ca60d10fc7ef047"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "db4cd613801a10c49eb5b162d5f0a11b854f76c062a3a0cce3d57174111090c1"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "9c69ff0115c9edca5248008e6d94eb0a2851254ddc0818375df0aa59a3d5e44f"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "59725e68147979b342e4eddd2b57165af2c2aa11f29ccaeda8d45df41b36e062"
-    sha256 cellar: :any,                 x86_64_linux:      "518588b5a5a4425540ca893621efb6ad0303add9fa5babbf3af4d2e52c09125b"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "9512c952d9b4b73a94503eb262750772c406a007d1120989db1da8009e6a415f"
   end
 
   depends_on "go" => :build

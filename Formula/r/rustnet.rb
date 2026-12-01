@@ -7,12 +7,8 @@ class Rustnet < Formula
   head "https://github.com/domcyrus/rustnet.git", branch: "main"
 
   bottle do
-    manifest_sha256 "28d2a446a6a7a4c5a2fe9e4f659918ced3ab72ad631e9eed13da117b6c5c050a"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "f240bd9eb77276a09a3b0d91fc52841a11d90af3d9787a978c0552bd5a6186fc"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "11a7fa04c5fcef4589db393555054d4829347d67a1c48510fd56a6e6b52ff593"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "0acc6abe6d41104933275d8ae7c3ff77b2d26bb44bad79dcb02cd922463d3d4c"
-    sha256 cellar: :any,                 arm64_linux:       "780fd3499b108657c1a2f40e3583ebcac0fc80b24b57eabd70b35ec656dbb4cb"
-    sha256 cellar: :any,                 x86_64_linux:      "f954fa72b6e481eb4bb77d8f2ade79ae7343a70275630b3dc16e23913476e49e"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "bc6cf5ed2de852cc2ae1954f2b68521ddbbd486142f0a406cb6b8955c152da6e"
   end
 
   depends_on "rust" => :build

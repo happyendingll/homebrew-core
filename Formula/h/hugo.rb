@@ -12,12 +12,8 @@ class Hugo < Formula
   end
 
   bottle do
-    manifest_sha256 "33b25ec031fcd2849c4501fdd1cf275660bb0644f92344040e1fbf2350c948d8"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "11fb9854217ba39ca6fc0955073abdebd84cb35729d809608e4c67ad4f4341c0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "11fb9854217ba39ca6fc0955073abdebd84cb35729d809608e4c67ad4f4341c0"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "11fb9854217ba39ca6fc0955073abdebd84cb35729d809608e4c67ad4f4341c0"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "31eb5114d255a24112ec7d72b0208b06fb1d80a8a3e106243985a7019b9058e0"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "d9fde14b7c02be35932e4ea1b7340ca8b2c0b5e592b0b610f29e842e732f7b68"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "591db622b36fa3c03cd093120b0e9a72a4f215d96dae3be3ba6fe67e6ca47373"
   end
 
   depends_on "go" => :build

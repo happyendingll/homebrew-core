@@ -7,12 +7,8 @@ class Pup < Formula
   head "https://github.com/DataDog/pup.git", branch: "main"
 
   bottle do
-    manifest_sha256 "258c39bcb5f6b9a7365699e4b10955ed07e84475feb99e980e8aa7549687fcde"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "2613e1309f5bc41a69dbfc85cd5cbdd1aeb0dff9c23a7c048144a3a1f52668ad"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "9a96a81d972e739bbf66d43eb1e54fa190758cd573110abae844fd84dfb512d4"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "390421468cb7c01d8805a7ed2430d6cbea09ce31f2fca3eccb932298e43bc184"
-    sha256 cellar: :any,                 arm64_linux:       "f7a1a9771961530db86692e9a5ff4625223eeb85bf230e7bfe1a61df197f1cf5"
-    sha256 cellar: :any,                 x86_64_linux:      "71f63c4237de4d49eea30e5289f19b7ebd8ee0187c9a5547e4e4600c2ed8ba7d"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "7544b58ca33e5b3945d2aff0d26306dc0481af86f196deee2cd6db1b2ababd1f"
   end
 
   depends_on "pkgconf" => :build

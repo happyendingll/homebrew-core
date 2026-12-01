@@ -13,12 +13,8 @@ class Sdl3Image < Formula
   end
 
   bottle do
-    manifest_sha256 "704f087feaa8749b4d24ef5c13f588b623efb1ddf622781f35490b21985ad4e6"
-    sha256 cellar: :any, arm64_golden_gate: "f09704590a25428c1d9397727bae9768f34b666210cfa5bcaefa73b9959193b4"
-    sha256 cellar: :any, arm64_tahoe:       "c4bbe62a895a69a9f1245e727faf9d8781901e4eb1857d84d62faa29fdaf93c3"
-    sha256 cellar: :any, arm64_sequoia:     "08990332c822a03d69eba0c97c65fbbc2af1fb878f67ddf4caa40d6f3c4d7a87"
-    sha256 cellar: :any, arm64_linux:       "a3128b1cfa03d436e3ea59e22039a0c56b8ad6cdb15a4b1929508db3a0477ba9"
-    sha256 cellar: :any, x86_64_linux:      "c9d0957e2d5873ae77bf8657c5fd166182d1b2e665378cb29f4ed45f2d8fde2d"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "287aaaf7fe777602f51482af44a264998399454acae8cd140ac88f89100095b1"
   end
 
   depends_on "cmake" => :build

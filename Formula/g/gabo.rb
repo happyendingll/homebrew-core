@@ -7,12 +7,8 @@ class Gabo < Formula
   head "https://github.com/ashishb/gabo.git", branch: "master"
 
   bottle do
-    manifest_sha256 "55097e5007382affca6fad26dfd19d01e21d5278ae14c19e8528a208fdb6a1ea"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "ea110e45838b9f038ecc508cd1ef04092329b29ab4eccb02b13113ff40ceb7db"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "ea110e45838b9f038ecc508cd1ef04092329b29ab4eccb02b13113ff40ceb7db"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "ea110e45838b9f038ecc508cd1ef04092329b29ab4eccb02b13113ff40ceb7db"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "b6cd2eae55ccc8e3f855b60901c4961bd35d176ecdb8bd9821dcb9ee07200820"
-    sha256 cellar: :any,                 x86_64_linux:      "11e0abf2be1d7531fac943a802d43e47a9e7947db78373221a8c02076a7358eb"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "bd73220342e64b9d4f8d284b70188823572d0e2665fc8926f911fd3982f96960"
   end
 
   depends_on "go" => :build

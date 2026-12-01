@@ -15,12 +15,8 @@ class RancherCli < Formula
   end
 
   bottle do
-    manifest_sha256 "d70175efd5d07bb4f1994cdb66b15def56f7891497611686d5c8d93d1894fbd9"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "d8695443bbc69ed2c845e543c012a9370007a1a74eafb830bce08163f9e8c05c"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "ede956e6e6acf0159831d6aa1ee9ecba36b3bdb0a922caaec55c4a3447f3b86c"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "80a298d2eb207c77aa794e6def2901bb79d97ebe6203b25dd4d8fc3cd2d4ed07"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "b0ed1222b91c24f92f3307255d117c71391e6e79107f7a91fd8e27ddc0847b93"
-    sha256 cellar: :any,                 x86_64_linux:      "76ea639b88d93e781f1b0b19dc2bedb7f1dbda044ee680c8a52dc17b6b5200bf"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "91da69e4b06550dc91d89d772bad8fdd2cdf78db96cea8bae5cb4696626e76f5"
   end
 
   depends_on "go" => :build

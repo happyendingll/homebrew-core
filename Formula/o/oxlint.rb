@@ -12,12 +12,8 @@ class Oxlint < Formula
   end
 
   bottle do
-    manifest_sha256 "d3cfeab5c7c22dbd09c545f36f3a7622532b2f9fd208913add535fd43f397881"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "165c0aad7579bb9eff183311700eb1b2f9482a2e0934db8eed655bf93b0fd6bc"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "00a09862ac55cd612085a43fbb77c2ae7c7beae449664def295f2ffbf0006636"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "509cf61380b8c5cb60b911f61c5b2430b6bedc632b1b9e473ed2d973ae79fb03"
-    sha256 cellar: :any,                 arm64_linux:       "e9c4054ef05a6a42bded6b8c3d562c2e42a252a7d83cb17cdf28c90fb988dd38"
-    sha256 cellar: :any,                 x86_64_linux:      "a529a6224193481dd9f2218e9725e0a06f1bbda5b3ded4a865ac55644320fb84"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "0ea900e5f13d09f6b5ed7e433cde0c18090a31eba7620bc3e034c28a9d0e4190"
   end
 
   depends_on "rust" => :build
