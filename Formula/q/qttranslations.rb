@@ -13,12 +13,8 @@ class Qttranslations < Formula
   end
 
   bottle do
-    manifest_sha256 "0665aaecac09a8f005862ab4e683e3d3152a5e54bc78cff9b30c5e8c03715d4a"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "0e8fbb7b85de956e19336085f9077dca2148e6a0a076accf7b2087fc9ca777b5"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "0e8fbb7b85de956e19336085f9077dca2148e6a0a076accf7b2087fc9ca777b5"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "770abbd536b98027093a147f0a98c932aa319e9e79fa8d4ada80f4c4463dcec0"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "6a5577393dba17fff8b25bf142675ffb8d28eb4dcde25b15588ecdab578bd0a8"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "8f9efa1c276fb12822c2a00a191fbb80f6dc797e08176b37e29dfaefd6395467"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "442f081f02e96d0a6609cf559f57a0917329be3a107102e03261d3df68172663"
   end
 
   depends_on "cmake" => [:build, :test]

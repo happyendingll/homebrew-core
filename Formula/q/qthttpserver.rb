@@ -16,12 +16,8 @@ class Qthttpserver < Formula
   end
 
   bottle do
-    manifest_sha256 "c33a5d75b8f7c070986b2c5864e549ea4ee7fd946f49dfe3fb7a58c969f6f848"
-    sha256 cellar: :any, arm64_golden_gate: "0a8e83724dd008b40d0691f1cf6879cea28c2ee8b1b09396f9adfadc8095c9b3"
-    sha256 cellar: :any, arm64_tahoe:       "19d2baee0efec457d839c40ee7d5c2ce3507dad7aa78fe3a0cf341cc92ee8ab8"
-    sha256 cellar: :any, arm64_sequoia:     "56f4ef648e4827c0a5d0a4a9dbfbddbe4e98b489a3977274099ecfeeef47f4e6"
-    sha256 cellar: :any, arm64_linux:       "8e6967f03d7a3f8a2ca047e83b9b379c6faae3550d57b717ea455c328efd0ce7"
-    sha256 cellar: :any, x86_64_linux:      "281ecc42540449212f8d6d34c5d161bc6a6291e732b6e744570c64e97ac3e661"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "d27f44521edfeb2ff406177bf56b73ef91f21b9a7615a7574ce2a38be9af59d4"
   end
 
   depends_on "cmake" => [:build, :test]

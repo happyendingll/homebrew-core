@@ -16,12 +16,8 @@ class Qtlocation < Formula
   end
 
   bottle do
-    manifest_sha256 "d626cdd734c448daec7d83d40eeeddb7d48db03e0b7e20884c13e742337ff547"
-    sha256 cellar: :any, arm64_golden_gate: "2b561729542eb173ebf83f1200a95b0b53369baa14edf402eea93752ebf6d63f"
-    sha256 cellar: :any, arm64_tahoe:       "4e33aea0b8192f7b395e3551ea8cb7f8071e2a089364679d461b3acf7bf3cc5e"
-    sha256 cellar: :any, arm64_sequoia:     "99eca371cd4bc40fe16d7b56fe84040689727de03b717137221187567ced9ba9"
-    sha256 cellar: :any, arm64_linux:       "fa2f804a4afcd4d6e25855bf4d2505ba593aea10868f286200fcd39e21c324c8"
-    sha256 cellar: :any, x86_64_linux:      "5f21716c1d9c4192bd838077471c0cf69f5a176c1ef86baabc5fc5ee5a1d3add"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "067a6b51430c1ffcd8fc2a1f25748223759a1de35c2c006eb2b7dbd190b3b241"
   end
 
   depends_on "cmake" => [:build, :test]
