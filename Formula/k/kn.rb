@@ -2,14 +2,18 @@ class Kn < Formula
   desc "Command-line interface for managing Knative Serving and Eventing resources"
   homepage "https://github.com/knative/client"
   url "https://github.com/knative/client.git",
-      tag:      "knative-v1.24.0",
-      revision: "f2bfc7f364743c60fefce78e392e5f547aa5ad71"
+      tag:      "knative-v1.24.1",
+      revision: "1730e403d2a3607050602e8ac08eab4320eb93cd"
   license "Apache-2.0"
   head "https://github.com/knative/client.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
-    sha256 cellar: :any_skip_relocation, sequoia: "d45231d3529fda4e6ae6ad674856c16867823152ada0f88b0e8eff1737c4035f"
+    manifest_sha256 "fbdd831dea833685d1733dd8c30ddc896fb22061adaae9d9a9995839a181e4ac"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a21863e18867ae4bf54f042df5073a777a8b018c8afe0891273c6a3f81bb7af7"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "4a69b108aafe4b98092f4f5a9ddf193b082540514166537c403a2e28d5eec2a7"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "fd366ddce67d97f65f91f35b49de6130f89569b99cbcfd92df59a07553498b57"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "d54930c72ac2259f9dfa486366593f19d476f4b3031abe92707536b272ad27f1"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "1ba92a92a1c8ef330876f458dfdf3eb2ac8ef8111833734a03340ade58d3586f"
   end
 
   depends_on "go" => :build

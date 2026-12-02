@@ -1,14 +1,18 @@
 class Lavinmq < Formula
   desc "Message broker implementing the AMQP 0-9-1 and MQTT protocols"
   homepage "https://lavinmq.com"
-  url "https://github.com/cloudamqp/lavinmq/archive/refs/tags/v2.11.2.tar.gz"
-  sha256 "9e0ad4d09001acb7021aa2c550f1859574b543cb298771eac8e24a1e29eabe2a"
+  url "https://github.com/cloudamqp/lavinmq/archive/refs/tags/v2.12.0.tar.gz"
+  sha256 "2cf7a350d7acc0403cfe6775591ede641d62b238dc558554333990f6b4ebdb45"
   license "Apache-2.0"
   head "https://github.com/cloudamqp/lavinmq.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any, sequoia: "a7f02441c3d8bd63f76eb72e653e7f15ee1d248bbcc9290542c372490829fbd9"
+    manifest_sha256 "2db0239a47dacd464f911f87bdd03c510c69db4bb85e1ed8427c3f7741ee993e"
+    sha256 cellar: :any, arm64_golden_gate: "492f67537be949df651ad5090e6a6eb4ef2ac43f5c97a54211db16dd9e7cbc5a"
+    sha256 cellar: :any, arm64_tahoe:       "0ea7005ebf5ae31cd5f916a508036e7aaf7ef6bca1905eeab21979c96da85f10"
+    sha256 cellar: :any, arm64_sequoia:     "a169be25c6a1e0e30896d3193a769c03c433bdfeb02e38f59f278ebdb69b93ea"
+    sha256 cellar: :any, arm64_linux:       "571050c5f937b725951b52db5894ce1d52ec778c7044d7941553a67704d78366"
+    sha256 cellar: :any, x86_64_linux:      "69e2bb14633c499d0014b25fc34f634eeae95a03f26cfc7fda6c886ad10366da"
   end
 
   depends_on "crystal" => :build

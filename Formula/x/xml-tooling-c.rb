@@ -1,10 +1,9 @@
 class XmlToolingC < Formula
   desc "Provides a higher level interface to XML processing"
   homepage "https://wiki.shibboleth.net/confluence/display/OpenSAML/XMLTooling-C"
-  url "https://shibboleth.net/downloads/c++-opensaml/3.3.0/xmltooling-3.3.0.tar.bz2"
-  sha256 "0a2c421be976f3a44b876d6b06ba1f6a2ffbc404f4622f8a65a66c3ba77cb047"
+  url "https://shibboleth.net/downloads/c++-opensaml/3.3.2/xmltooling-3.3.1.tar.bz2"
+  sha256 "e09925157321f2d3924500da27ccb3def11c521881ba5017a3efc271ee03c3d9"
   license "Apache-2.0"
-  revision 4
   compatibility_version 1
 
   livecheck do
@@ -13,8 +12,12 @@ class XmlToolingC < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-3"
-    sha256 cellar: :any, sequoia: "369d012f1c94d28b163bc12fd17b4e51c48bb0eb1e627957e7e775ddebdb8ab7"
+    manifest_sha256 "311e6d314b2b63a4ea2969dc2ce1c7a8f2ce75dd87ec44cede4bf774ddb779d6"
+    sha256 cellar: :any, arm64_golden_gate: "3a43569c158920b62a403fe7aa81b35d009f7a20050cae4e38d81de4b4e8a05b"
+    sha256 cellar: :any, arm64_tahoe:       "51a8eed8259f074bda0b3fc723b585d2146158bc5b4ecfb97a27a865d9978ba5"
+    sha256 cellar: :any, arm64_sequoia:     "cdf8820adfd229a69a7892bff7e939b77fcc4364a398000e6d59a394973a8b04"
+    sha256 cellar: :any, arm64_linux:       "e89e79675373e7ed0f7109b6662392dd87482007e03b9896deca0eab3857a9a7"
+    sha256 cellar: :any, x86_64_linux:      "bfbfc6a7f7bd3a8c58eff355f32aead6c911cf499583dff8b45f6bf3af49fcef"
   end
 
   depends_on "pkgconf" => :build

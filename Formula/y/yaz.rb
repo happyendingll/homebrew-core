@@ -1,10 +1,9 @@
 class Yaz < Formula
   desc "Toolkit for Z39.50/SRW/SRU clients/servers"
   homepage "https://www.indexdata.com/resources/software/yaz/"
-  url "https://ftp.indexdata.com/pub/yaz/yaz-5.38.1.tar.gz"
-  sha256 "755835efe8385d88725cc46a3b34dae2f5e784950832cbbe7f09ca0398de344c"
+  url "https://ftp.indexdata.com/pub/yaz/yaz-5.39.0.tar.gz"
+  sha256 "d87cc0e44d1bdbecc7c21105cc566a8477655a5eeeff79cbf58302c2d8c9426f"
   license "BSD-3-Clause"
-  revision 1
   compatibility_version 1
 
   # The latest version text is currently omitted from the homepage for this
@@ -15,8 +14,12 @@ class Yaz < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-4"
-    sha256 sequoia: "4bd023752788a0ac5e19ed761d0b1bb3849d313e435702388448f4a30a960b51"
+    manifest_sha256 "090127045b6163e6c247abb49f7f4e3515c849b9404bb1c10034dbf5e224e5a8"
+    sha256 cellar: :any, arm64_golden_gate: "fb95776d4e01e4756e48e892198bbd8d6f0bf3eda8c5e53e25ea00ade86aca87"
+    sha256 cellar: :any, arm64_tahoe:       "611097195f6d9da4069f7ce20267147d24b13d031d3de2db8ce4f7b66199531c"
+    sha256 cellar: :any, arm64_sequoia:     "a74ab5a73c9bd3020407948bf04401244e7d4262d7db1a6655a07cface67f954"
+    sha256 cellar: :any, arm64_linux:       "639cb8fa41c713ff8fbc75c29f9345c2d20927fafb0704a169abbafb8100e3d7"
+    sha256 cellar: :any, x86_64_linux:      "90e952b1ec471e1cb15ad9263994bc6cc62225833b356217b4db90927feb5dfd"
   end
 
   head do
@@ -31,6 +34,7 @@ class Yaz < Formula
   end
 
   depends_on "pkgconf" => :build
+  depends_on "snowball" => :build
   depends_on "gnutls"
   depends_on "icu4c@79"
 

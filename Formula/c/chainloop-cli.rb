@@ -1,8 +1,8 @@
 class ChainloopCli < Formula
   desc "CLI for interacting with Chainloop"
   homepage "https://docs.chainloop.dev"
-  url "https://github.com/chainloop-dev/chainloop/archive/refs/tags/v1.138.0.tar.gz"
-  sha256 "7bf0eee5ee6618bec510c54007ebe411b2cc16cfb904c46003d257be4e783c51"
+  url "https://github.com/chainloop-dev/chainloop/archive/refs/tags/v1.139.0.tar.gz"
+  sha256 "339f5291dec003f094ec7e02ba23d5689c70c834726afbc970def225bf79c3ee"
   license "Apache-2.0"
   head "https://github.com/chainloop-dev/chainloop.git", branch: "main"
 
@@ -12,8 +12,12 @@ class ChainloopCli < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "04ce251c7b32d6d788e00f5acb6b59e80b96280478fcbbe772279f180ce79870"
+    manifest_sha256 "6beff3045ba05b1215729a8a2e9071c679df20765a1c2bf553ef98a2485b4a2e"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "1254d1ce13bedf065f849ea6b25a79d1904dcf93b7bbd8e9fc062e073729e7b7"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "1254d1ce13bedf065f849ea6b25a79d1904dcf93b7bbd8e9fc062e073729e7b7"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "1254d1ce13bedf065f849ea6b25a79d1904dcf93b7bbd8e9fc062e073729e7b7"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "06d630218c8d7ca89d23e881a6b185f9b8abc403a788be07e5d552aafce9bce8"
+    sha256 cellar: :any,                 x86_64_linux:      "e3798200b2f88c9dacd2eab0eb0afa4ea3fa4f8db5b9c791c3df6689382477df"
   end
 
   depends_on "go" => :build

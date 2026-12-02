@@ -16,18 +16,18 @@ class Libphonenumber < Formula
   end
 
   depends_on "cmake" => [:build, :test]
-  depends_on "openjdk" => :build
   depends_on "abseil"
-  depends_on "boost"
   depends_on "icu4c@79"
   depends_on "protobuf"
 
   deny_network_access!
 
   def install
-    ENV.append_to_cflags "-Wno-sign-compare" # Avoid build failure on Linux.
     system "cmake", "-S", "cpp", "-B", "build",
                     "-DCMAKE_CXX_STANDARD=17", # keep in sync with C++ standard in abseil.rb
+                    "-DREGENERATE_METADATA=OFF",
+                    "-DUSE_BOOST=OFF",
+                    "-DUSE_STDMUTEX=ON",
                      *std_cmake_args
     system "cmake", "--build", "build"
     system "cmake", "--install", "build"
@@ -58,10 +58,9 @@ class Libphonenumber < Formula
     CPP
 
     (testpath/"CMakeLists.txt").write <<~CMAKE
-      cmake_minimum_required(VERSION 3.14)
+      cmake_minimum_required(VERSION 4.0)
       set(CMAKE_CXX_STANDARD 17)
       project(test LANGUAGES CXX)
-      find_package(Boost COMPONENTS date_time system thread)
       find_package(libphonenumber CONFIG REQUIRED)
       add_executable(test test.cpp)
       target_link_libraries(test libphonenumber::phonenumber-shared)

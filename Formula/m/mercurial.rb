@@ -3,10 +3,9 @@
 class Mercurial < Formula
   desc "Scalable distributed version control system"
   homepage "https://mercurial-scm.org/"
-  url "https://www.mercurial-scm.org/release/mercurial-7.2.4.tar.gz"
-  sha256 "85839e0f39e6cb893a88932aa36ef661759f3c5c5de4551ad26bd9df53cb71a2"
+  url "https://www.mercurial-scm.org/release/mercurial-7.2.5.tar.gz"
+  sha256 "717da551ddd9feb301454cd9a24623122c15d5d1929a55b71afd8ae0c0b9e239"
   license "GPL-2.0-or-later"
-  revision 1
   compatibility_version 1
 
   livecheck do
@@ -15,18 +14,15 @@ class Mercurial < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
-    sha256 sequoia: "31bf478c255b93c17c4974d1ed9d4f01f8fa6f4626ecaa35fda8ec8a2bb6a686"
+    manifest_sha256 "6a527b181d580a00ee323b34e3f28286a0a23e432604b00422381a8fa429b5f1"
+    sha256 arm64_golden_gate: "0a16e4d17c829246362757b18f80b3e4c178cf5a42a745243f62c439d555a2c6"
+    sha256 arm64_tahoe:       "3acc890bafa02661d8549813d228b595f63c2850bcea3af841ac0a7020520785"
+    sha256 arm64_sequoia:     "68fc8f6497c5aabeae5c228b57f9c90abf0a0017515894228dd1bd2eadac708f"
+    sha256 arm64_linux:       "3f10b403daf84bd6367b6214e02bb412e075de649ab72b21e022a4f4ed23eddb"
+    sha256 x86_64_linux:      "e5d1eba1cc03d82642e64c294975654363d9ed23ec268509f477b2d8399da358"
   end
 
   depends_on "python@3.15"
-
-  # Backport to support Python 3.15 with OpenSSL 4
-  patch do
-    url "https://foss.heptapod.net/mercurial/mercurial-devel/-/commit/5f775798ca43e215b6b190a88733ad8751beb90c.diff"
-    sha256 "41fc8b871057ea4c0649e907a8a5c29506273b350e9adb2b08840caad6136ca9"
-    type :backport
-  end
 
   allow_network_access! :build
 

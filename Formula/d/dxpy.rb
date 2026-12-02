@@ -3,13 +3,17 @@ class Dxpy < Formula
 
   desc "DNAnexus toolkit utilities and platform API bindings for Python"
   homepage "https://github.com/dnanexus/dx-toolkit"
-  url "https://files.pythonhosted.org/packages/fc/e9/81301d5635d1b4e54d3ad140dba5ed56609615ee8f709a59d8ba0123b5de/dxpy-0.420.0.tar.gz"
-  sha256 "59472289a6a114b021c1354285fe56620f1dc4ab657ba436b343482fdebab748"
+  url "https://files.pythonhosted.org/packages/f0/a6/8e5fa310cab69f67a776f44a5020dbbf4cc4c35ce3dc857e81c5aa9905df/dxpy-0.421.1.tar.gz"
+  sha256 "fe112ae9249386b90a02925537879c7901152edec5e13666f4dacc87bd28b36c"
   license "Apache-2.0"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any, sequoia: "fd1e4fc48efa853278553448a73e4a96b46e458bc7a06a47605f2725cb161ff5"
+    manifest_sha256 "aebc25c99707ce98c625c1a98b755862bc6f2d17c55199fa9c727885cc0b423c"
+    sha256 cellar: :any, arm64_golden_gate: "fb962f5b2b9e533faa17e06008b906309a1c36334f579e5de3deacb2de811c6e"
+    sha256 cellar: :any, arm64_tahoe:       "d4430f4db7586f870def7f4549140dc7733819e3e264f77bc9cd7f76df2b756b"
+    sha256 cellar: :any, arm64_sequoia:     "e45d572d25dbf6fcf0d57d3da1b1ac5ea4bd2b9cae62d7ca0d39e61be8ea6b6a"
+    sha256 cellar: :any, arm64_linux:       "6872e3d038d4d01756173a5ee83b5f16f7aae1daf2a02196ca04d75519f164eb"
+    sha256 cellar: :any, x86_64_linux:      "82c7fa84d1dda0885f6603b710f0ab8b0bf87970cf1afabc4332b8f1a42ed7b3"
   end
 
   depends_on "aws-c-auth"

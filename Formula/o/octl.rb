@@ -1,14 +1,18 @@
 class Octl < Formula
   desc "Modern CLI for Outscale"
   homepage "https://github.com/outscale/octl"
-  url "https://github.com/outscale/octl/archive/refs/tags/v0.0.36.tar.gz"
-  sha256 "48227f33d83c02f9b688eb965e8c7d8c1718a89545d7b3a1ee4968112357e718"
+  url "https://github.com/outscale/octl/archive/refs/tags/v0.0.37.tar.gz"
+  sha256 "c39fcf1ac4fa825f5c05d56a3252f3aea221d25d62c8461a33cf59d30e2601b3"
   license "BSD-3-Clause"
   head "https://github.com/outscale/octl.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 cellar: :any_skip_relocation, sequoia: "99ef3a7bd93ef908ebfcca4818f0df6d199c9bb958ddd67356b070143ff61735"
+    manifest_sha256 "fce2a7fe26950eeda5a0de3b1ff82104cf028bf0a52aa8ac607bb0b0f73e1ef4"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "7b572144317b3af39c51813abed3b89901106b35001f1a65f45a82deced6a143"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "ebb6155cfd94591f2d84b9789d0b75819cf18dc526559d88a703660e3ff88b9d"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "44915a8c0a96a748ba61fcd5c795e7f587dfbb9b83b6101cc42dfaa327b5d0e6"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "0ebecc6e72bb9bdbf433850ca09a348c5040df2bba20c47156d66719cc1197d0"
+    sha256 cellar: :any,                 x86_64_linux:      "8d676b2ccd347ba9aaa9f75f5a0de673aa6e30d3acee0f92b9587aab62212636"
   end
 
   depends_on "go" => :build

@@ -3,13 +3,17 @@ class Flexget < Formula
 
   desc "Multipurpose automation tool for content"
   homepage "https://www.flexget.com"
-  url "https://files.pythonhosted.org/packages/2e/1a/7e604a2997b549dad134ecc5df9db6acb33ab7ed74a8ebfc4b00ecd11479/flexget-3.22.14.tar.gz"
-  sha256 "006edc1600f38d9fb7b9721a98b76d098303b8e2f6d2355462814db685e68216"
+  url "https://files.pythonhosted.org/packages/45/c3/e7756024e64a8f62032a54bc15ba8d8a02c67d2b3c05d06f77b30fc2809b/flexget-3.22.16.tar.gz"
+  sha256 "8df50e6e05c0674cdf53f2211ff057e27dc07f9913e95b47648e7fdae1fdbd78"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any, sequoia: "797faf6b4754e066f9c6c8d4a4790938daa2d1248bf5485794e157997f77229c"
+    manifest_sha256 "4ca05fd7988bbf733a3012d9584b31037e2e8fc48a110e3627efbf99604e0c36"
+    sha256 cellar: :any, arm64_golden_gate: "e4439ad6af5d284258c73e6144e9a73b3d076fa2be5d2479a01ff7c5f4dd17e4"
+    sha256 cellar: :any, arm64_tahoe:       "2af78614cdc181cbac8e51f26c8e5986968295bae084fdd1fcb5555f5f1f2c6c"
+    sha256 cellar: :any, arm64_sequoia:     "2fbc3d4a2b6b3ee674d4fd0f7e1ae610031c308fad27703ac76508e80f591add"
+    sha256 cellar: :any, arm64_linux:       "6745c6394452a7f4991108099d477c3c6ede5774171ff7340e2e8b7b80daa5c2"
+    sha256 cellar: :any, x86_64_linux:      "1212ca7defa4d29ed00c20bb83e0b105978799f1e75686a6d6f588f786374062"
   end
 
   depends_on "rust" => :build
@@ -361,8 +365,8 @@ class Flexget < Formula
   end
 
   resource "typer" do
-    url "https://files.pythonhosted.org/packages/bf/21/37383ece7d0a4995fb8ea97729207c4292b3ff94085002f37b2387063cfb/typer-0.29.2.tar.gz"
-    sha256 "b1998dc5f2c3dedafa1517a9521fa944cc4dc1fadcea085d81a3b10ebcaeb075"
+    url "https://files.pythonhosted.org/packages/f4/8f/4583099c74623e04610d9df01ff58a9217935e88fdbd4b14167ebe99c134/typer-0.29.3.tar.gz"
+    sha256 "8189a53bb9684dc551e0b61e71904b323214884f2eb14bfe71aa859ae980d10a"
   end
 
   resource "typer-slim" do

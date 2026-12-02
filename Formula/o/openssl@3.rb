@@ -1,8 +1,8 @@
 class OpensslAT3 < Formula
   desc "Cryptography and SSL/TLS Toolkit"
   homepage "https://openssl-library.org"
-  url "https://github.com/openssl/openssl/releases/download/openssl-3.5.9/openssl-3.5.9.tar.gz"
-  sha256 "603f5602e2eef00d77fbd429d34dcd5822bb301757a1bc9cdb24c670f1eb859a"
+  url "https://github.com/openssl/openssl/releases/download/openssl-3.5.10/openssl-3.5.10.tar.gz"
+  sha256 "809c73022dfbda5dc7c6c6908cb838d59cbbace61c02f4e6b5cbf0b3c456ca03"
   license "Apache-2.0"
   version_scheme 1
   compatibility_version 1
@@ -13,8 +13,12 @@ class OpensslAT3 < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-3"
-    sha256 sequoia: "7ac8149f4cd1fc10ef386c00a3c422228fabe7d4d0da461e641622eb7cd49b68"
+    manifest_sha256 "17e3fd232ff2a6bdf93d3ed68eaf5095b8865471e5fe63e270f0b81a84d12ba2"
+    sha256 arm64_golden_gate: "c4a227bd0b48b17941afa50594a4694baae152874cf7a9f37055c79bf8bedee4"
+    sha256 arm64_tahoe:       "1fed5d2f0cda8d96635396c25ef1e277ec4c8adac3f452d1b0d0eea460280e8b"
+    sha256 arm64_sequoia:     "eb56ed4fdd3af6052b641db5185817375af1549d17ec94cdf081c95e680bfe68"
+    sha256 arm64_linux:       "c3a9f078128bec0935cb995dc6bfd8d17d8b2dd3c62d62f25b7865c8758ea097"
+    sha256 x86_64_linux:      "0d6ad376dfe783c1e38a9d53df73a7244c27e71c149b2689708ae01b8b25315d"
   end
 
   keg_only :versioned_formula
@@ -33,8 +37,8 @@ class OpensslAT3 < Formula
     end
 
     resource "Test::More" do
-      url "https://cpan.metacpan.org/authors/id/E/EX/EXODIST/Test-Simple-1.302224.tar.gz"
-      sha256 "6c366b8ab03553976dd1813940770b60bdb4396e7bbae8c263baa6e96ec52fd7"
+      url "https://cpan.metacpan.org/authors/id/E/EX/EXODIST/Test-Simple-1.302226.tar.gz"
+      sha256 "caddb962eeb0fb3ee474e2b25beed30254638d74407106bbc12bf25e3118ec80"
     end
 
     resource "ExtUtils::MakeMaker" do

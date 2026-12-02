@@ -1,8 +1,8 @@
 class Supabase < Formula
   desc "Postgres development platform"
   homepage "https://supabase.com/docs/reference/cli/about"
-  url "https://github.com/supabase/cli/archive/refs/tags/v3.4.0.tar.gz"
-  sha256 "07df917b082137497f14961a67a8fb73494c7ac4accad923307a9aee471c6dd1"
+  url "https://github.com/supabase/cli/archive/refs/tags/v3.5.0.tar.gz"
+  sha256 "2f27248e6ba2a86e403523554a3121659a1661a704b3d3d0e912d8bbc69d628c"
   license "MIT"
   head "https://github.com/supabase/cli.git", branch: "develop"
 
@@ -12,8 +12,12 @@ class Supabase < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "ab6f67e0bb39fe8175744e96d82762f9c45020ada6842c56c9a45949ac645219"
+    manifest_sha256 "cbb733d1ddbf5f376c5e8e602312087edd50a541a62b97426c712435af845ae2"
+    sha256 arm64_golden_gate: "6bac176e995a975361a3adb541f936cfd86941650408bef123fe5fd8486aba0e"
+    sha256 arm64_tahoe:       "2964b93869920e10d1497d57e8c6aa5be9abf341b74e0c22b03ceb6aee74d8fe"
+    sha256 arm64_sequoia:     "e7a91683a003c70439e5db25178690d85df6b6791ae44dc61921e82f4a751797"
+    sha256 arm64_linux:       "eca6816dcc3ffc7ec502ee23ede4894a8d863eb15dd7801bcf11fab09b7437e9"
+    sha256 x86_64_linux:      "9d8e6d4fbd09d926d32436c3af31a9030a07512b00b642c530beb5aae9021360"
   end
 
   depends_on "bun" => :build

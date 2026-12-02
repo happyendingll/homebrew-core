@@ -1,13 +1,17 @@
 class CalmCli < Formula
   desc "CLI allows you to interact with the Common Architecture Language Model (CALM)"
   homepage "https://github.com/finos/architecture-as-code/tree/main/cli"
-  url "https://registry.npmjs.org/@finos/calm-cli/-/calm-cli-1.74.2.tgz"
-  sha256 "eae9b0162f0daab4d64651aab3fc9af80559d347fa693c7d33ac25ef4dc6d963"
+  url "https://registry.npmjs.org/@finos/calm-cli/-/calm-cli-1.74.3.tgz"
+  sha256 "e5041f6fdebb89f634d574dcfde3a8510adab0e34b3f036cafc09e48f3adbd6a"
   license "Apache-2.0"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "d7cf47c6d22d99fdcf551495622ff7a8f4bba89f168dd9153bd45352f00ec324"
+    manifest_sha256 "56c7041e10fb63dad0ebd21b1bb3882c660d52ef714900ae0b98bcb962b81cc0"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "80bd9dab804e0afd12d9c0222917a6b628c2a8a8dcf5ba07ea1b708de063e713"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "80bd9dab804e0afd12d9c0222917a6b628c2a8a8dcf5ba07ea1b708de063e713"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "80bd9dab804e0afd12d9c0222917a6b628c2a8a8dcf5ba07ea1b708de063e713"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "020061e38a0fdcea62450a9656fac135c7c4fb71127352724012bdef32b41a78"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "1e211c93995e29d7030501c21fd2e12de831934d27d7023c0630af473d13d6e5"
   end
 
   depends_on "node"

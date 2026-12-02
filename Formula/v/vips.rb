@@ -1,8 +1,8 @@
 class Vips < Formula
   desc "Image processing library"
   homepage "https://github.com/libvips/libvips"
-  url "https://github.com/libvips/libvips/releases/download/v8.18.8/vips-8.18.8.tar.xz"
-  sha256 "7871fc98498d90879d866b7de46cb52209dc859de7662dd6f596e7b0ff95014b"
+  url "https://github.com/libvips/libvips/releases/download/v8.19.0/vips-8.19.0.tar.xz"
+  sha256 "a2eb91459bd12bbe25c5a76e186efb410f56291bec4b8939a40f80228c153464"
   license "LGPL-2.1-or-later"
   compatibility_version 1
 
@@ -12,8 +12,12 @@ class Vips < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 sequoia: "35f0068dc15cbd4ee9940813d92e693618c52d88d598965643405a19e7afed02"
+    manifest_sha256 "a8c20e9c3b22bc82c5211fa96a672703d727728cb768833df8f3d654bd594f02"
+    sha256 arm64_golden_gate: "d46b18299368605590142ba347097192b826b1a61206fa30cb0e543c618ed900"
+    sha256 arm64_tahoe:       "ff3929a3c8b66bea90d068a0f6b03d6cc35082f573873b772728836d7cb28090"
+    sha256 arm64_sequoia:     "6d298f3b5eee9c239ecd6bdf4bb2e16b74affc8aad95df1f90c31958d6c48a6f"
+    sha256 arm64_linux:       "196654e0613fa3522cca7bb5ba2c17ba95dd8c3ae5770301a4ce30695b9f1a7c"
+    sha256 x86_64_linux:      "9bffdc17fa4423f88e70f3251f630642b567a956b7aac10fe5bb68776738b47f"
   end
 
   depends_on "gettext" => :build

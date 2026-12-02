@@ -1,8 +1,8 @@
 class Lgogdownloader < Formula
   desc "Unofficial downloader for GOG.com games"
   homepage "https://sites.google.com/site/gogdownloader/"
-  url "https://github.com/Sude-/lgogdownloader/releases/download/v3.20/lgogdownloader-3.20.tar.gz"
-  sha256 "14dbbaf7d6764143444dbb5be8a53d8fdea6d8647204e05ed81f8dd5e80a4fde"
+  url "https://github.com/Sude-/lgogdownloader/releases/download/v3.21/lgogdownloader-3.21.tar.gz"
+  sha256 "1d02d5a0491915bc645a91706b73224a6bc65670b5bceda77956c295177da6df"
   license "WTFPL"
   head "https://github.com/Sude-/lgogdownloader.git", branch: "master"
 
@@ -12,8 +12,12 @@ class Lgogdownloader < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 cellar: :any, sequoia: "88eaa131151d5018088a09cbb0db21c4534fc126351d3c2859918236ecfce870"
+    manifest_sha256 "b456853c9ea7c310e20438af40dce086478214f262244710a16f9c70bdb2ebf7"
+    sha256 cellar: :any, arm64_golden_gate: "3096a5f6d06e112e7571f9ed0b75bdf3bfc5599aa1cc9f75a8f08b8d5ce82a79"
+    sha256 cellar: :any, arm64_tahoe:       "4fcf3519b06fff1143c0cc6c26aa97c9669324121e4d9d32c41dbba207b7d7a2"
+    sha256 cellar: :any, arm64_sequoia:     "f4f22a27fd5934ef92e371d7d7102f50e94075ef703b5198600cbd5b3aa63b8a"
+    sha256 cellar: :any, arm64_linux:       "4a4d502000ad989cc800cbda7c3eb4062d26e1d60ff5f377cf740683a3142542"
+    sha256 cellar: :any, x86_64_linux:      "41228bce25ffbdda6470b3211f082efa8065b82ce1158603c52356ddc413fb62"
   end
 
   depends_on "cmake" => :build

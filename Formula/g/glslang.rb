@@ -1,8 +1,8 @@
 class Glslang < Formula
   desc "OpenGL and OpenGL ES reference compiler for shading languages"
   homepage "https://www.khronos.org/opengles/sdk/Reference-Compiler/"
-  url "https://github.com/KhronosGroup/glslang/archive/refs/tags/16.6.0.tar.gz"
-  sha256 "9c09b901149c729df745057dafa815278aaa101b84d2b6e14f16a42de52f97f2"
+  url "https://github.com/KhronosGroup/glslang/archive/refs/tags/16.7.0.tar.gz"
+  sha256 "68b6beb0d4575fdac61b0530a46a427993543124f751fd08954048b4bf6ec04e"
   license all_of: ["BSD-3-Clause", "GPL-3.0-or-later", "MIT", "Apache-2.0"]
   compatibility_version 1
   head "https://github.com/KhronosGroup/glslang.git", branch: "main"
@@ -13,8 +13,12 @@ class Glslang < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-1"
-    sha256 cellar: :any, sequoia: "206699ed10d9d5f4c94e87bf8727d57fc2b38ff414d3699c9b368dd363fc6e8a"
+    manifest_sha256 "900050128530031f22e99d1d77912f4730b8eae817b08fde87880da62e7e30d2"
+    sha256 cellar: :any, arm64_golden_gate: "ba1cb6b9d31e8f0db399f3ce6e9df1fb1fd54c2c4443ca66e99df48f68842cb7"
+    sha256 cellar: :any, arm64_tahoe:       "eeb20947e6d846a2f40ac4d4afce571b906baec2438aba538c7a4e3ebd2c23d7"
+    sha256 cellar: :any, arm64_sequoia:     "ecda57417c066f3cbe3925ca7cebb4d1aec79eeec46b78893c18ddff76d6b04b"
+    sha256 cellar: :any, arm64_linux:       "34129f077c968f9a5fdd0f05bbac42a78f765237d3a06a78c1926b14f9424576"
+    sha256 cellar: :any, x86_64_linux:      "7420e67e821f9347dcf4be88090e79ff281d2d90cca1e533402c8fbc89597c5b"
   end
 
   depends_on "cmake" => :build

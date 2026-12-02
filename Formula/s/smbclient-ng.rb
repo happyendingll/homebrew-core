@@ -3,15 +3,18 @@ class SmbclientNg < Formula
 
   desc "Fast and user friendly way to interact with SMB shares"
   homepage "https://github.com/p0dalirius/smbclient-ng"
-  url "https://github.com/p0dalirius/smbclient-ng/archive/refs/tags/3.1.0.tar.gz"
-  sha256 "aad2a2b185ce3cbbc9d771dfea4144cc745d552dbd53c420d5719fff816d947c"
+  url "https://github.com/p0dalirius/smbclient-ng/archive/refs/tags/3.2.0.tar.gz"
+  sha256 "c6121aeb9f717cc40a2807769ec4ca58d22675b9b6a9f2303fd0d4d1ae28d8c1"
   license "GPL-3.0-or-later"
-  revision 3
   head "https://github.com/p0dalirius/smbclient-ng.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 cellar: :any_skip_relocation, sequoia: "891738270b0b4e402973ae527e3d196737824f6676d17ecf6e0a2d71ab778150"
+    manifest_sha256 "2d61441165c503e7b56429ae1fd3534eb1794660c3844cc52549a36a6a705cc7"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "cf5ee880c3eae49f3cf6263d5a5bc0eea24b61e13223427d966d868bde6bd7e7"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "f412080f751c9ee52ede04cfd32abcb77d3f2af9eac18ef41166d1f75ea448c3"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "5ffec93b9621a29a58fd5356494c05e8ff4155a8fd1f55ec1aed76ff76680789"
+    sha256 cellar: :any,                 arm64_linux:       "fd52d950ce9016bd1780c502e204e0e7d36ae28a4807eb7f968b40ee556d9d6a"
+    sha256 cellar: :any,                 x86_64_linux:      "5cb2ade6f87959273135ffcf4743f0aa72ae73940d839a8eb280b7f646d78c6f"
   end
 
   depends_on "rust" => :build # for dnspython > uv_build > maturin
@@ -29,8 +32,8 @@ class SmbclientNg < Formula
   end
 
   resource "charset-normalizer" do
-    url "https://files.pythonhosted.org/packages/33/1c/f41d4e74c28ab327ff3acd36053f7ea506c55872d7a90b0fa71aa3ab0c89/charset_normalizer-3.5.2.tar.gz"
-    sha256 "39de2a259fc954455c57274dc94c79d5842774e1247a016aff30bc0efed0f4ef"
+    url "https://files.pythonhosted.org/packages/c2/c3/cae6d3bdefd96a941ffc247c714ac4babc488a69012e11c058f6c17c6c47/charset_normalizer-3.5.3.tar.gz"
+    sha256 "a250888753faa289e2997962fbb17c4960cbdb58575533ca6fceee68c224bdff"
   end
 
   resource "click" do

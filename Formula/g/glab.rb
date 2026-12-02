@@ -2,8 +2,8 @@ class Glab < Formula
   desc "Open-source GitLab command-line tool"
   homepage "https://gitlab.com/gitlab-org/cli"
   url "https://gitlab.com/gitlab-org/cli.git",
-    tag:      "v1.133.0",
-    revision: "093bdd1b82d84dd066eefc9fac91d382e3128899"
+    tag:      "v1.134.0",
+    revision: "589b73a5b7ab21689e28cf26176bd5a4b589df16"
   license "MIT"
   compatibility_version 1
   head "https://gitlab.com/gitlab-org/cli.git", branch: "main"
@@ -11,8 +11,12 @@ class Glab < Formula
   no_autobump! because: :bumped_by_upstream
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "75e52a74576a43b18527bdbe551b9bc630c4e15d2e8f893b597dcba280982801"
+    manifest_sha256 "77d134014ed9234335dcfdfd02f0d45f6c3526de4397bac3b8ea78a1a1619448"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "3bebc3ba9c13673b241f58ad697b8118897ef87c856e30a7af4c3c03b7641869"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "3bebc3ba9c13673b241f58ad697b8118897ef87c856e30a7af4c3c03b7641869"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "3bebc3ba9c13673b241f58ad697b8118897ef87c856e30a7af4c3c03b7641869"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "c6bdcace7ef26cd8395eaeb0ab643df999ed2fb7d740d4b2d351bfb73a1ce451"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "41271ec80c4fdb8723c0ce885e2ce7277d6411bc766cd0f544a1d83360f4c830"
   end
 
   depends_on "go" => :build

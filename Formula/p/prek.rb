@@ -1,14 +1,18 @@
 class Prek < Formula
   desc "Fast Git hook manager written in Rust, drop-in alternative to pre-commit"
   homepage "https://prek.j178.dev/"
-  url "https://github.com/j178/prek/archive/refs/tags/v0.5.12.tar.gz"
-  sha256 "679d6708c56991e41943395afd4c5b536beac7fda7b8bb648e238136a19b4af4"
+  url "https://github.com/j178/prek/archive/refs/tags/v0.6.0.tar.gz"
+  sha256 "6a18ae8d457f465c78ad1ce5a3e7c2ea88c09bf0bb11940edb86d52cf3b7e750"
   license "MIT"
   head "https://github.com/j178/prek.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "0631def6ae99d9c3328287bfed211fdf3b6cb44eba1f15ecc19b9dba5ba4e0e7"
+    manifest_sha256 "cb3cf9783ffd9f71888c39d64f2b938296ddd8a48710da796faff0b4ee1bdd48"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "4a622acf6a0b001027dd4b3d7e874598b7e050571f52103a1a66471d27c69c55"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "ad51cf59328a1b4e4aaeb6409a3c6dd3631cd8b7314b8ec0631198897d358009"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "a1fe474d59c7ccd887920735fa19779563fb6f7412ce73d96a5c4e44da4baa79"
+    sha256 cellar: :any,                 arm64_linux:       "c735783861f42332bdb80c341c42bc47a96a296d69ea2dade0cb77b7cefe38cb"
+    sha256 cellar: :any,                 x86_64_linux:      "319f77db6fa51916870fae215012a7069c31399ee97503155b459afcb0706350"
   end
 
   depends_on "rust" => :build

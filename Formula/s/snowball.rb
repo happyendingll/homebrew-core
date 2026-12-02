@@ -1,14 +1,18 @@
 class Snowball < Formula
   desc "Stemming algorithms"
   homepage "https://snowballstem.org"
-  url "https://github.com/snowballstem/snowball/archive/refs/tags/v3.2.0.tar.gz"
-  sha256 "c33aea097734daae5c445efe6e399cb078f66325b40d54791df577ffaa53c2d7"
+  url "https://github.com/snowballstem/snowball/archive/refs/tags/v3.2.1.tar.gz"
+  sha256 "78f19c30ce2a3c571db1a475dadfb341ac4fd9addafc411da88db94463b665c4"
   license "BSD-3-Clause"
   compatibility_version 1
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
-    sha256 cellar: :any_skip_relocation, sequoia: "f52734bdd6a466278cc23f6d2bf930b6ee3e37b2d79ef294b1a3d0e8f89007a9"
+    manifest_sha256 "6f8a1089dac87ebff1ae90b5ff3d2e6e39ec7a51c3f2e889508ecbdd9dca1e82"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "e32ca63b2db358b193eb6593c0004917a4c8d79c3d7f9dcfcebaf47c050e9cd1"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "955a7db3c8e337a6dd8dddcf9759c4c5a225eb5f54fe0d9760496243acb019f1"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "ac0723be1fe42990baf8253893efef5d8ec0d0e2a2fd47e7ab2378d027962432"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "b27bfce6dc1c4a88578f411b47fb27e1f2874d48ed7ab466e4f8999636d4d606"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "bc334c8c7152d840a2116a2d75022fcc5ec549697dbe02c61587ff8cdc1b75b2"
   end
 
   def install

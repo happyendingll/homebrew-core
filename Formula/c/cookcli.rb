@@ -1,14 +1,18 @@
 class Cookcli < Formula
   desc "CLI-tool for cooking recipes formated using Cooklang"
   homepage "https://cooklang.org"
-  url "https://github.com/cooklang/cookcli/archive/refs/tags/v0.41.1.tar.gz"
-  sha256 "1e5c4160245d91f1667c5e55d0c6bbd977ac6b7565889bc01b38c462d7e2d95d"
+  url "https://github.com/cooklang/cookcli/archive/refs/tags/v0.42.0.tar.gz"
+  sha256 "4c823b79bc544df998b6677da238c2c6b1daaf654d70b141b9484e581d66139e"
   license "MIT"
   head "https://github.com/cooklang/cookcli.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 cellar: :any_skip_relocation, sequoia: "5298df5997f00ad543f2005f6d406ae0d0a3f5afe8a9733a91fa43e5ce40e767"
+    manifest_sha256 "e7cfe501600b78c5160cda4ac74b3048cf153a096c2e3909774f5d2f0bc18aa4"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "9c76cb9b14bdbc702fbff03bba537647fc71380481a12eb0f07bdec8dab8ef5e"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "10e56071d331f5ccbaaae1a67157f419191cc35f6729b3ad661a3c0c88887541"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "572a99b5e8e33b32a9a2197a1bb244cd58b81e02614e48be4b2e0a7062b3b32e"
+    sha256 cellar: :any,                 arm64_linux:       "55c6396c39e4713c01a83aadc37550be5b776148149afbd8b233fc0eea81faa8"
+    sha256 cellar: :any,                 x86_64_linux:      "60556909d92f7a03dbadc7bc0823c13a00714465d619c9aa0809eedc6e25c65a"
   end
 
   depends_on "node" => :build

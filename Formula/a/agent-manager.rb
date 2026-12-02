@@ -6,6 +6,11 @@ class AgentManager < Formula
   license "Apache-2.0"
   head "https://github.com/YoanWai/agent-manager.git", branch: "main"
 
+  livecheck do
+    url :stable
+    regex(/^v?(\d+(?:\.\d+)+)$/i)
+  end
+
   bottle do
     root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
     sha256 cellar: :any_skip_relocation, sequoia: "ba85344dd66d84c1309ab22f7a15b1e1a73cc31351e5bc0e1fd637e846a3a415"

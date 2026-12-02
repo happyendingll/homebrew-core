@@ -1,13 +1,17 @@
 class Lmod < Formula
   desc "Lua-based environment modules system to modify PATH variable"
   homepage "https://lmod.readthedocs.io"
-  url "https://github.com/TACC/Lmod/archive/refs/tags/9.5.tar.gz"
-  sha256 "85472c15590a2f5d89fc5c15cf1446f68c5e1479e2b1c2bd0e46a68ad1c504ac"
+  url "https://github.com/TACC/Lmod/archive/refs/tags/9.5.1.tar.gz"
+  sha256 "cbbadec6ac27c2de37550297c7532027f22f6ebcf4692766b8a26239ecaa5a72"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 cellar: :any, sequoia: "25e500f0236999ea02cbe3e5d5da4888ff15acf7209028ced4bf0f2d143eb555"
+    manifest_sha256 "bfa7d99f6f311253787b9ededdf58a83a072488056aad497c0e12a52099312c5"
+    sha256 cellar: :any, arm64_golden_gate: "ab82ea8d0c59c7aac26d97459ce1036dd45f1d7c1b77f7cb856c4b7d98a5e112"
+    sha256 cellar: :any, arm64_tahoe:       "749c581a884b1d7ad9eda9e015d08d02910a44f54910d4643ddecad514ff253e"
+    sha256 cellar: :any, arm64_sequoia:     "2faddefd87907bde08d05975d65cca2ee198e6cc23f4dc478fe06bdd015b0978"
+    sha256 cellar: :any, arm64_linux:       "6f2d284694ade7e63f2d581b0785e285ec814db714eeec43ea89577c550e9d32"
+    sha256 cellar: :any, x86_64_linux:      "f7b2d4a4e81fa68c5716ffb7693fc5ca863c62893737605f74ccf1686a62f69b"
   end
 
   depends_on "luarocks" => :build
@@ -33,12 +37,12 @@ class Lmod < Formula
   end
 
   resource "luaposix" do
-    url "https://github.com/luaposix/luaposix/archive/refs/tags/v37.0.tar.gz"
-    sha256 "3a0cf9fc9459ae0975afd1e24ea552decfcda2231651a0d3bd6e1f075e089e01"
+    url "https://github.com/luaposix/luaposix/archive/refs/tags/v39.tar.gz"
+    sha256 "4b7adce5bae6f02523bc6efb6e0c778a2f42cd555f48391f8c8c070f6f408709"
   end
 
   def install
-    lua = Formula["lua"]
+    lua = dep("lua").to_formula
     luaversion = lua.version.major_minor
     luapath = libexec/"vendor"
     ENV["LUA_PATH"] = "?.lua;" \
@@ -76,13 +80,13 @@ class Lmod < Formula
   end
 
   test do
-    sh_init = "#{prefix}/init/sh"
+    sh_init = prefix/"init/sh"
 
-    (testpath/"lmodtest.sh").write <<~SHELL
+    (testpath/"lmodtest.sh").write <<~SH
       #!/bin/sh
       . #{sh_init}
       module list
-    SHELL
+    SH
 
     assert_match "No modules loaded", shell_output("sh #{testpath}/lmodtest.sh 2>&1")
 

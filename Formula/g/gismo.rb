@@ -1,8 +1,8 @@
 class Gismo < Formula
   desc "C++ library for isogeometric analysis (IGA)"
   homepage "https://gismo.github.io"
-  url "https://github.com/gismo/gismo/archive/refs/tags/v26.09.0.tar.gz"
-  sha256 "1274f62cb448f098cb793a44feb9e0b7f053ef6ef96b4eedb2dd6b4c67c92085"
+  url "https://github.com/gismo/gismo/archive/refs/tags/v26.09.1.tar.gz"
+  sha256 "b7fe43911333594fa70a3d361c1a91185a7dd5bcdc4c777f2c3158d263bd06b3"
   license "MPL-2.0"
   head "https://github.com/gismo/gismo.git", branch: "dev"
 
@@ -15,8 +15,12 @@ class Gismo < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-2"
-    sha256 cellar: :any, sequoia: "d94d04fa5b1235864662342a9041031740ea7bd7a5a9322bfa556bcf89da1a87"
+    manifest_sha256 "77254dc1bf6336e1f4169252c018e0f961c0c9fb018dbba320164c6215961bcd"
+    sha256 cellar: :any, arm64_golden_gate: "0fc9e2caaa67be684a5c604ca0eff778e3600fe430a45daf57b71dc5c003f6c6"
+    sha256 cellar: :any, arm64_tahoe:       "1723782762e310320c4e4c51eda4cdb5e74dface9a43c31ea507d87d8fc27d0a"
+    sha256 cellar: :any, arm64_sequoia:     "cab0008e05fb0a32c66cd3e6e6813962e3093c15358cc45b5f85481a3d27f919"
+    sha256 cellar: :any, arm64_linux:       "34589de63f17415a36c8abed1be8dda7f5234586ca23791ab901c52b29468b52"
+    sha256 cellar: :any, x86_64_linux:      "9cc994f12f279e08a3eda157d6e3e8fb73953ef4674051b162e6c843834fd562"
   end
 
   depends_on "cmake" => :build

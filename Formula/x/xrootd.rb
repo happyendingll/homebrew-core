@@ -1,15 +1,19 @@
 class Xrootd < Formula
   desc "High performance, scalable, fault-tolerant access to data"
   homepage "https://xrootd.org/"
-  url "https://github.com/xrootd/xrootd/releases/download/v6.2.1/xrootd-6.2.1.tar.gz"
-  sha256 "43b974c4d2afb6a37687c2d81f0e61c1213fa46470c1da4b2b58e5d6319a6f26"
+  url "https://github.com/xrootd/xrootd/releases/download/v6.2.2/xrootd-6.2.2.tar.gz"
+  sha256 "8dfee49a75d7a30b7597c69d2f72c35c91be730a68b33e8a544e64d707aca207"
   license "LGPL-3.0-or-later"
   compatibility_version 1
   head "https://github.com/xrootd/xrootd.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-5"
-    sha256 cellar: :any, sequoia: "b8d15ac87bbf4bcb00ead08f2d18f693cf55818712f67796eb155505e59bdec8"
+    manifest_sha256 "81e25f3ecb55ed52bea0a23c35f6b46af4776a40415b43115f0a8c49b73d3fb5"
+    sha256 cellar: :any, arm64_golden_gate: "a730271a33893af6a8c74030ccbbf194acdd4e8f106c4482a9e951dfcbbf7da7"
+    sha256 cellar: :any, arm64_tahoe:       "3a6b57c62fdf22f0403a7e8c8670e63c843380c83c02c895e31d75d9ff89d41d"
+    sha256 cellar: :any, arm64_sequoia:     "b4cb66800f5befd7ea101b867870511e7449b7bcdbd864a76e49bb06128f45fd"
+    sha256 cellar: :any, arm64_linux:       "aefd5625d3cb5c1a1bd06522baf60bc041d2da91121e436d261fa91b5284c55f"
+    sha256 cellar: :any, x86_64_linux:      "96ea6cdd4f29aa7c0a2cb56d83b790c8780e97e4394a42e7f0026aa61df07225"
   end
 
   depends_on "cmake" => :build
@@ -53,6 +57,10 @@ class Xrootd < Formula
       -DXRDCL_LIB_ONLY=OFF
       -DXRDCL_ONLY=OFF
     ]
+    if OS.mac?
+      args << "-DCMAKE_OSX_DEPLOYMENT_TARGET=#{MacOS.version}.0"
+      ENV["MACOSX_DEPLOYMENT_TARGET"] = "#{MacOS.version}.0"
+    end
 
     system "cmake", "-S", ".", "-B", "build", *args, *std_cmake_args
     system "cmake", "--build", "build"

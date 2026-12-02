@@ -1,8 +1,8 @@
 class Ryelang < Formula
   desc "Rye is a homoiconic programming language focused on fluid expressions"
   homepage "https://ryelang.org/"
-  url "https://github.com/refaktor/rye/archive/refs/tags/v0.2.83.tar.gz"
-  sha256 "a3eecabd60651245dc2a5ceb7f58ec71e2b05e7c00c0ae44aeb658dd568db13a"
+  url "https://github.com/refaktor/rye/archive/refs/tags/v0.2.84.tar.gz"
+  sha256 "e750ec9054b31d730546c6f16afea786d2fed337c8848266a9e44c9201fdd862"
   license "BSD-3-Clause"
   head "https://github.com/refaktor/rye.git", branch: "main"
 
@@ -12,8 +12,12 @@ class Ryelang < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "207689c1f6851cfaa40975fedbbc8499a66c2fae065c480f48b7ba85b1a40441"
+    manifest_sha256 "c69a232ff5ed48ff022e175124869ab27930ec7d2e6a6b404f0b58baeea46018"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "d54fa022dabbd5594bce63854d4595eb5d3b3edf0cd3d24d41b08e4161f86104"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "b834e8b9bbe464b45cc04cf4a0d7b7e383fc7f98f8eb58f311f453f6944f3057"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "388927bdcde75fc87434c4051f6da2b0624f6c4b93ebff6939bb515bab491393"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "f901c593343df61f48b2ba8970c90e05d103c0b5f4857f7e3839ea4c57203c4c"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "ac9754679ddc87188846f0c81306813bbc4b96b1d4f40b1960eb4fe35b582beb"
   end
 
   depends_on "go" => :build

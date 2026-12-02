@@ -1,8 +1,8 @@
 class Keploy < Formula
   desc "Testing Toolkit creates test-cases and data mocks from API calls, DB queries"
   homepage "https://keploy.io"
-  url "https://github.com/keploy/keploy/archive/refs/tags/v3.7.38.tar.gz"
-  sha256 "739396b90db0a887fd84cbf65f31319af6aa6a523e6fc0df230f8554f1535816"
+  url "https://github.com/keploy/keploy/archive/refs/tags/v3.7.42.tar.gz"
+  sha256 "87030567ef72c0983ec06dc36a246d5f31368d5f5878290025573557aeec8bc5"
   license "Apache-2.0"
   head "https://github.com/keploy/keploy.git", branch: "main"
 
@@ -11,8 +11,12 @@ class Keploy < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "04f74054f32e6f0afa53f34daf6c49f9584abaa176f65ba01860a24b917b4bb8"
+    manifest_sha256 "c4c4cb22394236cc08611b38119cd300ef271f8d08a28dcc07a0de209709839b"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "38c8f7a27c4be50759c9280eefb5014ed86e0a94f1da1f38878765de1fc80115"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "38c8f7a27c4be50759c9280eefb5014ed86e0a94f1da1f38878765de1fc80115"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "38c8f7a27c4be50759c9280eefb5014ed86e0a94f1da1f38878765de1fc80115"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "94e5d42619e9c933baad7e58599305cd4060746c898fcb59aeed29b6f58bd5b8"
+    sha256 cellar: :any,                 x86_64_linux:      "705bbfc4a0953a2841e088135411182a6235fe2cab630bf37d774083015665e7"
   end
 
   depends_on "go" => :build

@@ -1,8 +1,8 @@
 class Deepline < Formula
   desc "CLI for Deepline data enrichment and durable plays"
   homepage "https://code.deepline.com"
-  url "https://registry.npmjs.org/deepline/-/deepline-0.3.567.tgz"
-  sha256 "9fa53ab686e4cc6cdeaea81ef9a883fbe4977abae27077508594440b17d81591"
+  url "https://registry.npmjs.org/deepline/-/deepline-0.3.574.tgz"
+  sha256 "74f212372571944912a51068b47aa0d065502d1d456902aea786ddc923ed1e4a"
   license "MIT"
 
   livecheck do
@@ -10,8 +10,12 @@ class Deepline < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "17e0db57aa0d0c3a64569ce0cf8c6c534a5ad8963fab1feb0fac3e49a9153285"
+    manifest_sha256 "7b8e08798977fa5004da66554ef18ba556a03968f96066cd62adb0bdbe62b49f"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "45d00f07ef9bf45a0d6f1ccbcc50892381bbe45a5b664663ada888773c48410e"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "45d00f07ef9bf45a0d6f1ccbcc50892381bbe45a5b664663ada888773c48410e"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "45d00f07ef9bf45a0d6f1ccbcc50892381bbe45a5b664663ada888773c48410e"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "0eaa75e4ab031dac8e3e8df0cab05def68a2f2fd928090eaddd32752aa4518c2"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "18c655c3a538fbb4137d0b49eea6397c6e9011c0aa4348af1db5c860d7fa74ae"
   end
 
   depends_on "node"

@@ -1,8 +1,8 @@
 class Vtcode < Formula
   desc "CLI Semantic Coding Agent"
   homepage "https://vinhnx.github.io"
-  url "https://static.crates.io/crates/vtcode/vtcode-0.185.5.crate"
-  sha256 "063f687a31b6eba2758e157c0f0cbecf9f314a55e035cdfdf4d10f9ce0950c5a"
+  url "https://static.crates.io/crates/vtcode/vtcode-0.186.0.crate"
+  sha256 "7838b086343f791c80c0060353ad78ba51deffba09a3e971e6ce5df7c2da8cf4"
   license any_of: ["MIT", "Apache-2.0"]
   head "https://github.com/vinhnx/vtcode.git", branch: "main"
 
@@ -11,8 +11,12 @@ class Vtcode < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "cf9550493683df483cf36ac4fde9fc4401baafc3fdba49fad9a252210a77e1b8"
+    manifest_sha256 "845d581eb885869741fdf06db29b8b31ca508dbe95b9d24764cd146999060d8b"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "e4de909d90b621c780cbdd656ff2b3ff975d2f3a79436827b9f9f315eeeb0cf2"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "06cfc5f704a07552f04c2901484e3f1da147e44c6b2dd03d67a3e393d975b63d"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "52451f5b43cb2c548daa59bf3c81ea9f80ae7704f308b4cf993207c4101b8f7a"
+    sha256 cellar: :any,                 arm64_linux:       "dab3fb8722ce8e20ca01d58fc30ed662f9388dcd0941b448d0389e930dc2b308"
+    sha256 cellar: :any,                 x86_64_linux:      "f95c12e5c0b1bcea67dda982b02431e0277248a0ede4a9afd12659a44d30da6c"
   end
 
   depends_on "pkgconf" => :build

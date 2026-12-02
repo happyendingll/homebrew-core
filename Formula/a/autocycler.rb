@@ -1,14 +1,18 @@
 class Autocycler < Formula
   desc "Tool for generating consensus long-read assemblies for bacterial genomes"
   homepage "https://github.com/rrwick/Autocycler"
-  url "https://github.com/rrwick/Autocycler/archive/refs/tags/v0.8.1.tar.gz"
-  sha256 "086e307fa45978ceac16c4916e36455d8796a930acc4d6ec911ca3e034a81c23"
+  url "https://github.com/rrwick/Autocycler/archive/refs/tags/v0.8.2.tar.gz"
+  sha256 "2c79222c5d6144e5029e8f8619cb4df8c3fced7faa82b455376867080ec0969f"
   license "GPL-3.0-or-later"
   head "https://github.com/rrwick/Autocycler.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 cellar: :any_skip_relocation, sequoia: "6ea121e8ab1df1326ebcf3c4354d9a7a3f137f8508b1b2bcd51d2bd6e2e4c222"
+    manifest_sha256 "49260691a6ae0e6d4fd3c8e5b97b20cbc98328d142adf2251eb27a79fbd269df"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "8ebab08f0e10df08923e12088090eea7adf9f9e28b74e008d9d6fcfdcf0ea6cd"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "4f1ca27a3453cbb9d4596fc0bf00e0aee3bc1fb84d2df61ae6ce0c6d617ccc46"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "a6b1f3a081c78b07b400639c08a3c65d69e96b7db574456f935cc61788600b4a"
+    sha256 cellar: :any,                 arm64_linux:       "3fe4041e06789040e9f6ae64f560491739df1113673b73db32a45b52c5bbe23e"
+    sha256 cellar: :any,                 x86_64_linux:      "7f5dbd8714e406dc5d376b6ffbf2d19ebf2982a57a439000329ce6e0afd39070"
   end
 
   depends_on "rust" => :build

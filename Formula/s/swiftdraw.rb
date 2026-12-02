@@ -1,14 +1,18 @@
 class Swiftdraw < Formula
   desc "Convert SVG into PDF, PNG, JPEG or SF Symbol"
   homepage "https://github.com/swhitty/SwiftDraw"
-  url "https://github.com/swhitty/SwiftDraw/archive/refs/tags/0.30.0.tar.gz"
-  sha256 "a4684015c0dcb7cf220c7d8aa16cd86a4143c23521f51496e7eae7f3e04e3d16"
+  url "https://github.com/swhitty/SwiftDraw/archive/refs/tags/0.31.0.tar.gz"
+  sha256 "e65abde54599ee1f2f82d358b37e7c9424527573c4ba324b1ec52d00e623cb6c"
   license "Zlib"
   head "https://github.com/swhitty/SwiftDraw.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
-    sha256 cellar: :any_skip_relocation, sequoia: "87ada65c336d936ae3b017ad9ab1bd8752568b9599ad2a1c01cb1e5ce03ad38b"
+    manifest_sha256 "595c42b9cc1420e35a00c67e81a9a4573567dcfd77a18477ae42ce066a061339"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "7dd3fea325a7db10ba1386992c116a58babf932b74f78c1ef5b4446531d699b9"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "215f5b37cdb1e68c4657a19cef780a522fddc7b9a0a38754fc4694412e03d382"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "34afadfce33c540d3bde09516a5b6a1aeca986c6f1c75120e61393937e0871a5"
+    sha256 cellar: :any,                 arm64_linux:       "019b749cd7315b55bf7365986eb072ac679caed38cfc9af431004b9d50f53db5"
+    sha256 cellar: :any,                 x86_64_linux:      "3ae5d67fcae519213fdeb50c06e2cdbf4de3c48a0bd56592bf2f9b6c036c326f"
   end
 
   uses_from_macos "swift" => :build

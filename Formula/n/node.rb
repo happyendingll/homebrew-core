@@ -1,22 +1,11 @@
 class Node < Formula
   desc "Open-source, cross-platform JavaScript runtime environment"
   homepage "https://nodejs.org/"
+  url "https://nodejs.org/dist/v26.14.0/node-v26.14.0.tar.xz"
+  sha256 "41986f2c0cca26730f1861865b4f2ef51b15abc16865f564ca20f87010aad622"
   license "MIT"
-  revision 4
   compatibility_version 1
   head "https://github.com/nodejs/node.git", branch: "main"
-
-  stable do
-    url "https://nodejs.org/dist/v26.13.1/node-v26.13.1.tar.xz"
-    sha256 "a7f6204ff63b6a2cd274d48903285abb86ed53a99070e532d4c2fd787457d9e6"
-
-    # https://github.com/v8/v8/commit/f607706154eabc4a949628a88b38dbe95cd2274c
-    patch do
-      file "Patches/node/icu4c-79.patch"
-      directory "deps/v8"
-      type :unofficial # cherry-picked from V8 but not in node yet
-    end
-  end
 
   livecheck do
     url "https://nodejs.org/dist/"
@@ -24,8 +13,12 @@ class Node < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 sequoia: "67edb875bbd7e47fe7edeaa34aec5c1d2be3d61e5e845fc2f6e97d698620d661"
+    manifest_sha256 "6b72063c619c43026ccd1bb3cc36d63b38c56f1c43a69545b2483da0c5c85c65"
+    sha256 arm64_golden_gate: "d7487ab8c0dc493b75ec0ad762dd33b33cf652dc72d1e301c086b9a1af09eb92"
+    sha256 arm64_tahoe:       "1b3ebbac575eb991375a75143dbb15eb5e919ae3acbccec26d84e413027b3dae"
+    sha256 arm64_sequoia:     "e98e8cd1456d1ffa0f7e5ce0638faf04f80229efff916bad66196860778c3c93"
+    sha256 arm64_linux:       "92c5db0bf6bc2a1ece3502e35f2d8b2278fbc3fec31927723673e06ee3995f23"
+    sha256 x86_64_linux:      "e77dee0c25734a33d22678cd37599ed3713a75ad876c570e2d2ad7c69ca65eb7"
   end
 
   depends_on "pkgconf" => :build
@@ -80,8 +73,8 @@ class Node < Formula
   # We track major/minor from upstream Node releases.
   # We will accept *important* npm patch releases when necessary.
   resource "npm" do
-    url "https://registry.npmjs.org/npm/-/npm-11.20.0.tgz"
-    sha256 "d1a92f40e6c407b84c3a00c3cf978a10b24fd42f153c527e2016cef7bb34a483"
+    url "https://registry.npmjs.org/npm/-/npm-11.21.3.tgz"
+    sha256 "ee5fc68e724c4bdba38db9d96d9c661d4e736e4be7001ae44d2fbbaa52159514"
 
     livecheck do
       url "https://raw.githubusercontent.com/nodejs/node/refs/tags/v#{LATEST_VERSION}/deps/npm/package.json"
