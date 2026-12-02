@@ -7,12 +7,8 @@ class Libtpms < Formula
   compatibility_version 1
 
   bottle do
-    manifest_sha256 "3f58a78c5d0365d9d91b34a318b1647c4c9bc100f2fc8c035c086587f45bde8d"
-    sha256 cellar: :any, arm64_golden_gate: "465248067399a5adb4f948f31f35acf10da912b3c3b1ef93dd95bd9e97f0af20"
-    sha256 cellar: :any, arm64_tahoe:       "7d749e1ec06ad8e31c8f567f1aa2b5535924f22fd2c182dec0884defa0240e1e"
-    sha256 cellar: :any, arm64_sequoia:     "051409983598aa28efd5f9ca4e7341c5e164c02456b88b82727952831cbda191"
-    sha256 cellar: :any, arm64_linux:       "f32eebdcc2736a854e8b9cb8d7c18227bd43b42c4e6d7071463014d72a81bea7"
-    sha256 cellar: :any, x86_64_linux:      "48c3216b5255c27441957dbf92ec029813777cef5e9ecaafa0f7d213696caab1"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "57258a04d64b363d69fb26366faa372eded009229f1b050e17e6970a76b11019"
   end
 
   depends_on "autoconf" => :build

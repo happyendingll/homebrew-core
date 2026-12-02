@@ -12,12 +12,8 @@ class Dhcpdump < Formula
   end
 
   bottle do
-    manifest_sha256 "b76665fcbd1b30aec521aa03dd2f4c5f137d8ecb15cf38a5776b1800952de482"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "eab688432be1d7d822edae74a607cbea3f9e62267bb8f1d1c08a94687d9effc5"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "9373de2ece1b517793e5069d3b1e2f0f806da67e8482c1456e9164686f078d4b"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "04ae7c8c07db75673776f0721b14472a1bf47204351f079b336aad5709889dd7"
-    sha256 cellar: :any,                 arm64_linux:       "35ad2c32c2979383bb676407ec85e0a6894ca5601489b9f2753a9644307553e0"
-    sha256 cellar: :any,                 x86_64_linux:      "251d0aa9c751182b50387dc07b1d8def16153885d730546326edd3130a4a6d8d"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "9304d8d352bfa51f4b9cc884b9370d09b4a152da6d5de2b7dc5e12a53d5eb273"
   end
 
   uses_from_macos "libpcap"

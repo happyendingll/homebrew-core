@@ -13,12 +13,8 @@ class QobineWeb < Formula
   end
 
   bottle do
-    manifest_sha256 "1bd221c4cd4b77b76af49b6ad533bfc817d4ec9d6a2e5c1bb8787a85678ca44b"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "fe63842aa982f630e89e5894075dcf582fd91f0c62d4441fa78b9df7c492c778"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "c875a4cb91126917357bdf607863b5669b898405fe0a3d0e86be7cebe748c3f0"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "992bb1854c57297fc1362aedd20e6f410d4f92bb40424f8b0310e2e24dc0e178"
-    sha256 cellar: :any,                 arm64_linux:       "bcd12e863ae6dbe2458255f312c2ad84c7ab664c4c6c482d981c5d5405bc53e0"
-    sha256 cellar: :any,                 x86_64_linux:      "f83a35729a6783a6f33a381e318dba010c790664f8a4a1c23c8daae1f3063ece"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "3ed64d6fc5f675a2eedfa9c8b0ae731479df1f9ce0812e0a575ecd8e34c3afe2"
   end
 
   depends_on "pkgconf" => :build

@@ -13,12 +13,8 @@ class Groonga < Formula
   end
 
   bottle do
-    manifest_sha256 "1ad7e81a24eee6cf0191705ea7a95b5029c7e7c428fd1a74d0dfb4f7f492e590"
-    sha256 arm64_golden_gate: "9d56221c4dd8a2e11951054beffad3d20c23272904e9a194bd54bb00d663a381"
-    sha256 arm64_tahoe:       "24b27d3ec4bc48b5631d256a11ce0b5523d1faa95f2ebf3434793c23f7db95bd"
-    sha256 arm64_sequoia:     "19c9aea9f73999c5c4fcfec1e3fd2981226bb9e2526b3c000bb8b6cc1bdd6e31"
-    sha256 arm64_linux:       "4ae2e7157470f98d9a0c1a51f8a32621bd7c3577e1cb7e0b636c08869a317782"
-    sha256 x86_64_linux:      "ef7dcd8f82331a9abe9953f6297f03a2de315c34796b359548e8fa9fa83ff070"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 sequoia: "588ee1f4821c6d4843365b350cf6163319634c6cdc2ec7e6a8b139d45ffc9041"
   end
 
   depends_on "cmake" => :build

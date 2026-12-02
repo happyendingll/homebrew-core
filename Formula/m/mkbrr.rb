@@ -7,12 +7,8 @@ class Mkbrr < Formula
   head "https://github.com/autobrr/mkbrr.git", branch: "develop"
 
   bottle do
-    manifest_sha256 "a0989a482f337b3951942548466f2f3c25647709b63c8412b57d61e79917aab0"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "32670959e479006223a5f8f24afd2d0858238be229e502763373519d61c192c1"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "32670959e479006223a5f8f24afd2d0858238be229e502763373519d61c192c1"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "32670959e479006223a5f8f24afd2d0858238be229e502763373519d61c192c1"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "2da0b5f7a248b79931a5d795397147d0fb10d61142363551c2037d0748e33aa9"
-    sha256 cellar: :any,                 x86_64_linux:      "43eb560520bfa17146cc839b5f22ad649573a93225a8f417e2088137d85eab4d"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "4bdfd2cd524c323ded3504d21cca6a04a1adaad8a2f3ce908431521c3dc0fe3c"
   end
 
   depends_on "go" => :build

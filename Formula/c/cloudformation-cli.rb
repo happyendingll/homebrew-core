@@ -10,12 +10,8 @@ class CloudformationCli < Formula
   head "https://github.com/aws-cloudformation/cloudformation-cli.git", branch: "master"
 
   bottle do
-    manifest_sha256 "5796680aa50f916f8ecc7c8ec9ba0b9a56692685d6266ff18bfc836f2e690d74"
-    sha256 cellar: :any, arm64_golden_gate: "64cb422ad7112d00bfbd6cd2b13f6d44dad71a3edf311bdcafe20be5859cb122"
-    sha256 cellar: :any, arm64_tahoe:       "82d484ea8e0cebeff1b31d3fa6b27f935eecc07d991e49e90aa092405405b6f2"
-    sha256 cellar: :any, arm64_sequoia:     "4f5172de3556b53f16da6972f738dc2800622bd8980ac60011fefef85734b80f"
-    sha256 cellar: :any, arm64_linux:       "2a805de1d88261d7a5a032c2b1a65d86df3724d2af1caa755f1152a0da75e98c"
-    sha256 cellar: :any, x86_64_linux:      "3cd3dd37061e97598e78059e564612ffe29d98d9c9606f26a6172d4d8e622438"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "8c0947efed19c52c92f434875b6ff1693c9f99dc2b1b48a3b4c26d008f7e8fc7"
   end
 
   depends_on "rust" => :build # for hypothesis

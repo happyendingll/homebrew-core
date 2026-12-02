@@ -6,12 +6,8 @@ class Sabiql < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "3cd0dec85ab78f7760895b2a74ab41c9451fa61a4cb1a124779ca31e14e28a36"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "5691ac69f207972139e22faa5f2be6ad4da7dc5a39f059fc1762776e02737ecc"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "bc53e61a1e54f8fe682dd3cd97542cacae5b60b6cdfd8efd8c80992395a006fb"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "8f874d14713a0eac84791d45b29f8056538a21a6e48abb1ce764d6f3c58364a1"
-    sha256 cellar: :any,                 arm64_linux:       "358284de410d34b3bb1f9f1626b227fedc610f1d6e24157bedd19d546f0a2fd4"
-    sha256 cellar: :any,                 x86_64_linux:      "07de9c589436c2f19e2e7dc80ec8c2506db65dd38d80aad7be311a30247fdd52"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "5fc88e91525bf320f4aaec2776a9d303ed9bb2154495b4b58ba9fdeb2e470a9d"
   end
 
   depends_on "rust" => :build

@@ -13,12 +13,8 @@ class Node < Formula
   end
 
   bottle do
-    manifest_sha256 "6b72063c619c43026ccd1bb3cc36d63b38c56f1c43a69545b2483da0c5c85c65"
-    sha256 arm64_golden_gate: "d7487ab8c0dc493b75ec0ad762dd33b33cf652dc72d1e301c086b9a1af09eb92"
-    sha256 arm64_tahoe:       "1b3ebbac575eb991375a75143dbb15eb5e919ae3acbccec26d84e413027b3dae"
-    sha256 arm64_sequoia:     "e98e8cd1456d1ffa0f7e5ce0638faf04f80229efff916bad66196860778c3c93"
-    sha256 arm64_linux:       "92c5db0bf6bc2a1ece3502e35f2d8b2278fbc3fec31927723673e06ee3995f23"
-    sha256 x86_64_linux:      "e77dee0c25734a33d22678cd37599ed3713a75ad876c570e2d2ad7c69ca65eb7"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 sequoia: "c3a79cec4316493b028f3c9ea05edce89e24540a9e682f34b3a31a5e7f7eda5d"
   end
 
   depends_on "pkgconf" => :build

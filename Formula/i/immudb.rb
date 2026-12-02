@@ -12,12 +12,8 @@ class Immudb < Formula
   end
 
   bottle do
-    manifest_sha256 "8df74abfb36b57c7d8fde3e7c06970ce2c1d24d63ea1a25d2ac1a321b598cbb5"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "8b82450ee8570c2c54664b24cfce4489a1a82217df58810fad8bacf5ffe4faed"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "21011dc3d8442fecf6f0cb0cf7e08164b2cd9fcd1029b7604e64f61db5b7703b"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "15bfcd440a4a8ae394bc6859f119e72ea3179c1f3f8080bed7d74bb7c89f8846"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "7fae13c99ec4dc023917ce1ce239d8f344151d81fe83fcbb0487e830164f22b2"
-    sha256 cellar: :any,                 x86_64_linux:      "4a7afa01e725910027a5b35e87dfe5974aa475f52be4ca98378d1fdfb3f81465"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "c083522cb6c2e9d9dd072f11737d5e9aa2c1106ebf51da841b0cc78c1889ef96"
   end
 
   depends_on "go" => :build

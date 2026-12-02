@@ -8,12 +8,8 @@ class Specify < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "5ff9f38c582ead74bda7063878413d67f5c6f2b840ac58716ca9e69a008ab3c1"
-    sha256 cellar: :any, arm64_golden_gate: "bf5bf954dd868a3b99f986a8782398bc13645324bca21d8762fa72f6ab86fa98"
-    sha256 cellar: :any, arm64_tahoe:       "48c6b06975ae0457e0f846b7762b5c841bef0064c00e43f5fe9c9aec6c901abb"
-    sha256 cellar: :any, arm64_sequoia:     "de2345f74fb1b6e2f43d224c57330411af4b5434e4acf8dc3736a30f2834e5fb"
-    sha256 cellar: :any, arm64_linux:       "366887d1168cffeef5c186638a81c940399e03807ac154d52e6e79cdd5905de3"
-    sha256 cellar: :any, x86_64_linux:      "080f9e85c8fda2514147d4ccf2c455cf539656ae6fcb886f28a36b7051c0efe3"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "fb082cea6b985f0be10504635942f7813f9acedaf06e4e57c64c3bf5f26c719f"
   end
 
   depends_on "certifi" => :no_linkage

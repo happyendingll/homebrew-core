@@ -14,12 +14,8 @@ class Goenv < Formula
   end
 
   bottle do
-    manifest_sha256 "aefa4b0c98b4264fb2c42e36b3ed648caff1c2342899033bb18c1e91631e0083"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "1405930ab4cb53c47c82a93b7ffab29bb05905ca9b077b0f7eec3c0eaa5bdffc"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "1405930ab4cb53c47c82a93b7ffab29bb05905ca9b077b0f7eec3c0eaa5bdffc"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "1405930ab4cb53c47c82a93b7ffab29bb05905ca9b077b0f7eec3c0eaa5bdffc"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "eb52a47a75ca2872c2958b0fda6174977292033e90477fcf72792f718485f4d5"
-    sha256 cellar: :any,                 x86_64_linux:      "271ad5dc89bd2aa9018e853aefc47164c203f580625efc576ede6aca08da600f"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "2292799d74714d52e578ed6fe53f0c458725698240660d6ff6ab59b139b2b843"
   end
 
   depends_on "go" => :build

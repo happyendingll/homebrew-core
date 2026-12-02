@@ -7,12 +7,8 @@ class Fallow < Formula
   head "https://github.com/fallow-rs/fallow.git", branch: "main"
 
   bottle do
-    manifest_sha256 "49ce5cd277346c1032c57379280b56841216481b663c7fd1c3ad46305460d55d"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "8d817d70e668eccd9491227a744dc416c760db00bcee1a63bf6ed597fb39f0c1"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "6b7899a7e396d325247b8c97daba443e5c7274e79b06e6bd128ccf5bca692a19"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "004c1bf79103e24d0f55d7ccc1dcd29fe9c0129786a0a5a04dd5dea1459f32dc"
-    sha256 cellar: :any,                 arm64_linux:       "74d964dfbcbf4d623f09171d6e4f9ea18da4abcfd6f8ada98c578ecec5a7b564"
-    sha256 cellar: :any,                 x86_64_linux:      "2cf7cdca4e395968dd30345632a419af708c523c3b76797a2632d5bf6d527f2f"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "5fb37585d78965726b54bc673c75e33259d67079cefd6a2f0b01da0d27a15d4b"
   end
 
   depends_on "rust" => :build

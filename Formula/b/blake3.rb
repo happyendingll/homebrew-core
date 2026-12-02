@@ -7,12 +7,8 @@ class Blake3 < Formula
   compatibility_version 1
 
   bottle do
-    manifest_sha256 "49ceb934b493ea7c1b1dd7ba4802658af89cabc096a178a10906b339e49b2451"
-    sha256 cellar: :any, arm64_golden_gate: "9e88638790f2a52b916ecc517bb5c989bb7403f577d8443b0472e662d3b90692"
-    sha256 cellar: :any, arm64_tahoe:       "4dc913baa9dec0f1b203665690e36a797fb0f45a7ca2a14abb63a2d5a949b4c3"
-    sha256 cellar: :any, arm64_sequoia:     "d0af3a36567b2fd92d63161180d15485dc6ce223331fa18734fd823e1a63f914"
-    sha256 cellar: :any, arm64_linux:       "22687f6d52a4b1d5047d81762d04d2110e17f8ca0a7eaa4d8cc4a76d51101a24"
-    sha256 cellar: :any, x86_64_linux:      "0eac1c7d7193627efda89eed6a104850dce52e3dbcca8b601fb2005784c66d49"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "00e18b091bd3e152cae79f33ed3189b61919a9bbb7b94ab4cf289e7813607f79"
   end
 
   depends_on "cmake" => :build

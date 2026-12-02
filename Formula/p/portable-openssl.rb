@@ -25,6 +25,11 @@ class PortableOpenssl < PortableFormula
     end
   end
 
+  bottle do
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 sequoia: "7bee4fa256fe8d5a1b7d03c5b89a8de8f922906b27d62f38415278bc05d43f5a"
+  end
+
   resource "cacert" do
     # https://curl.se/docs/caextract.html
     url "https://curl.se/ca/cacert-2026-11-05.pem"

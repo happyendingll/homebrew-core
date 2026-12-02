@@ -8,12 +8,8 @@ class Modal < Formula
   license "Apache-2.0"
 
   bottle do
-    manifest_sha256 "29dde5ecce77bc21c61a0ee8805b12fdc23eccc2da85db8000db7b66bc4ceb29"
-    sha256 cellar: :any, arm64_golden_gate: "708e207969eea7cc1f2c308e9c7f9f02424581e1071577e908dd221268f0546d"
-    sha256 cellar: :any, arm64_tahoe:       "6ff55dea4c489c9e9e7de12cdce5f685e8654de995af1f8de12b782f020c70b9"
-    sha256 cellar: :any, arm64_sequoia:     "9053dcb36a74fea8db44b0923ad256ff0634498b3c927b685c6ae4b8fd5356c4"
-    sha256 cellar: :any, arm64_linux:       "d560b376fedc082f6fef9063ad6ef2dd686f2bd30d42fa9cd0f0503656b91f4d"
-    sha256 cellar: :any, x86_64_linux:      "a1246d9ef844e3d439c46bbb3cdc5813547009df07f6cecbcdc15f67c460d5c1"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "6c34fee379d64ff019f496fc62b37e5fc530f8fbd800c0aec731d8434afa468a"
   end
 
   depends_on "rust" => :build # for `cbor2`

@@ -7,12 +7,8 @@ class Webdav < Formula
   head "https://github.com/hacdias/webdav.git", branch: "main"
 
   bottle do
-    manifest_sha256 "d350a569857eef7c314203d6e53372aef6e294eb47bb5808d224ff37b5e8f4bc"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "fddb714ef26e5a8d0ea8a0b889671207bcbc217c8702a3bde92d0ebde57cd427"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "fddb714ef26e5a8d0ea8a0b889671207bcbc217c8702a3bde92d0ebde57cd427"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "fddb714ef26e5a8d0ea8a0b889671207bcbc217c8702a3bde92d0ebde57cd427"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "57d9be43a2e0dfc53b727b05f22d5906c553aaeb0e49838d69f40cfd8516421c"
-    sha256 cellar: :any,                 x86_64_linux:      "22af26ef7c74a4f492b7615a26ebc8f575f442f7fd730dec830d9e32c3c691b9"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "98facbd2acbf0ab865fcc0be9785bffa5f78193c465345d45f1094cd1867866f"
   end
 
   depends_on "go" => :build

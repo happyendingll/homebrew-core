@@ -9,12 +9,8 @@ class CondaLock < Formula
   revision 1
 
   bottle do
-    manifest_sha256 "a71ec79b570559e3e9ac2670da6505dc131650feb567dfdb622379424ac37ea4"
-    sha256 cellar: :any, arm64_golden_gate: "aa34263cc8e3157249ae65abe7c9a8bc3e21dc16f2823433636b92eca3eb8439"
-    sha256 cellar: :any, arm64_tahoe:       "b52eee18898f870340863558c5de2464dd9b39120021c5ed61689d01de626656"
-    sha256 cellar: :any, arm64_sequoia:     "16d303df7f94d8a063c5b07d5cc1e196ab42f779b5ea6ba250f2a7c2d9ed5463"
-    sha256 cellar: :any, arm64_linux:       "76148cafd8ffd6353b20cac9f118ba1dbeed0a5a61b01faf459d9a9bec1b004d"
-    sha256 cellar: :any, x86_64_linux:      "5f1a5d570eb964bbc2429e5bf40c40f849d861c65fea01f1a6234e831928ea5d"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "69bd92749dab760cb2ef9bd324bd3839be44b209a521d4beaed7fa1c4657d3d8"
   end
 
   depends_on "rust" => :build # for cachecontrol, uv-backend

@@ -24,12 +24,8 @@ class WhodbCli < Formula
   end
 
   bottle do
-    manifest_sha256 "68d67179a97c64fa8c6a8e10eb8bf110968d44e7a61bf18450af30d33ee907bb"
-    sha256 cellar: :any, arm64_golden_gate: "1e730ae13871e20b52aee5d37cde73c59e567d1c5148110b486f0b7cf5f09279"
-    sha256 cellar: :any, arm64_tahoe:       "0f7ed445f87e03586510beec27446330df6d7e0b64cae024774ad970c5c712b7"
-    sha256 cellar: :any, arm64_sequoia:     "c44be28ec26d3cd6fda351d992cd537b3e044e96502b69a818f7904e13507a69"
-    sha256 cellar: :any, arm64_linux:       "d91d75690ec18e463509564d4b62e1243006f42ed612f31aefbbcf9a0ad7d637"
-    sha256 cellar: :any, x86_64_linux:      "e279713846e271e49cf242f956340d258f8624f8df31edb1d315955fe1ee5e1d"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "8ea250424ce1622eda44cc197ae8c9158ce867d7f3ca3a7ec6db040f36be83bc"
   end
 
   head do

@@ -9,12 +9,8 @@ class Sevenzip < Formula
   head "https://github.com/ip7z/7zip.git", branch: "main"
 
   bottle do
-    manifest_sha256 "5ca0e3b6281674705d0795be3db0e6e14cbf9e88c5bdde6a12fd75296c6e30b8"
-    sha256 cellar: :any, arm64_golden_gate: "320340a333293aa54d18ba5fc0d572e60cc271a57c49db2635aacc83481b1733"
-    sha256 cellar: :any, arm64_tahoe:       "634f2c2ddeb348c0ed2780aa584ac3ee8d95b587f8abcc47ec5adec4860b733a"
-    sha256 cellar: :any, arm64_sequoia:     "fa89c774500f79f27c4d50c5808f5c71b35343100781a0bceb8229c1f5097398"
-    sha256 cellar: :any, arm64_linux:       "34ed5a7eec4ba655e0940ccff6fa020237e2ab77b18876dc1d61d3dbef6d9383"
-    sha256 cellar: :any, x86_64_linux:      "b49a68c8dff486fd2f15b863c5cccfb3f1a28e38cc314defd6e0d2501c4b4ed3"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "fccb9212e292d18a74cff2ac2c0cfb1563010faa301e10dd67c2abbbd5564425"
   end
 
   # TODO: remove after p7zip is replaced by sevenzip

@@ -83,12 +83,8 @@ class Neovim < Formula
   end
 
   bottle do
-    manifest_sha256 "06a636e8658e024eece944d615f87e65b452b5ca690d75a04a0488b1bc238946"
-    sha256 arm64_golden_gate: "4c594724a4ba407d575a0c488d97fbb5b434f28595692e46f759d0d59d7f9557"
-    sha256 arm64_tahoe:       "10033b27ae5c6d181c1b0f9932e34f9ccfe97c278ffb18b7e20c5baacb9df937"
-    sha256 arm64_sequoia:     "16be1d7077a96addf03f5f83a2d62a87450c603b0b3b3946761305023da1fdb6"
-    sha256 arm64_linux:       "100f3fcea2cbabd4f8dbef797b592fbcdf16662a17c5b1ebda33acdf5f5834dc"
-    sha256 x86_64_linux:      "b59cc707eeed632c2ffac5f8e850fd8fc09b0da483a265dcbeff5133ebaf512f"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 sequoia: "181e2170d6e266a59b1ad381a2e0c1bbb8b8795961a873d8aab3e0049b3463f9"
   end
 
   depends_on "cmake" => :build

@@ -8,12 +8,8 @@ class Cmocka < Formula
   head "https://git.cryptomilk.org/projects/cmocka.git", branch: "master"
 
   bottle do
-    manifest_sha256 "7c0dbee3b8bbecfcca13af375cc1e70084b55dfd498eaa68eea37af4f403a415"
-    sha256 cellar: :any, arm64_golden_gate: "848631447a65a82155e2e102167226d469d102448e1ae27556836bc969ff00f1"
-    sha256 cellar: :any, arm64_tahoe:       "73f7f3b320a5e9a995bad24e73fbc307121ccc646f5680f524532608b384e66c"
-    sha256 cellar: :any, arm64_sequoia:     "53bbd6ced4f24f808ea528b032bf7927b9d1df902e2bffc2ba5a02eff1fbb709"
-    sha256 cellar: :any, arm64_linux:       "e1168a19c4435b05747ce7e18563bd139bb6232bcc52004da5d8f26a26efd74e"
-    sha256 cellar: :any, x86_64_linux:      "1209ef73ad66222c50bdc8a749168ddd0d40503e148d23a0fe42a309b2a16686"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "72240f940e7cd04affbb11a8374d545c54194aa19dd1c1ea358647518fd8fd53"
   end
 
   depends_on "cmake" => :build

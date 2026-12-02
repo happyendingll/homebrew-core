@@ -9,12 +9,8 @@ class Pipenv < Formula
   head "https://github.com/pypa/pipenv.git", branch: "main"
 
   bottle do
-    manifest_sha256 "f9a87f588f6c6a96a074899dd29d1c9ced7d65deac8b81d461415b94cdfaaa1c"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "fad34020e5ae280728449cc9964e8fa656548ec20d2de7d0c077710b563878ff"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "fad34020e5ae280728449cc9964e8fa656548ec20d2de7d0c077710b563878ff"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "fad34020e5ae280728449cc9964e8fa656548ec20d2de7d0c077710b563878ff"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "1b1c34acb25db9fcc294e9b22de98a1e105a3788655cbcf5d916c9c02495eb73"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "1b1c34acb25db9fcc294e9b22de98a1e105a3788655cbcf5d916c9c02495eb73"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "b599d63f2280c8e27b95a9e67bc29164c84be4c2c5db228c6b8abca7c0ec4d31"
   end
 
   depends_on "certifi" => :no_linkage

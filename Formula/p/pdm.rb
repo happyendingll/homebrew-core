@@ -9,12 +9,8 @@ class Pdm < Formula
   head "https://github.com/pdm-project/pdm.git", branch: "main"
 
   bottle do
-    manifest_sha256 "b6a27d16eae4a6b5243d8c2dff098c5876b629f454a28d6664aa1f39166a6995"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a51e86036209c412ed07af75770508ccfaa45c86585fd08389270c68f4b55d7c"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "9f90f905a312af22f1b76f08354df94ca7558d180972ebce858c189d69bdeb7e"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "ae77b82470f93f443c579a6befcfb9a043cee6469a8f67e8f547ac48d6873fb5"
-    sha256 cellar: :any,                 arm64_linux:       "7d7d40675b4cb9114b92ade700bb0924ef9e94118b44af55f108b4b95bcffa79"
-    sha256 cellar: :any,                 x86_64_linux:      "a77191a92d0834c9066083a798d9dacc7498d75604301272727ccc50402fe388"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "225a21a4aa886f010de550a28e282f37e3eddf756348b309e4ad0d6d2e397e1d"
   end
 
   depends_on "certifi" => :no_linkage

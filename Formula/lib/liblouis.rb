@@ -6,12 +6,8 @@ class Liblouis < Formula
   license all_of: ["GPL-3.0-or-later", "LGPL-2.1-or-later"]
 
   bottle do
-    manifest_sha256 "7b8c521fda296c1f2d6885f1b7f45c1b60349552c6842974760280ee9e8c9f0f"
-    sha256 arm64_golden_gate: "74b4c76c1531bd25e392b93297dcaad6cf9c3b3c60e0c7c384a1c20b9b503704"
-    sha256 arm64_tahoe:       "d5b9ab117e98d25ee4001326b9c5eaaafd1b990d976001e7554a4e681a8f6fc4"
-    sha256 arm64_sequoia:     "b27c80f0c5568daf7c2025776cc0af58d77ed6ea5a209408870921bade5852fc"
-    sha256 arm64_linux:       "d025eb933f3ecb0460abe5f8e53c6fb6dfb80b8d90c4e0532d1b1aa331b112a6"
-    sha256 x86_64_linux:      "8040b6e97ef52bf4a24d98c3c4202a9c39f4f7a44e5fbeb1cecf921028bd3b14"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 sequoia: "b60c8160c07bcfc2d7c9f82576c930acdb511a4f803b48b94813e557b7776021"
   end
 
   head do

@@ -13,12 +13,8 @@ class Glslang < Formula
   end
 
   bottle do
-    manifest_sha256 "900050128530031f22e99d1d77912f4730b8eae817b08fde87880da62e7e30d2"
-    sha256 cellar: :any, arm64_golden_gate: "ba1cb6b9d31e8f0db399f3ce6e9df1fb1fd54c2c4443ca66e99df48f68842cb7"
-    sha256 cellar: :any, arm64_tahoe:       "eeb20947e6d846a2f40ac4d4afce571b906baec2438aba538c7a4e3ebd2c23d7"
-    sha256 cellar: :any, arm64_sequoia:     "ecda57417c066f3cbe3925ca7cebb4d1aec79eeec46b78893c18ddff76d6b04b"
-    sha256 cellar: :any, arm64_linux:       "34129f077c968f9a5fdd0f05bbac42a78f765237d3a06a78c1926b14f9424576"
-    sha256 cellar: :any, x86_64_linux:      "7420e67e821f9347dcf4be88090e79ff281d2d90cca1e533402c8fbc89597c5b"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "6f6e99b8d2c2ba25ad800e0ae7dfe99f4e50b24c884d03dc6bb429f261488c58"
   end
 
   depends_on "cmake" => :build

@@ -6,12 +6,8 @@ class FreshEditor < Formula
   license "GPL-3.0-or-later"
 
   bottle do
-    manifest_sha256 "2462848e97dcb103ad575a776d7a089d9370106b79b88e3eb8a82cd8c375efb5"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "55d672bf4fa7a404fa4ae3de36379b60006f70a15a14c4b9838c5c6cb70888fe"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "af66767333d2a7b671430dda71ad0cb9e520bfd95f542236d620da228274fbc3"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "f4fdc32304e3ff9bee5d94be61ce3170a9eff0e2ed82a2f6fa87acccc7f72e24"
-    sha256 cellar: :any,                 arm64_linux:       "8929d4f6ee72ae1f4584cfe348a7825d7925d6f0560b4fa4ecf9cd913fbdf674"
-    sha256 cellar: :any,                 x86_64_linux:      "c0981826ae1d960b6f6884a785dc0e5d7b2b34a4aa3257671f1feb5a57907f49"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "79dbf7a957aa6c60ed567f2fec7290c474686dc6c7784bdecbb54f87fd4b9f1d"
   end
 
   depends_on "rust" => :build

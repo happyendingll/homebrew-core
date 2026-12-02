@@ -7,12 +7,8 @@ class Snowball < Formula
   compatibility_version 1
 
   bottle do
-    manifest_sha256 "6f8a1089dac87ebff1ae90b5ff3d2e6e39ec7a51c3f2e889508ecbdd9dca1e82"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "e32ca63b2db358b193eb6593c0004917a4c8d79c3d7f9dcfcebaf47c050e9cd1"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "955a7db3c8e337a6dd8dddcf9759c4c5a225eb5f54fe0d9760496243acb019f1"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "ac0723be1fe42990baf8253893efef5d8ec0d0e2a2fd47e7ab2378d027962432"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "b27bfce6dc1c4a88578f411b47fb27e1f2874d48ed7ab466e4f8999636d4d606"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "bc334c8c7152d840a2116a2d75022fcc5ec549697dbe02c61587ff8cdc1b75b2"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "c80ccc7d1410f679eb222b02d57673427ffc1e8cf233a84f3d716cb31f0e041e"
   end
 
   def install

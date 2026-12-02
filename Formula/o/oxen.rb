@@ -17,12 +17,8 @@ class Oxen < Formula
   no_autobump! because: :bumped_by_upstream
 
   bottle do
-    manifest_sha256 "16c08b120860fa00e10d7ebc35551c67e079f3d56ae3c58d8d698c1493fc59c3"
-    sha256 cellar: :any, arm64_golden_gate: "f066939336494177856c10d48c562d33c509a5ca0b197d4883002156faf6e55b"
-    sha256 cellar: :any, arm64_tahoe:       "96ba78171eaf44dec815d52b8c6310706094d3a12d3c71665b7dc451a6c19a07"
-    sha256 cellar: :any, arm64_sequoia:     "990288a2c877f2b5d943e74e4b72f8f9b8a1674f1016949429b781f6f5846d56"
-    sha256 cellar: :any, arm64_linux:       "b38482ad881e4c0c81d4d39cb529c2ee33c860019ee449af6b56f86cf1966c2b"
-    sha256 cellar: :any, x86_64_linux:      "087f69e15a4ee0276e6e4b9cabaa96ad481c2bb308e471579400eb52a697de96"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "d06d704b8751fb86576a911f5dca60d0f592ba4ab764841a05e81dbf0247812d"
   end
 
   depends_on "cmake" => :build # for libz-ng-sys

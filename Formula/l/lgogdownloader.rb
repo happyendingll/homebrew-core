@@ -12,12 +12,8 @@ class Lgogdownloader < Formula
   end
 
   bottle do
-    manifest_sha256 "b456853c9ea7c310e20438af40dce086478214f262244710a16f9c70bdb2ebf7"
-    sha256 cellar: :any, arm64_golden_gate: "3096a5f6d06e112e7571f9ed0b75bdf3bfc5599aa1cc9f75a8f08b8d5ce82a79"
-    sha256 cellar: :any, arm64_tahoe:       "4fcf3519b06fff1143c0cc6c26aa97c9669324121e4d9d32c41dbba207b7d7a2"
-    sha256 cellar: :any, arm64_sequoia:     "f4f22a27fd5934ef92e371d7d7102f50e94075ef703b5198600cbd5b3aa63b8a"
-    sha256 cellar: :any, arm64_linux:       "4a4d502000ad989cc800cbda7c3eb4062d26e1d60ff5f377cf740683a3142542"
-    sha256 cellar: :any, x86_64_linux:      "41228bce25ffbdda6470b3211f082efa8065b82ce1158603c52356ddc413fb62"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "8249ed73ef7a19f91812643987e4d7c1c703f7a5dd81ac47499f0e9890c016eb"
   end
 
   depends_on "cmake" => :build

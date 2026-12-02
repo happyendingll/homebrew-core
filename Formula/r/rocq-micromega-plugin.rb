@@ -12,12 +12,8 @@ class RocqMicromegaPlugin < Formula
   end
 
   bottle do
-    manifest_sha256 "fe9df333d1862b2e2e935834f42dfcc2499eaa2835f2dac4352df25ae9e18f7a"
-    sha256 cellar: :any, arm64_golden_gate: "4b61122933daf696aba011bbf672e659c06797cc0b47b72100070ddf11facc7c"
-    sha256 cellar: :any, arm64_tahoe:       "72299b6cf652119400036cdf1a4cc790bc233609c940e43975f8360ec8cb7241"
-    sha256 cellar: :any, arm64_sequoia:     "c299c9706a5f5c24d579f34d8c01eeacbcb414f997fcb027669f0d74a99a4380"
-    sha256 cellar: :any, arm64_linux:       "f94dc079d2720bf7d1574ed68460b432071545a977ec7f3619a4ba435f813403"
-    sha256 cellar: :any, x86_64_linux:      "7aee847bee7fba4eb38b4a8d8a8b8b2864ffca292776c46243bb30b55cafaa71"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "93b79b67104633a290fa1ef78efae15740d1d261c0c37a6fbf48f70c687ae824"
   end
 
   depends_on "dune" => :build

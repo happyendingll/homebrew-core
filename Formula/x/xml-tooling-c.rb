@@ -12,12 +12,8 @@ class XmlToolingC < Formula
   end
 
   bottle do
-    manifest_sha256 "311e6d314b2b63a4ea2969dc2ce1c7a8f2ce75dd87ec44cede4bf774ddb779d6"
-    sha256 cellar: :any, arm64_golden_gate: "3a43569c158920b62a403fe7aa81b35d009f7a20050cae4e38d81de4b4e8a05b"
-    sha256 cellar: :any, arm64_tahoe:       "51a8eed8259f074bda0b3fc723b585d2146158bc5b4ecfb97a27a865d9978ba5"
-    sha256 cellar: :any, arm64_sequoia:     "cdf8820adfd229a69a7892bff7e939b77fcc4364a398000e6d59a394973a8b04"
-    sha256 cellar: :any, arm64_linux:       "e89e79675373e7ed0f7109b6662392dd87482007e03b9896deca0eab3857a9a7"
-    sha256 cellar: :any, x86_64_linux:      "bfbfc6a7f7bd3a8c58eff355f32aead6c911cf499583dff8b45f6bf3af49fcef"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "4f88b83bed7c6c814d730cea79d1b75d756358098f2c42004c84bcd82c73032a"
   end
 
   depends_on "pkgconf" => :build

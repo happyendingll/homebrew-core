@@ -9,12 +9,8 @@ class TrezorAgent < Formula
   revision 5
 
   bottle do
-    manifest_sha256 "9be7753b37b70ee2ae317068e9d93099ee29bc8d8607c522819a38800ac1904e"
-    sha256 cellar: :any, arm64_golden_gate: "7166da3a3bc622a3a3e9065bbb0780983b9b246e4faaa2fa98b251ee4dd25a3e"
-    sha256 cellar: :any, arm64_tahoe:       "32b8a773f3da33c82c4c6ec1b7df0745ffa349cc87c4be6fd944f8dbe01344c6"
-    sha256 cellar: :any, arm64_sequoia:     "c12d55b3002e18babe47c5c7507c77ba5c3156a4dd6dd33e1ed85a86ffaff77e"
-    sha256 cellar: :any, arm64_linux:       "b434faa705c1c505c4ae667ce8850cd3717fd6252b04a82e4370c963aa0634fa"
-    sha256 cellar: :any, x86_64_linux:      "8d68be4bb5a7ddca651e23d41f9f2deaf224081a9c2b6b00685b0e30af4d0fc9"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "2f5961b07b3de7c9a6f29146e9ffdd6babefcba4883f9ff8857c47d21ffd4403"
   end
 
   depends_on "pkgconf" => :build # for hidapi resource

@@ -9,12 +9,8 @@ class Conan < Formula
   head "https://github.com/conan-io/conan.git", branch: "develop2"
 
   bottle do
-    manifest_sha256 "a1da993c855ebac00ff63cd6072e20fff4c7497ad96027a2f4cb7cd98ea22d5e"
-    sha256 cellar: :any, arm64_golden_gate: "b9b60132aa5dbfe9d4dfcf9bb34d4569c83dd9c60758dd4600404050eb7290af"
-    sha256 cellar: :any, arm64_tahoe:       "eadc42e2ad87f3bfc72e9aca7365114f244ade5ac7ac2086f38869e108d0aa85"
-    sha256 cellar: :any, arm64_sequoia:     "d7c61700b50cbe071f40ff1cadcf91bc088ca5de74e5f0b5e2ca141cbafa832e"
-    sha256 cellar: :any, arm64_linux:       "3e903db2dc6c03d601f67217255c80d938df6b58509aacaaf8f4472635a4f6ff"
-    sha256 cellar: :any, x86_64_linux:      "534bf76f6056941ca5f1eed9087ec064f5bef0416686d7a884a5a542d13f7f1a"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "6a8fb2aa628da52f4cfd07e806262a6d588f2ba856d70480ce0ee0c92ed3b9eb"
   end
 
   depends_on "pkgconf" => :build

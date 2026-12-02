@@ -14,12 +14,8 @@ class Vtk < Formula
   end
 
   bottle do
-    manifest_sha256 "925a794e13dfc4318df0fc64287e218982d1f853ed706cac79dfaa396a7d64e9"
-    sha256 cellar: :any, arm64_golden_gate: "249c00093ba8eadb2010fa9019385ef932d531ead7975b78b0606f054fe0bc47"
-    sha256 cellar: :any, arm64_tahoe:       "ba221363512e2702f22f248d685a891b1566ea314f375f36548405720cefb524"
-    sha256 cellar: :any, arm64_sequoia:     "4a50042400e92e315c9a09993f975c7cfd99c54e89810721135c3838e3650204"
-    sha256 cellar: :any, arm64_linux:       "32434d4145c7e491726db3d0aa1294e94c1512c564177c76472aa7e27a7f8c6e"
-    sha256 cellar: :any, x86_64_linux:      "078c676f439e6e9f3d07df5b295fa52726d522e2c0a598474496591ed5abba9c"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "5704684045f91263e9df524517e0f4a6ddd4e93519f0e59d4bf28d4c08a56012"
   end
 
   depends_on "cmake" => [:build, :test]

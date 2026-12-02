@@ -9,12 +9,8 @@ class CyclonedxPython < Formula
   head "https://github.com/CycloneDX/cyclonedx-python.git", branch: "main"
 
   bottle do
-    manifest_sha256 "ebd64131db337feb48c4e04b0e5010c6cda7d7ccf644102d22bfdc772a31dd72"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "46d44e8877a8c2eb0c699ef458b6da44e0f94981ab4038885a5a73d8fd0b3271"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "ae0d788eca723e88f9bfca92385da2be258deead19a3de4bdef30225ef1af4bb"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "c0d08ec99ae5c2d1621f20c3cb1ae1788266b4e41b9bbe22c8bbc75f6cb15fae"
-    sha256 cellar: :any,                 arm64_linux:       "63b887e4bcfc2da038e7c9f54fa0a8983c24876502f6ac1dfa1c788fbbe11388"
-    sha256 cellar: :any,                 x86_64_linux:      "be18a0db9e83cb6a5585fa98900e45f28033512a09c79b4d9742c194481c0ed0"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "69dd848a9bf31dbe97833617400e25009f9441f68c56a4fdb22d71bbd99c94d5"
   end
 
   depends_on "python@3.15"

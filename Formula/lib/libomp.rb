@@ -12,12 +12,8 @@ class Libomp < Formula
   end
 
   bottle do
-    manifest_sha256 "b8fba3382de8e7810edc5142594651f551ac01fcd730934201e1bc859afe13d8"
-    sha256 cellar: :any, arm64_golden_gate: "638c872c701a8b6f8a89dd9d4c77892798eeb8f1ca4462bd9b3755c73010db70"
-    sha256 cellar: :any, arm64_tahoe:       "c1b2bd7abc8aa09696df79e65c82ef1993c2054973a88e2a34ae60e53589cd49"
-    sha256 cellar: :any, arm64_sequoia:     "fb1add8ed517bc2a4af1e2e370f88dadb1fb89e453d9869bb875e9a9b2134ad5"
-    sha256 cellar: :any, arm64_linux:       "e8347b42b7c49e8b77a7871fd50094786bdd97ee20ecd190988cd6310a238a40"
-    sha256 cellar: :any, x86_64_linux:      "2d85fc054864b31648011e44d3c5b057a0e4b7ab818138ea490727345324c8b6"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "4abb283248b44c19e30b8c2ffdbe0da092bf6c2c11d2d3114bac3ff826f72554"
   end
 
   # Ref: https://github.com/Homebrew/homebrew-core/issues/112107

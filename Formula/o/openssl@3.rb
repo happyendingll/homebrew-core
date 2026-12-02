@@ -13,12 +13,8 @@ class OpensslAT3 < Formula
   end
 
   bottle do
-    manifest_sha256 "17e3fd232ff2a6bdf93d3ed68eaf5095b8865471e5fe63e270f0b81a84d12ba2"
-    sha256 arm64_golden_gate: "c4a227bd0b48b17941afa50594a4694baae152874cf7a9f37055c79bf8bedee4"
-    sha256 arm64_tahoe:       "1fed5d2f0cda8d96635396c25ef1e277ec4c8adac3f452d1b0d0eea460280e8b"
-    sha256 arm64_sequoia:     "eb56ed4fdd3af6052b641db5185817375af1549d17ec94cdf081c95e680bfe68"
-    sha256 arm64_linux:       "c3a9f078128bec0935cb995dc6bfd8d17d8b2dd3c62d62f25b7865c8758ea097"
-    sha256 x86_64_linux:      "0d6ad376dfe783c1e38a9d53df73a7244c27e71c149b2689708ae01b8b25315d"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 sequoia: "aefa11bee8cf6b23d622efdcf7fd99c45935a89f4f5d8d0f13a3d8fd20bc9cbd"
   end
 
   keg_only :versioned_formula

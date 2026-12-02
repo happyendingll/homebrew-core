@@ -13,12 +13,8 @@ class ForgejoRunner < Formula
   end
 
   bottle do
-    manifest_sha256 "807dca10011d2caef5a3f7ca4b009b620612edbe0f0f716d469ae7c25d1909c8"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "b1441e9c38cbc1218324ca35bcb89302cf05ced203898c86cb2453ea78bf6032"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "b1441e9c38cbc1218324ca35bcb89302cf05ced203898c86cb2453ea78bf6032"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "b1441e9c38cbc1218324ca35bcb89302cf05ced203898c86cb2453ea78bf6032"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "e77f5eab395c049935ea94d1928772eaa8c792581262ea375f347a94689217bc"
-    sha256 cellar: :any,                 x86_64_linux:      "9f132a5e075b9e2133db544a13eb7dc74f58af6ac73232fdd36127525f8a5598"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "c6fb884591b94634556280dd6b90a468f627104decd025f8d3729133a6b1dcd2"
   end
 
   depends_on "go" => :build

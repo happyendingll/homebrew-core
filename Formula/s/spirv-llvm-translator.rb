@@ -7,12 +7,8 @@ class SpirvLlvmTranslator < Formula
   compatibility_version 2
 
   bottle do
-    manifest_sha256 "5494778cd3b331385af12d7544795c9b400d0992632fa60cc3cb970471355cd8"
-    sha256 cellar: :any, arm64_golden_gate: "4f0336bbc9310cf2e946dea1c72394d3b8e4f199d9ed13803be394b1156cc719"
-    sha256 cellar: :any, arm64_tahoe:       "8f16f9f5d8151bdad0a0e90350e4baf18bfb1cbafb39625d15be72a4edc36926"
-    sha256 cellar: :any, arm64_sequoia:     "a53a4771b179f1ddec63266286959ac6eb48f314563fd9f327e54e38115ee9b1"
-    sha256 cellar: :any, arm64_linux:       "a0d863161b72ceeb95a7483a3167c814cf02ec3b56d71f473862d3a959a29d02"
-    sha256 cellar: :any, x86_64_linux:      "e391c370c6f60a18086e1023ef3f99528972bb6d6d0cdd06bd1747f9f52ff31f"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "f1e9cbea089642457ebfebf5ad3d92558e462038960c44f1d4b6ef50de9cd822"
   end
 
   depends_on "cmake" => :build

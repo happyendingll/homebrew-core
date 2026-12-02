@@ -7,12 +7,8 @@ class GoTask < Formula
   head "https://github.com/go-task/task.git", branch: "main"
 
   bottle do
-    manifest_sha256 "30ee26047c56b141ba668e2245ae61a79c8cdeea7a431a2b40b9c9aa33d90f10"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "483e491e5874a0ae5bcfa08527c2c276880be093848aa4cab684774163815ad5"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "483e491e5874a0ae5bcfa08527c2c276880be093848aa4cab684774163815ad5"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "483e491e5874a0ae5bcfa08527c2c276880be093848aa4cab684774163815ad5"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "65c7ebe2f037692a0162273cd144ae575a54a20e82daa766f58304f2677ce9ac"
-    sha256 cellar: :any,                 x86_64_linux:      "22a638ba28432fb02b127c7736ed10dfc454e523696a4e6eb6d84d5acb93dc4c"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "1556485fc91e5578814e9c70f331daa0b7c6b125bec420b809b9930740d1da66"
   end
 
   depends_on "go" => :build

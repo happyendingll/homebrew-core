@@ -9,12 +9,8 @@ class OnlykeyAgent < Formula
   revision 1
 
   bottle do
-    manifest_sha256 "207d2b067e3c19c4781024e921df1b87822b31967659b2c7c4481762fd607f5e"
-    sha256 cellar: :any, arm64_golden_gate: "8c20f89df4fb43e4d97df5d4511c4bd4b6e34cab549c0b81ef359115c82582dd"
-    sha256 cellar: :any, arm64_tahoe:       "c72d5c94726241b5a9d0c0b13ce403ec7bd090d48c32b6cbc30220d869913988"
-    sha256 cellar: :any, arm64_sequoia:     "8f5859c4b025e9e2ad8702aef5aeac49e802c5c51e195200aa4a7610b5aa2d97"
-    sha256 cellar: :any, arm64_linux:       "1ec624e5f941b1510f2d67437a1fbe062b68fd60e7d8be174b9874325bd502ad"
-    sha256 cellar: :any, x86_64_linux:      "8e1f01fa88f907e880b67fb3de2782c47f690fc1c0032d8c7efc6d88c26c16d2"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "db0b14503339a56ec7817698228334cedb2f0aa9478d4cdfd74704198d962552"
   end
 
   depends_on "pkgconf" => :build

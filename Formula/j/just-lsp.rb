@@ -7,12 +7,8 @@ class JustLsp < Formula
   head "https://github.com/terror/just-lsp.git", branch: "master"
 
   bottle do
-    manifest_sha256 "944401e16f9bdfa5725b2a0256a5ddd345a312e43679db22b38809ec5366d50c"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "c408d13dc463a60f30cc6e317d462c68f8906e96aa10a0c8f5414715cca213b6"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "3feadb49a4333c71d45304d32aa758d341f8c181de45f5f59f3bde05abd4ba11"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "202ed5481ae8b2ed6fba0b02c380f54748db15665750f322b8db70ca777014dd"
-    sha256 cellar: :any,                 arm64_linux:       "bfe7d5b413c0b54ff06318403f874b07f301cc0d5b0c0318bb8fc64c8a6876b9"
-    sha256 cellar: :any,                 x86_64_linux:      "7b4759f1410c6a9af395956d2612afe9c0fc6f0306a54432d43917d8a62ee13e"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "bb4f697b2e60d8ea3dcb35819135fca49fd95d50b6a51c5e987220a07efb68e1"
   end
 
   depends_on "rust" => :build

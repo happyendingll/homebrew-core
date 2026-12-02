@@ -8,12 +8,8 @@ class Shfmt < Formula
   head "https://github.com/mvdan/sh.git", branch: "master"
 
   bottle do
-    manifest_sha256 "e95acd3235515722a9e74235443515d354323c4bdd9ddcec5667b84621eb5d3b"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "1abfd7c3ef781c10c5f1bb787105ddfdd2ffd3643b285b2ed6cde6a210326924"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "1abfd7c3ef781c10c5f1bb787105ddfdd2ffd3643b285b2ed6cde6a210326924"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "1abfd7c3ef781c10c5f1bb787105ddfdd2ffd3643b285b2ed6cde6a210326924"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "c66785c34670621e51edda28c5943c95fa441200adefcd048429597f82726843"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "52ad862164ace81ad756ba6cf326f2b691945e414135e694f1f1b33323eac8b0"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "3dbe7634f10d5c5897c871e050731c03b6c33a862b313db1868583896ee048f3"
   end
 
   depends_on "go" => :build

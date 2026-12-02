@@ -9,12 +9,8 @@ class SmbclientNg < Formula
   head "https://github.com/p0dalirius/smbclient-ng.git", branch: "main"
 
   bottle do
-    manifest_sha256 "2d61441165c503e7b56429ae1fd3534eb1794660c3844cc52549a36a6a705cc7"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "cf5ee880c3eae49f3cf6263d5a5bc0eea24b61e13223427d966d868bde6bd7e7"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "f412080f751c9ee52ede04cfd32abcb77d3f2af9eac18ef41166d1f75ea448c3"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "5ffec93b9621a29a58fd5356494c05e8ff4155a8fd1f55ec1aed76ff76680789"
-    sha256 cellar: :any,                 arm64_linux:       "fd52d950ce9016bd1780c502e204e0e7d36ae28a4807eb7f968b40ee556d9d6a"
-    sha256 cellar: :any,                 x86_64_linux:      "5cb2ade6f87959273135ffcf4743f0aa72ae73940d839a8eb280b7f646d78c6f"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "94e9b4efbc1a6979892370eff7e959edf4ab42604e4d0a207d151039a60556e3"
   end
 
   depends_on "rust" => :build # for dnspython > uv_build > maturin

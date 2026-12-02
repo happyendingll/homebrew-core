@@ -6,12 +6,8 @@ class Workmux < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "c0e6f691faf4bdd34dae85e8b526def98e3d0a6d984cf8702ee33d978d44f831"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "0e668b815ba6dd7beb58db4b803d9d2ea921449ef166279835459eaf2c9614f5"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "646f12745d0d26d863f5a5d89fe40cc90dd486dc7959edfc83e0303870545a0f"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "58bdd224eaf4263aa044f138996864747794712f759ea1e63f5efe8ed219b8ff"
-    sha256 cellar: :any,                 arm64_linux:       "00fa00be183d8780180f0833128bb5ddc45f95ad95777001103ad771b0895125"
-    sha256 cellar: :any,                 x86_64_linux:      "07ef0fef852eaa980d224a170022142782a8245410463bea1b509ebda1608d89"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "c724658aef8d1121878235d03ceb0d4cc8123d9d8114f86189804c26b100b09b"
   end
 
   depends_on "rust" => :build

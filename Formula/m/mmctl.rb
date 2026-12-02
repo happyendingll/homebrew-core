@@ -12,12 +12,8 @@ class Mmctl < Formula
   end
 
   bottle do
-    manifest_sha256 "96c1b33da6da39e74b4fbdacc6f135d51097f3915268b57b9c413f5bf49fd961"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "2eb4f2b4bd3af14c27c8bee1527e73f6f951c45d6900be3ad9b50ffb0d1198f1"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "2eb4f2b4bd3af14c27c8bee1527e73f6f951c45d6900be3ad9b50ffb0d1198f1"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "2eb4f2b4bd3af14c27c8bee1527e73f6f951c45d6900be3ad9b50ffb0d1198f1"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "6f72a90674fcb5cfaa1376c15ab52c7887af0b5bc987b320c2fb6af7caabbca0"
-    sha256 cellar: :any,                 x86_64_linux:      "0ac1947b0f59e086198cc7b379c613a151564ae335b78ca13bfd2bf04496b323"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "01695edc12923f91a9de2cd8f95073102a4551c25378b591c75bfa5af7fbaa63"
   end
 
   depends_on "go" => :build
