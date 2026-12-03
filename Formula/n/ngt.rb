@@ -11,12 +11,8 @@ class Ngt < Formula
   end
 
   bottle do
-    manifest_sha256 "674701ab7a605072130d90b99bf1e3c022f66e6f137ea6b957b35c27d82e6c0a"
-    sha256 cellar: :any, arm64_golden_gate: "91bb5d6199778818f009874131ed0aa7b242aaecc93e548284b01e3f2424fb7c"
-    sha256 cellar: :any, arm64_tahoe:       "3c20223ebcd4114db895961f12cf8d9752f17100b94bcb7bf706600695535586"
-    sha256 cellar: :any, arm64_sequoia:     "610a84f6557c27b1827f91784b0d13ebcec986fcb27ab1035e252bea343983fb"
-    sha256 cellar: :any, arm64_linux:       "4c6d9decde927ab61d01181c262ca68745b25f31e1111217a95ae8ca7d92c7af"
-    sha256 cellar: :any, x86_64_linux:      "e40739efd22ef5de3f1d5dd4646dd154dd8a31551c5af5d6d1081f8ce0c097a9"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "9731d808a9f54144c4f4fdc2bd197df3e9ba75fcf888e6991521675910bb016e"
   end
 
   depends_on "cmake" => :build

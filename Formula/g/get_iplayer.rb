@@ -7,12 +7,8 @@ class GetIplayer < Formula
   head "https://github.com/get-iplayer/get_iplayer.git", branch: "master"
 
   bottle do
-    manifest_sha256 "8dff0c9704d4de35816fd5811497e8fe4d4e2497e9581b5f5eba53741dfa71d5"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a31b648b73bdcc4dc67d1dfebb442243ca8cbfcb3c43f226adf54a5ca9b69155"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "a31b648b73bdcc4dc67d1dfebb442243ca8cbfcb3c43f226adf54a5ca9b69155"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "a31b648b73bdcc4dc67d1dfebb442243ca8cbfcb3c43f226adf54a5ca9b69155"
-    sha256 cellar: :any,                 arm64_linux:       "7bab9eec61ef456ec5ecbd1798728551fb7181071b2417dd4d2a8eec2e9309a3"
-    sha256 cellar: :any,                 x86_64_linux:      "dd52e35cdcf5846236cc27562cb818179cf3e885bfc06893ec71aaaeddd11b65"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "2264a29b13ca705cf46c3179d18135792bc6c6c98b7e008e9255f5ccace0c82a"
   end
 
   depends_on "atomicparsley"

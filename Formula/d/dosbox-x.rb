@@ -19,12 +19,8 @@ class DosboxX < Formula
   end
 
   bottle do
-    manifest_sha256 "8f5fc6b5b2fddbcae4bc62aee71845e7d629cde272e111e941a1d3843fce3cce"
-    sha256 arm64_golden_gate: "4595157f27990d7bb07ebe572446d0d4e5a3647e52e319aa832164f040174022"
-    sha256 arm64_tahoe:       "524d22a845bd9d192f78d28ebf61b8b662d9ad7f3e2b05f4e545b5c3a11532db"
-    sha256 arm64_sequoia:     "51a680aa1b62b9ad820c5578eb33a16cb73783f7c9a5ffc743a8eaff280ee60b"
-    sha256 arm64_linux:       "c414c0c4e0adac34a1a580bfd3d01fa483294a9fb776a00ea4dfc0abe1acd5c9"
-    sha256 x86_64_linux:      "70f2bca0b6e238779fbca26f69cce11b93b9e78d9647363d86620e2e4419c9fb"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 sequoia: "a4d003b59c2d4650ffe3820e5f6a6c0d1997413953850976c8c5c9fcf760cd1b"
   end
 
   depends_on "autoconf" => :build

@@ -15,12 +15,8 @@ class Gismo < Formula
   end
 
   bottle do
-    manifest_sha256 "77254dc1bf6336e1f4169252c018e0f961c0c9fb018dbba320164c6215961bcd"
-    sha256 cellar: :any, arm64_golden_gate: "0fc9e2caaa67be684a5c604ca0eff778e3600fe430a45daf57b71dc5c003f6c6"
-    sha256 cellar: :any, arm64_tahoe:       "1723782762e310320c4e4c51eda4cdb5e74dface9a43c31ea507d87d8fc27d0a"
-    sha256 cellar: :any, arm64_sequoia:     "cab0008e05fb0a32c66cd3e6e6813962e3093c15358cc45b5f85481a3d27f919"
-    sha256 cellar: :any, arm64_linux:       "34589de63f17415a36c8abed1be8dda7f5234586ca23791ab901c52b29468b52"
-    sha256 cellar: :any, x86_64_linux:      "9cc994f12f279e08a3eda157d6e3e8fb73953ef4674051b162e6c843834fd562"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "c6e9959a023c55d9f0c9d0bc729659f57aeed12b5b4bb020fba2b4f0752ccf06"
   end
 
   depends_on "cmake" => :build

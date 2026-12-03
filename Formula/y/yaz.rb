@@ -14,12 +14,8 @@ class Yaz < Formula
   end
 
   bottle do
-    manifest_sha256 "090127045b6163e6c247abb49f7f4e3515c849b9404bb1c10034dbf5e224e5a8"
-    sha256 cellar: :any, arm64_golden_gate: "fb95776d4e01e4756e48e892198bbd8d6f0bf3eda8c5e53e25ea00ade86aca87"
-    sha256 cellar: :any, arm64_tahoe:       "611097195f6d9da4069f7ce20267147d24b13d031d3de2db8ce4f7b66199531c"
-    sha256 cellar: :any, arm64_sequoia:     "a74ab5a73c9bd3020407948bf04401244e7d4262d7db1a6655a07cface67f954"
-    sha256 cellar: :any, arm64_linux:       "639cb8fa41c713ff8fbc75c29f9345c2d20927fafb0704a169abbafb8100e3d7"
-    sha256 cellar: :any, x86_64_linux:      "90e952b1ec471e1cb15ad9263994bc6cc62225833b356217b4db90927feb5dfd"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 sequoia: "2e51e6899adf9bbd8a5fa84b5d6c87231df5e9a6012f4a41953e5ff91627be82"
   end
 
   head do

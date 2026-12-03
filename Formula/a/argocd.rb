@@ -18,12 +18,8 @@ class Argocd < Formula
   end
 
   bottle do
-    manifest_sha256 "4eb45e7d989bfaee312029d997b0ea1c6ad3d75af47b24dae7613bdc1623531c"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "082e09431cb572860505e976d129109572722dcf88ef67b4010ef8426ef1aa22"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "1ac26b7f4706c7f3b34ca23af693275b9b80498116f9e4c5daca29fbf95f7554"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "1fafbc8505497a73839b2cb3176ccfaf5c4a2a2649c1a2db21db3ccd81c9400e"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "921b3ffc105436e617d2da10bb605abd3cf10e496f720df56e636a8cd22d3456"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "4123dac124ffcd868683bba8c0986bcb61de2e61bd8038d60085c88876861198"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "9ca8bffd10cdcc0dea295b3f8b638dd4f6650f8414d1bde56cec84c57f996d6c"
   end
 
   depends_on "corepack" => :build # requires newer `yarn`

@@ -14,12 +14,8 @@ class FfmpegAT8 < Formula
   end
 
   bottle do
-    manifest_sha256 "247b1f2ef1b4abc7a9c55385644e546d036cdcb29d1d5755f019f73dd01ce3ff"
-    sha256 arm64_golden_gate: "56fe8bc649bc2e74488e30024c194f282ab28beaa4ce5be8bd9064d222077621"
-    sha256 arm64_tahoe:       "c642acb7b9e1718c69d5094177a42f40511e8d441b931b3198b0971a1fcde51e"
-    sha256 arm64_sequoia:     "72478ce30da59f9b58c82c52f97f62b3a1664812c3b3696364bc42b0a72c3578"
-    sha256 arm64_linux:       "5a48b55a666351f6253dcc050ad369b17818e67d81105dbc886e2247e82c29ff"
-    sha256 x86_64_linux:      "8ba433dc0cf6b8e4a948488b17625e56319129e4d28148476b8e291ee6e5c942"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 sequoia: "e44e7bb7e2297c9dfa4904a001aac7960a3b75af954a5781fd66567794e9956a"
   end
 
   keg_only :versioned_formula

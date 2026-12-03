@@ -6,12 +6,8 @@ class CalmCli < Formula
   license "Apache-2.0"
 
   bottle do
-    manifest_sha256 "56c7041e10fb63dad0ebd21b1bb3882c660d52ef714900ae0b98bcb962b81cc0"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "80bd9dab804e0afd12d9c0222917a6b628c2a8a8dcf5ba07ea1b708de063e713"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "80bd9dab804e0afd12d9c0222917a6b628c2a8a8dcf5ba07ea1b708de063e713"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "80bd9dab804e0afd12d9c0222917a6b628c2a8a8dcf5ba07ea1b708de063e713"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "020061e38a0fdcea62450a9656fac135c7c4fb71127352724012bdef32b41a78"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "1e211c93995e29d7030501c21fd2e12de831934d27d7023c0630af473d13d6e5"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "a2b2185289592a13f22f2890f4b3b07578c3a869eedf42cbdd654eb7d42175d4"
   end
 
   depends_on "node"

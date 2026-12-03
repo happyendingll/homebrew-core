@@ -6,12 +6,8 @@ class Sanity < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "7567282946afbe924b56809542c3d92f28f7b505838902e5549740c5b844c437"
-    sha256 cellar: :any, arm64_golden_gate: "4ca422021554e2300d8b3fa05b1e2438d955251dd3b3ee493987dd1b2cdd4c5a"
-    sha256 cellar: :any, arm64_tahoe:       "4ca422021554e2300d8b3fa05b1e2438d955251dd3b3ee493987dd1b2cdd4c5a"
-    sha256 cellar: :any, arm64_sequoia:     "4ca422021554e2300d8b3fa05b1e2438d955251dd3b3ee493987dd1b2cdd4c5a"
-    sha256 cellar: :any, arm64_linux:       "7d54cdcf2495a3b29128f15d702f6ead3f2da032c093c42d77292a8d0549ad52"
-    sha256 cellar: :any, x86_64_linux:      "fe51f396615c2592eef4cf2d4eb4f0f5a6b6b53a9c5a6e83deff11acf7687da6"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "525490e32d0af787ecbf4ebe3a8b2102a4ffc18a1f8c4a47a9594c0a1c95203c"
   end
 
   depends_on "node"

@@ -6,12 +6,8 @@ class Mailpit < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "47bafcaa958a6e2f345c40d9fdaa058642d4df91335cdfabe4756e7d267920f6"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "3e5395e81ee3ed83db31e49a476393d880b697fe143cda5b1473962c21b1897b"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "0be57cbf364553ba5fabe89a7e253d915a532aaa9d47cb70c34b13aef888cbdc"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "d4c0b528c0d2d7734d0c3e6499427c761a8267407541ade37c40ce63c99cc377"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "f099e6104adc710a4a0d8ee33cdc2eade3c7ceab85eb460e8d8dd444fd249ae8"
-    sha256 cellar: :any,                 x86_64_linux:      "00f2305ca56f7ee1ab7efb82211c58f4a5a45a3765597be62336ef27e2624f69"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "d351cf8885dc007c87ee0aaf41db62b9bd013cb06aaedf7c70b381bd0a09c0e6"
   end
 
   depends_on "go" => :build

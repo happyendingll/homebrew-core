@@ -8,12 +8,8 @@ class Ccache < Formula
   head "https://github.com/ccache/ccache.git", branch: "master"
 
   bottle do
-    manifest_sha256 "a897cab4591f2ab38030aab13cb5cfd97a27f41da818ec2cd9231b648140a2de"
-    sha256 arm64_golden_gate: "f87d11d3d6e12f817739950d64fbb366690cc0c72d8a30785c262738ec80863b"
-    sha256 arm64_tahoe:       "1e9b4a2b41881827e3a98e7144855e30c394c4ce69a2a8fdc7faf9b3799a79cf"
-    sha256 arm64_sequoia:     "2d3345d96b2730af19dd493a5dd5bf02900a4739c00cc1c8059e8a5331485c19"
-    sha256 arm64_linux:       "64c496e7730b44a5e13229b0c0198c9a695b6801b928bf1ed120839d7fe3e34e"
-    sha256 x86_64_linux:      "a0e362a7444b9aecacdbcbb65ffe3e76c2e87f2562e34a6fa1bf7aaeabcbe903"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 sequoia: "cf0b94059ce8ad4374b51cb2035822159bf79272d7ac26079859189b82e310e9"
   end
 
   depends_on "asciidoctor" => :build
