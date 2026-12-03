@@ -7,12 +7,8 @@ class KubeBench < Formula
   head "https://github.com/aquasecurity/kube-bench.git", branch: "main"
 
   bottle do
-    manifest_sha256 "be02bcb63d1943d888516e4d66ff9f67d54a01537dcb013fa59f975e5ae79497"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "30631c1b9e674a1f6af0895d906cb3028f7f4f6afc523e4c587419f99814000c"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "30631c1b9e674a1f6af0895d906cb3028f7f4f6afc523e4c587419f99814000c"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "30631c1b9e674a1f6af0895d906cb3028f7f4f6afc523e4c587419f99814000c"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "db3ffde52ae62a029f356b402cfb22b5a38a9be71e34eeb28f098d72c4e97ca7"
-    sha256 cellar: :any,                 x86_64_linux:      "8403c6d06b73ceb40c4d73efc3f0924bea79c4ffcdf044a03fd37c850abaa434"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any_skip_relocation, sequoia: "2881f8c9f34291bbb9e752a5c2a568d87501586f14e321bca7ff6fc49dadbdeb"
   end
 
   depends_on "go" => :build

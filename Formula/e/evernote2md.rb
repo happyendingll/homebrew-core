@@ -7,12 +7,8 @@ class Evernote2md < Formula
   head "https://github.com/wormi4ok/evernote2md.git", branch: "master"
 
   bottle do
-    manifest_sha256 "91489f13eff2e6118179bdd8ec3282d0e20bdf68cc109052fba3a84df93114a0"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "ac7a19982998fc35c9786876e02fbf5fa8493e09c0ce9661854aade52341140f"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "ac7a19982998fc35c9786876e02fbf5fa8493e09c0ce9661854aade52341140f"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "ac7a19982998fc35c9786876e02fbf5fa8493e09c0ce9661854aade52341140f"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "c04db2f2b782291d43491400c283fa86782a96be2b9ba9ee8c45d46e1bfd939d"
-    sha256 cellar: :any,                 x86_64_linux:      "1a566dad61d569c9a3cd5b1af11eae1058d6af3ab02d656571a54d00d08cce8e"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any_skip_relocation, sequoia: "40c0acbe4df632caf92f026a7913cf14554567cc403a1dbd3a01873a1f0b2de2"
   end
 
   depends_on "go" => :build

@@ -8,12 +8,8 @@ class Guile < Formula
   compatibility_version 1
 
   bottle do
-    manifest_sha256 "7efb5f12077c0c0f665c1f5e9c29671c625a191ffb1b204c2bebe6dd83394bdd"
-    sha256 arm64_golden_gate: "d9961dd7ff57d10025a663d5edc81bbe443a944c9eb0d0357e60c7f5953e2eb1"
-    sha256 arm64_tahoe:       "9094414aeaad5518fb86a166b29337082b124bd67cab7d835f774e665198d1cb"
-    sha256 arm64_sequoia:     "c5ed470afe2a42dac0640e1d4a7e0cd34a1a06b3b4b7d107d12ed3b49687331f"
-    sha256 arm64_linux:       "0a7fc2c10bae767949bb3c99af232b0e633fb0c8847123a6de33ea16e9ff37e9"
-    sha256 x86_64_linux:      "b7e7e43ec65a494d994073078b4bf24c954ea5a9f2ec8836d5ac2741b118bb4c"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 sequoia: "a973ae8f269e9c38555cf87261a4ace6d356c2225cbfe377b686d699f6ee1fd4"
   end
 
   head do

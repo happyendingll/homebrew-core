@@ -8,12 +8,8 @@ class Gsl < Formula
   compatibility_version 1
 
   bottle do
-    manifest_sha256 "c8ee7da150ba7aaec66e89034ba015f06b32b0d6e52604af0b718462cf8f77cd"
-    sha256 cellar: :any, arm64_golden_gate: "c559bdb14df0cc156ced34423f8cb897d0f3510b843be6e6e9c9c68c5f9381f9"
-    sha256 cellar: :any, arm64_tahoe:       "23855a296d1bb1a786e1c832e3ceaa0b3d37f844b6235447b0b7247089fe9cb1"
-    sha256 cellar: :any, arm64_sequoia:     "2b8c837651052fe2e3c598234f41f3196174855e22cbf9b748f270204249bb9c"
-    sha256 cellar: :any, arm64_linux:       "1fe87b9704807f257b42d78a3116bc663252429c6b6766bbc7e87423599ef0d7"
-    sha256 cellar: :any, x86_64_linux:      "8ecaae14e7105cdf9606caf08bc89935c521114922056d4e80f9900b4df98b34"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any, sequoia: "d60fa32a11752c85628687a91a5361384bc134f87a3ba49f2745b0d56a9ebdc2"
   end
 
   deny_network_access!

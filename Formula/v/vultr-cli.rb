@@ -7,12 +7,8 @@ class VultrCli < Formula
   head "https://github.com/vultr/vultr-cli.git", branch: "master"
 
   bottle do
-    manifest_sha256 "29b1035b5884690f5d72143e1e7c8d46cdea7c24de979e030505af03192e5cfc"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "3a0d98b78a22a720a873689422f40479e70113d10f8bbc9e959d30fa4176a9d5"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "3a0d98b78a22a720a873689422f40479e70113d10f8bbc9e959d30fa4176a9d5"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "3a0d98b78a22a720a873689422f40479e70113d10f8bbc9e959d30fa4176a9d5"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "64704b02b943ab57fdbc1c5b484d0011b8e603d334341bc1424d236e5e20690f"
-    sha256 cellar: :any,                 x86_64_linux:      "2b7c2c2800be366756f30d445e4f25d9f9b7d8a0c946af1b9d80bc97a846d396"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any_skip_relocation, sequoia: "900616535939c0decb2437efdfdfadedd817a7f2e668a1c5ff2f553b6bd93546"
   end
 
   depends_on "go" => :build

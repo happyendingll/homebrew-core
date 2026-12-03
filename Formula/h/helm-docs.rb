@@ -16,12 +16,8 @@ class HelmDocs < Formula
   end
 
   bottle do
-    manifest_sha256 "d45334c1de7b0179b761b9ad9bc97953b077cb7cdca22ae4acfa388f3df9aaf3"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "e9ebefb117abbd7b5fa44212934f19afcfd39f778a46324be76e6e5f534bc6ad"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "e9ebefb117abbd7b5fa44212934f19afcfd39f778a46324be76e6e5f534bc6ad"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "e9ebefb117abbd7b5fa44212934f19afcfd39f778a46324be76e6e5f534bc6ad"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "6a23245abdc299d5e2a877dd46ae656f00aca2b0fe2703ef41cda9c6553eb2c1"
-    sha256 cellar: :any,                 x86_64_linux:      "1b96664ad8ab34187c9ab1dcb92a8d35be14bec855219faa4479e5965b6bf1ef"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any_skip_relocation, sequoia: "d95dff7299a49b121ad3c14462672f6aabe2283d606bf6f84bfedc9c9a3ddcf1"
   end
 
   depends_on "go" => :build

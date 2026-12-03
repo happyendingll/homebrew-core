@@ -7,12 +7,8 @@ class Glow < Formula
   compatibility_version 1
 
   bottle do
-    manifest_sha256 "52a1e019ae7197d616132124c168eb29afbdf11701206af3c19a46c1e7d4f3b2"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a5dc0c43012a12bf2366a806d43ae3e91b190fd9d9129e5b99535178d68f9429"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "a5dc0c43012a12bf2366a806d43ae3e91b190fd9d9129e5b99535178d68f9429"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "a5dc0c43012a12bf2366a806d43ae3e91b190fd9d9129e5b99535178d68f9429"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "712d721d40ccc458320d009f9bd38857f14f86205142911f03c1d34e94ad4f2e"
-    sha256 cellar: :any,                 x86_64_linux:      "a328afc5c20b862e0546c639f4250c228240a4ead5f6f5c5efd46dba5b81ade9"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any_skip_relocation, sequoia: "52a761ccb3d9af61e75b30330a0a53220c7cef39f1ef6b1b2412aad4d72b3fcc"
   end
 
   depends_on "go" => :build

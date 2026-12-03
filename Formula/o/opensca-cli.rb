@@ -7,12 +7,8 @@ class OpenscaCli < Formula
   head "https://github.com/XmirrorSecurity/OpenSCA-cli.git", branch: "master"
 
   bottle do
-    manifest_sha256 "6beca14170f6f6fe382f8fe5504e73b40be9c5cd7b5fbdcc73196adfbaf43340"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "08559246e0861dc9967e28a9e1e838260a76e57bc3c6d1d223e8e4cc6db74f87"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "6ac96376b4820408af7f71ae4814f241bdb6f012143e720e8fd8cee4e7b9a310"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "dea043bfa9b8bb7a3609deab5633dfc45cf56da1478032881cb4df4c3fc2c2da"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "a07cbf6f7e6a608302375ba5c4741522923ac5d2f5d70bdee050468846ff0716"
-    sha256 cellar: :any,                 x86_64_linux:      "fcd1043c8cfd2914bca06cd1997df0b6cd709690703086290da207ff7ae20f1a"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any_skip_relocation, sequoia: "06989fb9c0dac71de658cb96615b4de6a00b4d52a477205c988934516f0a9015"
   end
 
   depends_on "go" => :build
