@@ -6,12 +6,8 @@ class LettaCode < Formula
   license "Apache-2.0"
 
   bottle do
-    manifest_sha256 "682ffdcd24c4208ca960835c6e13a7e2abcec95e851ee743afe4f3ea59f62439"
-    sha256               arm64_golden_gate: "7397c1a0086fd64569b41661e6c40832aa8e7f5a85f01d83be11b5f54f67176b"
-    sha256               arm64_tahoe:       "18455c0813780271a48e56691b6786f2916c2ea9a484876840132ad645a266a9"
-    sha256               arm64_sequoia:     "f74dabf659a65d96c5f82e64d658750d3250000006ed5fed94444572f580df82"
-    sha256 cellar: :any, arm64_linux:       "2f6f6e01d48f4f6edeb9999715b9c73012b8244808b0db631244227d20f652da"
-    sha256 cellar: :any, x86_64_linux:      "6251b92c7c684217ac6bb754a1da09d2474f054647054cba5962e204b8d4c3e3"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 sequoia: "7230beb7db261b81fa531f3a3a3b98eccd30c269c86514cd0b6b652efad62117"
   end
 
   depends_on "pkgconf" => :build
