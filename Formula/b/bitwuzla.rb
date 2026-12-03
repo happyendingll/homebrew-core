@@ -12,12 +12,8 @@ class Bitwuzla < Formula
   end
 
   bottle do
-    manifest_sha256 "c3cdc7b7f839e6dfc7222727a8c64d6acdf1897160bfe975a05516125bb2b831"
-    sha256 cellar: :any, arm64_golden_gate: "ec5d237480b787fe605b2a88b1384a71eed703b156b7718f64aa9f9444c29612"
-    sha256 cellar: :any, arm64_tahoe:       "84c27761a860ae98044a692c1758bbece5ddf17e6b117a61730f94392de7b609"
-    sha256 cellar: :any, arm64_sequoia:     "d1a9d1fe15505443e49d085370e2ac239f61eaa2f4eb9d979cd9d76958ae3112"
-    sha256 cellar: :any, arm64_linux:       "eca450356f2029719f28a3435e0d486a95545c6aa18ff898f173848e10706d5e"
-    sha256 cellar: :any, x86_64_linux:      "454b63473107d88fdc39024c7144f488e28fa103801b3e78359b7d1e0ebd5a0c"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "9275f255e9e4a18336021c7767daa5c9788c5eae2aef3c01c6de8e3c0a84dc33"
   end
 
   depends_on "meson" => :build

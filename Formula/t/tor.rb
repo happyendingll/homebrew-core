@@ -20,12 +20,8 @@ class Tor < Formula
   end
 
   bottle do
-    manifest_sha256 "820b7d27129b17820818c51e33930bc252284430e7392430d320781ac29cd901"
-    sha256 arm64_golden_gate: "1880a36c6c4d3e439874fe931231d65cd6bc06f2deba64b4bea12e2ee04abfd6"
-    sha256 arm64_tahoe:       "8e2ddd39fb2ce86b017c071134191881140e9034f00c5b432eba61e0c4c5ab65"
-    sha256 arm64_sequoia:     "4a8580de3925a9eb0fa1d0ff6fae5ea4a9925298eb381b30cd8fe97e888ae995"
-    sha256 arm64_linux:       "6ae5f6dfa59272085c97d6287d0556e365b75bd404a9a38ee3f6a45f81951768"
-    sha256 x86_64_linux:      "c92f54c5ae61944186f25d6b5c8e0e50b4cf1514c2f4976055b4045c2864c77d"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 sequoia: "d48cbcfeaa6eda3be44674e6f284597d74d1db5a85ca39e71128e41c74d8ed3d"
   end
 
   depends_on "pkgconf" => :build

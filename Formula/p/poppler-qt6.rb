@@ -12,12 +12,8 @@ class PopplerQt6 < Formula
   end
 
   bottle do
-    manifest_sha256 "df397108a81ee85e12a8eee5a776a6d554a855b336b668e4700a67b84e38d64b"
-    sha256 arm64_golden_gate: "dbb688ca5be814d93a8ff435ada7d299bfe635623d7992762f7f0c2625fcdbc1"
-    sha256 arm64_tahoe:       "f2e46381e55c082c04db3015d389540ddc9780c9c0fa86273cdd6c51db4f3cb7"
-    sha256 arm64_sequoia:     "274130ae29f2084e182e85237c2147117aface4391fe2ad5b869ec804bb591e8"
-    sha256 arm64_linux:       "0c738073466d356661a829ebb902c7ec70ce5aef6b2f72bcb0f13df88e9aae2d"
-    sha256 x86_64_linux:      "40401d16f8e9df625b9678f2213a1dbf8bede875688400e76e7dd80fc67c1364"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 sequoia: "bf8553ba06b8391028dc783c2cf8513f6888ae27b9482ea05b626c7ac1aceaea"
   end
 
   keg_only "it conflicts with poppler"

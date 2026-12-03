@@ -12,12 +12,8 @@ class LibgpgError < Formula
   end
 
   bottle do
-    manifest_sha256 "72c7d6f686d6dce8de2e84450b1220d968ec476b4bb7c70148ed223e5dfec5ea"
-    sha256 arm64_golden_gate: "aa117eaa83e53074a6aa1b8eaf6af4b53712dfe20d24996da2ceafa3525e78a9"
-    sha256 arm64_tahoe:       "c0f626f568ee8fc597dc6878fb5c282b919f6141303f9ef5b8f7789119fd02e5"
-    sha256 arm64_sequoia:     "dc88aad34dac8736ba30a0b223f331b2f4e4ab362a2face97a3e6bcbc48f9312"
-    sha256 arm64_linux:       "3e95a51ea16be3e6bc8e92a723a860b035c6d9c555a7cbf5c6a2eb88b73cfbc7"
-    sha256 x86_64_linux:      "fd50d1424b3e747e413a548dc61033aabe4a51c13b03df9a047bf1ac8c4956a8"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 sequoia: "28b1c2f4a68f690713c63c2796fd566e66d640643d8548251f7d38bd2e5469c3"
   end
 
   on_macos do

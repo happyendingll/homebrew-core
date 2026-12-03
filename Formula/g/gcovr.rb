@@ -9,12 +9,8 @@ class Gcovr < Formula
   head "https://github.com/gcovr/gcovr.git", branch: "main"
 
   bottle do
-    manifest_sha256 "73d0e7fea542d15e020ab83e1887b6b62cc89ed80ff72255524da46abce898e9"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "b5d26b5cc8e8c212256f4e62e8901ec2fb29061237eb71622c00469d37f4d205"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "eebb7be4341730fedeb4366786a5b0cfdfdb2f72dfaf24f679ba41bb8d7152bb"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "75c640b02eac8b2fcf1b642e7c8b236c6dead98df6b6e87d9ff5ac0fea9600eb"
-    sha256 cellar: :any,                 arm64_linux:       "2c179fe802b67f28c61702aa2b628948bbfa331464cd41124c201a007d012d8a"
-    sha256 cellar: :any,                 x86_64_linux:      "f8462b5d6e8ff8ebb17eac834cb74840fc66f69f14e35a1d5e8955386a4a10d2"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "a40aa5ffb50d28b7abc6646b66b92f335b0eeced581af912e8c92869e77d87ea"
   end
 
   depends_on "python@3.15"

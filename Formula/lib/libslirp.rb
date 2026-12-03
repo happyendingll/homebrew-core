@@ -12,12 +12,8 @@ class Libslirp < Formula
   end
 
   bottle do
-    manifest_sha256 "6eeda55185ff19da5462efa79654d3c64ff6d888787246a9b34809cbeea2bac5"
-    sha256 cellar: :any, arm64_golden_gate: "bb0662251728f4cac29972e3b945fb5b4fa3e7107a4de9d6e4b0e532e69da041"
-    sha256 cellar: :any, arm64_tahoe:       "9e791fd4060dc2788a3da7f205d2b79fb10f9c5fa42b828345e77226e2d638e8"
-    sha256 cellar: :any, arm64_sequoia:     "a0ff32fc144e61121d82b7851596ee72fd2aac2582a750b838013333bafc0f9e"
-    sha256 cellar: :any, arm64_linux:       "78dd5b6101bc34b7d2d78c306f9facce0f4a3b1df42ca520e97d40581b228680"
-    sha256 cellar: :any, x86_64_linux:      "061126ece5347abd4d2d383ba5f3c25ac20c5a89b5d668ab7992c3e94e33b4a7"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "8f5133af23a90e86b63b3b6656643e2a3ef0b0dddc2469c2d904391a04e0489e"
   end
 
   depends_on "meson" => :build

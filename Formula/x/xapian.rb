@@ -13,12 +13,8 @@ class Xapian < Formula
   end
 
   bottle do
-    manifest_sha256 "8d3dd9354825659022dd59f2b00f4a4112854df06776b8e78fc9034ea2cf1c26"
-    sha256 cellar: :any, arm64_golden_gate: "8ed33ee037a31f3834b6ebcddb508110c62d8e6cfac6035179cc8e6a655586e6"
-    sha256 cellar: :any, arm64_tahoe:       "b2cb9fbe18bf76b1d3c9674e77b4b1ea2f80c2080f39ec84ff96a3672bbbb93f"
-    sha256 cellar: :any, arm64_sequoia:     "7f37f70bffc598a297a8c1c337cd646c84dc9b2f4af3bc3f33bb62dbb5428170"
-    sha256 cellar: :any, arm64_linux:       "31e07d28ca600b7de15f229b3253e6748ab2faaf8399325a4eefd693a6d2157e"
-    sha256 cellar: :any, x86_64_linux:      "1652bf6a3e0cd18fc22e3e0548636e16ca435645892ada76c6c2ec9960dc905b"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "4b8071cefaa69ac1c08df63f1b86a462ad307a07deef1f7aae7a7b4658f8c9b1"
   end
 
   depends_on "python@3.15" => [:build, :test]

@@ -12,12 +12,8 @@ class DsdaDoom < Formula
   end
 
   bottle do
-    manifest_sha256 "e6131941009720ff06364641083bde24211c3e380094b19070c0866fb61e61ef"
-    sha256 arm64_golden_gate: "b8b562f8c053ec88e9a1c84d366239b8d879c41c32c44466a07d8155f1c4c4de"
-    sha256 arm64_tahoe:       "ca6b0b76e95ce634d6f0f758650271bb5afab5e6d8a24b241474bb830aadfefd"
-    sha256 arm64_sequoia:     "84a71df699809e4b7d011ae6c0434154ccca51484322a02f417add2e44cc5241"
-    sha256 arm64_linux:       "bda0c1360714e0e98d89308befca53e366efd4359705e599b56a9f4747bc5e40"
-    sha256 x86_64_linux:      "65f20c02493399c59af987b770ad88685f193ce7f7952eebde202dca6762e1a8"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 sequoia: "cf4db862652453db7e002a76a641958d21163c4a013384e5b6605d334f0559a0"
   end
 
   depends_on "cmake" => :build

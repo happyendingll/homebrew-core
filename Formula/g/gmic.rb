@@ -12,12 +12,8 @@ class Gmic < Formula
   end
 
   bottle do
-    manifest_sha256 "ea8ee4c369d4ea671b40be694eda95d9e9e6511b96da8a033cbb94ecb26bc852"
-    sha256 cellar: :any, arm64_golden_gate: "91aeceeb333e2d4ccb1e5e4df240fd56ab0b5f2d8f5a11861bbbe183330a4141"
-    sha256 cellar: :any, arm64_tahoe:       "c94358eb99b4f7ff9938cdd06a4d90ed96a20d1b3fc628ac0dffda999fccb0b2"
-    sha256 cellar: :any, arm64_sequoia:     "174dcc3bc80f19128562f3f856084bc7f5715d83c8191d21e86b0dba47934abb"
-    sha256 cellar: :any, arm64_linux:       "e1ba81c4c187b476d2683d51bd4a278a18ccf29dc35642b79dcf0aadf3288bf5"
-    sha256 cellar: :any, x86_64_linux:      "c3379c5e8abf6ff4a11ebf13ff041bcff4613a2223f25d9d14633cc63f36e50e"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "82325520a0ca17404ad6c23fde93ae8e08806b077bd1cdd16e25e75433463fa1"
   end
 
   depends_on "cmake" => :build

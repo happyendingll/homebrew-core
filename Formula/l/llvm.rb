@@ -23,12 +23,8 @@ class Llvm < Formula
   end
 
   bottle do
-    manifest_sha256 "5900b912d8cc33dbb6a24cc76e04f818d69ad10bad2bce80cdc76f28287d20e8"
-    sha256               arm64_golden_gate: "aa16e6a3814b23d2edb45227e4e351a1543e3f7181e4dd7f91224710865bc295"
-    sha256               arm64_tahoe:       "18db9b8efac1f1b49a88753718257f9652c0423c8c89025c1beb545359555a40"
-    sha256               arm64_sequoia:     "47fb0cac14656908de024d58ea254894aef0415a15b2c3f70c6475764a029e8a"
-    sha256 cellar: :any, arm64_linux:       "642f427f5d5a23a161bcf8459ce8bdaa70ae7907da4a090d691b3b012603af8b"
-    sha256 cellar: :any, x86_64_linux:      "46f6fd415849ce7e72ef77efd707b2f0d7b4c909b7b8eaf49b0114078afb24b6"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "5daef893b04c2a9e81802c9a206023fd607c446b510cfe66976c0ba7c3b624d6"
   end
 
   keg_only :provided_by_macos
