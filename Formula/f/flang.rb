@@ -23,12 +23,8 @@ class Flang < Formula
   end
 
   bottle do
-    manifest_sha256 "cc269298df82d3df15906b1300eee309b9b19d36f40fc151e2652ae4e1e24688"
-    sha256 cellar: :any, arm64_golden_gate: "c7c6fac5f499b943920a3791223c36de904c81f4ed3826448019be4b9d8a7284"
-    sha256 cellar: :any, arm64_tahoe:       "59917493087c25017f97c5bd87120e03d9b42161d4f527401605217acffbbf95"
-    sha256 cellar: :any, arm64_sequoia:     "ba71f48f9084809bb25549e0adc4c15fd1fd7c265d3279992cb058d977e45692"
-    sha256 cellar: :any, arm64_linux:       "272f4d22ac83785814f159c777e0d7b47a8a09d4143dc8c03ed6a45b1192b8c7"
-    sha256 cellar: :any, x86_64_linux:      "33dccdb072c03f5e8a25196532df6292dc3915502426718f132ea00f39da1970"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "6c06bf99e778a7dbdc266985006cb68c752fe6d763098bc06f02ada45b65098f"
   end
 
   depends_on "cmake" => :build

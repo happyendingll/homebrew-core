@@ -8,12 +8,8 @@ class Cryptography < Formula
   head "https://github.com/pyca/cryptography.git", branch: "main"
 
   bottle do
-    manifest_sha256 "961e46ed859727966fb04354c52716266c34ac38a84c76d24c72d2993061a5ec"
-    sha256 cellar: :any, arm64_golden_gate: "febd08d47b5538973cd969f60e0a032beeb1d8ee8832d2096e568bf8df65b3a1"
-    sha256 cellar: :any, arm64_tahoe:       "5cf537c89a2d6e1dd4e88de89431faa57b812558fb03fcb476af04e6edf9c4f5"
-    sha256 cellar: :any, arm64_sequoia:     "793bfe5f115e3e690d1f582e3d2934feb470ed330883ba2a2b6009bad9f848a9"
-    sha256 cellar: :any, arm64_linux:       "4d438e5956a1f243ce61e47902fac6a89ea60447e6fd8f986eb88b74d2ff7b48"
-    sha256 cellar: :any, x86_64_linux:      "14f245692e8e3ecde75a5618adfdde98ae7d4e3732654c5289f592ab51764f73"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "afd6a63b9aa7e6e4eeb39f5d96f5f4cc6313c0f37f2b432168d600fc9ed0ddcf"
   end
 
   depends_on "maturin" => :build

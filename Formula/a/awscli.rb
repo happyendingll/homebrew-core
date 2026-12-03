@@ -10,12 +10,8 @@ class Awscli < Formula
   head "https://github.com/aws/aws-cli.git", branch: "v2"
 
   bottle do
-    manifest_sha256 "500e95f9958119cb8b18cbebbeb8437ba8cdcc7ee5420428879e0e18dfaa4eec"
-    sha256 cellar: :any, arm64_golden_gate: "a93627655418a1bf89cb5a68009c83156379a98cb3d9755f02f2751ec71203ab"
-    sha256 cellar: :any, arm64_tahoe:       "429312b90d4ef83ad3ff3b4e711ef0dd5794cfb9dbb825099257b0bb9a5d7e35"
-    sha256 cellar: :any, arm64_sequoia:     "a95de82ea83e857889313a6d84f99bf177dfd355edeba23d1599ce3980308639"
-    sha256 cellar: :any, arm64_linux:       "feb005484e815b30851ad09babb41bb705be5b269e5fccd406066adb98a0f7cc"
-    sha256 cellar: :any, x86_64_linux:      "e868ec09aa6c55ffcc4fb1f1c791c3e27521c6a4efec078b504093b1b21ba40e"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "9ed468f9b49cdba4e6bf67d1434af15a2bdb6ce9c23a79a02a8d1bf003d5439d"
   end
 
   depends_on "aws-c-auth"

@@ -12,12 +12,8 @@ class Lld < Formula
   end
 
   bottle do
-    manifest_sha256 "1cfc628dc5dc71a72672170624329244acea86b1416b2db4be8be719d6df74b0"
-    sha256 cellar: :any, arm64_golden_gate: "c94ec247585904a896acf825fcc12bf58a22f0f628a8af0680c01a9fd1dfeeec"
-    sha256 cellar: :any, arm64_tahoe:       "e4ea9414f5016fa815661cdedc81f248c53718342842f41f32ae64cf47fcce9d"
-    sha256 cellar: :any, arm64_sequoia:     "e3583b85234f2f099ca2664ed32b45cecb90babd4de86d9512aced43b3ac0d91"
-    sha256 cellar: :any, arm64_linux:       "fccf24023fc79fb7272311e7456235b43aa11d3447b9d64cdbe41707cfe48b9c"
-    sha256 cellar: :any, x86_64_linux:      "76e12aaeb885aa4c3640a07826cfa62084c09ad48d3315dcd5963f443014e9f6"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "19fb557ec8ad4de234c109f6a9d2d9341f004d8f801a9b1cbc23019f98c51987"
   end
 
   depends_on "cmake" => :build

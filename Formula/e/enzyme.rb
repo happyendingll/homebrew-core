@@ -12,12 +12,8 @@ class Enzyme < Formula
   end
 
   bottle do
-    manifest_sha256 "48039da997a036ec6f4518db0875c527663edcde2e6b18aea8e68b870824dda7"
-    sha256 cellar: :any, arm64_golden_gate: "cbe71e9f3b6ca291f351f308daad323fc27db55a40d350acedd45e411e5ac307"
-    sha256 cellar: :any, arm64_tahoe:       "df01591e4fac4ec8b91ff229aeb0449cdb0c54f13516eddc292db2102e45c32b"
-    sha256 cellar: :any, arm64_sequoia:     "0d16286293c559df7eb2987154f43650f7ad415fb7f2a00798bc15e0611f20d5"
-    sha256 cellar: :any, arm64_linux:       "50004c71a2f3aae6f74c208b910d7199e6312aea3802f7f13d985c62984392e8"
-    sha256 cellar: :any, x86_64_linux:      "365441708c62d6188bb0dcf1e1bf644b283277946296c2f26da765c96a7b70c9"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "ccc65adadd3e293469ea11eeb66ab0c95cf8312690d303935fbc83cb165b0e35"
   end
 
   depends_on "cmake" => :build

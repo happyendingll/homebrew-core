@@ -7,12 +7,8 @@ class HfMount < Formula
   head "https://github.com/huggingface/hf-mount.git", branch: "main"
 
   bottle do
-    manifest_sha256 "02551d74bc43f469f7648205d4ae2acfdd9f1a92e484def8d5a4c981ac084033"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "d119403940977a3662f1e96b159cc6ec28b43246d0cdf02e266eff5806463152"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "be76288a33497d61142b3495cd532535a3aa6dc707b9efcad2f61642c3c22e6a"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "8bedda2f3614f84cea8f84f5c993c8bb7576d9bef2f5ecd6e53901c866edbb31"
-    sha256 cellar: :any,                 arm64_linux:       "b207b965addc242acd7887214594b7214ab3a36bcee1bf7d32c9712cf5263e23"
-    sha256 cellar: :any,                 x86_64_linux:      "1cb2ab522743658f8e409ad71629e99e65491806d55deb6b5ad2f8249102e23d"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "77d7460bd82f6d2bc6638be9c74051f3634629870402093e686d018b93395aae"
   end
 
   depends_on "pkgconf" => :build

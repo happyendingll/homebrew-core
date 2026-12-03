@@ -12,12 +12,8 @@ class Checkov < Formula
   end
 
   bottle do
-    manifest_sha256 "bcc34ecb4bb9e1f27c5d4466065fe5174b826486764800bf39b31ace0b8da26f"
-    sha256 cellar: :any, arm64_golden_gate: "d9e1b9dbad5aeca655abe517c07335833ed71d0eb5313474c1dc625a20383b95"
-    sha256 cellar: :any, arm64_tahoe:       "5548846b0a7f3b6ae5e078f09d0367f70ff3ee5a8a11e9d4b1c4e97fc938b1c6"
-    sha256 cellar: :any, arm64_sequoia:     "3199c6b9764090c9bc1a8867aec6ade479c3ab97ab815093d5146dfd4f580525"
-    sha256 cellar: :any, arm64_linux:       "3a11fe89ea1f7b9636a438efcff509bddacaef71826a7d9cd7eac353b7c50e0f"
-    sha256 cellar: :any, x86_64_linux:      "6eef7200c459927ecf49d625dee2d382a19df3b5855223c21f76083fc16508d7"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "4ec8669db10b72785d49308b97f67d5f848872a8708cee6fd49dceb4765e0af5"
   end
 
   depends_on "cmake" => :build # for igraph

@@ -7,12 +7,8 @@ class Pyrefly < Formula
   head "https://github.com/pyrefly-org/pyrefly.git", branch: "main"
 
   bottle do
-    manifest_sha256 "a07826fb5d33525b5d5078fffc378c3d33a18b89b955429ba9d28f66f32d844d"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "c104291113d7b5b53678ed46fd659c9d2b8007f2d611cc12d17250a723d768a8"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "ca5c672f3e67888f42b356dd4494f3f3cfb12a314e5d680d80e37728a8f5ed82"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "0c93a98e6134829a1e2238b7268890c1850130c0d9e8d5a628581333e5e18ac9"
-    sha256 cellar: :any,                 arm64_linux:       "ff25dd29f465d2dfb08b2de0d37a766e0931739c8a0d13312e25344722c34296"
-    sha256 cellar: :any,                 x86_64_linux:      "ea7324eee8d9b070274df8a15c06a6f3cc3381e4f5286abab53fc31f0ed93ca8"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "f6428a2a0b16721d3a41019f7847e27222c714b5c3fa7d5fc2301dfaa3898e6a"
   end
 
   depends_on "rust" => :build

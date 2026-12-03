@@ -8,12 +8,8 @@ class RobotFrameworkRobocop < Formula
   license "Apache-2.0"
 
   bottle do
-    manifest_sha256 "553f2ed361cf027c9d843bc241475b047eab1eed65ba0de4198420ad099cb424"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "ac9662e120e09129327ead7122a4347599462f5bb3a50b9d9b50406578caabfb"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "bed158e19e6640ef8cb12566a8928372feeabb4409829a19044a148124f729ce"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "3c778f71138ebaa5603e2ec3892973dc628c881aed05223fa7288dedd0621a3e"
-    sha256 cellar: :any,                 arm64_linux:       "3a40ea9b4b468ecd47efc6b104a546f126c252a47abbf8f17c81db11a4a6e930"
-    sha256 cellar: :any,                 x86_64_linux:      "214e7a3fdf0f338a0af92eb5dace657e91bf60b3e6e59c4833a9e83997ca1508"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "64fc7cc8304eb7b34ba1da2709205dae05f1fc6ac0c9765e713a4ec12dc969c9"
   end
 
   depends_on "pydantic" => :no_linkage

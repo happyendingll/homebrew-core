@@ -7,12 +7,8 @@ class Dekit < Formula
   head "https://github.com/pvolok/dekit.git", branch: "master"
 
   bottle do
-    manifest_sha256 "07b53d235357ad2d3e248aebc4133476b7a38c13c63b570cc450bcca47de6e8b"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "277530471f609ed7acfd18da643a8e31a42cbd43435fba090e9ba05514c6be71"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "773273d1aec6f897a85fdaa178457f1a158b456815468dce33c7e581d01a745f"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "22cd3f597d4be2ff292e6242a5f41476b2d6a280d441d9bc2427f116f061c7a5"
-    sha256 cellar: :any,                 arm64_linux:       "76de095ceed8bf2d200b2c05b2f24414a87f7fd47ddc1a02005e6b6dbb78ee57"
-    sha256 cellar: :any,                 x86_64_linux:      "c3738df4c560814899fd2667ec6869d931381bd08f69b71fd6ce27bc94bc3c2a"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "01651dea1ec90ec5b4028069c1eedd8c396c68b150c077eae2f38f32481e88d7"
   end
 
   depends_on "rust" => :build

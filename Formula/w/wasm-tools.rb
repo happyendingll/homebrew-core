@@ -17,12 +17,8 @@ class WasmTools < Formula
   end
 
   bottle do
-    manifest_sha256 "fd65eb261b185c5b99fae093e1d67f92c487e1da8e2f3c71517b14725f5aed54"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "8d8f5f08823d9fdda178989dbddd7fb5bd7d24d7a001b75d0fe5e85e9b68511c"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "fb94d9b6922ec224ca710753e5bc65342e8f41cff4226a44a186a35c2feb9d44"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "d5ec651344d8a6bdf2ef1a7cf3a2cd654a633eba409e3c14d3e8ff0a36bc268e"
-    sha256 cellar: :any,                 arm64_linux:       "f54cf9c07d2be5d7ed18b6ad1a0c3bfec213ce8b77a9dc63a189f211facb9fc3"
-    sha256 cellar: :any,                 x86_64_linux:      "c210764f7d6ed06088f2e4210877491b5825eda60884a122b0f5c4582e9ec0be"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "d9da737c9098eba5ec154b5ff6db024fdfd0302c1db39c6b10d134642fbbae25"
   end
 
   depends_on "rust" => :build

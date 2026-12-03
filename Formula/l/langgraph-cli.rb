@@ -8,12 +8,8 @@ class LanggraphCli < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "486770774afaac364f629401845f79aeea756e05c4df869e269c9909228a0263"
-    sha256 cellar: :any, arm64_golden_gate: "dfde0f2cdf53e5caa542eb9d27524ca76ec284ce61efca016eca56fa853be0a2"
-    sha256 cellar: :any, arm64_tahoe:       "a056f06da7a43216bdae2eb5afafbd49c81cfbf641c49e971afd30006bc36461"
-    sha256 cellar: :any, arm64_sequoia:     "7cce1fe569cea6763ea41f69e4d1e61574a703557446c43e034688732196eb0f"
-    sha256 cellar: :any, arm64_linux:       "f3fd6dd0380757d29a8b1a778583d6df5835846d298b5e71c40da915c225be5d"
-    sha256 cellar: :any, x86_64_linux:      "7d52480ea90030163cc4635099e658fda95a5e5f6347703d749b37259434ca34"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "57fe12605782fa674172408d182e4dee1b8c0d922257381416e5fad31b8abe4b"
   end
 
   depends_on "rust" => :build # for orjson

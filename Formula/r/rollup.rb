@@ -6,12 +6,8 @@ class Rollup < Formula
   license all_of: ["ISC", "MIT"]
 
   bottle do
-    manifest_sha256 "2bcce9c0bb24a321cad60fdaf0fe9e952d398604f78848c203d1195ae2fee687"
-    sha256 cellar: :any,                 arm64_golden_gate: "0f222d0c80ac66728b457e95b1eddc4fd2f375ad137959a6e1fc8f0335a25229"
-    sha256 cellar: :any,                 arm64_tahoe:       "0f222d0c80ac66728b457e95b1eddc4fd2f375ad137959a6e1fc8f0335a25229"
-    sha256 cellar: :any,                 arm64_sequoia:     "0f222d0c80ac66728b457e95b1eddc4fd2f375ad137959a6e1fc8f0335a25229"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "7492d79dced6c792d3da25891ae3ba7fa3c29ca70765ba0735893053592c8c5d"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "c81f92dedcae2cf0383b172b8635789c3e1b2e003e79f21e49475e3780dc6866"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "a9bff195a29e4537889ae50e78aee5b4043c4d618abee0e289fcbdffe4d49227"
   end
 
   depends_on "node"
