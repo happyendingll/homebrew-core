@@ -7,12 +7,8 @@ class Skillshare < Formula
   head "https://github.com/runkids/skillshare.git", branch: "main"
 
   bottle do
-    manifest_sha256 "7e2b3c5cb01ff775dfc10be0ec1e9b9b0665ec5a9ddb0e14cb445fc16957c44a"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a0b45f9c5a3842b33e61b9815140ae87222bcbf02b2e8a711b195c899aba14c6"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "a0b45f9c5a3842b33e61b9815140ae87222bcbf02b2e8a711b195c899aba14c6"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "a0b45f9c5a3842b33e61b9815140ae87222bcbf02b2e8a711b195c899aba14c6"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "d54637f68645b7a6633a161ca95e6792bf259a6c9d65f27cfc5bb59aca491908"
-    sha256 cellar: :any,                 x86_64_linux:      "4ba947adf542fae658df1878ca35a1e6f096bd2b0bf3279112244df4c68f6dac"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "cdaf34d927d3254335b302341f448bde11d08812b542a5de15d49f2c0734eb83"
   end
 
   depends_on "go" => :build

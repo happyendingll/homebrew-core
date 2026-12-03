@@ -7,12 +7,8 @@ class DockerAgent < Formula
   head "https://github.com/docker/docker-agent.git", branch: "main"
 
   bottle do
-    manifest_sha256 "a77ecefe5f9bc1e6d782b2ee80999e839e20c5d69e99f99d08322f30d5ed2302"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "64720d822a603a7fccc5efaeb3ca4cba12fc74a06d21658d017b56c0a75a6d60"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "b2beb3770811b01449076d2004f6179f64d864dd20b5a6d81f969a1b5567944d"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "ad3fb9b9a94571d05d0de0e50b8830fcd70b9d8c6a54916500908b1495a31ecd"
-    sha256 cellar: :any,                 arm64_linux:       "31a79c297dc23df6992c849589ba4e62af9282fbc22025fe880f82dc442c5f97"
-    sha256 cellar: :any,                 x86_64_linux:      "c29b152b0758e2eadb241146d7ecba97a341c47a9e92db8e7ac52a0ff895c4e9"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "6711b5384abc57e871a02aab67aa7f32ee6725be0f3b6e3bedb9658bf0a24105"
   end
 
   depends_on "go" => :build

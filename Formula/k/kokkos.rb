@@ -13,12 +13,8 @@ class Kokkos < Formula
   end
 
   bottle do
-    manifest_sha256 "a5ddbf0e4eed31827bb624a06c5643d3cf2a18e37972379fbe908c8253ea3f55"
-    sha256 cellar: :any, arm64_golden_gate: "4077a64565ebe2b1ecda45d2e54bd998341d29f9f3701ce029adac7798324ffb"
-    sha256 cellar: :any, arm64_tahoe:       "8971ae5c621c8db1f830771ed3a0f623ac74519973ce2dc7bb79120d847b88e8"
-    sha256 cellar: :any, arm64_sequoia:     "1810e5a10733e98eb54eb24b2cb178b30bee57a815acf78a9834c3320fdf86fd"
-    sha256 cellar: :any, arm64_linux:       "bd7bda945aadce10fb1762fc3307689c909ba9ed0b6352651f075bc34e4a49bb"
-    sha256 cellar: :any, x86_64_linux:      "38df2c847f484c407729b16ce2c739381aebd2babd2d82e99b8000a9643b29a1"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "a48116c55e2a632d297a53661a64f5b4be008991ded14e1c4c8f4a2c1d5dd069"
   end
 
   depends_on "cmake" => :build

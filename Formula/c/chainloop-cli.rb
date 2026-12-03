@@ -12,12 +12,8 @@ class ChainloopCli < Formula
   end
 
   bottle do
-    manifest_sha256 "e1aa1fd77cc852bb5d618e83cc230f6bdb2a4c89d4d2fde026d17b459a8b81a5"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "0c78b0703d64db08844583e995017c752896d6d094b6046527ff3d304a829237"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "0c78b0703d64db08844583e995017c752896d6d094b6046527ff3d304a829237"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "0c78b0703d64db08844583e995017c752896d6d094b6046527ff3d304a829237"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "ee15731c9452e5936c8d1ced6538b44332e91dc68480c959310f75afdcc4fe26"
-    sha256 cellar: :any,                 x86_64_linux:      "67cd607ce9986d5ccff89d16d94f9dac9520a0f6073204c41154b1d9d2146fef"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "b256473f8c62e5a1b79377f2f8cf5c4a3ca97a7e8c000c03d0fb830beec5ee4e"
   end
 
   depends_on "go" => :build

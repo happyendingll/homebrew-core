@@ -8,12 +8,8 @@ class Kafkactl < Formula
   head "https://github.com/deviceinsight/kafkactl.git", branch: "main"
 
   bottle do
-    manifest_sha256 "01da50684f661a17327a1a70ac6f67ea40390a8bc1d377d0aec88ce9e4d77835"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "61711851afebe757bdf9bc3df4e1bdd2c4120de4909c89e8388e47caac569ef2"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "61711851afebe757bdf9bc3df4e1bdd2c4120de4909c89e8388e47caac569ef2"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "61711851afebe757bdf9bc3df4e1bdd2c4120de4909c89e8388e47caac569ef2"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "2a289fb140ac04c1a0157d1eda326684223efa288c4edd388e428b981a2de909"
-    sha256 cellar: :any,                 x86_64_linux:      "38327f65be336d907fb12d5ba67474c9efdb99aa58428633f53ac9078b79926b"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "b2910ca187b90cde5bce019085a82f7549730b1cc1d48b3349173ec22ab9e352"
   end
 
   depends_on "go" => :build

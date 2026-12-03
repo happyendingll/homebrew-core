@@ -10,12 +10,8 @@ class Pulumi < Formula
   no_autobump! because: :bumped_by_upstream
 
   bottle do
-    manifest_sha256 "2eda852bf63ae6b481609ce96450459dff4c806e406a87ba0cc394ccf5968f62"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "d1cf0e35a4f3c97e9eecafad4ad11f80560a034fa92a6ea625ac1abca70e71cc"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "22357f1424c8221d13767fc05eb33112723bba638b455cea0ddf3d55b4eddb36"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "e98f9b48c82cdd282c06d7205294aafcff167e5d0e41aa9381acfa7794b74226"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "7d16a784a95d0f28a29e1cd74cabe130a145a6da5ec67424c5dc030548962d6d"
-    sha256 cellar: :any,                 x86_64_linux:      "c0c66bd6ca51d9571c913f96e2a9a6985391b2e22bc3b71710b7713cfd8c5666"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "458ac10db124e4b15371a8c4cdc7d58f0c3ac2f057aa58db301f0d65852de213"
   end
 
   depends_on "go" => :build

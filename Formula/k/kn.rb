@@ -8,12 +8,8 @@ class Kn < Formula
   head "https://github.com/knative/client.git", branch: "main"
 
   bottle do
-    manifest_sha256 "fbdd831dea833685d1733dd8c30ddc896fb22061adaae9d9a9995839a181e4ac"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a21863e18867ae4bf54f042df5073a777a8b018c8afe0891273c6a3f81bb7af7"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "4a69b108aafe4b98092f4f5a9ddf193b082540514166537c403a2e28d5eec2a7"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "fd366ddce67d97f65f91f35b49de6130f89569b99cbcfd92df59a07553498b57"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "d54930c72ac2259f9dfa486366593f19d476f4b3031abe92707536b272ad27f1"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "1ba92a92a1c8ef330876f458dfdf3eb2ac8ef8111833734a03340ade58d3586f"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "6c4af14c5058ae6b3f1eeb091120a123b3f6fbe3e7b7c991a8a7e709489fb1d8"
   end
 
   depends_on "go" => :build

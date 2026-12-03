@@ -12,12 +12,8 @@ class LivekitCli < Formula
   end
 
   bottle do
-    manifest_sha256 "8205f77d21b1a9ea215c23dc5a859cfb5866572d254de881107984d7e149657b"
-    sha256 cellar: :any, arm64_golden_gate: "fa16803aab79bbcca699697067481d348a8c122d7ce1dba166926bb3231443a5"
-    sha256 cellar: :any, arm64_tahoe:       "c6241360b976410052457618228c620b32df33570defe6b92fcc0e506a75c739"
-    sha256 cellar: :any, arm64_sequoia:     "e5a820718646d6cf3cb26820d35d4356de44b3dbf3053ae9b48fe1520e142dec"
-    sha256 cellar: :any, arm64_linux:       "6c5c332f30c8f7ba134d8c3200049f79f8aadb5ba72b4c83296846074237650a"
-    sha256 cellar: :any, x86_64_linux:      "6d233c76ef147466d97bd69171d40a697de69569837550039c1b383561f8c9e6"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "71aa5f761ae5358813dc71d51620c2e0930307c9adfc712df388aa240116954d"
   end
 
   depends_on "go" => :build

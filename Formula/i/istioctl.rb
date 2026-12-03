@@ -12,12 +12,8 @@ class Istioctl < Formula
   end
 
   bottle do
-    manifest_sha256 "9cdabd1ac4cac78261e9ad5c6064456ba9ed3c07e61fdb961645c9ae7d856c6d"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "35cb39e61dffd9282fc96b8c343b7d0660bdb855bd13e0972931efc091720dd7"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "3b07d1f30fc7af6d7b18eda32c80eb6fa2be05fd25502d59bafe8bcc379041d1"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "6ea623f64c327ac1b6e27f30e218213770577587a071b438687e7ec5351040e2"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "e5d2d955ac59c377d17b6738488b871041afbc371c5f9a8732b2c9d5443946c2"
-    sha256 cellar: :any,                 x86_64_linux:      "936d12368c8536b6d81542e9b5de578b085c17ebd820cc86126be96298c58d73"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "748cc12885af3fcf2fae5feb8718bb32d0f2e457efa6746adf8f33eef55c3f83"
   end
 
   depends_on "go" => :build

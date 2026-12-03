@@ -8,12 +8,8 @@ class Age < Formula
   head "https://github.com/FiloSottile/age.git", branch: "main"
 
   bottle do
-    manifest_sha256 "f29ae7dba8d2da797b5c7406ef6896b2281f7a3e63b4c7fd3f5456af6eeccbe0"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "5b70465cea2b44bb074c7584443c50ce52edac39fa07d5c4593ab585da548dfd"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "5b70465cea2b44bb074c7584443c50ce52edac39fa07d5c4593ab585da548dfd"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "5b70465cea2b44bb074c7584443c50ce52edac39fa07d5c4593ab585da548dfd"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "8b58b470b3d060a61b12edf9c1b6a7280fb2520f0615355bbd0e47c2b80c0e6f"
-    sha256 cellar: :any,                 x86_64_linux:      "820c3c3528b2101ed6bc02ddfc2f50b2e693d2e80ba770fbdee89b78c6f21593"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "4aa818b16dd0b42ef67ff22178a597ccc8d756d0a19ed9de0e153214329a547a"
   end
 
   depends_on "go" => :build

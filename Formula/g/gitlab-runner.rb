@@ -13,12 +13,8 @@ class GitlabRunner < Formula
   end
 
   bottle do
-    manifest_sha256 "a350da19f9a357f11d3dda517e70b561eece2dc486cfa606bcd6bcd4cddca7b6"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "fe8d87cf69648c4f8b981f186ed769d435bbaf8dc3d602dc031092316826342d"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "136b3a58b85b53cd2d35eb30e1e89d04bad6dea7b9d39a20dc1cd47e09464cea"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "9b1cd0b4323794064eb3c1915426d39edb8f85ee80ee3e7fb6562a357e40ae70"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "7c1c65f8a85ad6f71d4504f6ee35ce8bf8f4d577addbe1650415dbca4177092f"
-    sha256 cellar: :any,                 x86_64_linux:      "c706dbc23ef46c0c33f3929814a1435873b1e25f47e28c921167c82a9c253b5d"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "dc68db7bac3812664d221e58264aa651b28c55597c1dc32debfd4f96c379a040"
   end
 
   depends_on "go" => :build

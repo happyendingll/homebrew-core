@@ -7,12 +7,8 @@ class Croc < Formula
   head "https://github.com/schollz/croc.git", branch: "main"
 
   bottle do
-    manifest_sha256 "1972825b66e917ff4fc7d6006f36485d4b9b781180097eb5a0361d51a5cba01b"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "d9d98646da8b0e1c148167b725b9e2104a1371f0b6f464dc112f8eacbd1d0469"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "734ca8839d115228e991dcfe1d52c0e211538a333ab91c3ffbfed74b83c676c6"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "306ab23586d6e2aa81e67fa2d23d5f6e362578b612b80cd0e123cb57ce433b7d"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "81964fc32a3238a7598504fdf205cc42f3f9f538bf08da08ecc5bd513422211f"
-    sha256 cellar: :any,                 x86_64_linux:      "fd401eb2e0bdac096840c11e30f99d2422ae723f5a0aa49b41a4cad08f129287"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "c58c1734ca28173e472a2ef41c8a5ba4ae0ec337242e8e4a26d4c18f50c8e259"
   end
 
   depends_on "go" => :build

@@ -7,12 +7,8 @@ class Infisical < Formula
   head "https://github.com/Infisical/cli.git", branch: "main"
 
   bottle do
-    manifest_sha256 "7fa5fc7c08914a34af09f6651e9574ea936dbf9c048493e8b73e8d77765d6707"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "cff83a6f30fa3cd7f61723c4135022a3bafccb362a4d60814d6321455de8634d"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "cff83a6f30fa3cd7f61723c4135022a3bafccb362a4d60814d6321455de8634d"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "cff83a6f30fa3cd7f61723c4135022a3bafccb362a4d60814d6321455de8634d"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "54512c3bf13e63eba7fcf0ef1c1f629c4dc7ab0ce76e8a2508395c44b747d445"
-    sha256 cellar: :any,                 x86_64_linux:      "9ffd2c3e8a7375982695baecab16c94b4577263679dcc783c027ef4dd6d67943"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "70dfa63e401dd14468fd2f650ed1767d60188c7a4ec3a4ce617a224026d433b1"
   end
 
   depends_on "go" => :build

@@ -6,12 +6,8 @@ class Biber < Formula
   license "Artistic-2.0"
 
   bottle do
-    manifest_sha256 "8609c8e90c30e8899c9b391487a76c49e709fd6e0a6537a722a9b6de581c2d5a"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "4d9a3cba9db29ad95cae461d4e8fe02b732e648ea7e01251eda1c3a9596abbcf"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "75c133405e7e717fa4dee77575a1a3c4fe4ceccfef3997c158ad9da16d1de6a5"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "78ccad946b1fb529635334c3c0471f7edd65ab4864d2b43ed6eec66ad65ba57b"
-    sha256 cellar: :any,                 arm64_linux:       "ceaa259a87bad94244d1f5530b6196f5beeb7022f9628b33dfb3c08e2c9666a1"
-    sha256 cellar: :any,                 x86_64_linux:      "205304691068555ba12e8b358961cb3c815b5e1e40850c0f80ea5d3b69f26642"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "7306130b75f366aed00dbcd937af1ae2d1bc55cdd4f86f5043b48ffae7f50fe3"
   end
 
   depends_on "pkgconf" => :build

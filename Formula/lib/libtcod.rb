@@ -11,12 +11,8 @@ class Libtcod < Formula
   ]
 
   bottle do
-    manifest_sha256 "a11f9849ac7622773aff5e1a67d8f81304e5dccc267725e80b36325e7ad55710"
-    sha256 cellar: :any, arm64_golden_gate: "395eea533fc4d3de1db4ca4c7d20473120507b6311e95dd3ce714e6023b6dc18"
-    sha256 cellar: :any, arm64_tahoe:       "d47ae59d120ce91199e4f5515980f2176feea2f506986895c83e144b41e6e8f0"
-    sha256 cellar: :any, arm64_sequoia:     "a165d8bb8d83df0068fff71b21485181d2d6fd6213b783424046153979d987cc"
-    sha256 cellar: :any, arm64_linux:       "e643ebe88e3a1c079fe89094b34d30683a0d03cd387f42e8437326befae22cdd"
-    sha256 cellar: :any, x86_64_linux:      "360b2be4c98785ce43c27ce347a232ccafea12a22b42bb65ee932a955772d8ed"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "1608729cce5f6dec0fa5da8a3d6d9890b0fc6ea12366f891e99ad20e60d91332"
   end
 
   depends_on "cmake" => :build

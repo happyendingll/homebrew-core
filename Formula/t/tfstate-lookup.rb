@@ -6,12 +6,8 @@ class TfstateLookup < Formula
   license "MPL-2.0"
 
   bottle do
-    manifest_sha256 "d9f32ecd7d37b90769365fd587290323bf25720649f068dbc6d9f1a1598e1576"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "b2b242dd5798c3a938216c1d10d5e5b41c560752db9dc4e50ee81a2d261f739e"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "b2b242dd5798c3a938216c1d10d5e5b41c560752db9dc4e50ee81a2d261f739e"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "b2b242dd5798c3a938216c1d10d5e5b41c560752db9dc4e50ee81a2d261f739e"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "389af523302bbb9d63c26e615d7b40d51917ae3062c5a1568158741132238897"
-    sha256 cellar: :any,                 x86_64_linux:      "a67651bdef152ac9fae9470c7e98ac85abea224108e916b6dac21e87c9e3524a"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "b843cba51dc05fb7755e2f3e6f82f0195b4e96933523dd5696911290739525a6"
   end
 
   depends_on "go" => :build

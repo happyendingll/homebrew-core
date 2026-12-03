@@ -15,12 +15,8 @@ class Apko < Formula
   end
 
   bottle do
-    manifest_sha256 "6a82a58cca6ad6d3863d7e44ad71ed5f5a2cc57a58bfbcf062e8d56871f03d71"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a9a8c7602dcdaa06c93b71667ed56e9d9dc5dbc8452b49ddccbba4044e8fdbc5"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "86a0b2deef97cfccc239aa42213162681fc56905236304a747bc0b2854372129"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "dccb053c0a3a1b758a91f530549ad7b10f21fff04ae475116de7e05e9fb1797c"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "67567340f1eee246c7bdcf75d2f20abebe5c08955b62e04f7d69ae085de35bf1"
-    sha256 cellar: :any,                 x86_64_linux:      "50db7bbb3da5ee13f7d4e09dfe0b8cf84ee0907012c755922bed9dcb2783982c"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "f08222c5f185e56b8459865a0f2ad912cad20afa31d980a6aea7d170ac4bc2c4"
   end
 
   depends_on "go" => :build

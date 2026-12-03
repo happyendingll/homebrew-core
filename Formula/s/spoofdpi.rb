@@ -15,12 +15,8 @@ class Spoofdpi < Formula
   end
 
   bottle do
-    manifest_sha256 "929404c4deb21f0f1580b9d6498ea3bf9c213bb5a10855a8a69f4b33f9d0e5c0"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "dcf2fc083a4efe942255b5f4b2f214607136da0577cdfb4ec52c7672a19077a0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "6c7ba0bd4a94ae4c5baffac847ffc87a2a41eef45482b64bf03a1b2c10325fe9"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "c87bddfb467d5d38a55e27cae446ccc08294db8a0329e05e8e2fba7b2b3f76ff"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "c5703f13c24a8cfc8fef37404371d7550acffe70fbcc87d80561dfacd07d4df8"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "4deaeae33c940161d66b58d136d2ac8dfaf4604984889d6ff3f71e7f760dfbda"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "8a172089a18c435f776098bcf49c99369bd5c5a630f82dcb05b9bd68caee9389"
   end
 
   depends_on "go" => :build

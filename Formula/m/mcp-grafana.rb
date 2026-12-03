@@ -7,12 +7,8 @@ class McpGrafana < Formula
   head "https://github.com/grafana/mcp-grafana.git", branch: "main"
 
   bottle do
-    manifest_sha256 "f8bd1e2013163f868f322c2272e3bee444d6539d4731e92b8f8a0e00807e61a2"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "7ba33de841cde117624665a50b10351b44ee6fe50ba22effe1134809ffef21be"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "ea71424e9760600300ca74f098892bd328420bf003823b4aa7b3edeaf5222ec1"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "ad30d10ceef18a6145f1cda8b64fb860be93f217d259607ebdfb642dcdcc4de3"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "d5f7da47581360266e2d0a60dc5c3106cfe13e8d5b26c91ad2d7f488a22a2981"
-    sha256 cellar: :any,                 x86_64_linux:      "a263110c9fc9a9f918dc2635b299db3471a6cf194ef625aece1bd85092b54643"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "7d550e8bc03311fef209424f05cb8a7ef972c12a9ebd415268fccc00f7eeb874"
   end
 
   depends_on "go" => :build

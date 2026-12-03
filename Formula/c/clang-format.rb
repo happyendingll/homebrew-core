@@ -15,12 +15,8 @@ class ClangFormat < Formula
   end
 
   bottle do
-    manifest_sha256 "a5e1231562eb4573df5ec5a8aadba8e9f7e3e0d34dcc58ce4f32a0377e1f6b25"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "89613fa9e758bd544f16b2bb79b7520bf51eac5fc27c8f48e0ed3349fe89b31a"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "3c5c0fe4d62df71721c82443a4fadea2a68196af8d11e613fecfc8ecac2b5341"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "d912b4c57817fe2f0829193b6c3d97cb9b84db804b155ca39d91b185c733f0ea"
-    sha256 cellar: :any,                 arm64_linux:       "7de4d69fcaa55b09486a3ef401441f5f8827036c2e7685e2c3f17c583e5bfd60"
-    sha256 cellar: :any,                 x86_64_linux:      "c5b19e73f21c5e8995c8b02ec54554d0f87aa3d0e553672557cc4903f52ba3e6"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "481c14c1d3a8af23b551051cef1ebcad0bd62b84007c5704b467cca1da27cade"
   end
 
   depends_on "cmake" => :build

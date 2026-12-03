@@ -7,12 +7,8 @@ class Katana < Formula
   head "https://github.com/projectdiscovery/katana.git", branch: "dev"
 
   bottle do
-    manifest_sha256 "d75f519582687691a1ca2cdafafad1a176adea054e763d57d7a57596f9b4745c"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "070657f463989108a01e4f29c34af353a109ca6920a732eb44b6525d048be119"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "070657f463989108a01e4f29c34af353a109ca6920a732eb44b6525d048be119"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "070657f463989108a01e4f29c34af353a109ca6920a732eb44b6525d048be119"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "95e821f806a55f478e9b01521235be08ef9d1cde799fd52d16eaa511ab55ccfb"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "afdb9f0b997bf83b1135c8f449d6639549d4e413cd3d29e2541fe8f1c3643f0c"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "b79b340cc9c0e2c44b4c3e1babfb6c652b76b744a9b98ef942accc0824a7d74d"
   end
 
   depends_on "go" => :build

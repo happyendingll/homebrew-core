@@ -11,12 +11,8 @@ class Glab < Formula
   no_autobump! because: :bumped_by_upstream
 
   bottle do
-    manifest_sha256 "c0f0631b294fd8da3bc885a7b4b47902d600df505e51625e50fb98a1075ba5ad"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "c9ba5c2bece25567e198f45c8620bbb9df5aec7473464914da6322d01364bb03"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "c9ba5c2bece25567e198f45c8620bbb9df5aec7473464914da6322d01364bb03"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "c9ba5c2bece25567e198f45c8620bbb9df5aec7473464914da6322d01364bb03"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "5f1d1b20a13cdc4d92a79ae1b4e3001f380299a41dbba97a9b1cfeae0e34caaa"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "90886e6de3c61092b7b6199caa3222431992bb36189851292618ee8d1a44c49b"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "6a17ce7fb858c1ebe10b9266a67a1fc20f287589b2083bc2f46f633fe0b27ce6"
   end
 
   depends_on "go" => :build

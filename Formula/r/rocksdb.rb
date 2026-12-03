@@ -8,12 +8,8 @@ class Rocksdb < Formula
   head "https://github.com/meta/rocksdb.git", branch: "main"
 
   bottle do
-    manifest_sha256 "43679f73c9981c4714ecf0381977ef7756ef9ead177725d6fc0bad3d73534750"
-    sha256 cellar: :any, arm64_golden_gate: "68a4e1cc4542ff4f9c33f470b76c89fd5060b1fdcf7ff469f59b8e21ad4f5af4"
-    sha256 cellar: :any, arm64_tahoe:       "d1cf08a2b651bd4480d87f75742101975ff3d1c4985a35ab75c5f22fb1fb4f9f"
-    sha256 cellar: :any, arm64_sequoia:     "6c53838d5748decd884868eb876cbb7448ff7abff1d42213b3ba205e1b3a2833"
-    sha256 cellar: :any, arm64_linux:       "df2c3193a7799e912a354dca0c29cc382b1dfd5f75b3f12c84754ebaaf6c9ad9"
-    sha256 cellar: :any, x86_64_linux:      "fd3c8cf976f281657c4cd562f94e14386c1f36f98cf3831319cdb747ddd5b875"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "1d1339a3c767bf06d86e67995307da29d9b1993fce46fd8a79668cabcb160718"
   end
 
   depends_on "cmake" => :build

@@ -7,12 +7,8 @@ class GooseLang < Formula
   head "https://github.com/aardappel/goose.git", branch: "master"
 
   bottle do
-    manifest_sha256 "f4dc3ef5e2347acbb1d5984e84d6a04761277af47db3babe87f38dcf799234c4"
-    sha256 arm64_golden_gate: "dca0dc8f7ccfe5d2257f0eb0652119e40719556156c03128f8505682041e3f56"
-    sha256 arm64_tahoe:       "2eb0cc46dd879586d418a6075654c988652fb05fb126f23c56eecf0850d01711"
-    sha256 arm64_sequoia:     "4d098c0a06350454218c6163700f42d219039b825382f53e402160902fae1cb6"
-    sha256 arm64_linux:       "c600d7d95d5b5f7b4f9893b076f66182873bd014debc33f5f6a2d68f8de677e0"
-    sha256 x86_64_linux:      "e12be830593ecb3b3dec8f02fe66bce9442e23472ae7a5c546612214baa46215"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 sequoia: "026c44579a8154e5f754a22cb0d3e990600c0a245e6f2c373e6ffd21fd61256c"
   end
 
   depends_on "cmake" => :build

@@ -7,12 +7,8 @@ class Libcbor < Formula
   compatibility_version 3
 
   bottle do
-    manifest_sha256 "22ab9a646e843a0eb4470366c341979dde4c4f6c487fbbfcd23cbceddb663c2f"
-    sha256 cellar: :any, arm64_golden_gate: "c33676bdb94b36db66c14ec4bdc3e7256c7bebc3a1f8ae0759ae13ceb075f78c"
-    sha256 cellar: :any, arm64_tahoe:       "505d0cbe465fd0b1ca7771477061ab984cefe943bb798a73b4d205546aaac947"
-    sha256 cellar: :any, arm64_sequoia:     "756f13000e889e809db55d603e533796e971eff2a0065eec144aaa5373eac163"
-    sha256 cellar: :any, arm64_linux:       "340aebf61e96d7bd1a62d72ea18792f668549f0dbe14959d1ef17c9c6cfaba0b"
-    sha256 cellar: :any, x86_64_linux:      "1109fe4ee9e59e97ec27aa8a3bb69cb06bdfcaffbe79768c21a868720a6c5e81"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any, sequoia: "2ab76d11eb467d18329bbb668ff9e12d5b8c1c40f3df42b568cd103690df8700"
   end
 
   depends_on "cmake" => :build
