@@ -12,12 +12,8 @@ class WasiRuntimes < Formula
   end
 
   bottle do
-    manifest_sha256 "8fff4add184a34ebebeff7592f9d636db52c66f5a632b47ef1d821de490838e4"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "3ae7cf16a5026f6d330e49ff712a8b731b56f03c1393e6e823000cc0cbe63010"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "3ae7cf16a5026f6d330e49ff712a8b731b56f03c1393e6e823000cc0cbe63010"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "3ae7cf16a5026f6d330e49ff712a8b731b56f03c1393e6e823000cc0cbe63010"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "66c3b3c7bdd3e44c02f17553e0082e2af1b8b2abf3e82cec4995e60666ff74b8"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "cfbbd408c2e6f70aafd902c1901e8349b0f0a6ec834a49235fd8e820ad5aa856"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
+    sha256 cellar: :any_skip_relocation, sequoia: "270d30ad53affbc4ffea0e75407da1f4a533f436e1de37e37e81906cc83c8313"
   end
 
   depends_on "cmake" => :build
