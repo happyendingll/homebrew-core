@@ -1,8 +1,8 @@
 class VespaCli < Formula
   desc "Command-line tool for Vespa.ai"
   homepage "https://vespa.ai"
-  url "https://github.com/vespa-engine/vespa/archive/refs/tags/v8.796.11.tar.gz"
-  sha256 "719b6a7cb7a20c337fbad87ae732ce231c1584f004d5b3bb219c91304012481a"
+  url "https://github.com/vespa-engine/vespa/archive/refs/tags/v8.797.12.tar.gz"
+  sha256 "159802582d739c27e669a0cbb5cde9bfd4e7a178146c5f1157a23780fd88f0c0"
   license "Apache-2.0"
 
   livecheck do
@@ -12,8 +12,12 @@ class VespaCli < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "10a53a96ea828a1d167d2b25259ac34ebbeb0322bf951dc7ddb804d196605f81"
+    manifest_sha256 "1e13b9c3cde3bc632616e3020129e2219f69dbb9d3ec78ce5e075b2ba531b66a"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "04de386876d824f0d109b8d8f211db9ed9500b70ba4b563558f8234c6a85406d"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "9d734c84b7ec9a8abab2482b3b3d199f4a3d273b44921743855efd725f8cf7df"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "9a8ff4195f08cb24681b142d10d9b0ffde725712c2bd3bead11b296f62d50372"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "50e962b4f698953f7afafb83898560e1910d796dadb3b8029defc5a43a0e8d04"
+    sha256 cellar: :any,                 x86_64_linux:      "7ace5208ad3d3127ffb0950cac3b8a8fdf1d162b1ddfc74266b624752a2c46a7"
   end
 
   depends_on "go" => :build

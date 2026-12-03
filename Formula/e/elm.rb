@@ -6,6 +6,14 @@ class Elm < Formula
   license "BSD-3-Clause"
   compatibility_version 1
 
+  # Upstream creates releases that use a stable tag (e.g., `v1.2.3`) but are
+  # labeled as "pre-release" on GitHub before the version is released, so it's
+  # necessary to use the `GithubLatest` strategy.
+  livecheck do
+    url :stable
+    strategy :github_latest
+  end
+
   bottle do
     root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
     sha256 cellar: :any, sequoia: "ae9447b3c1f0ecafc4a33e28479eb8286a98420844750228775dce0bc59b7b60"

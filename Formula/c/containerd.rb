@@ -1,14 +1,18 @@
 class Containerd < Formula
   desc "Open and reliable container runtime"
   homepage "https://containerd.io"
-  url "https://github.com/containerd/containerd/archive/refs/tags/v2.4.2.tar.gz"
-  sha256 "02cbbecd0ef78a521d124afa791b843ba5458ef206e1f7f017999ff45c80c0b4"
+  url "https://github.com/containerd/containerd/archive/refs/tags/v2.4.3.tar.gz"
+  sha256 "8358a8a09b482f86dd16398503ec76841bb8ea9bc6facc3322d83a55fbd6dac4"
   license "Apache-2.0"
   compatibility_version 1
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-3"
-    sha256 cellar: :any_skip_relocation, sequoia: "cc7a41a1cc7ad4315787318df9b87023d42faefb5391c6da30dd9b6d8f56a35c"
+    manifest_sha256 "e7d560835eaaf8c0228fa2c37167abb192be8d990347bee5ebd71d5c6c19be3e"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "472a8189b78e2c49380955c687145595c4b5d92bbde20529ae794526c89b5f31"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "2d508bc74a76d8739d9bb9b4d6cfe04399d2e77c62c266beaa0f3b8e3669fd85"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "72bbdf6d8b27dd8dce5b3bd556e11961ff1a78655796b6297f504499b3a67d6b"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "ca9230db970d5669c3e7fe959be253a41c0dbd94f1e1ae4fd8e439271debd2db"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "d218742d30f9d3218099fc24446fc9aabb670cf5e3bb919e8c9e751a15b81644"
   end
 
   depends_on "go" => :build

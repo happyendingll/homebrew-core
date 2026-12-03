@@ -1,8 +1,8 @@
 class TwoMs < Formula
   desc "Detect secrets in files and communication platforms"
   homepage "https://github.com/Checkmarx/2ms"
-  url "https://github.com/Checkmarx/2ms/archive/refs/tags/v5.4.0.tar.gz"
-  sha256 "392938f0a55a0fcb30c537700d1b0ba37659d09bd52fac045d49e78248e17868"
+  url "https://github.com/Checkmarx/2ms/archive/refs/tags/v5.5.0.tar.gz"
+  sha256 "bad23605777320752dc96b73ea914dffa6cbe968ddcf4518287a5c4b35e75ed8"
   license "Apache-2.0"
   head "https://github.com/Checkmarx/2ms.git", branch: "master"
 
@@ -12,8 +12,12 @@ class TwoMs < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-2"
-    sha256 cellar: :any_skip_relocation, sequoia: "8ff26dc2f194955749e0d8cb3adefe572e94ce20422410eca92f3d7bbdb2c784"
+    manifest_sha256 "cd9d46f998b18aeef076d333bb7d3cfa3976d078716129e1ada42846f01b19d9"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "012ca37ed891e021495546a6505aec857ae3911c26fc0bab4c7126a40636b3b0"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "a154238707ecbd87800e1830fe05264dc9110e245dc2e66e9f1da8896fb83b7a"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "5c69a4c16c6ea8516d7a9e3e449d053ea1ecbfeb34dfa361f7c42950c6e2ee1c"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "507e2005a0ddef06d4efeecf660be6fa29660d9d7f95512ff98f7356ca1ab23f"
+    sha256 cellar: :any,                 x86_64_linux:      "0c770203858b422542ff2a0d6a42fe2a5a83fcd45a6a46c6352dc267b45deb0d"
   end
 
   depends_on "go" => :build

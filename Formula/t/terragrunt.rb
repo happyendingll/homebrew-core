@@ -1,8 +1,8 @@
 class Terragrunt < Formula
   desc "Thin wrapper for Terraform e.g. for locking state"
   homepage "https://terragrunt.gruntwork.io/"
-  url "https://github.com/gruntwork-io/terragrunt/archive/refs/tags/v1.2.3.tar.gz"
-  sha256 "4f80482960f2ebbde94a0471e8fb0e805046ef31ef2f6c04716502bcef81a180"
+  url "https://github.com/gruntwork-io/terragrunt/archive/refs/tags/v1.2.4.tar.gz"
+  sha256 "95c3b378e3a11199c35a6914464c5727a1bd45591b44dd4ffa3dc3957c798109"
   license "MIT"
   head "https://github.com/gruntwork-io/terragrunt.git", branch: "main"
   # Upstream creates releases that use a stable tag (e.g., `v1.2.3`) but are
@@ -14,8 +14,12 @@ class Terragrunt < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "1de49a4a08807dc6b3ae019090912cc1b1e671e8a94fb6b26022ebb6b15288ee"
+    manifest_sha256 "bd35a91272a04b4af0a964cee0a10758f3e272cd140e022d9d36e76e0cc8c635"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "99f37080f947e1f44c1e602aaa3d28aa461982bfcd2bf3543c49bf99a03eedd7"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "99f37080f947e1f44c1e602aaa3d28aa461982bfcd2bf3543c49bf99a03eedd7"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "99f37080f947e1f44c1e602aaa3d28aa461982bfcd2bf3543c49bf99a03eedd7"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "fce766f0802b2be254b607497888f1f381dfc8eea9189599cc4c6ba09aafdb48"
+    sha256 cellar: :any,                 x86_64_linux:      "d8c1013af125fdbada83676a700efca42c8016692fc0f3a059b9ad8af7caac96"
   end
 
   depends_on "go" => :build

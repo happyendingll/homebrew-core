@@ -3,8 +3,8 @@
 class Mercurial < Formula
   desc "Scalable distributed version control system"
   homepage "https://mercurial-scm.org/"
-  url "https://www.mercurial-scm.org/release/mercurial-7.2.5.tar.gz"
-  sha256 "717da551ddd9feb301454cd9a24623122c15d5d1929a55b71afd8ae0c0b9e239"
+  url "https://www.mercurial-scm.org/release/mercurial-7.2.6.tar.gz"
+  sha256 "925cae0dda1a97406ef999e53c92a1d18ef375add42e2d35415bf48115a31799"
   license "GPL-2.0-or-later"
   compatibility_version 1
 
@@ -14,8 +14,12 @@ class Mercurial < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 sequoia: "5b84aae36bf482a9d2161428898696df9d52458101064338e074075b71deb3eb"
+    manifest_sha256 "a21fd68e3bf3718359c367c78ddec8b6f6256975b6b9a84503eecfb1fcd7f7bd"
+    sha256 arm64_golden_gate: "340a403c6f3565f55e4aa66bc3ffa2168e3eebdb302658d824931b3dff148deb"
+    sha256 arm64_tahoe:       "a0be301fbd844b7b21bf2708a26df58ddd4b71e60577fb6cc2c6d7be71e1dc92"
+    sha256 arm64_sequoia:     "d785fc477be2744916fa144b7062160cb432b0a5b098a0cc30e0900abd9b4ba5"
+    sha256 arm64_linux:       "d120e887b7e2de18324c4211624c7a2477f757977b26a10b3d1ce3de1791faaf"
+    sha256 x86_64_linux:      "d6eb02d35bb8261964b836009bc49cee83a722e776455f6d39dcf6283e57093f"
   end
 
   depends_on "python@3.15"

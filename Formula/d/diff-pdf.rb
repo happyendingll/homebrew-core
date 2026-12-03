@@ -6,6 +6,12 @@ class DiffPdf < Formula
   license "GPL-2.0-or-later"
   revision 1
 
+  # Releases are created as GitHub pre-releases and promoted later
+  livecheck do
+    url :stable
+    strategy :github_latest
+  end
+
   bottle do
     root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-2"
     sha256 cellar: :any, sequoia: "763eeb43f2bdab5e33f29fcee201b790616ff1d3ba90fbbcd89eb770d4dad391"

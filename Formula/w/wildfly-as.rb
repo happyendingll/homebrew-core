@@ -1,8 +1,8 @@
 class WildflyAs < Formula
   desc "Managed application runtime for building applications"
   homepage "https://www.wildfly.org/"
-  url "https://github.com/wildfly/wildfly/releases/download/42.0.0.Final/wildfly-42.0.0.Final.tar.gz"
-  sha256 "6c2e50b8f3e2c0c3ad8f5241e18276f12bfd3e6e37b750e3fe1d6ce1dd2800ce"
+  url "https://github.com/wildfly/wildfly/releases/download/42.0.1.Final/wildfly-42.0.1.Final.tar.gz"
+  sha256 "c481c58b9e090fa34e3e06ebe5fea56b8dd2793fc7afc76757818b5e01a6cdc5"
   license "Apache-2.0"
 
   livecheck do
@@ -11,8 +11,12 @@ class WildflyAs < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-4"
-    sha256 cellar: :any, sequoia: "f3db4f1132fa7eb268e002796542ff1952bb96cadd64f861ae6b046cd8be2c4e"
+    manifest_sha256 "91511f83fc684e6bf76216ec102855c65ab093f15ed0a0d23cec860282fcc844"
+    sha256 cellar: :any, arm64_golden_gate: "319abed16ca975a70e814b28d2898217106b41df47580e7540d54450a94ddf2a"
+    sha256 cellar: :any, arm64_tahoe:       "d18e490db9c6c94866136f2d54ddc590809b1f4e149409496860e8430b6df59a"
+    sha256 cellar: :any, arm64_sequoia:     "06b3229fc10aa2085492fd10c11fde321e086155bdd3779740019e68a72e5a80"
+    sha256 cellar: :any, arm64_linux:       "c797dfe491cd614b3a364166af0eb4f5578414ad454d75b20e1bfe261cc5bf96"
+    sha256 cellar: :any, x86_64_linux:      "1ef925052a6d25447ac3dc73e2a409bfebbd1ae46c1ebfbe7a08c89a41bd89d0"
   end
 
   depends_on "autoconf" => :build
@@ -39,8 +43,8 @@ class WildflyAs < Formula
   end
 
   resource "netty" do
-    url "https://github.com/netty/netty/archive/refs/tags/netty-4.1.139.Final.tar.gz"
-    sha256 "eb1da5afe6042b6a2c4a0dfe7cdd20afacffdf9d855a7ec802202e1ac44392d5"
+    url "https://github.com/netty/netty/archive/refs/tags/netty-4.1.141.Final.tar.gz"
+    sha256 "b0385c1683cc738e978fdcae07b605c09ef49877d2dabecc02d70f5e5a12135c"
 
     livecheck do
       url "https://raw.githubusercontent.com/wildfly/wildfly/refs/tags/#{LATEST_VERSION}.Final/pom.xml"
