@@ -1,14 +1,18 @@
 class Libcbor < Formula
   desc "CBOR protocol implementation for C and others"
   homepage "https://github.com/PJK/libcbor"
-  url "https://github.com/PJK/libcbor/archive/refs/tags/v0.15.0.tar.gz"
-  sha256 "c94145d3c22e67cff9a3325dc036b4545a49a42231553995be4947d52cf2ef57"
+  url "https://github.com/PJK/libcbor/archive/refs/tags/v0.15.1.tar.gz"
+  sha256 "c91d9ecbb5c85a019a0529350e5fc6c9b93375f39ae16b337059ca4fa520bc53"
   license "MIT"
   compatibility_version 3
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 cellar: :any, sequoia: "1b10d360b5abee3e36844c2955836c292bb73d3542a654e655d08f6c530d95ae"
+    manifest_sha256 "22ab9a646e843a0eb4470366c341979dde4c4f6c487fbbfcd23cbceddb663c2f"
+    sha256 cellar: :any, arm64_golden_gate: "c33676bdb94b36db66c14ec4bdc3e7256c7bebc3a1f8ae0759ae13ceb075f78c"
+    sha256 cellar: :any, arm64_tahoe:       "505d0cbe465fd0b1ca7771477061ab984cefe943bb798a73b4d205546aaac947"
+    sha256 cellar: :any, arm64_sequoia:     "756f13000e889e809db55d603e533796e971eff2a0065eec144aaa5373eac163"
+    sha256 cellar: :any, arm64_linux:       "340aebf61e96d7bd1a62d72ea18792f668549f0dbe14959d1ef17c9c6cfaba0b"
+    sha256 cellar: :any, x86_64_linux:      "1109fe4ee9e59e97ec27aa8a3bb69cb06bdfcaffbe79768c21a868720a6c5e81"
   end
 
   depends_on "cmake" => :build

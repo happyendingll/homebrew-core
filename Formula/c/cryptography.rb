@@ -1,16 +1,19 @@
 class Cryptography < Formula
   desc "Cryptographic recipes and primitives for Python"
   homepage "https://cryptography.io/en/latest/"
-  url "https://files.pythonhosted.org/packages/9d/af/182eb91b0df3fe75c4d9f26fe70684569566745f6ba7e5c9c73a862c5252/cryptography-50.0.2.tar.gz"
-  sha256 "7b46165bb56eb4704e2eaaf86f3c940d19154535d9b0ca7d6d590b04060e00d5"
+  url "https://files.pythonhosted.org/packages/11/47/8efef61675188cc7d2c2aa1198510e945f09da25be72865373a39fc6e8d6/cryptography-51.0.0.tar.gz"
+  sha256 "e0de4d4939458eb3e8efac86b398959959930babc6931572792f9ba8e5c5d47d"
   license any_of: ["Apache-2.0", "BSD-3-Clause"]
-  revision 2
   compatibility_version 2
   head "https://github.com/pyca/cryptography.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-2"
-    sha256 cellar: :any, sequoia: "7b9cc472990175b39131852a91cc3927e4dc8d31e60f4d83e33b596031c83e27"
+    manifest_sha256 "961e46ed859727966fb04354c52716266c34ac38a84c76d24c72d2993061a5ec"
+    sha256 cellar: :any, arm64_golden_gate: "febd08d47b5538973cd969f60e0a032beeb1d8ee8832d2096e568bf8df65b3a1"
+    sha256 cellar: :any, arm64_tahoe:       "5cf537c89a2d6e1dd4e88de89431faa57b812558fb03fcb476af04e6edf9c4f5"
+    sha256 cellar: :any, arm64_sequoia:     "793bfe5f115e3e690d1f582e3d2934feb470ed330883ba2a2b6009bad9f848a9"
+    sha256 cellar: :any, arm64_linux:       "4d438e5956a1f243ce61e47902fac6a89ea60447e6fd8f986eb88b74d2ff7b48"
+    sha256 cellar: :any, x86_64_linux:      "14f245692e8e3ecde75a5618adfdde98ae7d4e3732654c5289f592ab51764f73"
   end
 
   depends_on "maturin" => :build

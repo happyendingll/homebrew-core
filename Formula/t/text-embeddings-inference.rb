@@ -5,6 +5,14 @@ class TextEmbeddingsInference < Formula
   sha256 "bc1d4708e0bcbb84e03f011ff54ad9aeed8fb353bc655638eaec8df7abccd4cb"
   license "Apache-2.0"
 
+  # There can be a notable gap between when a version is tagged and a
+  # corresponding release is created, so we check the "latest" release instead
+  # of the Git tags.
+  livecheck do
+    url :stable
+    strategy :github_latest
+  end
+
   bottle do
     root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
     sha256 cellar: :any_skip_relocation, sequoia: "49f2bd09d603c3d9bfaba24a63ad8291090d3929e1e0544bcd217207b88ce217"

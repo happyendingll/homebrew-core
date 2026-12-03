@@ -1,9 +1,9 @@
 class Wireshark < Formula
   desc "Network analyzer and capture tool - without graphical user interface"
   homepage "https://www.wireshark.org"
-  url "https://www.wireshark.org/download/src/all-versions/wireshark-4.6.10.tar.xz"
-  mirror "https://1.eu.dl.wireshark.org/src/all-versions/wireshark-4.6.10.tar.xz"
-  sha256 "268f41bdf8acee561b670217cf6ea74cf9e779477543e59f92f1cd00294a03dd"
+  url "https://www.wireshark.org/download/src/all-versions/wireshark-5.0.0.tar.xz"
+  mirror "https://1.eu.dl.wireshark.org/src/all-versions/wireshark-5.0.0.tar.xz"
+  sha256 "59d896be406d75f1d2e43d461f9804ffcba6218242a8a1fd4bb2cfda3f1e2b8a"
   license "GPL-2.0-or-later"
   compatibility_version 1
   head "https://gitlab.com/wireshark/wireshark.git", branch: "master"
@@ -16,8 +16,12 @@ class Wireshark < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 sequoia: "3f998ddc02c575f47b1d0484b28a69f60177a1e89307774d78c1ee902fbf8528"
+    manifest_sha256 "9f765d67f033492321b5a60aa1ad613d56cf7e575ac6bff5c1686d9a16995b15"
+    sha256               arm64_golden_gate: "234c138a55829380e515afe9a56b78f3223bf4ced7a8552afeb44b212074b97f"
+    sha256               arm64_tahoe:       "eed571819be6897b7c75fc79e4ff595eedac577ff6d3e7e95db861d2bf4e16b3"
+    sha256               arm64_sequoia:     "c1de54e6121544345a49f76f259a949e213129dc4842930e5fbea12a19cecf99"
+    sha256               arm64_linux:       "1a570beb1466cfe6f78d5e3ff9f6a9567d0dc8b7098a64538ded1d57aea1faab"
+    sha256 cellar: :any, x86_64_linux:      "b4166ca36da849345f57177be1ddfc6dfd5b7c333257afdec90b1bc9c8e9a39d"
   end
 
   depends_on "cmake" => :build

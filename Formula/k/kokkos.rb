@@ -1,8 +1,8 @@
 class Kokkos < Formula
   desc "C++ Performance Portability Ecosystem for parallel execution and abstraction"
   homepage "https://kokkos.org"
-  url "https://github.com/kokkos/kokkos/releases/download/5.3.0/kokkos-5.3.0.tar.gz"
-  sha256 "f1875cacec93d4d4cbd6f391a38994abb67ccffea5ecee2b4be7a8191941ef88"
+  url "https://github.com/kokkos/kokkos/releases/download/5.3.1/kokkos-5.3.1.tar.gz"
+  sha256 "7b0f5499a9543ceb2d3741f5c7f07e02821bf1954499ded4d4223054953f8998"
   license "Apache-2.0"
   compatibility_version 2
   head "https://github.com/kokkos/kokkos.git", branch: "develop"
@@ -13,8 +13,12 @@ class Kokkos < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 cellar: :any, sequoia: "ae1395c114dc240b020e097283dc7d22f00fb62575e05fd9ab37ffb64e1d1688"
+    manifest_sha256 "a5ddbf0e4eed31827bb624a06c5643d3cf2a18e37972379fbe908c8253ea3f55"
+    sha256 cellar: :any, arm64_golden_gate: "4077a64565ebe2b1ecda45d2e54bd998341d29f9f3701ce029adac7798324ffb"
+    sha256 cellar: :any, arm64_tahoe:       "8971ae5c621c8db1f830771ed3a0f623ac74519973ce2dc7bb79120d847b88e8"
+    sha256 cellar: :any, arm64_sequoia:     "1810e5a10733e98eb54eb24b2cb178b30bee57a815acf78a9834c3320fdf86fd"
+    sha256 cellar: :any, arm64_linux:       "bd7bda945aadce10fb1762fc3307689c909ba9ed0b6352651f075bc34e4a49bb"
+    sha256 cellar: :any, x86_64_linux:      "38df2c847f484c407729b16ce2c739381aebd2babd2d82e99b8000a9643b29a1"
   end
 
   depends_on "cmake" => :build

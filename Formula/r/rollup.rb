@@ -1,13 +1,17 @@
 class Rollup < Formula
   desc "Next-generation ES module bundler"
   homepage "https://rollupjs.org/"
-  url "https://registry.npmjs.org/rollup/-/rollup-4.69.1.tgz"
-  sha256 "a902318be608d657768e083371fc5b39d80baafab6952276f670c2ecbd7438f6"
+  url "https://registry.npmjs.org/rollup/-/rollup-4.69.2.tgz"
+  sha256 "5c4d402b94f393754f897e5a9614d1d4a95f7b3ce53c38ab895be35bdb733749"
   license all_of: ["ISC", "MIT"]
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any, sequoia: "2b53d4bb50c5db24d885728c3852650691130ad28b9c6fca10331456ba6a89e5"
+    manifest_sha256 "3e98a6cdfad396bc2420d557395e88deba8a316c4c6d387cb88daca79777337a"
+    sha256 cellar: :any,                 arm64_golden_gate: "910b6ddc805dea1ce8e367bbe9252337584f2e59cf728410335a9e19aab1afcd"
+    sha256 cellar: :any,                 arm64_tahoe:       "910b6ddc805dea1ce8e367bbe9252337584f2e59cf728410335a9e19aab1afcd"
+    sha256 cellar: :any,                 arm64_sequoia:     "910b6ddc805dea1ce8e367bbe9252337584f2e59cf728410335a9e19aab1afcd"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "b8b2a82fce3f95e016a32b5fba01515071c5c8e6a67762ee3ae2da313aa42042"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "f0de46f92293ec0bf950d8404560ebfb4bf8798c566d17a763ddaf9fb7675072"
   end
 
   depends_on "node"

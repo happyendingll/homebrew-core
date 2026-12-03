@@ -1,8 +1,8 @@
 class Ethereum < Formula
   desc "Official Go implementation of the Ethereum protocol"
   homepage "https://geth.ethereum.org/"
-  url "https://github.com/ethereum/go-ethereum/archive/refs/tags/v1.17.10.tar.gz"
-  sha256 "d947e1e82eef5ffb46900d1047f207ed5e6f6d2049970cf3f1442669a175fd27"
+  url "https://github.com/ethereum/go-ethereum/archive/refs/tags/v1.17.11.tar.gz"
+  sha256 "01e6eca1495911838b4af64ba99facfa0245206d5c4e61425c5189178ad53610"
   license "LGPL-3.0-or-later"
   head "https://github.com/ethereum/go-ethereum.git", branch: "master"
 
@@ -12,8 +12,12 @@ class Ethereum < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-4"
-    sha256 cellar: :any_skip_relocation, sequoia: "ef9cc78fbf4b300687f75a188852f366105eb1d38e774e18770afa97995548fd"
+    manifest_sha256 "da2877922c65f682ecd69a63d3148d3f38894af0cc5436631938416e206d79b9"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "60108ce4e59a30a035b5bb7441671d336833bb5bed97d1db1fae1ac9608a7c1e"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "e5adbbfea4ef790a83403dfcac57c43832a80fd8d18a4e35d2ac98a9e85938b3"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "e3370bbe71c7a636a7925e7871056a33e9d2ccabe54c6a9223b74d5837a99b4e"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "f8238db8efbac63cb9824b2c171fcfe5ce1daced2f45b444acb3643f3d782298"
+    sha256 cellar: :any,                 x86_64_linux:      "b513a3cc5ac40d1c50adab054fcf856c4f52abec727b44dbdae788db75d5b663"
   end
 
   depends_on "go" => :build

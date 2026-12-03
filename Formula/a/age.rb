@@ -1,15 +1,19 @@
 class Age < Formula
   desc "Simple, modern, secure file encryption"
   homepage "https://github.com/FiloSottile/age"
-  url "https://github.com/FiloSottile/age/archive/refs/tags/v1.3.2.tar.gz"
-  sha256 "b07c28c6c4bdafa272073a310b75bc22c49da8904585a89c30e5ca4233e63843"
+  url "https://github.com/FiloSottile/age/archive/refs/tags/v1.4.0.tar.gz"
+  sha256 "9f0d15f26b5cc6c8f5770ba7442c3d42196eb8a10f9ac136c8dae06408a74a72"
   license "BSD-3-Clause"
   compatibility_version 1
   head "https://github.com/FiloSottile/age.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-1"
-    sha256 cellar: :any_skip_relocation, sequoia: "b519f6942d89adb5cf83d248450ec25941c049e3f279ad6e1737484659a2068f"
+    manifest_sha256 "f29ae7dba8d2da797b5c7406ef6896b2281f7a3e63b4c7fd3f5456af6eeccbe0"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "5b70465cea2b44bb074c7584443c50ce52edac39fa07d5c4593ab585da548dfd"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "5b70465cea2b44bb074c7584443c50ce52edac39fa07d5c4593ab585da548dfd"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "5b70465cea2b44bb074c7584443c50ce52edac39fa07d5c4593ab585da548dfd"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "8b58b470b3d060a61b12edf9c1b6a7280fb2520f0615355bbd0e47c2b80c0e6f"
+    sha256 cellar: :any,                 x86_64_linux:      "820c3c3528b2101ed6bc02ddfc2f50b2e693d2e80ba770fbdee89b78c6f21593"
   end
 
   depends_on "go" => :build

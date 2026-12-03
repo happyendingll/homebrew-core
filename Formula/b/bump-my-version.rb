@@ -3,18 +3,18 @@ class BumpMyVersion < Formula
 
   desc "Version bump your Python project"
   homepage "https://callowayproject.github.io/bump-my-version/"
-  url "https://files.pythonhosted.org/packages/b6/3c/931d0a84b9db46341a14f4b8877f9d0f8ad66acfbecbd56616dceb2b2755/bump_my_version-1.8.4.tar.gz"
-  sha256 "c9f4a87e467eda354d1793fecbdc642872b1b68687b00b62054ce6be74751a68"
+  url "https://files.pythonhosted.org/packages/72/99/096593f3343832349bd22cab93baedee5c253abc166cff26755a16ab6bf0/bump_my_version-1.8.7.tar.gz"
+  sha256 "eccdf7b3011c61a465ef7b3d6863131a588ce8eca472747213c2cc13800a3e85"
   license "MIT"
   head "https://github.com/callowayproject/bump-my-version.git", branch: "master"
 
   bottle do
-    manifest_sha256 "2c5a748b3f0210aed7dcd0a40ab6febc9dee4ed432502b343f7a5f3002b44f0d"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "d28c6a7eb6c55655490b96810326a5a8095cc42a2724fd5e5e2b42c00516dbc7"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "cf4c660be5e6f4fe16e090662320fbad866a68bc74c9399e40fed20cbd9f73c1"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "69c0c5dad67ed3e42d7037f8a2bc0ff002777cedf68c37361a60a127a33900d8"
-    sha256 cellar: :any,                 arm64_linux:       "ea5359593a673ae26bdcaee6e6e224fd401401398de39039fbdb475d55a1c2b8"
-    sha256 cellar: :any,                 x86_64_linux:      "e3e1f662f8c00053698b45b075d6233045af07474dc3de7de6cb5257dd663250"
+    manifest_sha256 "2d9ada15b1ee0aa7e2640fde7b4376c587fc277522ee7f40571c2f214d89ed48"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "c37e850b64e74e3d6ffac3d52054f7cd0732bacd589d9fba5446de2b30dba6e6"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "e294abd04e9c452a76242dd84564109590ca404a85c7050adf9a84c7ff21f36b"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "70c7f2c340352d5959d65f682ed3117f6b465f8fea4f647e2df236279fb3733f"
+    sha256 cellar: :any,                 arm64_linux:       "420eb1002763fd528a67cc5accc2c6bb849b5ce77216dcfa19845146e090a55c"
+    sha256 cellar: :any,                 x86_64_linux:      "b12a2b822ef9cfe1e6a78b3aca16728fe6d4602cb91648a2a71393e342699600"
   end
 
   depends_on "certifi" => :no_linkage
@@ -44,13 +44,13 @@ class BumpMyVersion < Formula
   end
 
   resource "httpcore2" do
-    url "https://files.pythonhosted.org/packages/92/9d/df40b41f7db0370f82019820709244e7b660c52aa3da3c9e5c4e8141f6e6/httpcore2-2.16.2.tar.gz"
-    sha256 "6c519d0f7b44f7269fa9bbb4d2763db395a4a2370f046d8e8e0a4b38227815d2"
+    url "https://files.pythonhosted.org/packages/ae/c2/5ceabefc58023fb8d40d16f35e389d6ce1f0641e07852e20b10a17723ada/httpcore2-2.17.0.tar.gz"
+    sha256 "cf652b1f8e892ada4ab189b395c444ca3afbea4cb9a05f9a8359431228c0d040"
   end
 
   resource "httpx2" do
-    url "https://files.pythonhosted.org/packages/1c/77/6515121dc5ac3c743ad1bff5afe635bcd1a3f23cc40db3c5c89f7d02917d/httpx2-2.16.2.tar.gz"
-    sha256 "748b615678f07d8e3b183efe81ad13b655ca88bfc56ce4589219b2d442860574"
+    url "https://files.pythonhosted.org/packages/65/39/26097287d6ff579ce0e74e5d2e0559bc38cbfe193aa6b816d922ae8ec4c2/httpx2-2.17.0.tar.gz"
+    sha256 "807d9eb393c8d8c20accf33a6a596343dfda6c7cdbcb972ed4163c900dcdf89f"
   end
 
   resource "idna" do
@@ -114,8 +114,8 @@ class BumpMyVersion < Formula
   end
 
   resource "wcmatch" do
-    url "https://files.pythonhosted.org/packages/96/3a/fd5e95b2c1c04e3874682f9796d06f7389e2a95ab581177800ca17e785fa/wcmatch-12.0.4.tar.gz"
-    sha256 "23fe77fbfa3fff9e46f0f4a3d1891065270596774bd6131bd2f973fb822242a1"
+    url "https://files.pythonhosted.org/packages/5c/95/a3da8f664ecc0700479de06a9e32178e53bd2c1166e77bf7d19fd43c4c89/wcmatch-13.0.tar.gz"
+    sha256 "ca57423a80aed39b7fb7f8b5def379df1eeab7b7a9c413e34f5a45c8a119e70c"
   end
 
   resource "wcwidth" do

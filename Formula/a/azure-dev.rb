@@ -1,14 +1,18 @@
 class AzureDev < Formula
   desc "Developer CLI that provides commands for working with Azure resources"
   homepage "https://aka.ms/azd"
-  url "https://github.com/Azure/azure-dev/archive/refs/tags/azure-dev-cli_1.40.0.tar.gz"
-  sha256 "71c9afebd5b625c460b26ecfaddd51a0a640dac3e5942fd763c2c2df19af393e"
+  url "https://github.com/Azure/azure-dev/archive/refs/tags/azure-dev-cli_1.40.1.tar.gz"
+  sha256 "9235659c0648b7a85b8fd3b67872128973521b6582cd702261ef12c3dc437ad0"
   license "MIT"
   head "https://github.com/Azure/azure-dev.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "e6e8a25e3be8afa5c1311ba30eb2aef4338b80a71e9f48ead232dc44625d57ef"
+    manifest_sha256 "4a7dac1b73f6e70e8ec5b92d337900dd3fd08d32d2913df253cdd9ab3b9ac686"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "d82240a3d64bd9ccd1efb90d7216fbc11136c198809f7730a7008a473407e188"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "d82240a3d64bd9ccd1efb90d7216fbc11136c198809f7730a7008a473407e188"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "d82240a3d64bd9ccd1efb90d7216fbc11136c198809f7730a7008a473407e188"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "9eda85b3245a24907715fe6e96f31d3a384e7ec7caaf38b891aff82817267e35"
+    sha256 cellar: :any,                 x86_64_linux:      "9d9537308a4bb23777a9c8610e2f36cbc8b2df29c6981f85bc5edbaaf4dfd52f"
   end
 
   depends_on "go" => :build

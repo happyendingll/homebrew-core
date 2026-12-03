@@ -1,8 +1,8 @@
 class DsdaDoom < Formula
   desc "Fork of prboom+ with a focus on speedrunning"
   homepage "https://github.com/kraflab/dsda-doom"
-  url "https://github.com/kraflab/dsda-doom/archive/refs/tags/v0.30.1.tar.gz"
-  sha256 "c8b14d5e6f5aba66745cb682297fe3aa97f3ef158d7f876798dd213a82e1de40"
+  url "https://github.com/kraflab/dsda-doom/archive/refs/tags/v0.30.2.tar.gz"
+  sha256 "702fa19d03bc386f02b0126f7042888c320baa6a293ce2b5793877efc34c8076"
   license "GPL-2.0-only"
   head "https://github.com/kraflab/dsda-doom.git", branch: "master"
 
@@ -12,8 +12,12 @@ class DsdaDoom < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-2"
-    sha256 sequoia: "23712e8d5d1c11997e6e9c43c0900e0e3a79ef83967b483ed0a4138e1565e7c7"
+    manifest_sha256 "e6131941009720ff06364641083bde24211c3e380094b19070c0866fb61e61ef"
+    sha256 arm64_golden_gate: "b8b562f8c053ec88e9a1c84d366239b8d879c41c32c44466a07d8155f1c4c4de"
+    sha256 arm64_tahoe:       "ca6b0b76e95ce634d6f0f758650271bb5afab5e6d8a24b241474bb830aadfefd"
+    sha256 arm64_sequoia:     "84a71df699809e4b7d011ae6c0434154ccca51484322a02f417add2e44cc5241"
+    sha256 arm64_linux:       "bda0c1360714e0e98d89308befca53e366efd4359705e599b56a9f4747bc5e40"
+    sha256 x86_64_linux:      "65f20c02493399c59af987b770ad88685f193ce7f7952eebde202dca6762e1a8"
   end
 
   depends_on "cmake" => :build

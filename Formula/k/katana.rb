@@ -1,14 +1,18 @@
 class Katana < Formula
   desc "Crawling and spidering framework"
   homepage "https://github.com/projectdiscovery/katana"
-  url "https://github.com/projectdiscovery/katana/archive/refs/tags/v1.8.0.tar.gz"
-  sha256 "490f23c25daeea0ccf93268a81b4a89ba84ec43ac2bf6dc988392ec3a65d9329"
+  url "https://github.com/projectdiscovery/katana/archive/refs/tags/v1.9.0.tar.gz"
+  sha256 "d5b3d4f6facb1f6c0e888f031d46ac0d383d42906e1bcdbeb3305fca1695a405"
   license "MIT"
   head "https://github.com/projectdiscovery/katana.git", branch: "dev"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
-    sha256 cellar: :any_skip_relocation, sequoia: "a1f1a67e71ad400ffd2bf1bbe7e7b4ec0c5b5155ee4eabb928501df919f08ff7"
+    manifest_sha256 "d75f519582687691a1ca2cdafafad1a176adea054e763d57d7a57596f9b4745c"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "070657f463989108a01e4f29c34af353a109ca6920a732eb44b6525d048be119"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "070657f463989108a01e4f29c34af353a109ca6920a732eb44b6525d048be119"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "070657f463989108a01e4f29c34af353a109ca6920a732eb44b6525d048be119"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "95e821f806a55f478e9b01521235be08ef9d1cde799fd52d16eaa511ab55ccfb"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "afdb9f0b997bf83b1135c8f449d6639549d4e413cd3d29e2541fe8f1c3643f0c"
   end
 
   depends_on "go" => :build

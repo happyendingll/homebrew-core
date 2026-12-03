@@ -1,14 +1,18 @@
 class Vitess < Formula
   desc "Database clustering system for horizontal scaling of MySQL"
   homepage "https://vitess.io"
-  url "https://github.com/vitessio/vitess/archive/refs/tags/v24.0.5.tar.gz"
-  sha256 "1979489971e3422437ead3906e9c25af553f5c211d5e53b2a34ae89299b9612d"
+  url "https://github.com/vitessio/vitess/archive/refs/tags/v24.0.6.tar.gz"
+  sha256 "8f56ef4b9985256b19fae34a2533a11353971fc571eb446acec9f0af806fbcca"
   license "Apache-2.0"
   head "https://github.com/vitessio/vitess.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-3"
-    sha256 cellar: :any_skip_relocation, sequoia: "76c1c598ff412511610d5c6b5e143a28da25ecf4684e6e03e1180ceb28cdec43"
+    manifest_sha256 "74003548176bfd22a773b6c0fd695e8c4434feabbb157cd7dd610e000149864a"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "d21b2536f12dfae3c65e7e02eb97f7dc3019b08c8d1aa00c6e8f80277033d84b"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "d21b2536f12dfae3c65e7e02eb97f7dc3019b08c8d1aa00c6e8f80277033d84b"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "d21b2536f12dfae3c65e7e02eb97f7dc3019b08c8d1aa00c6e8f80277033d84b"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "40bfc8f0c2d678cda8a9a6d91d930b1cafb77bc691177ace4740aa3294e27be7"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "81d81b2da0a72ad85e4b86cb0644fe4e17daa79ae90aac3081fd32624f7cba44"
   end
 
   depends_on "go" => :build

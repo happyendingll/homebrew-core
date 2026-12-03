@@ -3,8 +3,8 @@ class V8 < Formula
   homepage "https://v8.dev/docs"
   # Track V8 version from Chrome stable: https://chromiumdash.appspot.com/releases?platform=Mac
   # Check `brew livecheck --resources v8` for any resource updates
-  url "https://github.com/v8/v8/archive/refs/tags/15.9.128.11.tar.gz"
-  sha256 "b905c8aee902d904d3e02bb1f0e110f27343c729fe9f730fdb61c09fc60da678"
+  url "https://github.com/v8/v8/archive/refs/tags/15.9.128.52.tar.gz"
+  sha256 "17183c0a0c9a013bdd4218441a870864d14a2b609468d91c82e0a8be5d13e65f"
   license "BSD-3-Clause"
 
   livecheck do
@@ -24,8 +24,12 @@ class V8 < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 cellar: :any, sequoia: "fb17ef339854980a5ece0ac46c0229a11c7a4ebbe962893697cf4d479979089f"
+    manifest_sha256 "ed48351a76c2b6ffa74ed2491743ad94fc8c4ba2d80a1c4d8aff115fbae8c3e3"
+    sha256 cellar: :any, arm64_golden_gate: "5bf98f324b2b95daca3b5b04d60872f09aed2103ec19b6e996929b456df4e27e"
+    sha256 cellar: :any, arm64_tahoe:       "ea63d695e0723ced05e77959875345c16a7d8b505dc132d621ab0fb5463320c8"
+    sha256 cellar: :any, arm64_sequoia:     "87e1875b60a8f42cd6d920d633360d71e760230e39ab31c8d3c579788daa43d6"
+    sha256 cellar: :any, arm64_linux:       "d4c5d7a04aaea575ca103136e948fc71cb37f0d40cdd172d7254d6cfa12c9b27"
+    sha256 cellar: :any, x86_64_linux:      "ef7d56d710213747cbe76441ab09fd811e877f3c0a8551b76d54e1e5dc224b1d"
   end
 
   depends_on "llvm" => :build

@@ -1,9 +1,9 @@
 class OpensslAT4 < Formula
   desc "Cryptography and SSL/TLS Toolkit"
   homepage "https://openssl-library.org"
-  url "https://github.com/openssl/openssl/releases/download/openssl-4.1.0/openssl-4.1.0.tar.gz"
-  mirror "http://fresh-center.net/linux/misc/openssl-4.1.0.tar.gz"
-  sha256 "50c17baf54cb008f6ce42d50deb4b28050a1aad711636cabd4b241c7e90cc2fd"
+  url "https://github.com/openssl/openssl/releases/download/openssl-4.1.1/openssl-4.1.1.tar.gz"
+  mirror "http://fresh-center.net/linux/misc/openssl-4.1.1.tar.gz"
+  sha256 "cb6a1080edd2f71fd0cf785d57df479fe67998aa166151f407cb50e50db8fc62"
   license "Apache-2.0"
   compatibility_version 1
 
@@ -13,8 +13,12 @@ class OpensslAT4 < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-4"
-    sha256 sequoia: "b71a557c18e08e7936de46e9605814faee8228581d0dfdf40b0d74050a3bb559"
+    manifest_sha256 "494821ef781da712b1168d4174191b826504bb99ac78321bc27b5fb161ce053f"
+    sha256 arm64_golden_gate: "a7fa87b8faa4ae940da7f0f02121d5f6fbfe9927902ee34b74b89b370ac06d33"
+    sha256 arm64_tahoe:       "6d57611572fb35a691f9ed59e1b1c40901e5db16b7db2d644b69803583444959"
+    sha256 arm64_sequoia:     "5113ce59c9aa7434c1bc3fd30e0c6d8d37454e345d1dba5fbe2d0492a88fc8b9"
+    sha256 arm64_linux:       "3c7d975bf24ad25e0f32ff19b69db43b9bd7775a9f0a789bb76cd3b4a5298335"
+    sha256 x86_64_linux:      "e4271cca849843056792ca62d185f255dd26b855ba7980b6be2c5bc183964b63"
   end
 
   depends_on "ca-certificates" => :no_linkage

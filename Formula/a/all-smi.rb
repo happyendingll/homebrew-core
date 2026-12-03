@@ -6,6 +6,14 @@ class AllSmi < Formula
   license "Apache-2.0"
   head "https://github.com/lablup/all-smi.git", branch: "main"
 
+  # There can be a notable gap between when a version is tagged and a
+  # corresponding release is created, so we check the "latest" release instead
+  # of the Git tags.
+  livecheck do
+    url :stable
+    strategy :github_latest
+  end
+
   bottle do
     root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
     sha256 cellar: :any_skip_relocation, sequoia: "1100b44ce288233c61bde5179a3803b9e05d81f85ce8654717657e406cab1d85"

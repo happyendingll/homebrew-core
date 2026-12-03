@@ -1,13 +1,17 @@
 class Vite < Formula
   desc "Next generation frontend tooling. It's fast!"
   homepage "https://vitejs.dev/"
-  url "https://registry.npmjs.org/vite/-/vite-8.4.0.tgz"
-  sha256 "db2e7150615e404440c73407bf5d01764e572beeb71367c9ff96d97b84578953"
+  url "https://registry.npmjs.org/vite/-/vite-8.4.1.tgz"
+  sha256 "1a7ff4fa1510ecd20b79749ec72566ff2f3e2f83c2c139235f6861ab139be430"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any, sequoia: "d9b00d0bc7cd2a284af6163701bb16ec630fa638088dc3a820e8539fda61536a"
+    manifest_sha256 "28ac32b9bdb5e7604ae537217af67943d87b687b0e2e45a9e6a2ae14eaa329f0"
+    sha256 cellar: :any,                 arm64_golden_gate: "d4a9aea74bfff2d56ae3c1737e02c70e79852eeab96dcc7ffb6b4f50caa91ec5"
+    sha256 cellar: :any,                 arm64_tahoe:       "d4a9aea74bfff2d56ae3c1737e02c70e79852eeab96dcc7ffb6b4f50caa91ec5"
+    sha256 cellar: :any,                 arm64_sequoia:     "d4a9aea74bfff2d56ae3c1737e02c70e79852eeab96dcc7ffb6b4f50caa91ec5"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "20ddb91cc26e045447d3d272c20bd2a70290b8fca8c4e6451bfb3db7547bf98a"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "7cf51ee7e0665d7fafe1e346580589682a07fc0f493d5906c86735db11bcdac8"
   end
 
   depends_on "node"
