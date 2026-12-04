@@ -1,13 +1,17 @@
 class MermanCli < Formula
   desc "Mermaid.js, but headless, in Rust"
   homepage "https://frankorz.com/merman/"
-  url "https://github.com/Latias94/merman/archive/refs/tags/v0.11.0.tar.gz"
-  sha256 "a2954c33ec9cfe1bcff8785fcb2d12e29c988075c6d5a3b962187f1665f3c373"
+  url "https://github.com/Latias94/merman/archive/refs/tags/v0.12.0.tar.gz"
+  sha256 "665dbb14494ab7c039b884fd930ca375651d205463376b3d8813a09b67a19c49"
   license any_of: ["MIT", "Apache-2.0"]
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "c7dcd54c0b93748a5cdca2766a19b4f5643dcf25fad522879accf8b9b8ad9f43"
+    manifest_sha256 "6b81506279520992eb1e656ea358acbc887001806eda67db8153d41b5f7e5d0f"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "5330e43ccdb0743986641283b9714236c012e99f50aa38570c1023098278c51a"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "a49df79b8ebd490fc239e74215b38fe54b3d163b71d59cebbc8f494ba5db73fb"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "cd638620aaec33c68532f3afbad05dfa08e172fe42718baa273c744a82cbc120"
+    sha256 cellar: :any,                 arm64_linux:       "64401712f8b355707851e610602de9de11631e3549d1ee5bc6bf9b76e3298744"
+    sha256 cellar: :any,                 x86_64_linux:      "e00b2d13df8bfd4d0b3b8bb909a8fe9d61ea6097e75882400f2d2f2ce0d62208"
   end
 
   depends_on "rust" => :build

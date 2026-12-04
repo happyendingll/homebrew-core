@@ -1,13 +1,17 @@
 class Dicebear < Formula
   desc "CLI for DiceBear - An avatar library for designers and developers"
   homepage "https://www.dicebear.com"
-  url "https://registry.npmjs.org/dicebear/-/dicebear-11.1.0.tgz"
-  sha256 "dfe49d9fc6a2d628f39910343ed16eaed9d468b3cb2d2525889d6900aad3b707"
+  url "https://registry.npmjs.org/dicebear/-/dicebear-11.2.0.tgz"
+  sha256 "4fc85afa9c0b25783e4a6e236ffb7c15abf72b1d03f893a81d9ebea432bf1ee7"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any, sequoia: "e9d8af1ddda35c2098a54c8789b7f79e7a2e6a6a651f32adec53b927df4e92b1"
+    manifest_sha256 "7ae9fea203421df45c2bf7fcc9b08eb2ab5162f0b4b3e6587ece1f7151b64817"
+    sha256 cellar: :any, arm64_golden_gate: "5fd4eee47eba7232945c5201a72b2682e31e37bc367e841c9afe8def1820e378"
+    sha256 cellar: :any, arm64_tahoe:       "d1e420f339b620b5fe373a3be9b53b2d169d4bb7aee8b211fdb20156aaf66851"
+    sha256 cellar: :any, arm64_sequoia:     "1706dbe5fb5fc259aa9908f796136bf406e9cd57512f08ee13cfcac4a9d5b04e"
+    sha256 cellar: :any, arm64_linux:       "5657b91173fa024b657c69c04828aa2d7e9790022555011fdf3f7e5bc3a51cb2"
+    sha256 cellar: :any, x86_64_linux:      "7d87add58e623da652af8bd2aa17f335799010fb5afc999d90dd2c5958a5148e"
   end
 
   depends_on "pkgconf" => :build

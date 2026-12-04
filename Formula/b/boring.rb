@@ -1,16 +1,20 @@
 class Boring < Formula
   desc "Simple command-line SSH tunnel manager that just works"
   homepage "https://alebeck.github.io/boring/"
-  url "https://github.com/alebeck/boring/archive/refs/tags/v0.18.2.tar.gz"
-  sha256 "6e8682e046de4d8ce2b034c28923810eab932fd0a6bce24bed9ee259a1603fca"
+  url "https://github.com/alebeck/boring/archive/refs/tags/v0.18.3.tar.gz"
+  sha256 "3312fd5730bf31d9cf2bd38d9ebb8d0136f20f96d02a42e5bb0eb28512be4b1f"
   license "MIT"
   head "https://github.com/alebeck/boring.git", branch: "main"
 
   no_autobump! because: :bumped_by_upstream
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "7aec025814e573a2ed569f5bdbbb112471e02cf5c924f386e6d4bfc60f38b877"
+    manifest_sha256 "14f996f6d98fc3e9aea2defad8e4ae1fa23ef08aa2fbf43fed5e8644fca4e26d"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "8b3575ca05245970a3e05d3a2f4059696da0eff9de90027af73f632e42c42880"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "8b3575ca05245970a3e05d3a2f4059696da0eff9de90027af73f632e42c42880"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "8b3575ca05245970a3e05d3a2f4059696da0eff9de90027af73f632e42c42880"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "ed12258ffaadb642fe2257f8a516b5d5ec4a249ade5c3b62848bd0ed40586d75"
+    sha256 cellar: :any,                 x86_64_linux:      "d91c483315980d76b9a111325cfc05bd81294356a2aa2e98c27ce2a2f1ae9ebd"
   end
 
   depends_on "go" => :build

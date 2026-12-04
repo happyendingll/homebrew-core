@@ -1,8 +1,8 @@
 class Nss < Formula
   desc "Libraries for security-enabled client and server applications"
   homepage "https://firefox-source-docs.mozilla.org/security/nss/index.html"
-  url "https://ftp.mozilla.org/pub/security/nss/releases/NSS_3_134_RTM/src/nss-3.134.tar.gz"
-  sha256 "bb3b300b457f44da9a9486917c3b33bbc5935ae3cdf60aa759a6880889439c50"
+  url "https://ftp.mozilla.org/pub/security/nss/releases/NSS_3_135_RTM/src/nss-3.135.tar.gz"
+  sha256 "47d7eee0f01d71180545ab3f20b55bbfafca7420ae764b2e0ef3cf5fbf93f819"
   license "MPL-2.0"
   compatibility_version 1
 
@@ -15,8 +15,12 @@ class Nss < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 cellar: :any, sequoia: "67f73db8d753c9d50f7f98ae37196aee30559a1a92e02d91b5275026868d0f04"
+    manifest_sha256 "56e777d410be1128c13b12bb03b6d01f031dcc54e2bd85ea26f3def5aab59be3"
+    sha256 cellar: :any, arm64_golden_gate: "6d3e93b35392feaa70e1b70b485f8ecce61165abb0281a196b535680089daced"
+    sha256 cellar: :any, arm64_tahoe:       "b862523dde74f473b097d45682c201ab4844dbde51b0488cd04b84659a232508"
+    sha256 cellar: :any, arm64_sequoia:     "b6ab72a82645f5efce3dbdda1ae4c811995e38ce39ccaaa92517d084471524c5"
+    sha256 cellar: :any, arm64_linux:       "8d85e29955d99508e393ba37069062c3bed4789c543e9f46de14de55acd3c0d5"
+    sha256 cellar: :any, x86_64_linux:      "21eb4043523e3031ef3a16be644fb874dd1877da9baad32f135217e65974a120"
   end
 
   depends_on "nspr"

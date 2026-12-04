@@ -1,8 +1,8 @@
 class Docfx < Formula
   desc "Tools for building and publishing API documentation for .NET projects"
   homepage "https://dotnet.github.io/docfx/"
-  url "https://github.com/dotnet/docfx/archive/refs/tags/v2.81.0.tar.gz"
-  sha256 "55b492cab70a7f883ea5e9a7a134a23d25d70e97153b61d1083ad6b5fa6e2d68"
+  url "https://github.com/dotnet/docfx/archive/refs/tags/v2.82.0.tar.gz"
+  sha256 "e7aa596c5fc0b5918cda1f427e6559e17aa2d3aa2e5d24af282011d0621ebef7"
   license "MIT"
 
   livecheck do
@@ -11,8 +11,12 @@ class Docfx < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-2"
-    sha256 cellar: :any_skip_relocation, sequoia: "83efd3c29536fcc5897cca1e9edc3d62c0c9007efaafd45a04579351f1d817cf"
+    manifest_sha256 "2993bfc11af0e72cf55501e8deb63ca6da1d40316619121a1cb023d1019a25ae"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "d018829d4840fb105e0f994f8cf6b0ee052095874a0c7b5af2b9a1885e14e62f"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "d3e52dd76407ad6a3c80c82a3b95711efa90cc4a9f724309e46145915adf9316"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "816a8b0d4c54b65eda6b6f4f8b01c186184424bf4ea82980117ef072f83c9f72"
+    sha256 cellar: :any,                 arm64_linux:       "156bb1744522a773b28c881d36fc0a724711d2ce2253955d2f6c471b4a4cacee"
+    sha256 cellar: :any,                 x86_64_linux:      "956817c35e915dc1b0a52f4a93ba8f3487b1761e0a9d7dd1c77d3d79fdbf11a3"
   end
 
   depends_on "node" => :build

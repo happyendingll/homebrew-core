@@ -1,8 +1,8 @@
 class Gh < Formula
   desc "GitHub command-line tool"
   homepage "https://cli.github.com/"
-  url "https://github.com/cli/cli/archive/refs/tags/v2.106.0.tar.gz"
-  sha256 "ffbaa7f4ba49ca7755ad29c4c92ae28046a969c47476a2218e3ae30183f81346"
+  url "https://github.com/cli/cli/archive/refs/tags/v2.106.1.tar.gz"
+  sha256 "d466990f0fd150049e82d780b4144f950bc40c1e163945f42909a26d7a882544"
   license "MIT"
   compatibility_version 1
   head "https://github.com/cli/cli.git", branch: "trunk"
@@ -13,8 +13,12 @@ class Gh < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "3ba6a3ee4ec7824ffd97f5049264086afbad44a9892840815d4b318708ce3f8a"
+    manifest_sha256 "d3a30bd550d682a401fc379cbc1bd979acb4b38248a7f3190eb6dc9de5cace98"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "def67c635ff2b7157e9c44dd22763eb4799473d73beb0cd189bf5a090d1ce463"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "214ddc5a57e518b94c03d2d5e66f27efbb1f8b3fac89bcda7cda302f2ec1773d"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "2c10a7e2aab910f9770719298c8145362b1f03327a57e4783ec93cde5a9c1612"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "89e79b1576a55d874b3390020edf5b658d482b2fd9ffb30e07d1ccf8314dfa25"
+    sha256 cellar: :any,                 x86_64_linux:      "f533003f1ae630e82ba5660c13933b3190430e26cf73cd8c14361b3c91830fbd"
   end
 
   depends_on "go" => :build

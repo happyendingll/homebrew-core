@@ -3,14 +3,18 @@ class Apm < Formula
 
   desc "Dependency manager for AI agent configuration"
   homepage "https://microsoft.github.io/apm/"
-  url "https://files.pythonhosted.org/packages/e4/9c/ca7fe55579894fc164a20100fddf6a30b8c8fb481b808025697305fc63c7/apm_cli-0.39.3.tar.gz"
-  sha256 "6ca73b1877d95e891173c83cde077ade82de381bc8406805eff14bbe9177bcd0"
+  url "https://files.pythonhosted.org/packages/a9/21/d8d1dada50c53b114dfc8cdfedb6fccb46e8dc5f771a54b102a5bf34ca2c/apm_cli-0.39.4.tar.gz"
+  sha256 "5e3d31c76d1e6341a7c458a949b14948368026021cb1dfea35cade8a3de1d9f7"
   license "Apache-2.0"
   head "https://github.com/microsoft/apm.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any, sequoia: "c50c2f1cbbaa6ed2f51ee1f05e7ee2335da78b9e937d676119d87493cc8867bc"
+    manifest_sha256 "c7fe2180c42ca2530ec35cf9a6799b166dc999e3fc075e51dbc3ba790e532849"
+    sha256 cellar: :any, arm64_golden_gate: "3c2408483266bd78e89aa69ec7928ea823cddd56e7c1942838a7df047b6502d8"
+    sha256 cellar: :any, arm64_tahoe:       "abbce649ecc6fa0092c23c515686726fca27ca7f8efcb25fdf82471aacf9b747"
+    sha256 cellar: :any, arm64_sequoia:     "a5a0589c12a2a92608222965199f3dd74262490712643382cd8bb5b81904c096"
+    sha256 cellar: :any, arm64_linux:       "37197abdab274aa4bee7126f4e44628ba5d4f72503e0baf2993dbbea6afaa619"
+    sha256 cellar: :any, x86_64_linux:      "eeb49c2b89325fb1cdb9a04ba9415de0fd0696f2ce3dfb0cc997af6e8b0488b1"
   end
 
   depends_on "rust" => :build # for jiter
@@ -157,8 +161,8 @@ class Apm < Formula
   end
 
   resource "openai" do
-    url "https://files.pythonhosted.org/packages/a2/f9/782171a4e15424c02df5de4bd1beb57363887065c3bc5b58b2086b8ae10f/openai-3.61.0.tar.gz"
-    sha256 "8a43220fd5c0325a2d1bd1dcfc5dd30898313cf6e889dfb57d5467fb000421d0"
+    url "https://files.pythonhosted.org/packages/0e/09/8a37514fb228f011d1f579ee6b43d80444fefbdd73c2927c9f7393f56fe2/openai-3.62.2.tar.gz"
+    sha256 "5e8e1dcfd6155fb045d6405f7c6f915a261fd23b54c08dcf27932074244e1eac"
   end
 
   resource "pluggy" do

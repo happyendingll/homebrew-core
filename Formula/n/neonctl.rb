@@ -1,13 +1,17 @@
 class Neonctl < Formula
   desc "Neon CLI tool"
   homepage "https://neon.com/docs/cli"
-  url "https://registry.npmjs.org/neonctl/-/neonctl-9.12.0.tgz"
-  sha256 "5436191390fc090e161f4e2c5eb980a014a0d9680361bffb1bcb0e100d2cc389"
+  url "https://registry.npmjs.org/neonctl/-/neonctl-9.12.4.tgz"
+  sha256 "17746c1a00a8aa4b59b0add325f3937d9905fead1f30ed066cd585f18e8e7ad3"
   license "Apache-2.0"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any, sequoia: "9d35bee157afd2ecc114feca2b226fdd44b752fc0e1c9bdac2d30d73fce2d733"
+    manifest_sha256 "1cc7567d4bf2bb55ed2ed41b43acabb4209fb53fad503d745c34169a8d838e42"
+    sha256 cellar: :any,                 arm64_golden_gate: "f370482fe06205505a6b39013230509d95fb76e35221b1368ff3e56209cb3847"
+    sha256 cellar: :any,                 arm64_tahoe:       "f370482fe06205505a6b39013230509d95fb76e35221b1368ff3e56209cb3847"
+    sha256 cellar: :any,                 arm64_sequoia:     "f370482fe06205505a6b39013230509d95fb76e35221b1368ff3e56209cb3847"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "504f3ecd625c2caf49605f3b044f7a2707b277efa3f550c985faf1be90dc4461"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "15807e9e893d4280d3b79954e90b3780119b12d333d66c0ef567305e3e768ee7"
   end
 
   depends_on "esbuild" # replaces the bundled copy

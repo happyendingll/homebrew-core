@@ -4,12 +4,11 @@ class Exiftool < Formula
   # Ensure release is tagged production before submitting.
   # https://exiftool.sourceforge.net/history.html
   # TODO: Upstream temporarily uses SourceForge due to issues with DreamHost. Check if they resolve this
-  url "https://downloads.sourceforge.net/project/exiftool/Image-ExifTool-13.55.tar.gz"
-  mirror "https://exiftool.org/Image-ExifTool-13.55.tar.gz"
-  mirror "https://cpan.metacpan.org/authors/id/E/EX/EXIFTOOL/Image-ExifTool-13.55.tar.gz"
-  sha256 "5f4c81d34ad406538c2871ad72dbfceb5d9b412b2f16cbbeb4d712d270846667"
+  url "https://downloads.sourceforge.net/project/exiftool/Image-ExifTool-13.65.tar.gz"
+  mirror "https://exiftool.org/Image-ExifTool-13.65.tar.gz"
+  mirror "https://cpan.metacpan.org/authors/id/E/EX/EXIFTOOL/Image-ExifTool-13.65.tar.gz"
+  sha256 "bf3b7b3ab7da81a22245f53b77929cddcb1c5d22aeb9d77bb55905e265338b01"
   license any_of: ["Artistic-1.0-Perl", "GPL-1.0-or-later"]
-  revision 1
   compatibility_version 1
   head "https://git.code.sf.net/p/exiftool/code.git", branch: "master"
 
@@ -20,8 +19,12 @@ class Exiftool < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
-    sha256 cellar: :any, sequoia: "f55387d076465f3505ed1b9dcbd28cc6fd692823dbfd1b491300303f53af3620"
+    manifest_sha256 "33b2bce84296e65020894d3b2db12e0ad211dd9e6314df88642c34d30678dd4e"
+    sha256 cellar: :any, arm64_golden_gate: "3f01908c3e7da38098c33b3ceb4f984be53245d806475b4ad1d69b8e6c3b5da3"
+    sha256 cellar: :any, arm64_tahoe:       "b7d97ff97f8eac779e907642cad8cf2c6ea3e76a0af12762686b53049846b9e7"
+    sha256 cellar: :any, arm64_sequoia:     "02243ed1bc3c2fc3095332b556fcbebe5d53c976d0cb341be768ea3d08f67fb6"
+    sha256 cellar: :any, arm64_linux:       "45d2b1d927afffcc424f2970ac6e950f6364513fc95789c92a4ef08910ba71ad"
+    sha256 cellar: :any, x86_64_linux:      "1b89f3e288bde1b4d259510e6e79207fef80c2f5dd84ab93b3e29c7ac4a5c3be"
   end
 
   depends_on "brotli"

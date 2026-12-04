@@ -1,8 +1,8 @@
 class Depot < Formula
   desc "Build your Docker images in the cloud"
   homepage "https://depot.dev/"
-  url "https://github.com/depot/cli/archive/refs/tags/v2.103.35.tar.gz"
-  sha256 "8ed14819f8ac89b5d1873865942d7d2a3b1088108062b5aedf947705889b359d"
+  url "https://github.com/depot/cli/archive/refs/tags/v2.103.37.tar.gz"
+  sha256 "4bdd2105365501844c903616015bedfbc3deac2863337af66d84b2afad875eb6"
   license "MIT"
   head "https://github.com/depot/cli.git", branch: "main"
 
@@ -14,8 +14,12 @@ class Depot < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any_skip_relocation, sequoia: "c1cf9ee9b8f33cd75b69b72137284c8c680302e2ea4ec516a3180fdb242f6fcc"
+    manifest_sha256 "6fe5d19e372da6bef9f2319d280bfa7b15987f20f1c0ffc0afb0f735d36f01e2"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "5ebc0410a0860ac8f9fee0e924f69311b0dd5f001672128d87a6edec2f4c0550"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "5ebc0410a0860ac8f9fee0e924f69311b0dd5f001672128d87a6edec2f4c0550"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "5ebc0410a0860ac8f9fee0e924f69311b0dd5f001672128d87a6edec2f4c0550"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "8164c9b0634286f27d63c39c6277b72219b537a16fc4c0c6cfb0b7fae4608cc2"
+    sha256 cellar: :any,                 x86_64_linux:      "bce6068f801d22b3baf77eab471544593c44818ceb3927222ed2b8f7a577ca45"
   end
 
   depends_on "go" => :build

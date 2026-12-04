@@ -3,14 +3,18 @@ class Djlint < Formula
 
   desc "Lint & Format HTML Templates"
   homepage "https://djlint.com"
-  url "https://files.pythonhosted.org/packages/04/16/b152b1908921108d8a5d6877df56da5182177c958b462d9b0bdefb617b53/djlint-1.54.2.tar.gz"
-  sha256 "4ee5783cb0b31efe239a4edf467dead6bed45d882980b5edf3cebc43a0c5ff38"
+  url "https://files.pythonhosted.org/packages/97/e1/e17855c0cd361a14a6780331556b3790e87605e17152091bd6d39d087ace/djlint-1.54.4.tar.gz"
+  sha256 "3b133eb906a553c516534662a083b5f118bf2674d60c1aea07f2481361e9b9a8"
   license "GPL-3.0-or-later"
   head "https://github.com/djlint/djLint.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any, sequoia: "c4bf0e53e688cb17d5bc76f79b8a11e4a56f6ef82e4a5dc98d41c3b6a60f37be"
+    manifest_sha256 "4814f51edde31111c85ce230eb1bd7a54e3856f40e44eb04bb8fc09264f86641"
+    sha256 cellar: :any, arm64_golden_gate: "46c9ee3574398acea396a757690e1d08797fe99bb77bca002bdc7050f8811a42"
+    sha256 cellar: :any, arm64_tahoe:       "181d3482d65e2c609d52b6a684814dfe425c5d23a6d388ae1afc80f2170ba449"
+    sha256 cellar: :any, arm64_sequoia:     "a503fe0d60c80ca0b6d001b432bf35ed7eb9060c29492e00751baa0492ee81b3"
+    sha256 cellar: :any, arm64_linux:       "057fa1daba69f3cad83d0c356f10b8205da4079c794c09f963d9d5a59130d0fd"
+    sha256 cellar: :any, x86_64_linux:      "c69a27355d0b89977a30ff745ebddab1837b94c1ccc5346cdbd241c14ba9e557"
   end
 
   depends_on "libyaml"
@@ -52,8 +56,8 @@ class Djlint < Formula
   end
 
   resource "regex" do
-    url "https://files.pythonhosted.org/packages/fa/b8/61d96601b737305a04161da340499cbb3299029d4ea0f9c717bc35977c2b/regex-2026.11.25.tar.gz"
-    sha256 "d3ea8d9698f13f3fd08c65f9bed0bb07bcfff80b61dfa14d86b8cc398f886588"
+    url "https://files.pythonhosted.org/packages/a3/50/bb8d8b1a075eaa627f45adea2e24d3b353fb1f0905914617daa742e68b15/regex-2026.12.2.tar.gz"
+    sha256 "1d7cb427e5d86beb77bfa298a648f6079a31b261baec467b15b134b33c31fed1"
   end
 
   def install

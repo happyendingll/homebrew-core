@@ -1,13 +1,17 @@
 class Shadcn < Formula
   desc "CLI for adding components to your project"
   homepage "https://ui.shadcn.com"
-  url "https://registry.npmjs.org/shadcn/-/shadcn-4.23.1.tgz"
-  sha256 "77b90293fed975ed3435d5a0ba9fa93663739703a446df465af6a22d9d1e18b7"
+  url "https://registry.npmjs.org/shadcn/-/shadcn-4.24.0.tgz"
+  sha256 "aeeb47d4ed8e71b1ea155852a97d8073ab3465b8d3cd6b331331e87e9fb13f73"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "dca8823caddd229db9492d73fa6ed3f1ed60df4e74565a225938f9ab23361e7a"
+    manifest_sha256 "b4948a8b85f48f80a08aab95abd7cd068f3e7e931298d87636832c818afc6ae1"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "addcdd235a19637fb9da102841c274b913baeff207b0ecc75742878cbdcdfab4"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "addcdd235a19637fb9da102841c274b913baeff207b0ecc75742878cbdcdfab4"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "addcdd235a19637fb9da102841c274b913baeff207b0ecc75742878cbdcdfab4"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "d5f87a1f6ec3b109251582fb6b94fca74a48492a8d9e921fd8d045514d67d6ea"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "d5f87a1f6ec3b109251582fb6b94fca74a48492a8d9e921fd8d045514d67d6ea"
   end
 
   depends_on "node"

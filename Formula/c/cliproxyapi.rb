@@ -1,8 +1,8 @@
 class Cliproxyapi < Formula
   desc "Wrap Gemini CLI, Codex, Claude Code, Qwen Code as an API service"
   homepage "https://github.com/router-for-me/CLIProxyAPI"
-  url "https://github.com/router-for-me/CLIProxyAPI/archive/refs/tags/v8.1.12.tar.gz"
-  sha256 "2b1e797fb051032e748097f0476edb1f0c007aa6ca8c45028fabadfcde2962f8"
+  url "https://github.com/router-for-me/CLIProxyAPI/archive/refs/tags/v8.1.15.tar.gz"
+  sha256 "a216fa93b889fc22a8d152e5cfda3a934971393c4fcc5789c396bae0eccd497d"
   license "MIT"
   head "https://github.com/router-for-me/CLIProxyAPI.git", branch: "main"
 
@@ -13,8 +13,12 @@ class Cliproxyapi < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 sequoia: "e90464e9f39b69a7e1b1f7f75c46aa3e284cbfea16e00c028b1aacd6122d8e28"
+    manifest_sha256 "05d94b36172e187e8fbbb7f42c6cc549138168c4cc59ed0f61b9380320ee0853"
+    sha256 arm64_golden_gate: "7a7a16d6ba2696523fd5204c2c38cd98276172324f47f910867dd757848fecbb"
+    sha256 arm64_tahoe:       "c92694ef7efc5ab35cc1d77f4758e06ceb5cfc4b7de4fdd918d339cad35a2511"
+    sha256 arm64_sequoia:     "16d07d09da7b8c491912b579b1b3b8b46000277879456bad1e4c667b92ee627d"
+    sha256 arm64_linux:       "48c62b72caa90d092b56fd75ae3bc67bcc983c958eef9847f5ccfe0c8d803a2f"
+    sha256 x86_64_linux:      "30b15b1282c170420118d165b0e1d6d318f0b734d72943364be81d794d7bdc6a"
   end
 
   depends_on "go" => :build

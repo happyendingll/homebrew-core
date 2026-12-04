@@ -4,7 +4,7 @@ class Libgit2 < Formula
   url "https://github.com/libgit2/libgit2/archive/refs/tags/v1.9.7.tar.gz"
   sha256 "1a4fbe7589e814777ae76b64734ad80f4ecad22cd33a22682a2aaea4ae5375e7"
   license "GPL-2.0-only" => { with: "GCC-exception-2.0" }
-  revision 2
+  revision 3
   compatibility_version 1
   head "https://github.com/libgit2/libgit2.git", branch: "main"
 
@@ -14,8 +14,12 @@ class Libgit2 < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-2"
-    sha256 cellar: :any, sequoia: "6ae8a393322765b076a5d946f44a81c4b2d3933281ac16c5b9c9235c9a00da61"
+    manifest_sha256 "a8d4947d5217dadb60997ddf0791a697daf0acbd2fa991e2f43d8179f7d07eea"
+    sha256 cellar: :any, arm64_golden_gate: "ac8302a353e99e2363bade101a3c06ea9e505c0f9016d98763b912326bd6069e"
+    sha256 cellar: :any, arm64_tahoe:       "07b2c990cdbe02cbe2106a73ed4edc78b203e840f3e0871ef17a7d7726120ecf"
+    sha256 cellar: :any, arm64_sequoia:     "112875d4c14206bf4e7a771d5e0ff6d883d6815fb9c4164a666242a2031b0928"
+    sha256 cellar: :any, arm64_linux:       "cdf08ba93dfa97b0f66e0bc33650a2d96803ba7eb1641b4e5fe6b0cf43fe7d0f"
+    sha256 cellar: :any, x86_64_linux:      "02c273e1097bdf5200102e2e1682f4e8a16f78492e6438749f4f2582b8996203"
   end
 
   depends_on "cmake" => :build

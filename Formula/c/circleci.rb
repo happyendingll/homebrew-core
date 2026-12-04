@@ -3,8 +3,8 @@ class Circleci < Formula
   homepage "https://cli.circleci.com"
   # Updates should be pushed no more frequently than once per week.
   url "https://github.com/CircleCI-Public/circleci-cli.git",
-      tag:      "v1.21.0",
-      revision: "bec7a4261a5a8bf5805c57182c6823c47f263540"
+      tag:      "v1.22.0",
+      revision: "3fdbffc9fdea743d12bf33d8cef5eccd4ae80912"
   license "MIT"
   head "https://github.com/CircleCI-Public/circleci-cli.git", branch: "main"
 
@@ -14,8 +14,12 @@ class Circleci < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "26ad2cd06c45241d48109f7d90eeed908810fcccfb47fa2f9b07232692335020"
+    manifest_sha256 "2acea8761fdf6006ad801dfe4b38360be6352fb19471aca2521bf973c61cbde4"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "02989b81065c9a0fd628bf9b4e7946871d449cf1f30827236f6159c7f0915d27"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "9af525ffc7771fcbfa6065b0ab68a383984b8015a808f572c1b1a0ae42fd067e"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "0286357dcee4cab49d59068e13b04ca74be8addb9c337dd1e85e579f6b66a060"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "12ed246392b98695f7f56c258a4c941a629b3b96db57a4ce7e9d4261bddc0e7e"
+    sha256 cellar: :any,                 x86_64_linux:      "de06c9533f5997ecee914ccc5bfd169828f67a89b9a522cfcb6725f6436957b7"
   end
 
   depends_on "go" => :build

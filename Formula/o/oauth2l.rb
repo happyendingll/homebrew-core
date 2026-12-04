@@ -6,6 +6,11 @@ class Oauth2l < Formula
   license "Apache-2.0"
   head "https://github.com/google/oauth2l.git", branch: "master"
 
+  livecheck do
+    url :stable
+    regex(/^v?(\d+(?:\.\d+)+)$/i)
+  end
+
   bottle do
     root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
     sha256 cellar: :any_skip_relocation, sequoia: "bfb19c1a795360a556e42166e862706cfd40d2910feb2b5c73d044d8b5c98194"

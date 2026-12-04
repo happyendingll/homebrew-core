@@ -1,13 +1,17 @@
 class Scalingo < Formula
   desc "CLI for working with Scalingo's PaaS"
   homepage "https://doc.scalingo.com/cli"
-  url "https://github.com/Scalingo/cli/archive/refs/tags/1.52.0.tar.gz"
-  sha256 "bb7af4278f0f1e3e55db38d7f2b5c7ac76df187f96066daf6dc3040f27f8fd18"
+  url "https://github.com/Scalingo/cli/archive/refs/tags/1.53.0.tar.gz"
+  sha256 "b52e2fd6509a1dfe1e94e5e6440bedb0d60329acecb852e7503123b6eb1747a3"
   license "BSD-4-Clause"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-5"
-    sha256 cellar: :any_skip_relocation, sequoia: "68fc3d722b4da3097ac4cf90093d010eaf27ca5336ae4e8d23ad25b792ab8c8f"
+    manifest_sha256 "099a0396fdfe03d76c4762d88b31bb091c513d20aebcd830d9a25979069380b2"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "6e4881cdba9b9ef940e096e4516daedda36079673dc2481676127c61f19c5e25"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "6e4881cdba9b9ef940e096e4516daedda36079673dc2481676127c61f19c5e25"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "6e4881cdba9b9ef940e096e4516daedda36079673dc2481676127c61f19c5e25"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "19663f2c031b306c48c9a8072d33c2ee27a6f41bfb6a6b7183cca447cc1fce62"
+    sha256 cellar: :any,                 x86_64_linux:      "9745ae5955e079cb84859b85d6cbb493cf12530e1666c46bb07aaaedd2191949"
   end
 
   depends_on "go" => :build

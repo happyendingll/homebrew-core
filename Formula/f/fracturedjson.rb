@@ -4,6 +4,7 @@ class Fracturedjson < Formula
   url "https://github.com/j-brooke/FracturedJson/archive/refs/tags/cli-v1.1.0.tar.gz"
   sha256 "0b6efec044f5c7d738f837124cdf5fc9d3b94864be8a9b07c2de8ffe22e2235a"
   license "MIT"
+  revision 1
 
   livecheck do
     url :stable
@@ -11,15 +12,15 @@ class Fracturedjson < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-2"
-    sha256 cellar: :any_skip_relocation, sequoia: "94653dda58a7cd9f25d50491200b9e358695d7d01774f6d9a0ce8ebabb2e0fda"
+    manifest_sha256 "736e8e4332693bca32df8c75bd31d85adf7b995eed90c6d5c92978035b57e006"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "9a57edd5e053e55f2d6bab72a0fc3dc4c4239953cd8380946a72a574dd6df8bb"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "35921d7848b5894d982076ab05db4247d750c1198f0d5bce3b4d64ba84cd25db"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "c0545a795ac385f38f7b46ac4ad48987426e807ea4181532cb80afa099dd26f7"
+    sha256 cellar: :any,                 arm64_linux:       "7cae27feb3aa9021cfafad2f9eb29196b22cd23b3872e04c50d1f65ed0314999"
+    sha256 cellar: :any,                 x86_64_linux:      "31b175d1d1691b9d06cfa58991efca8d8da2554524d95877c448a73b6a46e7c3"
   end
 
-  # Aligned to .NET dependency. Can remove if updated to latest .NET
-  deprecate! date: "2026-11-12", because: "needs end-of-life .NET 8"
-  disable! date: "2027-11-10", because: "needs end-of-life .NET 8"
-
-  depends_on "dotnet@8"
+  depends_on "dotnet@10"
 
   on_linux do
     depends_on "zlib-ng-compat"
@@ -38,10 +39,8 @@ class Fracturedjson < Formula
     dotnet = dep("dotnet").to_formula
     args = %W[
       --configuration Release
-      --framework net#{dotnet.version.major_minor}
       --no-self-contained
       --output #{libexec}
-      --property InvariantGlobalization=true
       --use-current-runtime
     ]
     system "dotnet", "publish", "Cli/Cli.csproj", *args

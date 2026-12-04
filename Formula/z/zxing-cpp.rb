@@ -6,6 +6,11 @@ class ZxingCpp < Formula
   license "Apache-2.0"
   head "https://github.com/zxing-cpp/zxing-cpp.git", branch: "master"
 
+  livecheck do
+    url :stable
+    regex(/^v?(\d+(?:\.\d+)+)$/i)
+  end
+
   bottle do
     root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
     sha256 cellar: :any, sequoia: "55849dceb5f1f00325f5bed1b51f6871c0e65c59604e0f7e2b0b5ea151cd8c3c"

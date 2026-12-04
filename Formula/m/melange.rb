@@ -1,8 +1,8 @@
 class Melange < Formula
   desc "Build APKs from source code"
   homepage "https://github.com/chainguard-dev/melange"
-  url "https://github.com/chainguard-dev/melange/archive/refs/tags/v0.66.0.tar.gz"
-  sha256 "d15ab71cdd4c239796ff44896439e4d1608db1da867406ddfe695e2184083b6e"
+  url "https://github.com/chainguard-dev/melange/archive/refs/tags/v0.66.1.tar.gz"
+  sha256 "697f33eb723fa6fefad338d8bc5d2f8addf45cd42579715761293bc6e863cdeb"
   license "Apache-2.0"
   head "https://github.com/chainguard-dev/melange.git", branch: "main"
 
@@ -12,8 +12,12 @@ class Melange < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "ceb1e7a174366b8fcb0350518b11b86b57df1697804518ad876df663d4af050a"
+    manifest_sha256 "5fe5397ea157a5d76c69112d538db71076cb25f55515b3bd0975437820a99924"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "be3a3df6a0b509ea9170189d781460a07d40c95d7f3ae9d0e63a024dc97ed9d8"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "4aad8e67a6dd61f2d2c94cea86d7423b095f9ada22217508dd50e90b71cb4e94"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "232708c53edc0feece74b471164923b2dbfce575df9dc6d5775c360c81004b5c"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "a62c4c698a3e5b17f2793e60749473557c42a433923e368edb6c9b405beebc06"
+    sha256 cellar: :any,                 x86_64_linux:      "d5c47b95cce33430a0546e8f3e6a694e33c38634430e0525f87963cb4dad8638"
   end
 
   depends_on "go" => :build

@@ -1,19 +1,22 @@
 class Vhs < Formula
   desc "Your CLI home video recorder"
   homepage "https://github.com/charmbracelet/vhs"
-  url "https://github.com/charmbracelet/vhs/archive/refs/tags/v0.12.1.tar.gz"
-  sha256 "ba9fbcb40133d1734c580ccb6b0fcae9673bf51d227f00877ac581c56ad15b77"
+  url "https://github.com/charmbracelet/vhs/archive/refs/tags/v2.0.0.tar.gz"
+  sha256 "96b1bc01eace8c6264172378be1dc3990fee555e013c5f7a1505018bc17dede5"
   license "MIT"
   head "https://github.com/charmbracelet/vhs.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles"
-    sha256 cellar: :any_skip_relocation, sequoia: "987b296574d8cdba289cb57a19e7309380f02216de5310daa32df4f11cb63752"
+    manifest_sha256 "9077ed751bb9165ba348a8716d112b2e6b0dcc18114502df712f8ad6b5e25c34"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "44931c00291fb70d4b3318180c13abbe265a4a72bc0a31de52c3ce061e571329"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "44931c00291fb70d4b3318180c13abbe265a4a72bc0a31de52c3ce061e571329"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "44931c00291fb70d4b3318180c13abbe265a4a72bc0a31de52c3ce061e571329"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "cd0ac332142761a9b59a9dac9edc5ef58e94ec7dab63b13aaa34ea56b201a887"
+    sha256 cellar: :any,                 x86_64_linux:      "78760a3b1b09c830ad4ae6149522ad4a7f5166d5c6989e747bd29e7a03b680bc"
   end
 
   depends_on "go" => :build
   depends_on "ffmpeg"
-  depends_on "ttyd"
 
   deny_network_access!
 

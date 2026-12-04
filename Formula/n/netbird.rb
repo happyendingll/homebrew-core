@@ -5,6 +5,11 @@ class Netbird < Formula
   sha256 "57edadc2f5f05cf906bb2a8630ee04f5a59d918bd6ae73dde1f4e16fd4db8ff1"
   license "BSD-3-Clause"
 
+  livecheck do
+    url :stable
+    regex(/^v?(\d+(?:\.\d+)+)$/i)
+  end
+
   bottle do
     root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
     sha256 cellar: :any_skip_relocation, sequoia: "b59bdaa83cac562dff682e0cf8f0d3de80ea3e795ea4c769e792f9166f33b866"

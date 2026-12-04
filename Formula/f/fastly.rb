@@ -1,14 +1,18 @@
 class Fastly < Formula
   desc "Build, deploy and configure Fastly services"
   homepage "https://www.fastly.com/documentation/reference/cli/"
-  url "https://github.com/fastly/cli/archive/refs/tags/v17.2.0.tar.gz"
-  sha256 "9814c0990a68142fbf2e50007eecdd17be368d0dee2b636ca060311a0af6067e"
+  url "https://github.com/fastly/cli/archive/refs/tags/v17.3.0.tar.gz"
+  sha256 "334975c317cbc0f5a847fbc43df8b662eb79014c13a9970c01a78877bb811a3f"
   license "Apache-2.0"
   head "https://github.com/fastly/cli.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 cellar: :any_skip_relocation, sequoia: "0bb00e8e5eeb4a24a2fe082508e05d14a31aeb2f2138131696ce52bb65d4c42c"
+    manifest_sha256 "8e748e6ff8f4d47bc037f94293430cba24bb3232015ef860181fa593e5e792c6"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "5d8de634df84f33d755c4eeba9eefc03665ead73e35d514c678efe00fcfc0055"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "5d8de634df84f33d755c4eeba9eefc03665ead73e35d514c678efe00fcfc0055"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "5d8de634df84f33d755c4eeba9eefc03665ead73e35d514c678efe00fcfc0055"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "6b03322bb5ac283f8f7e94cf1aa96c796c3d9e9c3669dbed0ed65c2f6111443a"
+    sha256 cellar: :any,                 x86_64_linux:      "df172902f45d2d895a6ad9a4b59103443e7d5986e0e2a5888be09253c02330a1"
   end
 
   depends_on "go" => :build

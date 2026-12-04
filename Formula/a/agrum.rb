@@ -1,14 +1,18 @@
 class Agrum < Formula
   desc "C++ Library for Probabilistic Graphical Models"
   homepage "https://pyagrum.gitlab.io/agrum/"
-  url "https://gitlab.com/agrumery/aGrUM/-/archive/3.4.0/aGrUM-3.4.0.tar.bz2"
-  sha256 "d994070f09efd43617c4ccead9c38e9f937913bd37bc40dc2cdfacc4a09eed7d"
+  url "https://gitlab.com/agrumery/aGrUM/-/archive/3.5.0/aGrUM-3.5.0.tar.bz2"
+  sha256 "4f28e25cd2058d9d946ce1c9467f5f9119225a571c30c7c1550f3c9425ca2d7e"
   license "LGPL-3.0-or-later"
   head "https://gitlab.com/agrumery/aGrUM.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
-    sha256 cellar: :any, sequoia: "598503ef24b2286f9ffad5de206d35a76a6dfbca7f6974c8ac566c93fc9a3a42"
+    manifest_sha256 "67e7b2c5b884374a1c84ef967b0a48d199e6f42f454616f11eab177547babfda"
+    sha256 cellar: :any, arm64_golden_gate: "11b568ee0bc737e2020a22dd65d224fa709f76011030b9e347530885abc5a71e"
+    sha256 cellar: :any, arm64_tahoe:       "698aa773ea1e37ce2d0cfa6565b2435684304bc47a1c9a717ae29115689ab0ce"
+    sha256 cellar: :any, arm64_sequoia:     "17933872236ed4c98a6809caaa06dcf97a3ec59b63115e9bf0a271ceeb51bbc9"
+    sha256 cellar: :any, arm64_linux:       "620c3f39bdd6796fba324a82f3ab39df2bde929b93a6aa74e470a39f5ada50f0"
+    sha256 cellar: :any, x86_64_linux:      "733e21013deee3f33e2bfa615f5e9a5ab6289c6f455b394ddb92fdba152297b6"
   end
 
   depends_on "cmake" => :build

@@ -4,6 +4,7 @@ class Node < Formula
   url "https://nodejs.org/dist/v26.14.0/node-v26.14.0.tar.xz"
   sha256 "41986f2c0cca26730f1861865b4f2ef51b15abc16865f564ca20f87010aad622"
   license "MIT"
+  revision 1
   compatibility_version 1
   head "https://github.com/nodejs/node.git", branch: "main"
 
@@ -13,10 +14,16 @@ class Node < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 sequoia: "c3a79cec4316493b028f3c9ea05edce89e24540a9e682f34b3a31a5e7f7eda5d"
+    rebuild 1
+    manifest_sha256 "52ad7be878373407b2443585e773ccd2d220b88fdd087b8d68c6adc64e744c18"
+    sha256 arm64_golden_gate: "804f508ef2fe2d492c5cb899d23c401f38a6ef950e183839c4062d9ed7e35b85"
+    sha256 arm64_tahoe:       "2166013d206db0c5bbf0abecea3b044f2aad7f04b5eca64603dd75a65db3f20c"
+    sha256 arm64_sequoia:     "16f0656dad7f5b80fa126769a846fb7e4ccaaaa66a8cda53c7faa757b4411a6b"
+    sha256 arm64_linux:       "99052a67e069d59842f0912e81b9014e3e3a1241b079b303623f70fdcc9510ad"
+    sha256 x86_64_linux:      "e6c912c1ff495167100e2c1413903f3b39a666db5fe0468e5d1c1af529270513"
   end
 
+  depends_on "highway" => :build
   depends_on "pkgconf" => :build
   depends_on "python@3.15" => :build
   depends_on "rust" => :build
@@ -43,11 +50,9 @@ class Node < Formula
 
   on_macos do
     depends_on "llvm" => :build if DevelopmentTools.clang_build_version <= 1699
-    depends_on "highway"
   end
 
   on_linux do
-    depends_on "highway" => :build
     depends_on "zlib-ng-compat"
   end
 
@@ -91,6 +96,9 @@ class Node < Formula
     if OS.linux? && Hardware::CPU.arm?
       ENV["HOMEBREW_OPTFLAGS"] = Hardware::CPU.optimization_flags.fetch(Hardware.oldest_cpu)
     end
+    # Reduce overlinking to abseil to improve load performance
+    # Remove linkage to highway
+    ENV.append "LDFLAGS", "-Wl,-dead_strip_dylibs" if OS.mac?
 
     # Ensure Homebrew deps are used
     rm_r(["deps/icu-small", "deps/npm"])

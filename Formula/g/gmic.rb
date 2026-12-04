@@ -1,8 +1,8 @@
 class Gmic < Formula
   desc "Full-Featured Open-Source Framework for Image Processing"
   homepage "https://gmic.eu/"
-  url "https://gmic.eu/get_file.php?file=source/gmic_4.1.0.tar.gz"
-  sha256 "bf53c795c872ed8d16fa74de680c42fa5b4311f6a1bf2e62ab16714e2d81971a"
+  url "https://gmic.eu/get_file.php?file=source/gmic_4.1.1.tar.gz"
+  sha256 "75edac80b2ea682612fb59f746f27a699e63ea478a0ab4cc35548922508a53cc"
   license "CECILL-2.1"
   head "https://github.com/GreycLab/gmic.git", branch: "master"
 
@@ -12,8 +12,12 @@ class Gmic < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any, sequoia: "82325520a0ca17404ad6c23fde93ae8e08806b077bd1cdd16e25e75433463fa1"
+    manifest_sha256 "bd3612ecd3c10054767a3071e42eab834637344f0b5513cede3a3520e639eabe"
+    sha256 cellar: :any, arm64_golden_gate: "97e94048dcd683a4d946ced57cbee57ae271730ae432d9d7feaf46ef04aa4479"
+    sha256 cellar: :any, arm64_tahoe:       "23b73ad4418a38c9e7a1c49de8d294758c93608f641eed67121ea9f3d5a5fa02"
+    sha256 cellar: :any, arm64_sequoia:     "b28d439313a862a1ca20f4ff47126fd9e3c7fcff37b0e4ebb9d2972e5aed1fe7"
+    sha256 cellar: :any, arm64_linux:       "f20dffe284d0e6384cdc24a6c74291d2efd6bc54386e5203677f4e70320f91bb"
+    sha256 cellar: :any, x86_64_linux:      "6b99a13a535929ac427c028d6c8ca96021128829abadc00cee84e21ec59d423d"
   end
 
   depends_on "cmake" => :build

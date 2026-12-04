@@ -1,14 +1,18 @@
 class Pgbadger < Formula
   desc "Log analyzer for PostgreSQL"
   homepage "https://pgbadger.darold.net/"
-  url "https://github.com/darold/pgbadger/archive/refs/tags/v13.3.tar.gz"
-  sha256 "a75368365056b129a7a74291a2af57f88a5fd423961cbb304790a09e8007dcef"
+  url "https://github.com/darold/pgbadger/archive/refs/tags/v13.4.tar.gz"
+  sha256 "1f8fb78dab6ed424b4b101420c64a132c1980e86abfc9e1ce3036e4abb061d3e"
   license "PostgreSQL"
   head "https://github.com/darold/pgbadger.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
-    sha256 cellar: :any_skip_relocation, sequoia: "857981dc2167849661a2fd19a1b554d65474f5498a29579d66734d60567d3531"
+    manifest_sha256 "5c16e0b3c4fd2c1ec99fbdb782556bd9dde5df1f8c6a1aac3da2ca66ec0f9900"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "c652dc308fea5275d3bfb2e1ee84588029f04f8a58f9550bef63039d2fb8ddd1"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "c652dc308fea5275d3bfb2e1ee84588029f04f8a58f9550bef63039d2fb8ddd1"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "c652dc308fea5275d3bfb2e1ee84588029f04f8a58f9550bef63039d2fb8ddd1"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "0bf50fd27c0773ac85494f16075644cb5178ddb9f696bcfdaa59f5729f8fe761"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "0bf50fd27c0773ac85494f16075644cb5178ddb9f696bcfdaa59f5729f8fe761"
   end
 
   def install

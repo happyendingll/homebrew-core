@@ -1,8 +1,8 @@
 class Binaryen < Formula
   desc "Compiler infrastructure and toolchain library for WebAssembly"
   homepage "https://webassembly.org/"
-  url "https://github.com/WebAssembly/binaryen/archive/refs/tags/version_133.tar.gz"
-  sha256 "2f3e3d9edc56751499571da073a8a81943ca3fcbc08a945d2c619a7a1d4eb88b"
+  url "https://github.com/WebAssembly/binaryen/archive/refs/tags/version_134.tar.gz"
+  sha256 "009e0f68a5a9a688f56c78e0af1610b47cfb7439d7e2eee7791deb63c8eddbcd"
   license "Apache-2.0"
   compatibility_version 1
   head "https://github.com/WebAssembly/binaryen.git", branch: "main"
@@ -13,8 +13,12 @@ class Binaryen < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-2"
-    sha256 cellar: :any, sequoia: "7a1512750fa5e89317f87bac7f08ccb900b324c68bffd8456d2dc2dcdf773bd7"
+    manifest_sha256 "87d6ef10eb9b9b581db5d9b22f5f87b4143c5a3dd2c8a1bed0196d392fcde869"
+    sha256 cellar: :any, arm64_golden_gate: "d2e517fddf20873cfbece21b33868a6453b6cbec4b6576919603ec84eafda4fe"
+    sha256 cellar: :any, arm64_tahoe:       "7bea0f280649767e3cfef1da0615bdf21f3dcc9a8ba5130abe024a5c7ce11eb7"
+    sha256 cellar: :any, arm64_sequoia:     "50a0db23ecdfc177c7ea8d3fc7a58400fd1e6335766481fc095bb9923862969b"
+    sha256 cellar: :any, arm64_linux:       "96f1d673df15fe38b6ab8afa6ade10f48331c21b6fa184d767ef3a6c2ff5f482"
+    sha256 cellar: :any, x86_64_linux:      "20417622eaaac66ed7b29385be8bc947b37f5845af007473d84322e4bc339efa"
   end
 
   depends_on "cmake" => :build

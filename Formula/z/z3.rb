@@ -1,8 +1,8 @@
 class Z3 < Formula
   desc "High-performance theorem prover"
   homepage "https://github.com/Z3Prover/z3"
-  url "https://github.com/Z3Prover/z3/archive/refs/tags/z3-5.4.1.tar.gz"
-  sha256 "6a9196fb64e0460640beee08b8e823f0d51371bd3c4db78d161af275463846ef"
+  url "https://github.com/Z3Prover/z3/archive/refs/tags/z3-5.4.2.tar.gz"
+  sha256 "3b9192890bf758a46744061bb05222112b21d61c97c7966f31451d6c4c4c7c71"
   license "MIT"
   compatibility_version 6
   head "https://github.com/Z3Prover/z3.git", branch: "master"
@@ -14,8 +14,12 @@ class Z3 < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 cellar: :any, sequoia: "ebb61fc1ddca597765309491aadd00d82a75afcbdf66cb125bc4e440c13d9b00"
+    manifest_sha256 "71654901961f613f3d3334d39277f366a06508fed85e21d730cdd4fc7bf70fc3"
+    sha256 cellar: :any, arm64_golden_gate: "48ca749de314acc1c8cea6347f8dc360ee0061709cb5d93bfe21b961c9bbde25"
+    sha256 cellar: :any, arm64_tahoe:       "4539d1f215fbe20c08d4c72c1e55d45d20bafbda49d767b043c41b865698b1c0"
+    sha256 cellar: :any, arm64_sequoia:     "79a9d16d04f25170a2fcd3713c74aff5f9528933c0341b20e3cb8ad5633b985a"
+    sha256 cellar: :any, arm64_linux:       "ec2a2c589a691e4f6fc3b3b528a58a632d7055372dea1222224f1db5f154b25a"
+    sha256 cellar: :any, x86_64_linux:      "b545dbefbe6ccd70786e08bbb872ccf906386584c5f8b47fc9d23ef78f1e8f11"
   end
 
   depends_on "cmake" => :build

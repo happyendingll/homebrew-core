@@ -1,14 +1,18 @@
 class DockerAgent < Formula
   desc "Agent Builder and Runtime by Docker Engineering"
   homepage "https://docker.github.io/docker-agent/"
-  url "https://github.com/docker/docker-agent/archive/refs/tags/v1.168.1.tar.gz"
-  sha256 "5b7c94d01fd53d6022db7b8a37ddfb4dda23a4e205833e417a240f904ff1df7b"
+  url "https://github.com/docker/docker-agent/archive/refs/tags/v1.170.1.tar.gz"
+  sha256 "0aa95715eea47f5dddb77b6ba91a838c485c7c8fe6392ca1390965715be4a3e3"
   license "Apache-2.0"
   head "https://github.com/docker/docker-agent.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "6711b5384abc57e871a02aab67aa7f32ee6725be0f3b6e3bedb9658bf0a24105"
+    manifest_sha256 "665c5730a0918fc39e38f85531fe1dd56d9f4f1f3e969e8225c9e4b9e1402428"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "cfff1bcdd97c0722f37dce486bd00e3b90ac40fb99132e93c0da430520c57d12"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "b005091aef93190331b649a2f64172c4814e58453236431db254d2fc1b8f6faf"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "53b01646f0b1bec2b282219f32a91c5d75186f4f0d783a37186d052c6537bd24"
+    sha256 cellar: :any,                 arm64_linux:       "3035f7092e2ebfdea20b282c3db523a77ca59c53ce1f5c5615efdaaffc1fd162"
+    sha256 cellar: :any,                 x86_64_linux:      "f6cd001656a751d1743206df0d676d5c78c5faa6174104a8e1dee6877699708c"
   end
 
   depends_on "go" => :build
