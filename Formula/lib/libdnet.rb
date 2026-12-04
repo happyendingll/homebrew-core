@@ -12,12 +12,8 @@ class Libdnet < Formula
   end
 
   bottle do
-    manifest_sha256 "c1715f67de49adb47a049aed97c1693d4a3242d2af9b5dec05da410fc5938309"
-    sha256 cellar: :any, arm64_golden_gate: "43ac2909aae1080437e7ea013c8bc22b12322e599f3133307471caefde26da44"
-    sha256 cellar: :any, arm64_tahoe:       "e247b6fc65d68977f63c1c66584e69f7ff806b618b5c12bc2cf8abcec217d6cd"
-    sha256 cellar: :any, arm64_sequoia:     "8708ecbda332153cbacd57027d805dc8583cea1764ef0be0e0414c16ca6ebf61"
-    sha256 cellar: :any, arm64_linux:       "2a56ef07c45025216e3ea3f57f7185b7f96fbafa65047744110d8c45186e2698"
-    sha256 cellar: :any, x86_64_linux:      "1c39687f1f94a76c01c692b3e803de10f2622cd9d528e915b2b52edd03f9c4df"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any, sequoia: "b29c5969956e6bc705a050493239a965eb31f6c60f7e1ea83004b93b4c6a2ecc"
   end
 
   depends_on "pkgconf" => :build

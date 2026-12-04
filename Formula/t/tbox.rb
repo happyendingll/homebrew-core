@@ -12,12 +12,8 @@ class Tbox < Formula
   end
 
   bottle do
-    manifest_sha256 "375ce50d63b24fc8495cafcdc5cd2c6b44c01286dd0a66ada5338d0d2900162b"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "eeccc890daca6000f1e101e55f79cb6ae945709c40178fd3aeb113dfb403c20c"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "3a5afda62c72b2290f05d66d09a9eb0c01fe9a98f484f06579749cc431cb762f"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "6e59219b7fd04a7fbae576c73957bf58cc3eec4177f0243c9cd4237325541e8c"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "cbc770b3250bd4ff903b47d3f31a5dfa1b529c4f65073a44bde80417324dc4d5"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "393d1438652f8e64e831b62bf2035b1b0dfc1185cac7307d1f7aca3315442903"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any_skip_relocation, sequoia: "3da302486816ced80cbe6cc2fb99876b36dbb60b138ecb248693199bbaa0098d"
   end
 
   depends_on "xmake" => :build
