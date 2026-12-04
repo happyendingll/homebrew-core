@@ -15,12 +15,8 @@ class Martin < Formula
   end
 
   bottle do
-    manifest_sha256 "74e3bd7e0dd1dc6a7d7ea4827fe6f4b3f3dd7a01c6383a93043a624a5da8fdd4"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "f67831236f1daa26daed8a2dc4e53d1d105d2c94fd9fc8173b87c77d6c2b3025"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "a88150211ef4113aa8ff67657ee8bcfd5f71492bd0fd018a1547fc459ccca598"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "685f87797417e48c3dacb3946c5bf4de2c63d06f80e096d438b5e6e7e65967bb"
-    sha256 cellar: :any,                 arm64_linux:       "e3ad891614733d189fa41b63497457f1e634ff80636439495583bba0571a6c6c"
-    sha256 cellar: :any,                 x86_64_linux:      "d03798176c08fe61d670a1ddb54f47396646a3ae45a0c831b61c1aa076a2d12e"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "906f34bf9bbcd4bb7e2305dfcddfdb559d6152854ab2b984b336118fdca3fd47"
   end
 
   depends_on "node" => :build

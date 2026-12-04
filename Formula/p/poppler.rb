@@ -13,12 +13,8 @@ class Poppler < Formula
   end
 
   bottle do
-    manifest_sha256 "7da84c8a4f27bb67aaa6ee51b999df136f9a18741ed0ad32708737611a478dbb"
-    sha256 arm64_golden_gate: "99b29258cf0d2efaf63c723cb044cd405d23c385a59048195c25d4d8f93cce4d"
-    sha256 arm64_tahoe:       "65fbff2e8b9194373b666bac4f73540378bbe0a464cd77f7f1f2b280a0cefca3"
-    sha256 arm64_sequoia:     "22deacd14681f3a323f86b53f20a8e09c150327610156e982b7b7b46ccc311bb"
-    sha256 arm64_linux:       "9cc67375e95d17a7ef0582155c9b8ee18d7fc2d0aba94eda0b0c65766e88d53b"
-    sha256 x86_64_linux:      "e5b3770809152a99d32bd93283955fefeb1360048eb1d4a27b7fbf87865b7438"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 sequoia: "3e84d97fea1a82bf065e1df740a0461854d023c6ee7858b6994a9104cabb80c8"
   end
 
   depends_on "cmake" => :build

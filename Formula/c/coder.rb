@@ -15,12 +15,8 @@ class Coder < Formula
   end
 
   bottle do
-    manifest_sha256 "2f691bcfe8291ecbc8296170b4ce654482f6abff152bc68457a6e5e6a0fd2c34"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "4f890d4bd6de46e446692c2e1a7502ca52661fcc500cd2173cdc164d110593ed"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "ee5e6919d8bcfd27c72994e015e656e79a7a0794f3261f93914f1ae436588d0d"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "e1f8f3b9a7ea29c70d7cc2946ad192506fd38bacf0b1e070af44be4bce2c6c83"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "83ae48c6f74b151919a271acbcd3d2f61f2ba1b8ec92472694cfb107e3e39fd9"
-    sha256 cellar: :any,                 x86_64_linux:      "fecfd6580d9b4de6e8e30765ec71b0115d58bb71492b1866aeedf40029d31b85"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "dad8b6412a90ac7986d69141cc6e5c941ee72570ad04b12c318b9f01f84bdc79"
   end
 
   # TODO: unpin go@1.26 when coder supports go 1.27

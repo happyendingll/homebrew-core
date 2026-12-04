@@ -15,12 +15,8 @@ class Pnpm < Formula
   end
 
   bottle do
-    manifest_sha256 "0caafe013261005165bb07132fb8a122607362b243c4de06e0fb995d4449e60a"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "52015b5c111354865394a61b0d5e6c5a8032ee11e1fa8ce829492defe19bb7a3"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "47669dbb23519a1c813291e617af3607c45c3a57a1c88b8f79abe67700e13f20"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "2e155fe553fa24f711495959fedd93cbc7fac0c9341bb883c61c3249eb2847f3"
-    sha256 cellar: :any,                 arm64_linux:       "991bd80cb228241118461089ff8032b3125ae0b1748e8c0bb92164f40a8e6a11"
-    sha256 cellar: :any,                 x86_64_linux:      "5bbb973c1b8af8c6ffa65a4cbabacaad82a9ce53f4dd7a8f6374b783a17d2ebf"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "e2c638d095377137cd9fc480039cd22a9bf6c3362f1bfd1f1e89fcc6f6126160"
   end
 
   depends_on "esbuild" => :build

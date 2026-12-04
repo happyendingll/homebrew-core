@@ -12,12 +12,8 @@ class DirectxHeaders < Formula
   end
 
   bottle do
-    manifest_sha256 "35227741c6ce2766e6aeae5509c37ff5e8f83b09834d14e12bd3fad65d28176e"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "9ec4daa48b721b3e2712f2a0db5cb8eb609893c6ec1a2c0f6251361f476d899f"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "98db069bedc2dea7be49ecd393dc81dfab85fe44964dd4a421a0c66dd998a983"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "11af358f8cfc6e0f17efc3f8e6db5dc58580ff137ec327391a9cb0ce08125186"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "b563aa05e4cf4e72f355f4fd7b4ca416bba1032afe764e2fe435a61fea3883ef"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "9142acdbccb6bf960ddf23eb70116dd8124764711502085a1ce3e34078e19e45"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "50f5147dc970724da4d2434529418154528a31f70cb1df011e70feb9ba21e8f6"
   end
 
   depends_on "meson" => :build

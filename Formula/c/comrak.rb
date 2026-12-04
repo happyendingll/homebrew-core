@@ -7,12 +7,8 @@ class Comrak < Formula
   head "https://github.com/kivikakk/comrak.git", branch: "main"
 
   bottle do
-    manifest_sha256 "28e32b8ba2e7dcbe0654d70c59737933008d5239cc35ae829e1e9821f701fe77"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "61633ab9c26383fe3a74b03c25394858d64db3b72fa0f19a4fa9a57d2ed169dd"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "4d558cb662afcb2d9bfbf7f700e51ce8361f5dd73fa6696d3399a1b26764d78f"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "b6d6cee423a32de7e1ab8e578e55c7fce5fba2711ef9a7000b08a9a02df301bd"
-    sha256 cellar: :any,                 arm64_linux:       "d3202a5f0c574fbf56e078e26b72aaafc7877dfa95ebff149214252878955dd7"
-    sha256 cellar: :any,                 x86_64_linux:      "cccfa23509207b1953750dbbd3fa4306dc0ee2a8982f614a3c5d62bee85c92a7"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "6c3ea8451425eef461c62d43f88991087e5c9a8ea941beacaf7f0c7e1494abe9"
   end
 
   depends_on "rust" => :build

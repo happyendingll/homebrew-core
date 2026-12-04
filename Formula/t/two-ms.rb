@@ -12,12 +12,8 @@ class TwoMs < Formula
   end
 
   bottle do
-    manifest_sha256 "cd9d46f998b18aeef076d333bb7d3cfa3976d078716129e1ada42846f01b19d9"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "012ca37ed891e021495546a6505aec857ae3911c26fc0bab4c7126a40636b3b0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "a154238707ecbd87800e1830fe05264dc9110e245dc2e66e9f1da8896fb83b7a"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "5c69a4c16c6ea8516d7a9e3e449d053ea1ecbfeb34dfa361f7c42950c6e2ee1c"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "507e2005a0ddef06d4efeecf660be6fa29660d9d7f95512ff98f7356ca1ab23f"
-    sha256 cellar: :any,                 x86_64_linux:      "0c770203858b422542ff2a0d6a42fe2a5a83fcd45a6a46c6352dc267b45deb0d"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "5a3670cbf1b691626f6411d48ec1936fd07442d315c8fed93bccd676f63a827f"
   end
 
   depends_on "go" => :build

@@ -7,12 +7,8 @@ class Mruby < Formula
   head "https://github.com/mruby/mruby.git", branch: "master"
 
   bottle do
-    manifest_sha256 "df46c11dbfb1408cb343df0a4f73170b846534fbaa295e41fcb9c7df39ede862"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a94f50b7e226cafc980e61bb46bb324b4bfcb9ef3c86211487cd268ba77c8765"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "f859e1abbb64a940a5d5a84655f51f9ee4c0ae26da057f70169a8d9d2ff2233f"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "59deb2f5ab101906de02a47e90416185abce928850b80254ec149e41c92b1720"
-    sha256 cellar: :any,                 arm64_linux:       "e3960f9a9c39782b1674bbb9c2e45c9fde0ab9e6faecb7a2b99f6aa081bc7fdd"
-    sha256 cellar: :any,                 x86_64_linux:      "be183c1608865f56c77b651affbc2735734f74ae14e39a910775fbd9cb2fa6e1"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "1ae384ca8ac8cdbdebd4b4fd53c28aed9e7934ed2a942bc41522f1286da58557"
   end
 
   depends_on "bison" => :build

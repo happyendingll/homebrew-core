@@ -8,12 +8,8 @@ class AnsibleCreator < Formula
   license "Apache-2.0"
 
   bottle do
-    manifest_sha256 "01401aefd8266b9cfc5ffe399c109988321514e5794f92f0c7bd3b8a15e6423f"
-    sha256 cellar: :any, arm64_golden_gate: "a06c56830f4e80a897592dcc5d0b5133a86407e5e94685ed49a54522d6258041"
-    sha256 cellar: :any, arm64_tahoe:       "ae1aaa9fb50b059bea890db1bf239667e3a136d139b746ce78b37f29a1078162"
-    sha256 cellar: :any, arm64_sequoia:     "ac9bd31506abb9d5abc31043d7447f01c97a306677a2df6c1e4e031b459c9211"
-    sha256 cellar: :any, arm64_linux:       "f3a848ecb0e62147a92cb49a17f8052db59b35e982432d761c4ca7fd24dfdd36"
-    sha256 cellar: :any, x86_64_linux:      "fc35c88b1bbc5d62b51ff8c608e907253e6784d31f1b4cd6899fa0b1d0541a19"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "2feeee6afe70b40a1e8802850cc366d5c3ea0045e02a469437f0b2a39f84ac93"
   end
 
   depends_on "libyaml"

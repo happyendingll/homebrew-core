@@ -10,12 +10,8 @@ class Breezy < Formula
   head "https://github.com/breezy-team/breezy.git", branch: "main"
 
   bottle do
-    manifest_sha256 "df9aec02d36deef3d968ac099b02c7bc942c5ab70f264daa323c4cbf8752aa6c"
-    sha256 cellar: :any, arm64_golden_gate: "be38c53fd004b973554b5e7126324877101cc140b0d65e9389a349ff9d8cd8c7"
-    sha256 cellar: :any, arm64_tahoe:       "b8d35dbe190aec28d40e7ff6fb7e8870ac3db858aa43df2a9e028335681aeffd"
-    sha256 cellar: :any, arm64_sequoia:     "c844ee436fc7077e47243789d91eb5bfe09b1e7acfe4ca45e3cc27fa3bde4235"
-    sha256 cellar: :any, arm64_linux:       "025a786b7bbcc888f54ba7a1b9ed4b7bf0f07888f58d04dc8bf7f9185b526f45"
-    sha256 cellar: :any, x86_64_linux:      "947163767111b99686106fc31f12bdc5f51f980509a54425f3439870d7f5a622"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "82e305ebe1eb397fb18444cf227c009a543d03146fc12c5333c8d75ece7c8e4a"
   end
 
   depends_on "gettext" => :build

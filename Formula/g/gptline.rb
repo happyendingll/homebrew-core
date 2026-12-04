@@ -10,12 +10,8 @@ class Gptline < Formula
   head "https://github.com/gnachman/gptline.git", branch: "main"
 
   bottle do
-    manifest_sha256 "dbb335a66be82713466d5ad039d2abc44d839169b4591e78bc39679c8aed3036"
-    sha256 cellar: :any, arm64_golden_gate: "797a5fb042e984ef1afb24ce56b7f5f2afe7107a300d2b560b587387f91dd72e"
-    sha256 cellar: :any, arm64_tahoe:       "9f36f2e9395845e9545573c275eac267a890e660a256b1fa14c03f9e5503259f"
-    sha256 cellar: :any, arm64_sequoia:     "d62c7be23b014bad70efa5706995b1aee9ad89a094a8ff1675c85a9a345a386c"
-    sha256 cellar: :any, arm64_linux:       "440fcac4f9ed5a457034acb55fd66d0b765bf718d5e0a7b66ae2462a2c91f683"
-    sha256 cellar: :any, x86_64_linux:      "aa7310497901bc5f478487311e92c27dd7ccaead24cdb72f4e40d8fc618470d3"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "fbba43135e18e8ee944c4cb24c4f7485a541e2eca299442133dfa4f54bae6a86"
   end
 
   depends_on "pkgconf" => :build

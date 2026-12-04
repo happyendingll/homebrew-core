@@ -12,12 +12,8 @@ class Kics < Formula
   end
 
   bottle do
-    manifest_sha256 "4aacee3a62088d26c516a0adc4469495485c5bbc9dc780898be4fd4655e77690"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "f7dfb8075fcf289270f2f6a95b885bd9fb8b7c947bb7b498068c4429861a7c69"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "fd55f22d557e7dde734e5c61d1c421aa0683fc4a5d0e9f9b7957fbad6f018faf"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "c3f3aca273036dcecdde1ed9cf84c40dc074c5f7d0783535487134f3670ca020"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "3778c77a7786c9835957f2c40e1ffbcb6b047722662f1cada1e9892705eb332f"
-    sha256 cellar: :any,                 x86_64_linux:      "f631adced45fb858115d6125dc7d7d2c85257b0dad5672210981f66e47df8fb5"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "ab99b397f15eb715fcb9aadc03d233f0b10ef36655eca251ece2490ead65bc5f"
   end
 
   depends_on "go" => :build

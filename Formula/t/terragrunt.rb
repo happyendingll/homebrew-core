@@ -14,12 +14,8 @@ class Terragrunt < Formula
   end
 
   bottle do
-    manifest_sha256 "bd35a91272a04b4af0a964cee0a10758f3e272cd140e022d9d36e76e0cc8c635"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "99f37080f947e1f44c1e602aaa3d28aa461982bfcd2bf3543c49bf99a03eedd7"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "99f37080f947e1f44c1e602aaa3d28aa461982bfcd2bf3543c49bf99a03eedd7"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "99f37080f947e1f44c1e602aaa3d28aa461982bfcd2bf3543c49bf99a03eedd7"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "fce766f0802b2be254b607497888f1f381dfc8eea9189599cc4c6ba09aafdb48"
-    sha256 cellar: :any,                 x86_64_linux:      "d8c1013af125fdbada83676a700efca42c8016692fc0f3a059b9ad8af7caac96"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "a6e99c22cafeaf35a536505606cf1213e8d5f1b307fb1c1e2d84de94d281ee5e"
   end
 
   depends_on "go" => :build

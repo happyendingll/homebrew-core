@@ -15,12 +15,8 @@ class Roxctl < Formula
   end
 
   bottle do
-    manifest_sha256 "daac036f769e44aaf994edadadbf06a98bd1cf82ca505578239b946eeed617ba"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "2933b3097b11e55afa6c7dcc59d0ddbce71a891603b669e2ade0f215cbe99959"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "03f683e433253cb292a4b233fd22348a26b78d278989bef80306ada982a62b44"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "b8c9ed9ede3459f61187bc3b7aa9729c4c729ee90fa326c13469075e478e7b3f"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "9f9eb0b8688ea4adb769effd4d198b08b14f3386de1772378f4e912c61d3da2b"
-    sha256 cellar: :any,                 x86_64_linux:      "cbfeacca991093b7a054fe470a89d5164244b9a291672581681ee87cc0e3a010"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "c9f8610065753948a93704d3997c3793dc532efb8633bd0da043db01027bc954"
   end
 
   depends_on "go" => :build

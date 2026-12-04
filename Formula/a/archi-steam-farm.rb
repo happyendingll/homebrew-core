@@ -13,12 +13,8 @@ class ArchiSteamFarm < Formula
   end
 
   bottle do
-    manifest_sha256 "e6e16c9271c11bbb3fc71c917de0f70fbfdeccc4a918e7df2ba9db1265f03ed4"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "30c5b0910da1587cd63841ce24aa946583585b8c4187a97417b140aa2c70d504"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "7a157c2913882452962824dde000013f7f7889daecf72c3432cd8e3c5e05c264"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "0c253d8ab4c09a197e23bf68ff3167b380e4a075dd1100e726b2023adb761bcf"
-    sha256 cellar: :any,                 arm64_linux:       "e815d3fbc97644e03b69d6202150bd40f9df14c924b937091092472c0c844653"
-    sha256 cellar: :any,                 x86_64_linux:      "6eb6787410e9d4efb687c4d3f66eeeaaaa46d7fbf9d8437377d96ee31807d8dd"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "d6637d4e54d59070037a9577509ca26bc41064cc7693f86a67d87ab9bd609b01"
   end
 
   depends_on "node" => :build

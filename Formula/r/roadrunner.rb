@@ -13,12 +13,8 @@ class Roadrunner < Formula
   end
 
   bottle do
-    manifest_sha256 "8870ec4bb8679e048bac31c96fed26613473701491a0ca163464278f662c0b84"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a515d596867ff452bca9989c9f6a70fc87a023b9c0c69b6054d272a986ae9004"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "2bf7f2e903f4fcbdf9bb80a21b24127d8b9dea5efcd26e4a5e2afedfde9ccfab"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "68753ee42b703c68d92c262b4797ff256ddc1cef8ac0a21c428ec4a1168e8653"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "cd8c590ebed7a316b754f5a9b7683118b11e294b369cedac6621e57e8f6dab9e"
-    sha256 cellar: :any,                 x86_64_linux:      "dc8a392b3d0f0fbb948c082e1d3a1b1c4282139502751123893b4ef7c2273b70"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "2a8513cdce2bb59e64e597911473a2c8ab7c8ae39db69818d6fc5f96e17b0f7e"
   end
 
   depends_on "go" => :build

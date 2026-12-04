@@ -12,12 +12,8 @@ class JavaServiceWrapper < Formula
   end
 
   bottle do
-    manifest_sha256 "b3b7603d7f6c67fc8b330fbc91464bdf7972e21b649c49e23e12e347b302e1be"
-    sha256 cellar: :any, arm64_golden_gate: "b41f380e673f33e573335f45a2417755f0c926961a7b5d64512e0376910e59a1"
-    sha256 cellar: :any, arm64_tahoe:       "e14ed83e6dff107bd27fc73068971be4fcc7facae7e8b47f918001b7f1bb144b"
-    sha256 cellar: :any, arm64_sequoia:     "cc5611f1a2309f61408f57ffbb5bb7de08a290829ffa83e91fc864fb9ded49e3"
-    sha256 cellar: :any, arm64_linux:       "3a5ecf447f551eb23d439d68eba15c61172825818f10ce317311e72ae8e6f246"
-    sha256 cellar: :any, x86_64_linux:      "aea537cb13e891888c1c6edb0170e3a32f4264b864feedfca3338a772e0850a8"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "9bea5b46c36ad608b92b38ed72b5a4b61a5fe207fd35a2cea2eabc5e0d46474d"
   end
 
   depends_on "ant" => :build

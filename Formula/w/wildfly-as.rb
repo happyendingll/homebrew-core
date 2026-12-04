@@ -11,12 +11,8 @@ class WildflyAs < Formula
   end
 
   bottle do
-    manifest_sha256 "91511f83fc684e6bf76216ec102855c65ab093f15ed0a0d23cec860282fcc844"
-    sha256 cellar: :any, arm64_golden_gate: "319abed16ca975a70e814b28d2898217106b41df47580e7540d54450a94ddf2a"
-    sha256 cellar: :any, arm64_tahoe:       "d18e490db9c6c94866136f2d54ddc590809b1f4e149409496860e8430b6df59a"
-    sha256 cellar: :any, arm64_sequoia:     "06b3229fc10aa2085492fd10c11fde321e086155bdd3779740019e68a72e5a80"
-    sha256 cellar: :any, arm64_linux:       "c797dfe491cd614b3a364166af0eb4f5578414ad454d75b20e1bfe261cc5bf96"
-    sha256 cellar: :any, x86_64_linux:      "1ef925052a6d25447ac3dc73e2a409bfebbd1ae46c1ebfbe7a08c89a41bd89d0"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "b80f488bf6030095f40d64fd425ffd4b66e593b5e2e27a5d67550e6dea924559"
   end
 
   depends_on "autoconf" => :build

@@ -6,12 +6,8 @@ class Morphe < Formula
   license "GPL-3.0-only"
 
   bottle do
-    manifest_sha256 "8c34096e70144afa88a4e336aa164f055873f81fa5386a0bf4c7bd008a5f6de0"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a58b2fdd182b4abf6b34f2843d7d07fb2ca677bf8fd038972a3dda83ff4e9913"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "a58b2fdd182b4abf6b34f2843d7d07fb2ca677bf8fd038972a3dda83ff4e9913"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "a58b2fdd182b4abf6b34f2843d7d07fb2ca677bf8fd038972a3dda83ff4e9913"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "6fa6548b74788c18ae70176851d63b8d2d641cf59859d8accc909a1b594e7084"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "6fa6548b74788c18ae70176851d63b8d2d641cf59859d8accc909a1b594e7084"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "9f3c2fc23e8389a1e5489034913759974203ed7da5d428c0213f72bcae7f2d49"
   end
 
   depends_on "gradle" => :build

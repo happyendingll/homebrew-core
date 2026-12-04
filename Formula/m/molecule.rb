@@ -8,12 +8,8 @@ class Molecule < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "ef59ee65be9a4c18d12029a67d7dddc8c918dea6a0b2756560c423318d2775c7"
-    sha256 cellar: :any, arm64_golden_gate: "c8267ca098d3ffe912ddea3dc55cd53cd0cfacf3582d15a985da20e14cd088ce"
-    sha256 cellar: :any, arm64_tahoe:       "5523683144ad58d962768c0e6f606fba6bf428cb922b2c8c550cf9c20af77879"
-    sha256 cellar: :any, arm64_sequoia:     "a1d78b46a862fd9eeb301d819481856cceaea2f317724b49d86e8af873bf9d62"
-    sha256 cellar: :any, arm64_linux:       "06f3d4310a6598e54859b0a93c17a767c524b7762dcb3d91c3200cc0d79ecd74"
-    sha256 cellar: :any, x86_64_linux:      "1c5dbb869482c8047d3f872add01ce2aefaba907470aa017af23c7f7b3bbacf3"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "3402946fbaf8c823ca21e845b9db61cc0de9be0cfd0317e07b01bd5404af741a"
   end
 
   depends_on "ansible"

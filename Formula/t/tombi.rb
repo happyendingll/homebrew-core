@@ -12,12 +12,8 @@ class Tombi < Formula
   end
 
   bottle do
-    manifest_sha256 "2fd84df6acaa73b649865cb3436ae63f4043a73078b70d5d05ea5a70fa8e3e2d"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "1b18da40b4ea739bff5a95b12e3ca2366213383c1ea574a873f03464d6f6a6e1"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "921f3e84fb1f9df198f856a989d953e92f0a13142e2f272fa49c502d4c914a59"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "7b01589cf3c219a61360c408d17cb497d0c419ae514dc92446f4ab7d484d0c42"
-    sha256 cellar: :any,                 arm64_linux:       "efb45e8634625e87d0f3141d282cae22a94d26a11858dd1282cd324f53fccaaa"
-    sha256 cellar: :any,                 x86_64_linux:      "e1d6f9b3735cc0cf373647b957e3dd1bd4ca9bbd59ec633dfdc0f9411f01a35e"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "6747674a0c7e16f4c613c2fe0a7706bfecee9477d4934b5800b3330d8ccc86e9"
   end
 
   depends_on "rust" => :build

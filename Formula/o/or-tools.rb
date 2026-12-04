@@ -13,12 +13,8 @@ class OrTools < Formula
   end
 
   bottle do
-    manifest_sha256 "f7fcaac993dd323e168b6f259c457a5a652f6eb654d4cb4570107076b897b447"
-    sha256 cellar: :any, arm64_golden_gate: "291f74d5a2e54cb5c863e065277fd0c117e8f5f71a0b4a84e00681639bd97aae"
-    sha256 cellar: :any, arm64_tahoe:       "634854046622b0d2e2f0f4703ca8ed23b5bea5e8430a1ba3f89575f06a9b0cf9"
-    sha256 cellar: :any, arm64_sequoia:     "bbf89cb23616f43ac505380157b51fcc84daa29f6c9e2721a39762ae33f2bc49"
-    sha256               arm64_linux:       "31e4d5a3b9c38d8f21fffadd752e45ad50fc56c39c8cd6a4fd06cc254d20a863"
-    sha256               x86_64_linux:      "38b00b503b3319347e93a6132fe0e05e7cd8df1e379e6a7b59436934a7e09726"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "b040a633d533ebee16bcbfafa9221c730ea3ead6f15ba7904a41700f7f92c6fc"
   end
 
   depends_on "cmake" => [:build, :test]

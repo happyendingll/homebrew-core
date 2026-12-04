@@ -12,12 +12,8 @@ class Ryelang < Formula
   end
 
   bottle do
-    manifest_sha256 "34384037b4c97318abf09946485f282f7072e419625f5aaff20c35d57871fbb4"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "3f68019a16c7625063091c18ef52a628bb452b70a915743374d03b19ef7bab68"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "12d3a5142e7cbae2b93d1ee2e88fbdba48fa5c94de719a070b2d8fbcc04ecc9b"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "819fc547b038558b1033e31d98965102182decba6acf3ab78100ca85e01a8820"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "b969857930bdea5b46565a465e78a5cee6350c27c08d6b55b5b24ca1d9c79c9c"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "dd6aa8410a872df139dddf6499f4634669c5c9779bbbbfe521d1c50340221b97"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "6a41619763e0b078508f1f861d1160cf92aa7f3d07d3a99669c448c13ecc5210"
   end
 
   depends_on "go" => :build

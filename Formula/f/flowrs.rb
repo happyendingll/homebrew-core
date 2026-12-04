@@ -12,12 +12,8 @@ class Flowrs < Formula
   end
 
   bottle do
-    manifest_sha256 "0771dbe82d2b491135f51f431a2649799cc9f2e39a21be62d4a496808ec1b38c"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "505067d4573d83f28822f2d0e6367573f1316beb67ca34da5b9431cb56cf7e28"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "30b1e0be74e933b043eb2f1bd4f629628cca3db6b88c3b6a5bded2e428c17d72"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "e974966c7b7c74b5158d52718f34abc4db826285a26f042422f2a28053d201d3"
-    sha256 cellar: :any,                 arm64_linux:       "15728ecf2a5a02875148f7a79079774df64cfcb7218d9855b0ddaf6cc3665582"
-    sha256 cellar: :any,                 x86_64_linux:      "954db98d8b95601b7888469a8e2e2396fcfafef191a6c86ec3cf0cc287cbf5dc"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "e76fdb26ae95b9258a56f4797eb36dedd97a4f824c29a95db40f9ee162ef49bf"
   end
 
   depends_on "pkgconf" => :build
