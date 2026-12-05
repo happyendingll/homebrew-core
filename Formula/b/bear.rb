@@ -7,12 +7,8 @@ class Bear < Formula
   head "https://github.com/rizsotto/Bear.git", branch: "master"
 
   bottle do
-    manifest_sha256 "bae9af256bf7000c22c634c4a88162e386501e0e9b994a60bb6f158d58bf201f"
-    sha256 cellar: :any, arm64_golden_gate: "02cba9fef88b6708caa03dbaf01704e4cf7640ea1d4e80dc634c4d57a19a7d82"
-    sha256 cellar: :any, arm64_tahoe:       "d2daf1c46e537f6c4a742111613399959e29c55f5922aa3d3ffde5e0d1fb9259"
-    sha256 cellar: :any, arm64_sequoia:     "00760fbaaea18af06f1cdbad8982067ac7d167767851d9023a4c9f0ff6b79753"
-    sha256 cellar: :any, arm64_linux:       "ecab8c0dcbfc24eb85c9023d07585e963c9df08c4779b569f0a6c327cea85e5d"
-    sha256 cellar: :any, x86_64_linux:      "6ceeb59b9d03871b456e710e03f126eab49f75bd6c304d241dfa2deaf2fd605c"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "523bb68a82a0ebce4a0fc0d10378e3338def78bea706c5ebea2c4d60d3e82af8"
   end
 
   depends_on "pkgconf" => :build

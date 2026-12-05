@@ -8,12 +8,8 @@ class Jj < Formula
   head "https://github.com/jj-vcs/jj.git", branch: "main"
 
   bottle do
-    manifest_sha256 "c78030b29bed50ddaa4f786f6fc52d962d5a830c79ca879184077944bf408fb4"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "5609e575abee770467bddc678a293ab45df303048fc9fda60b85e29d55e2837f"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "ac1538951e330bf22226b6df75fa8ded663ef98f169e90b86e409aa90c86be5c"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "c1a6ecf520ed02246dcd0444f3b00ba01c6aa49987a7ecbc8aa4e560dc290d45"
-    sha256 cellar: :any,                 arm64_linux:       "e5b60e2fe58c044e746174a7397ad6ee0960181161b7e20166cf333b2d1a44e8"
-    sha256 cellar: :any,                 x86_64_linux:      "5712ed969b199f6aac300ce391b55ad15d725f211664c19ba20a62b7a8df650a"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "1da032c7699f84f805702bcd3d50ed2c90566a88649fdc02b54d4cc8431767c9"
   end
 
   depends_on "rust" => :build

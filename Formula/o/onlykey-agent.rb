@@ -9,12 +9,8 @@ class OnlykeyAgent < Formula
   head "https://github.com/trustcrypto/onlykey-agent.git", branch: "master"
 
   bottle do
-    manifest_sha256 "d4cc99908b731148ae35b1317441c14c6d179a0554ad72be10f40f0d60ffb69c"
-    sha256 cellar: :any, arm64_golden_gate: "b556de764ec362f3fbbab966ff0a322a3fcbe9db60c9781c8a427f4bb056fb6a"
-    sha256 cellar: :any, arm64_tahoe:       "4b33e56f7e072f6461c010e5ff759456bc5869c4a8df841afd5973c76bdd261e"
-    sha256 cellar: :any, arm64_sequoia:     "6bd24b8b253ca5257d07706cd2b8b268a63f811c2a451e9c7ab5513ddbdfdca4"
-    sha256 cellar: :any, arm64_linux:       "7568d7445ac428a4796dda8ac2219b6825650ef14b2ba3f3c4750c0b43cdad3a"
-    sha256 cellar: :any, x86_64_linux:      "7eee63c679de7c775bc7b9b50d979c97a6b1db41ec84a290101581453bc3a60b"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "1b054e6f28bee5bb3b9fea250d38c48f81270b93cf2c9c15627d99b352b3baae"
   end
 
   depends_on "pkgconf" => :build

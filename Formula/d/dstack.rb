@@ -9,12 +9,8 @@ class Dstack < Formula
   head "https://github.com/dstackai/dstack.git", branch: "master"
 
   bottle do
-    manifest_sha256 "318654ed393ca7bd3cd7b36f8792ea6f921bc22e7e341b4ae7a9d9abe6e01fad"
-    sha256 cellar: :any, arm64_golden_gate: "653326f797868729ca8bb49096d962b62b49240328f70b8b93cd86bd1fc8c6b6"
-    sha256 cellar: :any, arm64_tahoe:       "98579128413420b70308bb514afcd659617cae39e42b78e0f2db5542ba9569a3"
-    sha256 cellar: :any, arm64_sequoia:     "825365a9f772b71860ce7f8f971de5b59a269a3039ba96c39477feaa9523f03f"
-    sha256 cellar: :any, arm64_linux:       "90a941d6b3b5b5da706440460062053ff06fe3cc05dd2b6f49b097f194c23959"
-    sha256 cellar: :any, x86_64_linux:      "37e999848d05fe311207f4a39a31adb30cea3d1b9c1fd2bfd5378984e4e2997d"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "74a0e0ec288b8e6dbe2b4f03e25eda6fb1f5dc81d99a7497797c9a4ec104eaf7"
   end
 
   # `pkgconf` and `rust` are for bcrypt

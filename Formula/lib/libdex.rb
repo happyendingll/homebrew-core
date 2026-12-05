@@ -16,12 +16,8 @@ class Libdex < Formula
   end
 
   bottle do
-    manifest_sha256 "ef46abe44f6135c6bbb079625a7ca04ef6bbb68e522485d2a73d76c37d610f9a"
-    sha256 cellar: :any, arm64_golden_gate: "6d8fb6254c7d3dc1862519ff9c6cb35ba9f81edbbc3891d43d528870d23ba0cf"
-    sha256 cellar: :any, arm64_tahoe:       "694d3502c8b672418b1b01deae6dd1b0a6239a2fe1025c9923c8e5aeabca4ce4"
-    sha256 cellar: :any, arm64_sequoia:     "5186f89cbd5883cb190f968d0a427e6a162ef5faa64265b8ca9470008d8742b9"
-    sha256 cellar: :any, arm64_linux:       "45e27754c2d13c41c6d4fdcc457992bcc7fb1d488ef6cc2e09d96910abbc9ae2"
-    sha256 cellar: :any, x86_64_linux:      "a792c22349297fa1573daf4a1a1583d224d15639869300fe31b89bad4d42fcda"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "30233cb35c672bd87599d4c7b8e3f51336340f7683d9be85c4fc2cde6eabbec1"
   end
 
   depends_on "gobject-introspection" => :build

@@ -8,12 +8,8 @@ class Wasmer < Formula
   head "https://github.com/wasmerio/wasmer.git", branch: "main"
 
   bottle do
-    manifest_sha256 "ee4054ddfb740bab4786430ff02df9b262d3e081a69529871cfbe22b6190eacd"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a7cf4ca8a679b5adc397c5ce08375258dd5712ddd2a035e02e49621fa4fbc846"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "d1aeac60212fb071c49e660b469e5f97cb85a97920f845f800c6a92b5549c5e5"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "92b286eb74614c22a02496518fe5517ed6a8b3cc283cf6da29438228107afa3e"
-    sha256 cellar: :any,                 arm64_linux:       "39ef1c795b5104d26283beafbc5c76546f554e9a35f0949e47f07775c07eea94"
-    sha256 cellar: :any,                 x86_64_linux:      "126a9c036c147c30d26fbb18d477980c2155d3e27630b52c7528a634a810c322"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "6e9223495180fce1dded503cda6885731446b1e9f7c445298ef524c7a87b3154"
   end
 
   depends_on "cmake" => :build

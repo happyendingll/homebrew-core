@@ -8,12 +8,8 @@ class ConfluenceMarkdownExporter < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "be498dfe304eb23b08940802181a3087779e495eb297e3126f618b743a3e51e9"
-    sha256 cellar: :any, arm64_golden_gate: "d59e73894f49bfad542d5b2b6d520e9bbafc952ab84c09fe8454130c37be8f3f"
-    sha256 cellar: :any, arm64_tahoe:       "99acd974a39e29e3a2d74ad1b47cc0e23260c27b39d2572ad8f085b93859c974"
-    sha256 cellar: :any, arm64_sequoia:     "d78e9002ec1ffeb82e575f5585b7d347b32bb11baeaefabdad8eafc7881ef947"
-    sha256 cellar: :any, arm64_linux:       "ab27b5b1bcee0d0647541cc3a983221a9ba7673a1194d1e3a254cd20d907fa2d"
-    sha256 cellar: :any, x86_64_linux:      "bebc979c0c255da508b0f312193b11e1a808ebc6c36fe90977432ed6b571f1d8"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "b38715d7e3d3a3ff392f4095e83cc67e7b5008b58eaa2adf7df75e5f24c69ef0"
   end
 
   depends_on "certifi" => :no_linkage

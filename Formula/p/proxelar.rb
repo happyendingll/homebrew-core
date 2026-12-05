@@ -6,12 +6,8 @@ class Proxelar < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "b41391f6480111d956a6a3943f63d7e3430bc125b2fbb02703c011a866a142f3"
-    sha256 cellar: :any, arm64_golden_gate: "3d2c8577f192083d7b09ae146983203ca340633736710e5fff2bbb4d590ac655"
-    sha256 cellar: :any, arm64_tahoe:       "2873c233030aab8fcb3d52df3ab2ffa22f131199fb30282b90774de01d12fa7a"
-    sha256 cellar: :any, arm64_sequoia:     "783f74dbb0c343e4011de450b6dd187c02c88c79183f3476adfa0a7b999d2660"
-    sha256 cellar: :any, arm64_linux:       "a271a03b602405e8664512324286c95d7e858b57b67f0df4b5182abc59a78f1d"
-    sha256 cellar: :any, x86_64_linux:      "d20922cfa614bcbfc8d199a070fb7666e5602c931114a2703da5261a99fe2016"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "021eb83ed71c6815a620b5309a8a4a30793ac5e38063d84e47b85cbf7bb087ef"
   end
 
   depends_on "cmake" => :build

@@ -7,12 +7,8 @@ class Ty < Formula
   head "https://github.com/astral-sh/ty.git", branch: "main"
 
   bottle do
-    manifest_sha256 "221c53ec143e9755c9cf49a2a66cc4f14c60d6792f7e60e7ccee3859f89a0fd3"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "87fa60728290fd742e2c5693426dfde83fca14fc9a914ddfabf781fb96fa2ada"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "7428c24853eee8c49eced0cdbfc6b58d1898d15ac4945c359c1a3bf73427ad8c"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "fa020ed2fa01bd5a2cc2d1b5eb317ba1019c0f9301899b661d89482aefd1b823"
-    sha256 cellar: :any,                 arm64_linux:       "7566796cf08d6345745fe2180fa219191d26f0c38f10ecbe148cad7ffa7622b2"
-    sha256 cellar: :any,                 x86_64_linux:      "9120c926fd88bae0eb1ebdf718baafe80c546277bdb96148ce7752bfcbd2587a"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "c8ffa22e81bf98ab7ca8783262b635b187bacf46bc0b3767b5769f234b72f888"
   end
 
   depends_on "rust" => :build

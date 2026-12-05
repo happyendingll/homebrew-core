@@ -11,12 +11,8 @@ class KeeperCommander < Formula
   no_autobump! because: "macOS resources cannot be updated on linux CI"
 
   bottle do
-    manifest_sha256 "e6d458923e61a8e6c763dcb52cf493671335fa6d41d8f607d82e6413658a9702"
-    sha256 cellar: :any, arm64_golden_gate: "cbea35b61f0f20bdde7b84b9bb8e83ba38113d72b2be07d6a2439d7403d6ac9f"
-    sha256 cellar: :any, arm64_tahoe:       "3865ab474352370cee6be97c174582bd23f1f0b4f63c2b035d58737c79e3d680"
-    sha256 cellar: :any, arm64_sequoia:     "80ab7a79d8d41455180654a53c3a42ee8d643fd8a330e0c90d037b4d2b1d687c"
-    sha256 cellar: :any, arm64_linux:       "6080132ece464fb00333575f190d38e351428c121276f7cb01a73a9d0766b9fe"
-    sha256 cellar: :any, x86_64_linux:      "6313e1ae1a63613f5ddbc2c2492031cbb83aec6ef760114ee2f5ad593d0498a7"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "f08f8365b9a5f33aae8bb436a303d4002e9c3caf753c183413026008f1f7b0ae"
   end
 
   # `pkgconf` and `rust` are for bcrypt

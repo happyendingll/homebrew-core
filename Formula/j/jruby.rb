@@ -11,12 +11,8 @@ class Jruby < Formula
   end
 
   bottle do
-    manifest_sha256 "f7e3eeef781e16392aefa1703bfdc69d8de17872fa02facd6040892e27981bda"
-    sha256 cellar: :any, arm64_golden_gate: "6a1f63f649053b7df5651a028000ea45bcf54c5100ce0feb56286261e88964bc"
-    sha256 cellar: :any, arm64_tahoe:       "fa6ee8434741da5f04281c5ddc032da598dde735dc90a1f78561dc5e4689d0bb"
-    sha256 cellar: :any, arm64_sequoia:     "02f0a689f9ce1d3d5b15a2359f61b663ee884818fad93d7bc8552ff34efc18ad"
-    sha256 cellar: :any, arm64_linux:       "9660e24561132dcd87086b5c418529d4a8f743cf25a5249f9d606e0aa1610836"
-    sha256 cellar: :any, x86_64_linux:      "2ed62b4ac6b890a378f62151083474e62091a1f4c07ce52e2e6d990eea6c47df"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "0c8954b2fe00980392012021cd237bb645ed3c74f69eac2593f8578632504412"
   end
 
   depends_on "ant" => :build # for jffi

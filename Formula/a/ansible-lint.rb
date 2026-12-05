@@ -9,12 +9,8 @@ class AnsibleLint < Formula
   revision 1
 
   bottle do
-    manifest_sha256 "411cd9e53e684b97fd557229733323fb6081da3290d793ed83f8dbfce548d5e2"
-    sha256 cellar: :any, arm64_golden_gate: "bae2b60dc85f95195e3c8372c80a2131cd9be29ff5b1313f3e1bf5f3fba560eb"
-    sha256 cellar: :any, arm64_tahoe:       "41f6569af44e73ba671694573a4bcdefff1dd253ddb68c159381851c7088e0b5"
-    sha256 cellar: :any, arm64_sequoia:     "ffb06f3e7453ff7530714d81ed130ed64c9367a376d68438c63a7f358e6345af"
-    sha256 cellar: :any, arm64_linux:       "80d359fd5ae37ffce007bb04b745bdf2c9935c8b3f64d8f08b634d40f23b8f88"
-    sha256 cellar: :any, x86_64_linux:      "16a6c0bb113dc10dbf2821ef55ad4193b0ff5787bbcaf59e9484a355b7a2a2d8"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "8a572a308bd3bb2a889502b9c0bd5e58b89ed71b5f664b40da045aaa3e6fc153"
   end
 
   depends_on "pkgconf" => :build

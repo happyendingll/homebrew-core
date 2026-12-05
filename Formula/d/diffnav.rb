@@ -7,12 +7,8 @@ class Diffnav < Formula
   head "https://github.com/dlvhdr/diffnav.git", branch: "main"
 
   bottle do
-    manifest_sha256 "c82f522d4a6ca3d9c1948396033912bae08585b5c51fc6041f99a7258e11bbb2"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "fd4e062db88b08f765900f9a0f1a5c905faa60ada414fb39f855ecfeb1ab9d2b"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "fd4e062db88b08f765900f9a0f1a5c905faa60ada414fb39f855ecfeb1ab9d2b"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "fd4e062db88b08f765900f9a0f1a5c905faa60ada414fb39f855ecfeb1ab9d2b"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "1902aa6c3b0fdcef0fa685be0cbeaf8a674b002178e56942662c2a24364ab97b"
-    sha256 cellar: :any,                 x86_64_linux:      "884d05d72860ad534997b46836f3917f77df17c7c1603971d2d1cf99ae08ff36"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "647757444322c6d6d45e232942a3511ee819139b771e45c9cde7759092eb59ee"
   end
 
   depends_on "go" => :build
