@@ -7,12 +7,8 @@ class EfmLangserver < Formula
   head "https://github.com/mattn/efm-langserver.git", branch: "master"
 
   bottle do
-    manifest_sha256 "4cfcb7686dd30416cfb864eb96cf9ca64f37db82404449a116fd6d174515a329"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "dc8598164efb88063ad84574a8185d84e57a93968b38d13469769d335c28045b"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "dc8598164efb88063ad84574a8185d84e57a93968b38d13469769d335c28045b"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "dc8598164efb88063ad84574a8185d84e57a93968b38d13469769d335c28045b"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "f2dfd957a89f397731d6feceaa8c512bbee9b23cf0baf7bbf6fc072e3ece518e"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "033e56f9fe235c6bf51a0cdbdf3c6d263f99803b00954735635d00700e12d931"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any_skip_relocation, sequoia: "811ab2f6f6ee6f47c95823753e6539f7a994c2da0531fea6b6f5d194e7b51e8e"
   end
 
   depends_on "go" => :build

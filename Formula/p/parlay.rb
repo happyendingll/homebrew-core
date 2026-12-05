@@ -7,12 +7,8 @@ class Parlay < Formula
   head "https://github.com/snyk/parlay.git", branch: "main"
 
   bottle do
-    manifest_sha256 "c4616ca4167f58880c5ca832840b40a43b4b35d538370d764b88229910ea3fc0"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "f489bfdd0cef8da935dda4e2ceffc03060ee0cf9a22d137c02ed73fef0d1b060"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "f489bfdd0cef8da935dda4e2ceffc03060ee0cf9a22d137c02ed73fef0d1b060"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "f489bfdd0cef8da935dda4e2ceffc03060ee0cf9a22d137c02ed73fef0d1b060"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "838d607441927dce02d73d29d4a96ff957a646a9c683058558032426614596c8"
-    sha256 cellar: :any,                 x86_64_linux:      "a7b8776d543440025ff563c22e29b540900eb52ff2d4be0139eb0d9835c70486"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any_skip_relocation, sequoia: "c742d1a05dfa9f58f8bebae1cdc99225babced2222099ceb5f7fde1637bf5d42"
   end
 
   depends_on "go" => :build

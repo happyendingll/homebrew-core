@@ -12,12 +12,8 @@ class Ipbt < Formula
   end
 
   bottle do
-    manifest_sha256 "188daa249de414814dd182323aac8db4d5b402bfcf8de53352c71870979806f9"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "97929dc8ae812d2132d70dc36b0d51b00cebcdce0849178dc3a40bbdfe7bf1b4"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "a93a47ca5d6f2081803edb3fc0a0188a34bcd2707a8e646eac5aec2db8a864de"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "b3cc46a84802847a2e403a55ec5fc25de5f37eb7aa0355125c6ca2c025638562"
-    sha256 cellar: :any,                 arm64_linux:       "1154399cae631d15f4ff1378910b4cd4d3d7d146bfc94160d8685ed9bbdcc6d9"
-    sha256 cellar: :any,                 x86_64_linux:      "4494c2dbae8b9681dfb941694ebf59d5b4092f9fe083370bcb262f71ecfac85c"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any_skip_relocation, sequoia: "957e8eb3600faa35ac0b246a4fb40cb182391d74f589d07dc1a62816c4aa9025"
   end
 
   depends_on "cmake" => :build

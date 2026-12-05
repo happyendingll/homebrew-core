@@ -12,12 +12,8 @@ class Libsepol < Formula
   end
 
   bottle do
-    manifest_sha256 "76aa9af90b86457ed4ba1af50d51abf344ee814e8910203707fbec57f713e391"
-    sha256 cellar: :any, arm64_golden_gate: "bed141bbebc8e3ba753f8e6f981a278b99afe34f6338ab497ff9754bcba12170"
-    sha256 cellar: :any, arm64_tahoe:       "bc5fc3681cc2566ff50156ae1e6938ba1a52531a7bb615210ce1fa5250d800d4"
-    sha256 cellar: :any, arm64_sequoia:     "bac7b838fa1544ad30e8e14a247b20df685e6088f2ac2c1226ea84334e884d1a"
-    sha256 cellar: :any, arm64_linux:       "d7f169b725fe3568ac28b3d30bb4382775eaf88782be37fcb5c8b7b33a9facb0"
-    sha256 cellar: :any, x86_64_linux:      "61e8d38fe2908bb2d002146a78b5db06f4f946e0bdf3c0fdb5c1942b40c1cadf"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any, sequoia: "3ca9881aae5c98ab24afce6c9b7df4a1d139ccab1370a6a0a29b489e12034159"
   end
 
   depends_on "rpm2cpio" => :test

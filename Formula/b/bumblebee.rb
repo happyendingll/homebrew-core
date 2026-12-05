@@ -12,12 +12,8 @@ class Bumblebee < Formula
   end
 
   bottle do
-    manifest_sha256 "d907d3c12d9ae9a2adfeeb2d9341ac4e4b5e7a5094f2e30754b3a98d9579c729"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "7cb00fa68fccfc72c848dffa21124f52f49682a2d769ad82ef08bcde28b3425a"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "7cb00fa68fccfc72c848dffa21124f52f49682a2d769ad82ef08bcde28b3425a"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "7cb00fa68fccfc72c848dffa21124f52f49682a2d769ad82ef08bcde28b3425a"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "56c04efa9e369ea17589a614b22ee973e5b7534a15a6f924f5799850cb074825"
-    sha256 cellar: :any,                 x86_64_linux:      "0c44185bfccd7a84ad23c241ebeeb67a8babf686a6642e7efd4925f23b19976b"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any_skip_relocation, sequoia: "a8fb2263442c003fe1129c14ab557ecd66758b14b5a0f4b2daaa5fed273250f2"
   end
 
   depends_on "go" => :build
