@@ -1,13 +1,17 @@
 class Sanity < Formula
   desc "Command-line interface for Sanity"
   homepage "https://www.sanity.io/"
-  url "https://registry.npmjs.org/@sanity/cli/-/cli-8.38.1.tgz"
-  sha256 "62f0bc862fc55a91bfb8ffff177d91222e0688bcf9202d9736cb6e7481e6c955"
+  url "https://registry.npmjs.org/@sanity/cli/-/cli-8.39.1.tgz"
+  sha256 "3a19b8f3228259ee1a2fccfa056070fdd409221d41f1fa3210ef71d84284adfd"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any, sequoia: "0637fd1176b3a544962d4ee29552d38d0262596c1f91e10e09c44e4d56c7f167"
+    manifest_sha256 "b4e44fa5eaa61757f5ab55a45000d177ea35a1c98cfd07fce0f06840f2c78b07"
+    sha256 cellar: :any, arm64_golden_gate: "a5283311cf97005bdbeb96f4be7bede8e7cd61c21caa61a6a4505d4071db379c"
+    sha256 cellar: :any, arm64_tahoe:       "a5283311cf97005bdbeb96f4be7bede8e7cd61c21caa61a6a4505d4071db379c"
+    sha256 cellar: :any, arm64_sequoia:     "a5283311cf97005bdbeb96f4be7bede8e7cd61c21caa61a6a4505d4071db379c"
+    sha256 cellar: :any, arm64_linux:       "d4a6b6bf799fe58145deb705dcb6a88fa41b31ded5bed3248da9fb6bf339de80"
+    sha256 cellar: :any, x86_64_linux:      "7410fce191c7ead33ce65bacecb60983390bb6f069f1e4d83a56f4677bd4a27e"
   end
 
   depends_on "node"

@@ -1,14 +1,18 @@
 class Malcontent < Formula
   desc "Supply Chain Attack Detection, via context differential analysis and YARA"
   homepage "https://github.com/chainguard-dev/malcontent"
-  url "https://github.com/chainguard-dev/malcontent/archive/refs/tags/v1.28.3.tar.gz"
-  sha256 "25cef8ecfb77f2fa5cee0f481c0b5bbb29263c83db410d7eabddc0469e8a3e6e"
+  url "https://github.com/chainguard-dev/malcontent/archive/refs/tags/v1.28.4.tar.gz"
+  sha256 "9f435575c00747b403f7140ba3f1d83cfa97cc56bf31a53e403671ebbedf44c3"
   license "Apache-2.0"
   head "https://github.com/chainguard-dev/malcontent.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any, sequoia: "0b4b2599073176927688d5b2a278ca632af1c0d80055f249d1ead7849f4e54dc"
+    manifest_sha256 "5ac57d49f397cb7842a50dbee7bdd530acde0ceac5bc41baac1177f2a3704807"
+    sha256 cellar: :any, arm64_golden_gate: "989ce5a3fc8a8dda4411de31c96b1e68d976a9b1ca61b0603a5a6da824e3657b"
+    sha256 cellar: :any, arm64_tahoe:       "b50af6ff3d4cb4185b99bc7a51f6a63cb712660b3320fd1c56a9e659986ca0d2"
+    sha256 cellar: :any, arm64_sequoia:     "678fd1cea8a74ffc16bc5aadbef19bb915b3427dde604adf81e6fb273a48b108"
+    sha256 cellar: :any, arm64_linux:       "74f58007562f8d9966aa49ef8c389a34febe9f7d6505e1a5b286feb6e5f59736"
+    sha256 cellar: :any, x86_64_linux:      "d3ee99ddace3776f906b78aa3ffe0b7fbb0accb8b56fef0b4519de35bb57ba56"
   end
 
   depends_on "go" => :build

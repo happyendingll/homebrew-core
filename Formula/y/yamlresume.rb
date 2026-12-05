@@ -1,13 +1,17 @@
 class Yamlresume < Formula
   desc "Resumes as code in YAML"
   homepage "https://github.com/yamlresume/yamlresume"
-  url "https://registry.npmjs.org/yamlresume/-/yamlresume-0.18.2.tgz"
-  sha256 "496c68bdda81cc12e88e35cf675ac9e91eb307e3a228574ee46c8fe6b8af5a3d"
+  url "https://registry.npmjs.org/yamlresume/-/yamlresume-0.20.0.tgz"
+  sha256 "d4304eb17e2c409bd01940b975670831dee3690258f0302f15ed84e3889e5a69"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "33347cbb4a19d3f4c5cb344575b1c61b804cf8807837882b02268b261c14a4db"
+    manifest_sha256 "bb517277f0d146b4fdc9bd6045d52e029faa8451db72fa7a2f9c90fdbb232b88"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "fd0ce9e1a6938c1fa9562f1b3c77b1fb3c75d36294f1455f8304da224f5adba7"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "fbb45b910fa55721d2bcf1fef7256c0911b6e89ef662faeb2fe3ad87c959f6e4"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "45edada50dd05d443315de8abde04b3dae24728c928a764947e1fa94d9432788"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "01b536d570e54e48ab0692d120a44201a9475c65f2d1dcb5a6d85e98450a0b29"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "01b536d570e54e48ab0692d120a44201a9475c65f2d1dcb5a6d85e98450a0b29"
   end
 
   depends_on "node"

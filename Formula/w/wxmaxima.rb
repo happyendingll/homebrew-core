@@ -1,8 +1,8 @@
 class Wxmaxima < Formula
   desc "Cross platform GUI for Maxima"
   homepage "https://wxmaxima-developers.github.io/wxmaxima/"
-  url "https://github.com/wxMaxima-developers/wxmaxima/archive/refs/tags/Version-26.10.0.tar.gz"
-  sha256 "6098d3b54b531ed59cd2aff568f70039b41f6e7f89cbb84d1da2e5b796a7bb71"
+  url "https://github.com/wxMaxima-developers/wxmaxima/archive/refs/tags/Version-26.12.0.tar.gz"
+  sha256 "30e4465493ae6532cfa90e9ea6ff7869b5e6b141cfa99e09f45dade95c50833f"
   license "GPL-2.0-or-later"
   head "https://github.com/wxMaxima-developers/wxmaxima.git", branch: "main"
 
@@ -12,8 +12,12 @@ class Wxmaxima < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-5"
-    sha256 sequoia: "8f7e2e9dd5f84266d4027688df1f619f15fda1d884b363367d7b5281f491aa4f"
+    manifest_sha256 "372e4558ce845794151eabbc909396ffdf96fc33a425131b99e43cd3453b9f7f"
+    sha256 arm64_golden_gate: "0cd8d3eab1a02758375334b65849ac626264b22cc200f64cdafce1b5d45ef95d"
+    sha256 arm64_tahoe:       "5585a5a801544b50a9334f13cfb43c70f4711e73695d47ee9cdfd1b0cf089c89"
+    sha256 arm64_sequoia:     "30038517ffc35e58712fc33e3809e597f94adb68f7f90bb2990d2e86226b4989"
+    sha256 arm64_linux:       "bdc84eae53a695f086c2b61515cb8643c30085235bfddba774bb83fc7a0773a0"
+    sha256 x86_64_linux:      "603a3ddb51bc1a949fbc0169ac7b93406e20a657e1d5dfbaf0814e790612d54f"
   end
 
   depends_on "cmake" => :build
@@ -54,7 +58,7 @@ class Wxmaxima < Formula
     system "cmake", "-S", ".", "-B", "build-wxm", "-G", "Ninja", *args, *std_cmake_args
     system "cmake", "--build", "build-wxm"
     system "cmake", "--install", "build-wxm"
-    bash_completion.install "data/wxmaxima"
+    bash_completion.install (share/"bash-completion/completions").children
 
     return unless OS.mac?
 

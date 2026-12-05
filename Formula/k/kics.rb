@@ -1,8 +1,8 @@
 class Kics < Formula
   desc "Detect vulnerabilities, compliance issues, and misconfigurations"
   homepage "https://kics.io/"
-  url "https://github.com/Checkmarx/kics/archive/refs/tags/v2.2.2.tar.gz"
-  sha256 "1dc51a0c5041118e52610945a358be6cd5d8c676b615cec733d68cf4d821e26b"
+  url "https://github.com/Checkmarx/kics/archive/refs/tags/v2.2.3.tar.gz"
+  sha256 "66ad68355d3fe9f7bb71e142dda7b33756be224341a16690647ea3d944609302"
   license "Apache-2.0"
   head "https://github.com/Checkmarx/kics.git", branch: "master"
 
@@ -12,8 +12,12 @@ class Kics < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any_skip_relocation, sequoia: "ab99b397f15eb715fcb9aadc03d233f0b10ef36655eca251ece2490ead65bc5f"
+    manifest_sha256 "d76767ce51283622d6ab3590b630f725c2f0732fa1b93d64bc49e44a4ddf3fa1"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "38e3fefb1b158de9a5ad605476f373eef58b75eecf2614ba4d47c9d8c63ad740"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "482be5c0b93ffdde6cf4696048b1f5d908d9009a4c9e893da32f0b8d994c241f"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "be399bcb62f0011b22f7ab3b346d0aec1fc0aae70fc00b283b015054edc02331"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "8e86bf54c8bff42e56431cf5b821a00d4095ba10d62be6472e657f7aa3ed00fb"
+    sha256 cellar: :any,                 x86_64_linux:      "31b0893a01d05aba5432c98e1b6bef3d62b410ac1bba79701854bc29162bc8fb"
   end
 
   depends_on "go" => :build

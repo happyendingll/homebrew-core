@@ -3,13 +3,17 @@ class Diffoscope < Formula
 
   desc "In-depth comparison of files, archives, and directories"
   homepage "https://diffoscope.org"
-  url "https://files.pythonhosted.org/packages/e7/fc/aa322d4b3d872333ddd313e2efdfb98777843f9b842a3192c1acf217f9af/diffoscope-340.tar.gz"
-  sha256 "970a7858f78a45b1333091984bb2c5a59ef6f661be9cf06c5bea758a69696bcc"
+  url "https://files.pythonhosted.org/packages/2d/3c/9580b97e8bb18c50f1698660c6fc8c6f4e320ec93194c9504b0f7cccfe33/diffoscope-341.tar.gz"
+  sha256 "36639483205251f3f2b8ff94c2dc9da25f91d009c1004d3d42b48474ebb6b2db"
   license "GPL-3.0-or-later"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "3574f61e9a40a74690265b87f53c215081d71978b45a4b65d8b80df2335382d5"
+    manifest_sha256 "c7629747d7d803c616a06e8b574caedad2e02820877282a9d8f418d7fd3995e0"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "4a9bc53dcaf436aa345c6e2eea42a49b68f069bfef9ae5b99fc56d481aff3108"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "4a9bc53dcaf436aa345c6e2eea42a49b68f069bfef9ae5b99fc56d481aff3108"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "4a9bc53dcaf436aa345c6e2eea42a49b68f069bfef9ae5b99fc56d481aff3108"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "a4294deb2c03924a9ba12ffa54b4b06c3c4ae9faeeff5e844bbcbb4815298211"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "a4294deb2c03924a9ba12ffa54b4b06c3c4ae9faeeff5e844bbcbb4815298211"
   end
 
   depends_on "libarchive"

@@ -1,8 +1,8 @@
 class Blocky < Formula
   desc "Fast and lightweight DNS proxy as ad-blocker for local network"
   homepage "https://0xerr0r.github.io/blocky/"
-  url "https://github.com/0xerr0r/blocky/archive/refs/tags/v0.37.0.tar.gz"
-  sha256 "1bdd2269625880233a554f4043aba6640c48683662aab62ab58d3e2ad4483eb6"
+  url "https://github.com/0xerr0r/blocky/archive/refs/tags/v0.38.0.tar.gz"
+  sha256 "0cfe92a06572bdd8cdd0c13e513b026ea0ca697768b7ed2ba9b0628359813f14"
   license "Apache-2.0"
   head "https://github.com/0xerr0r/blocky.git", branch: "main"
 
@@ -12,8 +12,12 @@ class Blocky < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "ba389c295b2f6333abe573b7df135907b49d6aeb99e1c2ec2a8f049879c3d751"
+    manifest_sha256 "c52ff64ef9b5ee9a8cdb449687a85e7662cf383042343d64454ff5ef23aa3668"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "b38973486866b5a8f5bd4b8cfc316ff7ad1214d7010b2f5ce6f83d610e9f6f3e"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "47ccd2cfb2a1298285a3407a61544db5414ce1951ed62ad8c500ff303f7d1bbc"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "0518245c392700c1b5b853f350539023bf3b1f75812e39d34dd9479928dbb6c3"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "440c4c3db089b9b82118129bf73eac6f63b96de64fa1b1a0c5c63c226e54256b"
+    sha256 cellar: :any,                 x86_64_linux:      "04173d02f2dea0869d30be23343644fcebbb9a4083d6b7eefc1c195fe68aa7d0"
   end
 
   depends_on "go" => :build

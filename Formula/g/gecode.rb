@@ -1,14 +1,18 @@
 class Gecode < Formula
   desc "Toolkit for developing constraint-based systems and applications"
   homepage "https://www.gecode.dev/"
-  url "https://github.com/Gecode/gecode/archive/refs/tags/release-6.6.1.tar.gz"
-  sha256 "9bdfb27e5c23a8784fb04c9165e5ab768889bdf1f91624da51a932bba9f41bfe"
+  url "https://github.com/Gecode/gecode/archive/refs/tags/release-6.6.2.tar.gz"
+  sha256 "cd8ccbedbdfae964c9b61a8093409ac3746d300f782caaf9250b4161d8aa59d5"
   license "MIT"
-  compatibility_version 4
+  compatibility_version 5
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any, sequoia: "8e16e5d76de2d095d60ec73aa7198b72fa655f01ce6fe6f575ac7d314dc27ee2"
+    manifest_sha256 "925f90113f39604b7349e3abf54665b5bef084dc7d818567f286fb6ae7bb3681"
+    sha256 cellar: :any, arm64_golden_gate: "63d0b433aa608fdc101dfe3da1eeebcbf42f1ffc61d0535b949c8205d6ec6643"
+    sha256 cellar: :any, arm64_tahoe:       "461c353b1c9f9d0068a3f339acde80e44b18ef06c1a606f86fa239ef5bd02dea"
+    sha256 cellar: :any, arm64_sequoia:     "653a114056c652a6cf21de2bfc2776940132d2e90d023fefd155efee3902e050"
+    sha256 cellar: :any, arm64_linux:       "8eb61873b997d1552fefa2f49aafa70275ce5d6b8a8b0794cb14da96999ace78"
+    sha256 cellar: :any, x86_64_linux:      "49eaec3410dce06998fce9c93098a48c32d024827df09a4e66c7580f837af16e"
   end
 
   depends_on "cmake" => :build

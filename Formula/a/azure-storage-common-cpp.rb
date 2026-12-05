@@ -4,7 +4,7 @@ class AzureStorageCommonCpp < Formula
   url "https://github.com/Azure/azure-sdk-for-cpp/archive/refs/tags/azure-storage-common_12.15.0.tar.gz"
   sha256 "23a10c84418f6d8c07858277f3b8e7c7344008f1ab9eacabdc485fb0744903e5"
   license "MIT"
-  revision 1
+  revision 2
   compatibility_version 1
 
   livecheck do
@@ -13,8 +13,12 @@ class AzureStorageCommonCpp < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-2"
-    sha256 cellar: :any, sequoia: "ea96bf390f4c2044ba0a38b437f926bf293d427426ba9549a6424ccbf27c7e00"
+    manifest_sha256 "63041ab28de829a9f434a220fa24d557c512a4a16b81c21bc4e6cb1879bf23af"
+    sha256 cellar: :any, arm64_golden_gate: "b6b0431fecaf3a382d990adee28d69e4996849ae8839c5aadca9d6e2ffd3b997"
+    sha256 cellar: :any, arm64_tahoe:       "8c85ae486b41bce23a8e0ab7c4bfb1d75c5d45d655c1ce98184ab45f3e778c0a"
+    sha256 cellar: :any, arm64_sequoia:     "a2f0309e2cc074329a8ed86e3cdcaca79c3e5adb099e5415231e47e83e75c002"
+    sha256 cellar: :any, arm64_linux:       "a0b0e888e5ae50a1bd64403d79af6fb3e5d2d1dd3c332dd08499239a6571da73"
+    sha256 cellar: :any, x86_64_linux:      "76c09a8b5876b854d256aa76df71ce3f9773ed1e82301154a328bb35f77a838f"
   end
 
   depends_on "cmake" => :build

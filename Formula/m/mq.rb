@@ -1,24 +1,21 @@
 class Mq < Formula
   desc "Jq-like command-line tool for markdown processing"
   homepage "https://mqlang.org/"
-  url "https://github.com/harehare/mq/archive/refs/tags/v0.10.2.tar.gz"
-  sha256 "f760fa96c839400c986d4ff53c25c97f7cf66fcf02725f36fffc097e446ea6c5"
+  url "https://github.com/harehare/mq/archive/refs/tags/v0.11.1.tar.gz"
+  sha256 "30771a06bf63b89673c7e4c7dc2f6a9e57957ec450698f80d21a08d8c6a3ab79"
   license "MIT"
   head "https://github.com/harehare/mq.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "450df5e523e81a1fb090c75e3a92b43b42fff967ba74c760add882480d4c4e0b"
+    manifest_sha256 "c9aae1b0d5c28791d953d0edad839e3b0f9cfea8e70b509824960b45cefbaa4a"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "da457e38339e72e542be108739e8c0a3c351c14ec828fd53e39196088d276afd"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "9b3b14489c9957569ada9ca1b2fca0419b4f6f0c09b645871d41fe6d0864eabd"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "e276447679d669d6df7ed67ffe177f6cee7747e5f509797e38b6988000994915"
+    sha256 cellar: :any,                 arm64_linux:       "5eea43e5f8ba7e45dd467b851460ef0d9c168e004a684db8690304545c36e3c1"
+    sha256 cellar: :any,                 x86_64_linux:      "0310c9f169198a8ab2680cd8fd0b838daa7d20f15b89376fdf8e8d5c66f37d5a"
   end
 
   depends_on "rust" => :build
-
-  # Sync stale workspace versions in `Cargo.lock`
-  patch do
-    url "https://github.com/harehare/mq/commit/3aa2a1fa7a726770bc67b14f1123f205747ce711.patch?full_index=1"
-    sha256 "c5a005532626d79b792c47b9cccfe4a9a08d7203904c0c1835a5141ebb57eb84"
-    type :backport
-  end
 
   deny_network_access!
 

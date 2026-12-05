@@ -1,8 +1,8 @@
 class Dwarfutils < Formula
   desc "Dump and produce DWARF debug information in ELF objects"
   homepage "https://www.prevanders.net/dwarf.html"
-  url "https://www.prevanders.net/libdwarf-2.3.3.tar.xz"
-  sha256 "bde13d1c49be6f2467326a6e0b3919247471455d16eefc3c6be26c7d4baca36a"
+  url "https://www.prevanders.net/libdwarf-2.3.4.tar.xz"
+  sha256 "099e338ee44e4e34817c8ecce5a88c591dc03a60abeb86f9180f0b89357821a8"
   license all_of: ["BSD-2-Clause", "LGPL-2.1-or-later", "GPL-2.0-or-later"]
   version_scheme 1
   compatibility_version 1
@@ -13,8 +13,12 @@ class Dwarfutils < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-2"
-    sha256 sequoia: "e74a53a0902dc6ae4cc6d32f5696d4a4a622abc73e34011e678a7eb9d9d0f5fa"
+    manifest_sha256 "5912badc7c97c82571639cf281ba9af4f64cb5a3e468add5611d3c76b5e278f1"
+    sha256 arm64_golden_gate: "8ac7739814a82cbe0cebea3366403cc4f438dce8261d94f80e0deb7068c5514e"
+    sha256 arm64_tahoe:       "40f61b040c0dc5a0b0d580e73822070540805ec3ba1c23fcc39a24d8a375c636"
+    sha256 arm64_sequoia:     "55970a345a30b39994d6153202050a18d4b3a2ad8061729cacd5acea65a5ffab"
+    sha256 arm64_linux:       "bea6c8149c3c414f7f60e08bda8d82080100fdc172da82e708bb395aaaad0052"
+    sha256 x86_64_linux:      "05fe58083387a3ff925ef822cd91dcfab279119d4c187a41639dacdb6ed2f54c"
   end
 
   head do

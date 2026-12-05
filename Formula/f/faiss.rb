@@ -1,8 +1,8 @@
 class Faiss < Formula
   desc "Efficient similarity search and clustering of dense vectors"
   homepage "https://faiss.ai"
-  url "https://github.com/facebookresearch/faiss/archive/refs/tags/v1.16.0.tar.gz"
-  sha256 "4bef4f97e7e0a88c150f6c85897bdda411dd875522e7bf601ad27dfe6f55179d"
+  url "https://github.com/facebookresearch/faiss/archive/refs/tags/v1.16.1.tar.gz"
+  sha256 "a52b76b2648c129c0d771ec281d5e3c9ecb8e91ea27b4169ec6845e748557d6d"
   license "MIT"
   compatibility_version 1
 
@@ -12,8 +12,12 @@ class Faiss < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 cellar: :any, sequoia: "8c092221f094cdcf93840c1bdc026c2c5bda7acc5dc35822a844c5ffb64ec133"
+    manifest_sha256 "f32a6691cfa925700b799195bb2093acdb50229bf59e9bd2f73ee4610ba642ed"
+    sha256 cellar: :any, arm64_golden_gate: "9bce01ac6c21d21034e18e154bdf3974526278688a8e559a86adfc53a5f501b3"
+    sha256 cellar: :any, arm64_tahoe:       "1367eeb32f06b5b35f5624fa54b55aae1d41129922c0fbf1871c5d61d32ec9a0"
+    sha256 cellar: :any, arm64_sequoia:     "fd420265628ffcac1d9d081472fcadc67512eeeb6f5166205d29eae4e7d85ff2"
+    sha256 cellar: :any, arm64_linux:       "8c35b884b3c34b05d5df511d04ffcb5316c4d556ad16ab22b2e30195df5a7544"
+    sha256 cellar: :any, x86_64_linux:      "b784887888fdd32a355599b49abd0d4e00d210537f1f137a435ba4bd16801caf"
   end
 
   depends_on "cmake" => :build

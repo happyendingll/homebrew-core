@@ -1,14 +1,18 @@
 class Slackdump < Formula
   desc "Export Slack data without admin privileges"
   homepage "https://github.com/rusq/slackdump"
-  url "https://github.com/rusq/slackdump/archive/refs/tags/v4.5.5.tar.gz"
-  sha256 "641147fa55f7462133891649046d187a23141b07aa1c7ab29798fc37d4b9329b"
+  url "https://github.com/rusq/slackdump/archive/refs/tags/v4.6.0.tar.gz"
+  sha256 "2fa8d74790e27cd0fed29930330d54b2087140376c881eaf11aba6ac80f879bf"
   license "AGPL-3.0-only"
   head "https://github.com/rusq/slackdump.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-5"
-    sha256 cellar: :any_skip_relocation, sequoia: "e20b04217807fe6083d3246203d8052c74c41dba30c2f8e45fe0b4acd50ff750"
+    manifest_sha256 "d001c47df58cf8b57d4ed58416325b8d2f16b0122dddec1369b76f327999e085"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "8dab2c298c4c8ec383abcea256b11dfaf9ee8fb8687c99ccc7c4392cb1bbe947"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "8dab2c298c4c8ec383abcea256b11dfaf9ee8fb8687c99ccc7c4392cb1bbe947"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "8dab2c298c4c8ec383abcea256b11dfaf9ee8fb8687c99ccc7c4392cb1bbe947"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "58b660af4f53256318fce0685561146191793bcfe1506240e9fd7481be1cb8f7"
+    sha256 cellar: :any,                 x86_64_linux:      "085288e2f2fde1f0f4368949a83ec500adef093bab509249116b59cad580fa01"
   end
 
   depends_on "go" => :build

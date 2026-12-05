@@ -6,6 +6,14 @@ class Gitsign < Formula
   license "Apache-2.0"
   head "https://github.com/sigstore/gitsign.git", branch: "main"
 
+  # There can be a notable gap between when a version is tagged and a
+  # corresponding release is created, so we check the "latest" release instead
+  # of the Git tags.
+  livecheck do
+    url :stable
+    strategy :github_latest
+  end
+
   bottle do
     root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
     sha256 cellar: :any_skip_relocation, sequoia: "b27623ccce54f3240b9d2816bcf0a625e0a13bb6d79f3f22cb558df47b72b895"

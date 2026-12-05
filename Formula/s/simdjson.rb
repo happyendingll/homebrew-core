@@ -1,15 +1,19 @@
 class Simdjson < Formula
   desc "SIMD-accelerated C++ JSON parser"
   homepage "https://simdjson.org"
-  url "https://github.com/simdjson/simdjson/archive/refs/tags/v5.3.0.tar.gz"
-  sha256 "5e59df8bd3fa760937e6a2ca68193399c85b52b5042716700b149a734737dced"
+  url "https://github.com/simdjson/simdjson/archive/refs/tags/v5.4.0.tar.gz"
+  sha256 "718fafd0e1f32e8be1a613b587924f6f2f1dfba172df55b0a2b2373b65817223"
   license "Apache-2.0"
-  compatibility_version 4
+  compatibility_version 5
   head "https://github.com/simdjson/simdjson.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any, sequoia: "2550b22a2553bc9491e5debfb2060b25382b382d31226ef9b566869861c53268"
+    manifest_sha256 "a2e7d52319c43185c1fda10337944b8d72126798d35990ed07860c1206e71a41"
+    sha256 cellar: :any, arm64_golden_gate: "7347d103546836e38742def42e2a835b40715aeba81a38c8a2b14e52ab8c2c92"
+    sha256 cellar: :any, arm64_tahoe:       "517fd46856287e697008d46590434d7c4a9d86b15d0e952391a2c0df985ff4d3"
+    sha256 cellar: :any, arm64_sequoia:     "66837e54c5c23135dfd8d8f8b17e0242f30133079589f6c3ba73e6980e50a680"
+    sha256 cellar: :any, arm64_linux:       "71712f845436f3a0adcb261148f203f0b4b482bc1e821059916269e36c20cc3c"
+    sha256 cellar: :any, x86_64_linux:      "a8cca3eb6272d10ba4471bbdc19b835a9bd2bf190b0bebc816f3350cc340addf"
   end
 
   depends_on "cmake" => :build

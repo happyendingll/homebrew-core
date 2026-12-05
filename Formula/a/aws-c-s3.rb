@@ -1,15 +1,18 @@
 class AwsCS3 < Formula
   desc "C99 library implementation for communicating with the S3 service"
   homepage "https://github.com/awslabs/aws-c-s3"
-  url "https://github.com/awslabs/aws-c-s3/archive/refs/tags/v1.5.2.tar.gz"
-  sha256 "26bac413daa8b4146abd1fceb55a282a5d3869524c24aca64a00ec1a4e0449bd"
+  url "https://github.com/awslabs/aws-c-s3/archive/refs/tags/v1.5.3.tar.gz"
+  sha256 "9069da9247ccc121e04af3681e95650d76e358643320e3e94da67046a5d17131"
   license "Apache-2.0"
-  revision 3
   compatibility_version 8
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 cellar: :any, sequoia: "89860ddc2f09ef7cd03dd31796c310fd77fb22140560c95a526cf6a731e1103e"
+    manifest_sha256 "41a18a13dea7df3d62f114f58c60b8f728c910b84dd6fcb6adc296a58fecde82"
+    sha256 cellar: :any, arm64_golden_gate: "a35ca9c9bee1492dcec7518c2e644b7d6ac98ceb74fa0c233cc6f95f9a296218"
+    sha256 cellar: :any, arm64_tahoe:       "53fd4478edcf5cb3b6647cabdbd12a744d07dc8ebb8f45ece76964d171e9c0b9"
+    sha256 cellar: :any, arm64_sequoia:     "574c2b22f93becf9cba173cb3b0296b52bd90b83e0feae3112482bc689295f92"
+    sha256 cellar: :any, arm64_linux:       "f38e901a1163f1d53fb0d11c1ebf7c7599a770be42499c11db2a9fddba75c4f5"
+    sha256 cellar: :any, x86_64_linux:      "1dbfe4ef4e9b7e7cdab02f77af9fd2f416a95c9953ba2ea3332e434ccc46f995"
   end
 
   depends_on "cmake" => :build

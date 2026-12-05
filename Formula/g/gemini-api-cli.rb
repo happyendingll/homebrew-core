@@ -1,14 +1,18 @@
 class GeminiApiCli < Formula
   desc "CLI for Gemini models, media generation, and managed agents"
   homepage "https://github.com/google-gemini/gemini-api-cli"
-  url "https://github.com/google-gemini/gemini-api-cli/archive/refs/tags/v0.5.1.tar.gz"
-  sha256 "5c0d3eb63df6c6c1c13c10a2dd2f4dba4a0dfa7a2c38dc96722410ce9f157193"
+  url "https://github.com/google-gemini/gemini-api-cli/archive/refs/tags/v0.6.0.tar.gz"
+  sha256 "41252c61d288013c9ebcab26602c4dde1433a62d9691b94819aeaf2f6e882b7a"
   license "Apache-2.0"
   head "https://github.com/google-gemini/gemini-api-cli.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "7cb68c0d06eed8215da8723c08d9fed8bd54bb1bf9277f472bc457abc8113c8a"
+    manifest_sha256 "ce4ee0fe945cfe4a33a98fb9573acde5a3d855122999f2d5117af20a4ac4df9b"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "581350a124a1aac31af6c6ddc956b48fec2fc4963b949c9d4f42dc2e41e394c3"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "581350a124a1aac31af6c6ddc956b48fec2fc4963b949c9d4f42dc2e41e394c3"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "581350a124a1aac31af6c6ddc956b48fec2fc4963b949c9d4f42dc2e41e394c3"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "5baa72d1b1d0344ea06edc3ebcaf762b79668ee8ac650ecf39ab90c959d0112d"
+    sha256 cellar: :any,                 x86_64_linux:      "facc47ad3f4c0075a433b96be901fce366f2275dafdd539886fc90a93d47d4ad"
   end
 
   depends_on "go" => :build
