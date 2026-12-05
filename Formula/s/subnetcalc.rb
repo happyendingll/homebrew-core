@@ -7,12 +7,8 @@ class Subnetcalc < Formula
   head "https://github.com/dreibh/subnetcalc.git", branch: "master"
 
   bottle do
-    manifest_sha256 "116303778174bd3df48716b35cee1a7546af0eb9adbfe55f2baeccde6e47d3ca"
-    sha256 arm64_golden_gate: "4325b86699e1b23bc3bce3b85c143b5d2438662d5e15780641197dcb59cd3381"
-    sha256 arm64_tahoe:       "4e30b8f9a867bd5f175c347935865986c8b404ac6aaaf5efdf29010f037b3fca"
-    sha256 arm64_sequoia:     "4e35f9083e812a2ec8c7e0b1591aee0b4344c2c139dd4d2f13a60374343c933e"
-    sha256 arm64_linux:       "cbd0a43eed4bde60a617310aa11d4974aa07b8a681dfcd4e01ee474b4d2106b8"
-    sha256 x86_64_linux:      "1679c5793dedd2b9b414b92ece5bcfdc548bfc2cd363087a38feeced2516eafb"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 sequoia: "e381af880caa7476f78553ba22cae022dfa02f8ec9f7bef47b717afd7cd28ca8"
   end
 
   depends_on "cmake" => :build

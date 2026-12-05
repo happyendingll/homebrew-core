@@ -7,12 +7,8 @@ class Pgbadger < Formula
   head "https://github.com/darold/pgbadger.git", branch: "master"
 
   bottle do
-    manifest_sha256 "5c16e0b3c4fd2c1ec99fbdb782556bd9dde5df1f8c6a1aac3da2ca66ec0f9900"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "c652dc308fea5275d3bfb2e1ee84588029f04f8a58f9550bef63039d2fb8ddd1"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "c652dc308fea5275d3bfb2e1ee84588029f04f8a58f9550bef63039d2fb8ddd1"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "c652dc308fea5275d3bfb2e1ee84588029f04f8a58f9550bef63039d2fb8ddd1"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "0bf50fd27c0773ac85494f16075644cb5178ddb9f696bcfdaa59f5729f8fe761"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "0bf50fd27c0773ac85494f16075644cb5178ddb9f696bcfdaa59f5729f8fe761"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "bdc8def8000ce6cd017fe46325a4160b08fc57b31a295ac10de92ad33d06bcd5"
   end
 
   def install

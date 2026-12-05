@@ -15,12 +15,8 @@ class JfrogCli < Formula
   end
 
   bottle do
-    manifest_sha256 "dbe902a4ea5cce4fa560e4da9e10248df320b52278b034f82e4e2562ca7d2b56"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "d766da590c053d8b22d15521cc55e5e3731057733dcda114aa9276f7fb24e2d8"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "d766da590c053d8b22d15521cc55e5e3731057733dcda114aa9276f7fb24e2d8"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "d766da590c053d8b22d15521cc55e5e3731057733dcda114aa9276f7fb24e2d8"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "20d50365672628d09ade9f2f1774e455d0fb1a3385d1e9156805a333bf6ec594"
-    sha256 cellar: :any,                 x86_64_linux:      "5ebf907c68238c256b9e6f0eef824788284cba8f8fd8223214ada804399409d9"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "8783c3880ec9922819f01f9d6a1262ad5d966af2a5fa3c9da72b5748cf280e91"
   end
 
   depends_on "go" => :build

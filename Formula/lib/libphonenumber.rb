@@ -11,12 +11,8 @@ class Libphonenumber < Formula
   end
 
   bottle do
-    manifest_sha256 "0e7e4dca985b570b2faf04429339b494901d6b78de4fd274cd60d152bbc37911"
-    sha256 cellar: :any, arm64_golden_gate: "a4e403cc78e303593b894e34b4685e637988ec8e22dec59bf80a38ddf413aaa2"
-    sha256 cellar: :any, arm64_tahoe:       "3bde6db435bf248139728793e8c488d1892eb65dc0459fcc5bc201b7f9a4cd2d"
-    sha256 cellar: :any, arm64_sequoia:     "359da3ed85b2a8291cc3fc7df08f3e8a0b1951b246c4b9619da0e10631bee57d"
-    sha256 cellar: :any, arm64_linux:       "296aff21c2913af0742514ff7cb46538326fcbe99a30606b1da0276c040d3b3f"
-    sha256 cellar: :any, x86_64_linux:      "564471f2d195885c8f02bcd632798173653deecaad06314820ad5b571ab7e4b5"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "7f1be51dffa68cc267724572fed3170d8b5fd15248027abd16807ad78f91c0ac"
   end
 
   depends_on "cmake" => [:build, :test]

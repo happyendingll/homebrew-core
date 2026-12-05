@@ -15,12 +15,8 @@ class NewrelicInfraAgent < Formula
   end
 
   bottle do
-    manifest_sha256 "0f6d1b612feae457ea833110a75f893634c48734b4eddfbcb0ce530a6dfd19ec"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "3e2d49c3c5bb995c6c01af70de78369af26180fac44948cd9ad4697095032a06"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "e85e24445673e233e45d7ac25d97efc1909128dcc8cc3e2bb5a2725c44c19814"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "621d405eabe975a2e2faf347a25c8d377128297a4c7a7f7b230f1aef03c1c02a"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "53832014b65e75acccdd5e81104d7e1f6ba2ba659bb5386d881ce6c677405433"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "f78989ccf48dce85ac64d9a76ce569a8d0810d5cb32cb6200dbd9576b291fa13"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "10328adfb6a6746509ac699dcb39ae1658e775ab4cc38eae23d3ec5368cd984c"
   end
 
   depends_on "go" => :build

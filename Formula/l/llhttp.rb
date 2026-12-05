@@ -7,12 +7,8 @@ class Llhttp < Formula
   compatibility_version 3
 
   bottle do
-    manifest_sha256 "d7cfc597e22a7d38ecb448c70f3231e499fa14c70e578ad3dbdaf93edf338561"
-    sha256 cellar: :any, arm64_golden_gate: "77e551b9c6d2506b8561ccebc9696d4fe9cb08250e7803a51b691c756dd2dc0d"
-    sha256 cellar: :any, arm64_tahoe:       "277e4e455358ad8c08826041e5a79b708463aedee6b8940beb618bd5180d4e21"
-    sha256 cellar: :any, arm64_sequoia:     "e70a5938fecbc0d0f7a99cfae9b1f568790290a36373bb1dd003ba9cd92a26bd"
-    sha256 cellar: :any, arm64_linux:       "84e95a1f3363e83d05c0b28aebd33761de77b8de986f05447845bf87556ed368"
-    sha256 cellar: :any, x86_64_linux:      "c44241a755eb2d561d375b5d4f7ecfda7007ccd500688b7967eced1811d2ee71"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "bcff5e2af5f698cffe88fd8a5fecf47d16636918718b656ef8db2e80ab833eb4"
   end
 
   depends_on "cmake" => :build

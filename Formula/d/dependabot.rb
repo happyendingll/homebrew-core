@@ -7,12 +7,8 @@ class Dependabot < Formula
   head "https://github.com/dependabot/cli.git", branch: "main"
 
   bottle do
-    manifest_sha256 "bd8a73f03f91266fe4f7d4ac87a2e9a52d8df144bf4f7e6f7e6624f0f015932e"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "ba9b8937bacd22a0fc47e9126a38a4a8a70c8a83d9977e4e7cf1d24b9c4805c5"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "ba9b8937bacd22a0fc47e9126a38a4a8a70c8a83d9977e4e7cf1d24b9c4805c5"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "ba9b8937bacd22a0fc47e9126a38a4a8a70c8a83d9977e4e7cf1d24b9c4805c5"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "c0fb07774c302060d11a5e289b04c1898981d1158e1317bc09786e64630eb9a5"
-    sha256 cellar: :any,                 x86_64_linux:      "27e6da73e7c1cb0bcf09da0b9fcb573aa27bcd60c890c37ccd57d9f1a977a9be"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "65615424d795b3eee28097dc465b6dc1b348ee26e88d39f732b7d4101f6e728f"
   end
 
   depends_on "go" => :build

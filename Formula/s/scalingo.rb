@@ -6,12 +6,8 @@ class Scalingo < Formula
   license "BSD-4-Clause"
 
   bottle do
-    manifest_sha256 "099a0396fdfe03d76c4762d88b31bb091c513d20aebcd830d9a25979069380b2"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "6e4881cdba9b9ef940e096e4516daedda36079673dc2481676127c61f19c5e25"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "6e4881cdba9b9ef940e096e4516daedda36079673dc2481676127c61f19c5e25"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "6e4881cdba9b9ef940e096e4516daedda36079673dc2481676127c61f19c5e25"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "19663f2c031b306c48c9a8072d33c2ee27a6f41bfb6a6b7183cca447cc1fce62"
-    sha256 cellar: :any,                 x86_64_linux:      "9745ae5955e079cb84859b85d6cbb493cf12530e1666c46bb07aaaedd2191949"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "a317847a296bed3435aab79985e3696cb768a25fcaecf4f4350f17e4b3bc89ec"
   end
 
   depends_on "go" => :build

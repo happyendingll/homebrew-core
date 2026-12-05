@@ -9,12 +9,8 @@ class Boring < Formula
   no_autobump! because: :bumped_by_upstream
 
   bottle do
-    manifest_sha256 "14f996f6d98fc3e9aea2defad8e4ae1fa23ef08aa2fbf43fed5e8644fca4e26d"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "8b3575ca05245970a3e05d3a2f4059696da0eff9de90027af73f632e42c42880"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "8b3575ca05245970a3e05d3a2f4059696da0eff9de90027af73f632e42c42880"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "8b3575ca05245970a3e05d3a2f4059696da0eff9de90027af73f632e42c42880"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "ed12258ffaadb642fe2257f8a516b5d5ec4a249ade5c3b62848bd0ed40586d75"
-    sha256 cellar: :any,                 x86_64_linux:      "d91c483315980d76b9a111325cfc05bd81294356a2aa2e98c27ce2a2f1ae9ebd"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "599ddcfe4c797e16132c228b530679c73cf14efef8163a5485594fc25f02e270"
   end
 
   depends_on "go" => :build

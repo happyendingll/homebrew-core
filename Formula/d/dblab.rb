@@ -7,12 +7,8 @@ class Dblab < Formula
   head "https://github.com/danvergara/dblab.git", branch: "main"
 
   bottle do
-    manifest_sha256 "874230a9c95622ed7039bacaf2f3de70a98be91e9e5480921e25a6549bafcaf9"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "74c31d2dbd84b05df21f4c6bd41c22d6bb7a893bf0ecf239c74e010deb244662"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "74c31d2dbd84b05df21f4c6bd41c22d6bb7a893bf0ecf239c74e010deb244662"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "74c31d2dbd84b05df21f4c6bd41c22d6bb7a893bf0ecf239c74e010deb244662"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "f29a4d576ca1d62dec7ea54bcd66fa977d9031b6affeed0e55488581221927f6"
-    sha256 cellar: :any,                 x86_64_linux:      "134fa2d36138e7fdc96cd242d16ebb4a939dfc273443ed86b641b2aaa72bb9a1"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "42993a0551ea66485bf929aa81a87a1ac566cac39ff63912817048ecc76781c3"
   end
 
   depends_on "go" => :build

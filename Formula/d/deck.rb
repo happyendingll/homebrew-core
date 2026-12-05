@@ -7,12 +7,8 @@ class Deck < Formula
   head "https://github.com/k1LoW/deck.git", branch: "main"
 
   bottle do
-    manifest_sha256 "76c2b904c0ece0e868a8cd033042453fe1799ba0f4236fdfc70e8c5293cc3730"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "ef3257bf9478e2a3cebdc8ea270ed800ee973de8ae8378ec9fa993caf0cf82e0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "ef3257bf9478e2a3cebdc8ea270ed800ee973de8ae8378ec9fa993caf0cf82e0"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "ef3257bf9478e2a3cebdc8ea270ed800ee973de8ae8378ec9fa993caf0cf82e0"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "d8bfa143c808c613f594b474b56742d266e3bc72d65e327b477e81908b806b57"
-    sha256 cellar: :any,                 x86_64_linux:      "52a166be3629ce37ee7e9a05bf8e1a988684e6f83f2d5f615ed0ab92f488d111"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "eb65a98e699d68fea0c775625741ae723dea5c820a144f89ee0c2ab2c41de76d"
   end
 
   depends_on "go" => :build

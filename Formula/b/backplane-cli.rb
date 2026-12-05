@@ -7,12 +7,8 @@ class BackplaneCli < Formula
   head "https://github.com/openshift/backplane-cli.git", branch: "main"
 
   bottle do
-    manifest_sha256 "3843a4d7e5ae61170030c6980e4dbbdb4df073170aa4057740448d718a70b92f"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "6a571384a42a92185c0603c3818641311130ebd7f598221d12dcf0ccf339e291"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "f1665321c7b0ea079b2ae2c7fc6e4b371c58125125957e6953ca1aee74a78161"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "8b26255e55d57df767c103fc09e7ac082dbf8db1ec9c57dbfb6dd71a360b43de"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "3901cd079a609513e29d176017ef3a1b59b08d8053d0f3f7f9325f9bb27f09d5"
-    sha256 cellar: :any,                 x86_64_linux:      "75edbd8b60c23e7a2e7e97f590500f30070bf65d78d2ca1ffa3fc8765996c623"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "38a6108230eb9d448f990ac2316f819eac45a2102fbfa7ce5646db11e5cc3402"
   end
 
   depends_on "go" => :build

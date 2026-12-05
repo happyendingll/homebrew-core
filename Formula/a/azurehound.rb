@@ -12,12 +12,8 @@ class Azurehound < Formula
   end
 
   bottle do
-    manifest_sha256 "1f70af1afe9acb028275905f0c4514d8aada983f26a2669ed8bf236147bc15e8"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "dfabffc512923820a6a00526021e33c2be79f80dab8d2b1d8b3f14196ad961f4"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "dfabffc512923820a6a00526021e33c2be79f80dab8d2b1d8b3f14196ad961f4"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "dfabffc512923820a6a00526021e33c2be79f80dab8d2b1d8b3f14196ad961f4"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "27eedb0e4031c8aebac2ae421c605f1a85cf1da88758b658154bdc44f08d63a3"
-    sha256 cellar: :any,                 x86_64_linux:      "d47c683f729a14f2d902fda95a1a8306b4e816d08a9babd278cec292944b965d"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "1466be024ac08265b61a4b96254acca126177df2fed5c55d394ae8620b0a5665"
   end
 
   depends_on "go" => :build

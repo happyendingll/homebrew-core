@@ -14,12 +14,8 @@ class Circleci < Formula
   end
 
   bottle do
-    manifest_sha256 "2acea8761fdf6006ad801dfe4b38360be6352fb19471aca2521bf973c61cbde4"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "02989b81065c9a0fd628bf9b4e7946871d449cf1f30827236f6159c7f0915d27"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "9af525ffc7771fcbfa6065b0ab68a383984b8015a808f572c1b1a0ae42fd067e"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "0286357dcee4cab49d59068e13b04ca74be8addb9c337dd1e85e579f6b66a060"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "12ed246392b98695f7f56c258a4c941a629b3b96db57a4ce7e9d4261bddc0e7e"
-    sha256 cellar: :any,                 x86_64_linux:      "de06c9533f5997ecee914ccc5bfd169828f67a89b9a522cfcb6725f6436957b7"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "202fe3bb0076000815d6d32a91424cd2edb3330cb639e2facb9f15fd31a5549d"
   end
 
   depends_on "go" => :build

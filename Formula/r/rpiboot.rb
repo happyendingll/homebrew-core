@@ -14,12 +14,8 @@ class Rpiboot < Formula
   end
 
   bottle do
-    manifest_sha256 "a8fb729a39595ec5b003519df6f8597bc650a7384d3e24e436e12e6866e41d02"
-    sha256 arm64_golden_gate: "3a21198e53d74e8df2817a368ed5108c34e7da7affdc5534bb0c4f9f695eab2b"
-    sha256 arm64_tahoe:       "b2d1bc799da34dd5244b9d9b806dc9e53ce9d15ad50c1d6218b016d9a387092c"
-    sha256 arm64_sequoia:     "3130dd6a91d96a767cfbb4a3a509008c1898a38924a36a9a1cc16632aaa7b1ed"
-    sha256 arm64_linux:       "3b7a854ef4aecf4c252fdbabb45bae7958886f4d4a0a788e0955927738b19b30"
-    sha256 x86_64_linux:      "00f7044e0762ef726c0ee779c95fe9bb695e213f75334c72cad38975e9089e3e"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 sequoia: "fd5dd4df2dcd55e219fa7eec624d62e12936ba187cf6fb1387092612fb109906"
   end
 
   depends_on "pkgconf" => :build

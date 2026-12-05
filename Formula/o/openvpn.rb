@@ -13,12 +13,8 @@ class Openvpn < Formula
   end
 
   bottle do
-    manifest_sha256 "ac66e8966d954353013aa35876d3d5e28372a3d6722efbc3685c319308e85073"
-    sha256 arm64_golden_gate: "eccaa0e2ccf0f11b2fcec249fb3275b8c2ebd766e9114e7fda334367d9de10fd"
-    sha256 arm64_tahoe:       "c7b866645e66a09d319b145b5c93f7a36c4376d8ffc98513db4188a57e442409"
-    sha256 arm64_sequoia:     "6685ebf888aaddb9c991da0628fa24c2a4d23e76639a21a927ad704dd0f341bf"
-    sha256 arm64_linux:       "3891d64fe1abb459c171e607938b1d690ca48ba827e71418ef440d2fe571489b"
-    sha256 x86_64_linux:      "646b686fba6b1963c86b5279c832f6a328018d80246b67e40aef16219a043eac"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 sequoia: "37b4b9d7f206806bcee3151a79beaadfc0d69b42d3ec9572f523058346fd027f"
   end
 
   depends_on "pkgconf" => :build

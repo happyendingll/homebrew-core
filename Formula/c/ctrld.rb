@@ -6,12 +6,8 @@ class Ctrld < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "9f92601f2f00ab5c8aa2f6d9ce95e0a71e02aa760d2dc8c717d916c4fa49d1b5"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "ab4dfa2bb9ed9285e096ac6b8bf1fa39f7b4c466dbee936476ad298df07e403b"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "4b2b599ede4a8abc2fb1a04236bd331607a3379262a0ee137721d6b7f1210e1d"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "881190aa3c5dc63a950b57e00472b408d6dbbc34771283bd32a622589cbe8dc6"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "0b1e1e08c7dfd43043698a2bebb99e98793dd1172bfbb335ff7f4a6a0a9fec47"
-    sha256 cellar: :any,                 x86_64_linux:      "185ce7ea968cd4cdfed6701bf95e68bf2c1a6f70e6fd422fa2d02d3199b3243a"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "b253941511197b7811c1cf4d7fad5b283f855c9e704459d10b09dfbcec7b5952"
   end
 
   depends_on "go" => :build

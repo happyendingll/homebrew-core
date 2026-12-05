@@ -14,12 +14,8 @@ class Openrtsp < Formula
   end
 
   bottle do
-    manifest_sha256 "45f3ab82a1152020025363eb6e833c0f2b9832fdbfd9df27c5e93fe211308263"
-    sha256 cellar: :any, arm64_golden_gate: "653625a1a5f4e9a693c977277c548e83d618d5d34864a854e32301532f9c5b47"
-    sha256 cellar: :any, arm64_tahoe:       "1f42fe54e9c25767cf046165bb1f4a23885b7e8f7f9fcce0a736348417942aad"
-    sha256 cellar: :any, arm64_sequoia:     "0e54f55834b988cb0906afee2513b5302b5e002cd1a882000900c0ef7b8a8631"
-    sha256 cellar: :any, arm64_linux:       "1bba22c97682a037773473837fbfd0a65eac0af9e642d5fa689b0014dd21ed57"
-    sha256 cellar: :any, x86_64_linux:      "ef732587a8d49a02672d66018bab2a7e4ea7faeefcb9f6904cc7370d7756a918"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "477bfa2183cc00ee10f88ac01eb18c853e8e74f5543209766b3c875a1705d246"
   end
 
   depends_on "openssl@4"

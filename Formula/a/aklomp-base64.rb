@@ -7,12 +7,8 @@ class AklompBase64 < Formula
   compatibility_version 1
 
   bottle do
-    manifest_sha256 "1674a366eec43256807011482eea88cc39330fcee64a9cbf3517dc3bed9a39f6"
-    sha256 cellar: :any, arm64_golden_gate: "d0a284f863fec303d8691f8a57d5230276894a1ac0c63f9cdef94c8832f11457"
-    sha256 cellar: :any, arm64_tahoe:       "7624b815fffd4826bb7cb0d7a56b2b17bf935f1c902a93a7560443eae20ddfbf"
-    sha256 cellar: :any, arm64_sequoia:     "90b9e0fe74badbdf26542fbbfc35d315b13be7a07c04c0de1f749bdabbf9487c"
-    sha256 cellar: :any, arm64_linux:       "8091b7963ea7e8a475094ff6433a5341740151a532b6daf113e607ac8fb27d68"
-    sha256 cellar: :any, x86_64_linux:      "e36f864601af6129a0779567a5493a191e15067c6a4ef08959286d03600c0b64"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "333b55e3b7a1b608095ea79bc1d59673e8eb38e84c02cc79db82994a95141d32"
   end
 
   depends_on "cmake" => :build

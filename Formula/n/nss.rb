@@ -15,12 +15,8 @@ class Nss < Formula
   end
 
   bottle do
-    manifest_sha256 "56e777d410be1128c13b12bb03b6d01f031dcc54e2bd85ea26f3def5aab59be3"
-    sha256 cellar: :any, arm64_golden_gate: "6d3e93b35392feaa70e1b70b485f8ecce61165abb0281a196b535680089daced"
-    sha256 cellar: :any, arm64_tahoe:       "b862523dde74f473b097d45682c201ab4844dbde51b0488cd04b84659a232508"
-    sha256 cellar: :any, arm64_sequoia:     "b6ab72a82645f5efce3dbdda1ae4c811995e38ce39ccaaa92517d084471524c5"
-    sha256 cellar: :any, arm64_linux:       "8d85e29955d99508e393ba37069062c3bed4789c543e9f46de14de55acd3c0d5"
-    sha256 cellar: :any, x86_64_linux:      "21eb4043523e3031ef3a16be644fb874dd1877da9baad32f135217e65974a120"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "5c3df9c36b2b30a8002e78a2833f44096ac991a4bd3a4bd905720e9de6cc1dd7"
   end
 
   depends_on "nspr"

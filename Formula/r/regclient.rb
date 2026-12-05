@@ -8,12 +8,8 @@ class Regclient < Formula
   head "https://github.com/regclient/regclient.git", branch: "main"
 
   bottle do
-    manifest_sha256 "c903dc02d62e0ee7ed332f7e5114ef8eb7377c7bd86cce39a70abdbc90804993"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "b7498f3882208fdb641f396d718baa38598261c517b490043a2d39fe9cd4f7d4"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "b7498f3882208fdb641f396d718baa38598261c517b490043a2d39fe9cd4f7d4"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "b7498f3882208fdb641f396d718baa38598261c517b490043a2d39fe9cd4f7d4"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "ad6effeab701fe1857fb0bc62615841d74a75c6c5d2d57db1a189aa639b4df92"
-    sha256 cellar: :any,                 x86_64_linux:      "3b1410e7d248d5de6829cc8491bd97cf3e5595ac4f6287c8d337476ed91e4bf9"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "e097f07da68fe5c6033e194f7fc490e0b6f0620c1a41b5bff82e474fdf3c0f71"
   end
 
   depends_on "go" => :build
