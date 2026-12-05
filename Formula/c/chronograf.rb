@@ -7,12 +7,8 @@ class Chronograf < Formula
   head "https://github.com/influxdata/chronograf.git", branch: "master"
 
   bottle do
-    manifest_sha256 "ee3397d66aa05caf9040766818a74c46ff5be7f714a8aa967109f112bccbeb68"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "7bb96919434757304dd8fc9c2daa30d371e5ca96197ed368af659b17f0870604"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "75e80c4c6f406d4f12d170310f4eb6c629154b45de557900e0246d0961277ce8"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "d3b0a33ca91e2947cbcfb6ff9fa154b883f7a732cd5a64f7a448c2dc04746246"
-    sha256 cellar: :any,                 arm64_linux:       "f889c8f2370f1b62f88646fefd5a3581f8002ae024a8a503e4ad88e554d7ab8f"
-    sha256 cellar: :any,                 x86_64_linux:      "73300793d007264c2dedbf9b359433d6b32b14f4a520d8b1158603e627680a0e"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "01e84090511324b3865a44e507153bc2723b41c29dbc867ad704687150f9fc66"
   end
 
   depends_on "go" => :build

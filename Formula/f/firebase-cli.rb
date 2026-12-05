@@ -6,12 +6,8 @@ class FirebaseCli < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "4e6b3599a5bcb7a866b47ab6a66376f61024a355e54565cfa98153111a2506ff"
-    sha256 cellar: :any, arm64_golden_gate: "eb2c189b0be0d9cba15f9d1d3d89c2651239995fcdddd0c587f79a1acb99bc38"
-    sha256 cellar: :any, arm64_tahoe:       "3781899c5b75be13a2245da1735d211e27a4bfce6fa58785e0d0cb7d812dd5d8"
-    sha256 cellar: :any, arm64_sequoia:     "eb2c189b0be0d9cba15f9d1d3d89c2651239995fcdddd0c587f79a1acb99bc38"
-    sha256 cellar: :any, arm64_linux:       "a68f885a0f5857affa5dc0c28159f605dbf69b7374bc8cfa0023b96209c938ae"
-    sha256 cellar: :any, x86_64_linux:      "94f6a0d851b5facca791633c501624a4304d29e6c9104f6e607a934083e60ea7"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "45fea0733afab43c6c56a56280d58b48dbd12f4ebde15217234b20711eb73d4e"
   end
 
   depends_on "node"

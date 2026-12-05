@@ -6,12 +6,8 @@ class Neonctl < Formula
   license "Apache-2.0"
 
   bottle do
-    manifest_sha256 "1cc7567d4bf2bb55ed2ed41b43acabb4209fb53fad503d745c34169a8d838e42"
-    sha256 cellar: :any,                 arm64_golden_gate: "f370482fe06205505a6b39013230509d95fb76e35221b1368ff3e56209cb3847"
-    sha256 cellar: :any,                 arm64_tahoe:       "f370482fe06205505a6b39013230509d95fb76e35221b1368ff3e56209cb3847"
-    sha256 cellar: :any,                 arm64_sequoia:     "f370482fe06205505a6b39013230509d95fb76e35221b1368ff3e56209cb3847"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "504f3ecd625c2caf49605f3b044f7a2707b277efa3f550c985faf1be90dc4461"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "15807e9e893d4280d3b79954e90b3780119b12d333d66c0ef567305e3e768ee7"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "c138d079ee201ff86ff9910a669f54631c71df8e19fc800a28626dcf742c4ac6"
   end
 
   depends_on "esbuild" # replaces the bundled copy

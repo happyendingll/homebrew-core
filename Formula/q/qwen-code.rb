@@ -6,12 +6,8 @@ class QwenCode < Formula
   license "Apache-2.0"
 
   bottle do
-    manifest_sha256 "949d520ac681023224d0ee0719c57f264ffe4105b1c983ac71abb35135266fb5"
-    sha256               arm64_golden_gate: "ab62c612077dbdf2ae32f3356b5f00ef1d29a714ef50f3928ef9707bd5f5df7b"
-    sha256               arm64_tahoe:       "ab62c612077dbdf2ae32f3356b5f00ef1d29a714ef50f3928ef9707bd5f5df7b"
-    sha256               arm64_sequoia:     "ab62c612077dbdf2ae32f3356b5f00ef1d29a714ef50f3928ef9707bd5f5df7b"
-    sha256 cellar: :any, arm64_linux:       "021096cc520e1f6c17f50929757f8a18667d20ce9c24cf325c4283c9eaebfc13"
-    sha256 cellar: :any, x86_64_linux:      "f6aed1194824f4c65a493cac4ed986045b311d317e0546d6b274c618dbe58724"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "3a0a06cd1084eb98ab4a26ed0783af3c2ecc8c47d54776147d310b2b6f8b982d"
   end
 
   depends_on "node"

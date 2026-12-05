@@ -7,12 +7,8 @@ class Edgevpn < Formula
   head "https://github.com/mudler/edgevpn.git", branch: "master"
 
   bottle do
-    manifest_sha256 "27ae33a05a5168b96f4544aa16f58415c979aedb6be48415ad6aa87af979c943"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "8685f94a5c9b2bc64b875ed6483a70bdf48c14d05241c4db3fa21a063c9c810a"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "8685f94a5c9b2bc64b875ed6483a70bdf48c14d05241c4db3fa21a063c9c810a"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "8685f94a5c9b2bc64b875ed6483a70bdf48c14d05241c4db3fa21a063c9c810a"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "f16e019ef39b06dffa5ad4ba678b8f9231c46bdccaa2c86da5719e94dd8d5737"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "a55cc4e655c17e784e699ac0e93e0c760e010e84b53ba6ca4c369a2e273b3e6d"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "c17b47b808a23ca4ab7170608f56df317afbddd88cad26195b6e8efc9b2d06f4"
   end
 
   depends_on "go" => :build

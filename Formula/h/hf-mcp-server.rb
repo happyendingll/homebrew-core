@@ -6,12 +6,8 @@ class HfMcpServer < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "451425bbb57b1ad72253e007f9757513b5ecb0bccd2434a0bf6db8fa8e81788a"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "531268bcffe21b1d9718cb81450fdefd349282b78b561ba29e456e7b30dcbef7"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "531268bcffe21b1d9718cb81450fdefd349282b78b561ba29e456e7b30dcbef7"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "531268bcffe21b1d9718cb81450fdefd349282b78b561ba29e456e7b30dcbef7"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "e595714c04581f19f5f848ea4d6f9a8493fe1b72815e61ff414d250505ec0401"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "e595714c04581f19f5f848ea4d6f9a8493fe1b72815e61ff414d250505ec0401"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "daf2be0aecf0f498f94d54f86097d3cfe2873d31a619a12949f8093a7e57ef52"
   end
 
   depends_on "node"

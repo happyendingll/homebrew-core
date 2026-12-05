@@ -6,12 +6,8 @@ class Shadcn < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "b4948a8b85f48f80a08aab95abd7cd068f3e7e931298d87636832c818afc6ae1"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "addcdd235a19637fb9da102841c274b913baeff207b0ecc75742878cbdcdfab4"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "addcdd235a19637fb9da102841c274b913baeff207b0ecc75742878cbdcdfab4"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "addcdd235a19637fb9da102841c274b913baeff207b0ecc75742878cbdcdfab4"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "d5f87a1f6ec3b109251582fb6b94fca74a48492a8d9e921fd8d045514d67d6ea"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "d5f87a1f6ec3b109251582fb6b94fca74a48492a8d9e921fd8d045514d67d6ea"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "0a4c2f3725d31e903bae69a7c4ce6e06ee57e9193f78fe57e4482f29266f0c1c"
   end
 
   depends_on "node"

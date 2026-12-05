@@ -6,12 +6,8 @@ class NetlifyCli < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "93f7641107c157fed02dbacc60d13592d66199655b03c88843c85c8b452d4d7f"
-    sha256 cellar: :any, arm64_golden_gate: "ad1aa30f3d32308430fe98b6c557be6077073b3f8e94db175b5d5a8f3f41b07d"
-    sha256 cellar: :any, arm64_tahoe:       "06da5d2b25e2d0e8812346c49a3a4123a428ee551b21be07099b2abf25ee5d0b"
-    sha256 cellar: :any, arm64_sequoia:     "a9e20aa2cdb73600d766c745b53f8703f4ea885113e25bf94bb7f9038849c794"
-    sha256 cellar: :any, arm64_linux:       "0da0efeb0da5839ff2c3e7e15b5483c1031a96f538b93629ef3bacdfbd77c403"
-    sha256 cellar: :any, x86_64_linux:      "b46bbaac9eac471070ef9e5c3778ddb8a572ad45ad91529720793ebff82dbb2a"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "082c4d243e0e18e6afd8537ab9bc3357203316c8027442465dc6477702173da0"
   end
 
   depends_on "pkgconf" => :build

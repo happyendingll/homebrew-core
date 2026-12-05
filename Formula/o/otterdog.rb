@@ -9,12 +9,8 @@ class Otterdog < Formula
   head "https://github.com/eclipse-csi/otterdog.git", branch: "main"
 
   bottle do
-    manifest_sha256 "19e9f2e9b30abd89dbad14f304f27397ec6e3a7410ef5b14e5d2aee591183110"
-    sha256 cellar: :any, arm64_golden_gate: "72b17d96f8b1548c698a188c8a0447d2b6fc44c6058466cec013abc17739450b"
-    sha256 cellar: :any, arm64_tahoe:       "56f672596472385cbee8bb08483358b7703cbd7648df333ed15df087c4f2fde5"
-    sha256 cellar: :any, arm64_sequoia:     "3fa935f2ca9a0f3e7f05e2f7c1b6e15c09765d5aa650bb711ac9c9d5ced3985c"
-    sha256 cellar: :any, arm64_linux:       "a391143d55f4d2d53e669d3e634734aa37ee7d0aed01206971f8216dc9924c39"
-    sha256 cellar: :any, x86_64_linux:      "c8f97661c43e32feca72a7886d7c6ab030e0e2ee2e76b5ec3d9a5fb3b93018d1"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "0acbd4b27550a32cc474faf19a2d7f5ebe69bc2c47c6eeac1622f1d540aee685"
   end
 
   depends_on "rust" => :build # for rjsonnet

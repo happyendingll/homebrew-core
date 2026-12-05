@@ -11,12 +11,8 @@ class KubectlRadar < Formula
   end
 
   bottle do
-    manifest_sha256 "8664cf4b7c478d69ca836132fc450f01ab9dfdc7209e04848e739e90a685448f"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "6c96210d912bdeeaed43c6f5c85f74147a3e217415c9d3a8b4b7d252018d909e"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "d15b74fb6ec3ea9909c98a546fd54865c0910cce7f5627220efae72f5b233215"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "c5fc4257528e93017978eedc3bf733411d85082e5038e445d93233cfc42c8073"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "411b10e0c382b7435c4af6f7eb19f29ec773a2848c850a07fb087106694bed61"
-    sha256 cellar: :any,                 x86_64_linux:      "488df33e11e5b31d0a8ff68c29933044547046bf847f86bf6606d7137e883e0d"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "00fa0be298fb9d6990c1de9c1399ca911a5b126e917e369625efcd6b6d876d89"
   end
 
   depends_on "go" => :build

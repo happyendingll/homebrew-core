@@ -6,12 +6,8 @@ class Promptfoo < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "913b04c2fe92aafe63b2079fa8a6f2b33aa58542e1a7159601747479464cd438"
-    sha256 cellar: :any, arm64_golden_gate: "810f2d9c0f4f83d99070ea97ca36573cbddb85d27eef0ca231a86bae7c3e191f"
-    sha256 cellar: :any, arm64_tahoe:       "def8e716b8407332e199927be4a6d044ac6ec0cac9e6a21eba17ca6213eb1790"
-    sha256 cellar: :any, arm64_sequoia:     "8042e23f54f4992fc228b0cbf2d793014091ec5cdfb70cde06f8ecd633c63b12"
-    sha256 cellar: :any, arm64_linux:       "70b6d0cde5b3a876ecbf061f8c15b137993836ceaabeccf8f3f79d2cfdf42274"
-    sha256 cellar: :any, x86_64_linux:      "6fc093d6bdf98f9c2baca39ff69c1f681e94dff2afc6f5a90a88ef82c857dddb"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "3764b42249a9fc5de0c2c0b621b6bea9038f35ab1f6d6238e143ddc9814b5e39"
   end
 
   depends_on "cmake" => :build # for `libsql-js` > `libsql-ffi`
