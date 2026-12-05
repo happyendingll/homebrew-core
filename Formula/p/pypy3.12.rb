@@ -11,12 +11,8 @@ class Pypy312 < Formula
   end
 
   bottle do
-    manifest_sha256 "25cdeb3257d3d1802bb4ef652eb13bc8ef14d49497a21e8005a1c543c2065022"
-    sha256 cellar: :any, arm64_golden_gate: "ac83f4ce71e7110031477cf1619eaf4fa329871ffbaec397340d13cfeaa33496"
-    sha256 cellar: :any, arm64_tahoe:       "d6c0895831aade6dd8854c74d4f5649d1ea7d1f2e5505258a88461c857d664ff"
-    sha256 cellar: :any, arm64_sequoia:     "2ef5a08da461e6c29fdc156698291bec093b05c5659709792dd5b19f970a96b6"
-    sha256 cellar: :any, arm64_linux:       "18e28289b120e149229293bcf3ac5d089226fa6d698683df68c9e15626f2694b"
-    sha256 cellar: :any, x86_64_linux:      "48b776241df6d328b64ecb92771ed8e4d7e960288fd20b3b56f0818bd57b1355"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "84fcde35b89658e64c1aebcf9c1546cbc574816cfece99b8097006fc290f3dd4"
   end
 
   depends_on "pkgconf" => :build

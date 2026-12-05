@@ -7,12 +7,8 @@ class Vhs < Formula
   head "https://github.com/charmbracelet/vhs.git", branch: "main"
 
   bottle do
-    manifest_sha256 "9077ed751bb9165ba348a8716d112b2e6b0dcc18114502df712f8ad6b5e25c34"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "44931c00291fb70d4b3318180c13abbe265a4a72bc0a31de52c3ce061e571329"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "44931c00291fb70d4b3318180c13abbe265a4a72bc0a31de52c3ce061e571329"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "44931c00291fb70d4b3318180c13abbe265a4a72bc0a31de52c3ce061e571329"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "cd0ac332142761a9b59a9dac9edc5ef58e94ec7dab63b13aaa34ea56b201a887"
-    sha256 cellar: :any,                 x86_64_linux:      "78760a3b1b09c830ad4ae6149522ad4a7f5166d5c6989e747bd29e7a03b680bc"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "1a9bf213b20771d7e8b82908894ebd245d9a5371110c2ebd38e6266549496bee"
   end
 
   depends_on "go" => :build

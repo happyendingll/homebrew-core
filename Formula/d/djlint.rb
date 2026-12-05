@@ -9,12 +9,8 @@ class Djlint < Formula
   head "https://github.com/djlint/djLint.git", branch: "master"
 
   bottle do
-    manifest_sha256 "4814f51edde31111c85ce230eb1bd7a54e3856f40e44eb04bb8fc09264f86641"
-    sha256 cellar: :any, arm64_golden_gate: "46c9ee3574398acea396a757690e1d08797fe99bb77bca002bdc7050f8811a42"
-    sha256 cellar: :any, arm64_tahoe:       "181d3482d65e2c609d52b6a684814dfe425c5d23a6d388ae1afc80f2170ba449"
-    sha256 cellar: :any, arm64_sequoia:     "a503fe0d60c80ca0b6d001b432bf35ed7eb9060c29492e00751baa0492ee81b3"
-    sha256 cellar: :any, arm64_linux:       "057fa1daba69f3cad83d0c356f10b8205da4079c794c09f963d9d5a59130d0fd"
-    sha256 cellar: :any, x86_64_linux:      "c69a27355d0b89977a30ff745ebddab1837b94c1ccc5346cdbd241c14ba9e557"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "41e5d45289699fdcad8f9fa58cb8d7bafd20db2686674a5dab2f063ced5fae40"
   end
 
   depends_on "libyaml"

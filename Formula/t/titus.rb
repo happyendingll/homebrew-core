@@ -6,12 +6,8 @@ class Titus < Formula
   license "Apache-2.0"
 
   bottle do
-    manifest_sha256 "0b567ee6c656c382de0df669a9c86767dd93b76ed0fc732769e8e86654f9b72f"
-    sha256 cellar: :any, arm64_golden_gate: "30740f73010c339d9949aa9b1465d3b966b8567ef42867ca7e458529510d5610"
-    sha256 cellar: :any, arm64_tahoe:       "b00b8ed9b5e52651f975e8ef20d6b9943a117c862717a52c6ebcb843a6a6bf43"
-    sha256 cellar: :any, arm64_sequoia:     "d77d7b1d79222128400f761ab5cc6c24e8a70d0e74ad71a6e1a205e3644883a7"
-    sha256 cellar: :any, arm64_linux:       "613899ac1a654c6601e85a027ba7ad0696b5ce99598005a26760da88224763e8"
-    sha256 cellar: :any, x86_64_linux:      "f671c8aa2ac06201d645ab86b8b348103f515717ff69211598239148ad83d71a"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "03403ac04c51c4d7a517f932ab1e3ae071c3161ee7d839d47432e4e138a414ba"
   end
 
   depends_on "go" => :build
