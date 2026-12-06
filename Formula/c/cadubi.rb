@@ -6,13 +6,8 @@ class Cadubi < Formula
   license "MIT"
 
   bottle do
-    rebuild 1
-    manifest_sha256 "5325501ba08228ab183f8d6b33cff9a630378d879f46731db5620a409137cd69"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "8c9e733f0c86421334e37f5a9abdb0a7daca4baa1eef29eaebfd82700358c5ac"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "8c9e733f0c86421334e37f5a9abdb0a7daca4baa1eef29eaebfd82700358c5ac"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "8c9e733f0c86421334e37f5a9abdb0a7daca4baa1eef29eaebfd82700358c5ac"
-    sha256 cellar: :any,                 arm64_linux:       "ff1e863b0c9d9462fbab5b390780a9923fd9b08d2855be2d3b12815f16902a13"
-    sha256 cellar: :any,                 x86_64_linux:      "ab263233e1e036f39b22b9a1e231f2950d6df0a6833aaac3af4d0c62b255b075"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any_skip_relocation, sequoia: "2d71d23b0e88a02e3b9d3da4a6c91ceadd1cc876e914af1b3db6a84939f84028"
   end
 
   uses_from_macos "perl"

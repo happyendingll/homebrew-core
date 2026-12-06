@@ -7,12 +7,8 @@ class Mani < Formula
   head "https://github.com/alajmo/mani.git", branch: "main"
 
   bottle do
-    manifest_sha256 "3323774df4c6a8cfbd95cd4d1abb235bf77d7a59340d55e233b1dee547c7db46"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "1bdd7a4fdbcfb8d872a0200242626677b97bdc63798b1461558e45a98ae047aa"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "1bdd7a4fdbcfb8d872a0200242626677b97bdc63798b1461558e45a98ae047aa"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "1bdd7a4fdbcfb8d872a0200242626677b97bdc63798b1461558e45a98ae047aa"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "66096d20e066399c9ea988bffe1d8bf438fa4caee7188727ab9a3c56539d05cb"
-    sha256 cellar: :any,                 x86_64_linux:      "cdc7e344992af40bedd0f4d253dd843c5d6b2b7f93d3151d990f20898bf999e3"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any_skip_relocation, sequoia: "c88dd9b581b1f25ab30c25f46772edbf8bb0a9e7bc71f660ecddc9edd0e104df"
   end
 
   depends_on "go" => :build

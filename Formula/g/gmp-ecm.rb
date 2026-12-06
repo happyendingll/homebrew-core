@@ -8,12 +8,8 @@ class GmpEcm < Formula
   head "https://gitlab.inria.fr/zimmerma/ecm.git", branch: "master"
 
   bottle do
-    manifest_sha256 "56f876a1c828d5e46bb6600790323bbd661aca0a7c854de15bfddb999bde0808"
-    sha256 cellar: :any, arm64_golden_gate: "dd9d2253af093552e71db059efcaae6d32390376b1a5358019d65d99c79fe827"
-    sha256 cellar: :any, arm64_tahoe:       "ad89de7153eb51a0b4f5535b9c0783019c58d00d0f1917262a9458a3c642a1e5"
-    sha256 cellar: :any, arm64_sequoia:     "ef1194b6a73bce758e758bae7d6adadc17b1a4bb4e059945767086c4763475ab"
-    sha256 cellar: :any, arm64_linux:       "260ab8bd651bd1708989b2be5773fe8dd96df587443d61b91412a4d1efb0c8fb"
-    sha256 cellar: :any, x86_64_linux:      "e531bdff40a6ea5ac9e0bc92032463e508782303ea5336f773116dcea33daa46"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any, sequoia: "5d49425e1bba21030cfadc804835879c2ef91f2f1ee7badb1d5525e6b231ef95"
   end
 
   depends_on "autoconf" => :build

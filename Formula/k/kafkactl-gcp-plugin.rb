@@ -6,12 +6,8 @@ class KafkactlGcpPlugin < Formula
   license "Apache-2.0"
 
   bottle do
-    manifest_sha256 "4b023c5e6477b7cf0babf204c9d5bc501645153adae9dac5242979932055b9e2"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "e3dcbf39d96bfa8925a752517edb1a95b09b2290b7e05196d273cc339d7ff279"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "e3dcbf39d96bfa8925a752517edb1a95b09b2290b7e05196d273cc339d7ff279"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "e3dcbf39d96bfa8925a752517edb1a95b09b2290b7e05196d273cc339d7ff279"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "c0d2754b2bc3c907ec9d1db8b75aad83c8888ebf6aea580f82b11d2de5c132e3"
-    sha256 cellar: :any,                 x86_64_linux:      "811b57b992fb6c40e679f303878615ab6577be7feb0bcc5cc18c97a0da3d75d8"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any_skip_relocation, sequoia: "cf005516b4a66bc8609ce1c42340237c26410ecd56bc1233be06eefbbf28a936"
   end
 
   depends_on "go" => :build

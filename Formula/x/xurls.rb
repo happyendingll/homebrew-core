@@ -7,12 +7,8 @@ class Xurls < Formula
   head "https://github.com/mvdan/xurls.git", branch: "master"
 
   bottle do
-    manifest_sha256 "8570fdbdfbe17acd978611bff89ecf318971c6845db6db8bd8b43b577a2ca997"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "490edf97eb092ec687c3d254a8fe84a497e34d972ca5a8ec672d5a879a8d4fe0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "490edf97eb092ec687c3d254a8fe84a497e34d972ca5a8ec672d5a879a8d4fe0"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "490edf97eb092ec687c3d254a8fe84a497e34d972ca5a8ec672d5a879a8d4fe0"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "4df3ba317fd8c308ab96cfa314ee1d0eeabf918fdc64fe17fe179ed47bf69b46"
-    sha256 cellar: :any,                 x86_64_linux:      "51a71032d0645d2f85ae80e20e6d0e5952e579fd7569a821d6abb38121662ea1"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any_skip_relocation, sequoia: "14c2d51ccf327c0caa01591068841b39a09547bc75edcca1caa852e5167538c8"
   end
 
   depends_on "go" => :build
