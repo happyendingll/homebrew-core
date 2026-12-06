@@ -1,13 +1,17 @@
 class Evnx < Formula
   desc "Comprehensive CLI tool for managing .env files"
   homepage "https://evnx.dev"
-  url "https://github.com/urwithajit9/evnx/archive/refs/tags/v0.16.0.tar.gz"
-  sha256 "7cabb4c51997ace31f9b39c4eba24e8cc7c34801e7d98f41097f88b6ba864d17"
+  url "https://github.com/urwithajit9/evnx/archive/refs/tags/v0.16.1.tar.gz"
+  sha256 "a548b295abafff461950d647d245ba98ede2ae47e80cb2390afa2c4e1c308bf2"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "48e0e27cb3c5c2f5e75c3d9ba3c56b25c3416c3ac599142f3fb7fec8f394a320"
+    manifest_sha256 "c6c43871040d8890c1630c90ad8a442860448a23d301cdd6a5aa5d8eb81b598a"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "0a80fa1695cd66ef84ba6b48de309232c0433b7ae5c94497e59a222e653b46f4"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "68d21a84d9774397211accfffb619948fc574b438f5804e4cbbd6e7e68c63557"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "18c4101afd6fb6ac81763586c5d7f896a9a1302c8c216f50c3de2762125842b9"
+    sha256 cellar: :any,                 arm64_linux:       "7a586bf0e308913f5b12137ddf9f294bafa86c72e5623bdbc1e3352dd373b554"
+    sha256 cellar: :any,                 x86_64_linux:      "19342253d04b76e31183cfead3eeb28d40c63dfe17fabbe30657038bdb358c48"
   end
 
   depends_on "rust" => :build

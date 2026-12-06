@@ -4,6 +4,7 @@ class Lldb < Formula
   url "https://github.com/llvm/llvm-project/releases/download/llvmorg-23.1.7/llvm-project-23.1.7.src.tar.xz"
   sha256 "dad1251bcc0b96000c6dc68097b571b7de9794cb77c30c0adbd35d297de6923c"
   license "Apache-2.0" => { with: "LLVM-exception" }
+  revision 1
   compatibility_version 1
   head "https://github.com/llvm/llvm-project.git", branch: "main"
 
@@ -12,8 +13,12 @@ class Lldb < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 sequoia: "e38c0394853b27e547d2132e37b0920adc17f6396cd711da3c768dbfee0b0474"
+    manifest_sha256 "bcb31c44be4c8cb5d1ea79acebc94cd05053c446667c665b3937aeb9f7ee4a32"
+    sha256 arm64_golden_gate: "b7f93623a49841dade061b53654ca2d5ce9e7fafd019df6b467c4eea93b99cc4"
+    sha256 arm64_tahoe:       "24835eb74c8270681e3ebaf75fd13a725415e8a0477afa530c99ca658ecb16f3"
+    sha256 arm64_sequoia:     "70a9d2f4eaa9e4d82a5b3d1fbb36ec5985ba1cf8790168afe25bc92b89e3e7d5"
+    sha256 arm64_linux:       "58859de10251fa623809e4fa7dac6453ea8e9177f762ed723a35d4c3764b94d1"
+    sha256 x86_64_linux:      "d13e651225ec068e4925980bca05694eb91ea713a93215b945c1b7988ae1b180"
   end
 
   keg_only :provided_by_macos

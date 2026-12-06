@@ -1,14 +1,18 @@
 class Termframe < Formula
   desc "Terminal output SVG screenshot tool"
   homepage "https://github.com/pamburus/termframe"
-  url "https://github.com/pamburus/termframe/archive/refs/tags/v0.10.3.tar.gz"
-  sha256 "094f6510f2bd456da9fbf41c00eb323d1ef14a61bac786f9c9f71c59ed90bd57"
+  url "https://github.com/pamburus/termframe/archive/refs/tags/v0.11.1.tar.gz"
+  sha256 "c5c27a4f509b9facb8aca761585f00705daa509e1487a0bb511bbf4851f8e315"
   license "MIT"
   head "https://github.com/pamburus/termframe.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "f8db5355e807cf46e0aa0d42d7e31e7796c884a37f4cebd649832c102f174c8f"
+    manifest_sha256 "35d5c4be2dc3d04e8ba6c35ae0bf148442096583a94c1a7d24545d84abe80ef0"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "680933835a27ee375aecedd10e1e3ef86a3ce9a88fc31e7de9f6497f562d115b"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "568e4a8fb68aff93e804f8736b0b693363c4c112197f0932be2a38fb3b658352"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "4c63d91761a359e055d2963af0f1e02e485fb40d2936d5ed2a369822bf46d6d2"
+    sha256 cellar: :any,                 arm64_linux:       "fdede4e67d5b130045608f9dc9c0f8179cf50d17ae8b0f684bb7a22959c7721b"
+    sha256 cellar: :any,                 x86_64_linux:      "454149a71ff813535c0c186e200df01954151aadab4851bcd44e51f4689ad7e4"
   end
 
   depends_on "rust" => :build

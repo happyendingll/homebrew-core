@@ -1,13 +1,17 @@
 class McpInspector < Formula
   desc "Visual testing tool for MCP servers"
   homepage "https://modelcontextprotocol.io/docs/tools/inspector"
-  url "https://registry.npmjs.org/@modelcontextprotocol/inspector/-/inspector-2.17.0.tgz"
-  sha256 "3691c0e16f17205595e9fb42ba11b5558d175e2ad0cdbb8d5fa79b7ddcd13c1b"
+  url "https://registry.npmjs.org/@modelcontextprotocol/inspector/-/inspector-2.18.0.tgz"
+  sha256 "5fbd86948895e66282d4ea685835ffcdbbce0ff8d4abdcc2e4c722fc66f66e6c"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any, sequoia: "1d07bd9f6a0640e7293ba0f7fe20300c7611ca634514bcd0cb83d1cf528bc82f"
+    manifest_sha256 "b4caa2a62d52bb1465871ddda2614ddf6ba783facf0ab6ac0f492b5174bcc8c7"
+    sha256 cellar: :any,                 arm64_golden_gate: "f31e1ae7815391f9910cded41c27b90dd59098d82498da39ed017145cbf0f1f3"
+    sha256 cellar: :any,                 arm64_tahoe:       "cc9ebce6c5ada8dcdff01c97d569212578be9e7eb3960644def3b02bd7b537b0"
+    sha256 cellar: :any,                 arm64_sequoia:     "7d452edb3dd7a2f4aedb59c29aad4e15f602e172a9a90039fc8cea8f1715a2cb"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "cc4b0c69b0057ae9182dc74c9925ccb3c9495b256924ea7c8acc96b993399b61"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "b237338158f0b5672a0c4f8269e3f1519044ba4cdbb0933d733df2a96ea0716f"
   end
 
   depends_on "node"

@@ -1,8 +1,8 @@
 class Nub < Formula
   desc "Fast TypeScript runtime and package manager that augments Node"
   homepage "https://nubjs.com"
-  url "https://github.com/nubjs/nub/archive/refs/tags/v0.11.3.tar.gz"
-  sha256 "b0acce4ff4399b52693812cc77fa32e592f78401a85c9b7c1233748cf9b86c3e"
+  url "https://github.com/nubjs/nub/archive/refs/tags/v0.11.4.tar.gz"
+  sha256 "28a8efea80caf0de3d2f18b47da2390b691cfeef55f1234da4006b975d1882fc"
   license "MIT"
 
   livecheck do
@@ -11,8 +11,12 @@ class Nub < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "5ea9f58c95cc796fdec590dbf566207d245ae81b6026eb0b9aea35844f30d6a9"
+    manifest_sha256 "a9dc7f33e4cc427e06c6e38e0612cb520155f07d5301cb7b10112af8511b3d7b"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "3cfb8954b98072ee4e65c63968c463a967f276c49ed0393a2e9c8cef9d7bfe1d"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "31eab76a4cd82b2f5c0239393a340d0c9ee782ba5948d9492bf84e984e2f234f"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "382ef89c4e3f9f36b7d4cdfc662905bd7515bf5f37e2d4619fb2ea31553e4abb"
+    sha256 cellar: :any,                 arm64_linux:       "e393b2407d25b3a1a79e9d85df938b6381b172723af654db0bb50579221938e3"
+    sha256 cellar: :any,                 x86_64_linux:      "75c57bab60c4ca1f1e860ac7989780397d1bb04a585c46959fda0bd779278bd7"
   end
 
   depends_on "cmake" => :build

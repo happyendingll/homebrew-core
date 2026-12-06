@@ -1,8 +1,8 @@
 class Prog8 < Formula
   desc "Compiled programming language targeting the 8-bit 6502 CPU family"
   homepage "https://prog8.readthedocs.io"
-  url "https://github.com/irmen/prog8/archive/refs/tags/v12.3.5.tar.gz"
-  sha256 "e347107216577ae1c3b2c876d9ddd127a8113f6ab4edb2153c6afff49bf88465"
+  url "https://github.com/irmen/prog8/archive/refs/tags/v14.0.tar.gz"
+  sha256 "f8e6b387d72c129cb4ba851cca82bd2798826853f017a1b8723378aab2b7b30d"
   license "GPL-3.0-only"
 
   livecheck do
@@ -11,8 +11,12 @@ class Prog8 < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-5"
-    sha256 cellar: :any_skip_relocation, sequoia: "c1306c4d0055e9ad66bf2b1aa7339b547253a6df27d3ecf23cedc36bea0c8cda"
+    manifest_sha256 "4eae9b30a5b68262db46a428d5098e3d2ad3bc5a0967791611ae244a2a5a0fa6"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "378fef63a3b4ff7046e1db0752c8084479594751e73ed5efe23f07bbebcc9c17"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "0de0f624eb3eb55556f69e4ebadedfab290b079851a44360ec611d71cdebf036"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "e05649f8ad07e93ff4123e51b79ccba105b3e3056ef5852a3ac4242c7b6d634f"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "d38670894bf265060dc104191e7444ca70fb432b1ad3d211a683ac5cec6c47ad"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "33ba979f7a19196974c21eef6dae2ff6ff1a8dbf12bfb7f35910bee4a5257114"
   end
 
   depends_on "gradle" => :build

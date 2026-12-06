@@ -15,6 +15,8 @@ class Cpdf < Formula
   depends_on "ocaml" => :build
   depends_on "ocaml-findlib" => :build
 
+  deny_network_access!
+
   def install
     # For OCamlmakefile
     ENV.deparallelize

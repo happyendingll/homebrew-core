@@ -4,6 +4,7 @@ class Esbmc < Formula
   url "https://github.com/esbmc/esbmc/archive/refs/tags/v8.8.tar.gz"
   sha256 "c1b2b89f5c5701a551cfe41a953dec00ba35cc5e1f916f4049cfeab79a2ba7d1"
   license "Apache-2.0"
+  revision 1
   head "https://github.com/esbmc/esbmc.git", branch: "master"
 
   livecheck do
@@ -12,8 +13,12 @@ class Esbmc < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any, sequoia: "2c18ef8c4636c5f124f6be4ebffedcf3f713f6226664f08512e4bd4da104fabf"
+    manifest_sha256 "14f9f5ca99c7d1626c26b596d18da0830d9166c05c95160d834dddebb5c3a236"
+    sha256 cellar: :any, arm64_golden_gate: "4644da6a229d1c03532d8075d2a3b922b002fda79b8a0a4ae1c01017f5f3b451"
+    sha256 cellar: :any, arm64_tahoe:       "ab07ba66447e6ec9180696c0fc2937dce55c42b3c66d8983037b889ba94f82b0"
+    sha256 cellar: :any, arm64_sequoia:     "d513dbf809d2bde568fde3ed961cf2beaf98b7cbef21e37920c70750c9aae652"
+    sha256 cellar: :any, arm64_linux:       "ab79592b8e13d2bb27ff7189497a5b19b646d6d159a9e26e96c2feb5d3e7dd42"
+    sha256 cellar: :any, x86_64_linux:      "c02707848c133961ac4d8a31af6d71a14862dd0ec2ed171d5f936e9717c49814"
   end
 
   depends_on "bison" => :build # macOS ships 2.3; esbmc requires >= 2.6.1

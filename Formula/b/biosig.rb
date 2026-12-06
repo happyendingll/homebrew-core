@@ -1,8 +1,8 @@
 class Biosig < Formula
   desc "Tools for biomedical signal processing and data conversion"
   homepage "https://biosig.sourceforge.net/"
-  url "https://downloads.sourceforge.net/project/biosig/BioSig%20for%20C_C%2B%2B/src/biosig-4.0.4.src.tar.xz"
-  sha256 "9551f85ad8fd25d2e55e3c988f3dd7d025fde80e4e10e2e2f123123dd71e9e46"
+  url "https://downloads.sourceforge.net/project/biosig/BioSig%20for%20C_C%2B%2B/src/biosig-4.0.5.src.tar.xz"
+  sha256 "ff3467c823df711602ad79a556b8d00620e0bbd571fe498afb6a2624a279f640"
   license "GPL-3.0-or-later"
 
   livecheck do
@@ -11,8 +11,12 @@ class Biosig < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any, sequoia: "e26696254e8253c4c45613374d3fe7a73ba89e0d4bc6a79df101cfa7d6f9c036"
+    manifest_sha256 "5ef20ac882b3eff10c1878c37a6d4e1c4aea588783defa2c956edf0de9fb195a"
+    sha256 cellar: :any, arm64_golden_gate: "bb5cc71d201f1b66658d7e5b37fa88014322ed5d912d32b231f11c644f5d9131"
+    sha256 cellar: :any, arm64_tahoe:       "ce04abc2b0d04a0f38e9e107b08c37e2caa2cca1186f7240c85c316118610752"
+    sha256 cellar: :any, arm64_sequoia:     "112b434671d61699a4a0dd152f741db5cd2a92db2e3d931c66d48274bc0bf33d"
+    sha256 cellar: :any, arm64_linux:       "4c787846116795039e7246f2f4b52e9a93e7bbb266bedd84f7282787d446bbbc"
+    sha256 cellar: :any, x86_64_linux:      "c6097437880ed80a51bfcf57c409747662a869c8d21245148769386e2fefafb8"
   end
 
   depends_on "gawk" => :build
@@ -40,7 +44,8 @@ class Biosig < Formula
     args = OS.mac? ? ["LD=$(CXX)", "SHAREDLIB=-shared"] : []
 
     system "./configure", "--disable-silent-rules", *std_configure_args
-    system "make", *args
+    # Skip the default `biosig4octave` tarball target, which fails to remove the no longer shipped `mexSOPEN.cpp`
+    system "make", "lib", "tools", *args
     ENV.deparallelize if OS.mac? && MacOS.version >= :sonoma
     system "make", "install", *args
   end

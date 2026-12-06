@@ -4,6 +4,7 @@ class Openshell < Formula
   url "https://github.com/NVIDIA/OpenShell/archive/refs/tags/v0.1.11.tar.gz"
   sha256 "350edee6f3dcef4da264b3e71d95191264d9dc980d448a4e45d3fb4522983617"
   license "Apache-2.0"
+  revision 1
   head "https://github.com/NVIDIA/OpenShell.git", branch: "main"
 
   livecheck do
@@ -12,8 +13,12 @@ class Openshell < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any, sequoia: "627bc9672df93d0f796553ede76716a4c9d70797b4f29e8a3d79bc6ea5ab2bd1"
+    manifest_sha256 "350f7139d26cc034146a34b0182e68af61f9bc61b8290a65723f8a4121399640"
+    sha256 cellar: :any, arm64_golden_gate: "1b6efdbd549f285e89ca339573b6c659483d8ffd34d0f2651035f93ff75fd228"
+    sha256 cellar: :any, arm64_tahoe:       "0876e5d23032e5f18e4dedc165f8787d67bfb262cff22c036b99ccfee314a6c7"
+    sha256 cellar: :any, arm64_sequoia:     "b72816782817978e1b3c4ea1943ac10336e1a2e35abe592c39f7103b3f4ee25a"
+    sha256 cellar: :any, arm64_linux:       "22a2db866d2ee967b73531f81951848d34bec173aefe7984746f99de2007d00c"
+    sha256 cellar: :any, x86_64_linux:      "7fe0f6d1a83381b591ea78922e73539c57c93622e9ec3c0845f778ae9ee4737c"
   end
 
   depends_on "pkgconf" => :build

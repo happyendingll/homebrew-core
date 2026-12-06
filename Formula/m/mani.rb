@@ -1,14 +1,18 @@
 class Mani < Formula
   desc "CLI tool to help you manage repositories"
   homepage "https://manicli.com"
-  url "https://github.com/alajmo/mani/archive/refs/tags/v0.33.0.tar.gz"
-  sha256 "570b3f912aa20607c7b1d09cebed9ce92097a53582affa0b15d839892f53e40f"
+  url "https://github.com/alajmo/mani/archive/refs/tags/v0.34.0.tar.gz"
+  sha256 "71f801fb9b8325a4d2d146f8de64c6c8e29bdb6894ad37d1f0d2d27f3e2a804d"
   license "MIT"
   head "https://github.com/alajmo/mani.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
-    sha256 cellar: :any_skip_relocation, sequoia: "c88dd9b581b1f25ab30c25f46772edbf8bb0a9e7bc71f660ecddc9edd0e104df"
+    manifest_sha256 "fefccf7f8a14a34a7349390a65a5fe602d3841e37e093f5be03b6ed97f3a1317"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "cf02a896540ddef3391e5cefa08b7b4a4edcb0e8121fd765f8831883725c96dd"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "cf02a896540ddef3391e5cefa08b7b4a4edcb0e8121fd765f8831883725c96dd"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "cf02a896540ddef3391e5cefa08b7b4a4edcb0e8121fd765f8831883725c96dd"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "4f398482b94f5d917a4e2cf3d2bc6970c9e562cc4eeda5988e0c8b1ac312c083"
+    sha256 cellar: :any,                 x86_64_linux:      "0d2c88ecdb640e557a21ea1c7c524b068df9fae36ecd01664b5097797eda8d72"
   end
 
   depends_on "go" => :build

@@ -1,8 +1,8 @@
 class Redress < Formula
   desc "Tool for analyzing stripped Go binaries compiled with the Go compiler"
   homepage "https://github.com/goretk/redress"
-  url "https://github.com/goretk/redress/archive/refs/tags/v1.2.103.tar.gz"
-  sha256 "a66566344f2e32694ea4406f42abadb2d02a43ed5341d1609602c709b49e0df0"
+  url "https://github.com/goretk/redress/archive/refs/tags/v1.2.104.tar.gz"
+  sha256 "61ee57a7f9d0bec6a802dd71e50561cb5c1056851658fb0188ef346378fa3a58"
   license "AGPL-3.0-only"
   head "https://github.com/goretk/redress.git", branch: "develop"
 
@@ -12,8 +12,12 @@ class Redress < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 cellar: :any_skip_relocation, sequoia: "be371498cf7602adce24e3f3935bcd0a7c3ef8b2474e1cb3645606c03ce0275e"
+    manifest_sha256 "77e2257c53a72d765cf6822aeb01f319898dd20cec5e2a2f787d045499961bb8"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "e33bb946e99c911562418c69500f7b77dddee6f13ee25db2ed4506e81914b0b6"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "d980660f7634fbc0b4d6a9cdf681f1fe39a2121ad0a1a9ce0d27cf1920f80ce5"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "53e80fd5e4aa695645241381d78af69e8142a9847649c36b08ddd375fd2f04d3"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "16a8f34be206aa5193b8f1296e9037fc0ce0c34f16265de583af7030e82a4cd2"
+    sha256 cellar: :any,                 x86_64_linux:      "9cd971f69b2519a1169ebf4820c5a74e5a4caa1c2d250a8229168c4b6031b135"
   end
 
   depends_on "go" => :build
