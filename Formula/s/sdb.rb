@@ -7,12 +7,8 @@ class Sdb < Formula
   head "https://github.com/radareorg/sdb.git", branch: "master"
 
   bottle do
-    manifest_sha256 "53001e089c02c51fbca85e679b3bba6058caea06a4a96f637d35df553562ad4c"
-    sha256 cellar: :any, arm64_golden_gate: "2929f1d105af7d1c9849ee7dfefab612be14a58b430ba5ada9a80d8c342f38ed"
-    sha256 cellar: :any, arm64_tahoe:       "8a23a4f2fcf1142bf86b99ce53eb4afd3a40d36fc405f77cadcdab7249fe4692"
-    sha256 cellar: :any, arm64_sequoia:     "a6029a62474ee69354867a2f7f2b14a08e3a56d212f0b86ef170f3f727a9e12a"
-    sha256 cellar: :any, arm64_linux:       "7c7eb2fa42716708c7bac1dec5c09b40cde244f57dea2c71c7ecd60d47e03a3c"
-    sha256 cellar: :any, x86_64_linux:      "83e233b3d9ea6aa754108cffb651dfae35a2a6ab25f917583537af17953593e0"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "2cdd241d4583bd9cacd8fd3a56c6b5100d3621abfbe6c87cb07afc160c440bf0"
   end
 
   depends_on "meson" => :build

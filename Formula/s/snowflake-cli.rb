@@ -9,12 +9,8 @@ class SnowflakeCli < Formula
   head "https://github.com/snowflakedb/snowflake-cli.git", branch: "main"
 
   bottle do
-    manifest_sha256 "741913813684b496899bdc910f2cd521e1870356311ca769359f99a287962685"
-    sha256 cellar: :any, arm64_golden_gate: "0eb74651500fde1452ea50cce37cf3f1c6e2fd7bf7b78360c47577f26fa6fa1c"
-    sha256 cellar: :any, arm64_tahoe:       "3db6e750ff3490ff237ea72bbe4d2750298e783c98cf162be653e3a73a9fd8cd"
-    sha256 cellar: :any, arm64_sequoia:     "7cefaf6d3d64d97055434e92fa68107ad8c079c3582dca67e3700b76fbcf6fbc"
-    sha256 cellar: :any, arm64_linux:       "9854f04a4d75d27f07672d938088e894b6eb50c6711401a2f2e7b59c12cbd7fc"
-    sha256 cellar: :any, x86_64_linux:      "e0fbae8e8312134b169b84494dba50679aaa524f493448df38d0bed97ca8c4c8"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "bd2f63ee1da550b6bc22b51027cb3ec16a804d89d3f8229ea07d0fe28364d436"
   end
 
   depends_on "protobuf" => :build

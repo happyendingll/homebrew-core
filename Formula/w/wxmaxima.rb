@@ -12,12 +12,8 @@ class Wxmaxima < Formula
   end
 
   bottle do
-    manifest_sha256 "372e4558ce845794151eabbc909396ffdf96fc33a425131b99e43cd3453b9f7f"
-    sha256 arm64_golden_gate: "0cd8d3eab1a02758375334b65849ac626264b22cc200f64cdafce1b5d45ef95d"
-    sha256 arm64_tahoe:       "5585a5a801544b50a9334f13cfb43c70f4711e73695d47ee9cdfd1b0cf089c89"
-    sha256 arm64_sequoia:     "30038517ffc35e58712fc33e3809e597f94adb68f7f90bb2990d2e86226b4989"
-    sha256 arm64_linux:       "bdc84eae53a695f086c2b61515cb8643c30085235bfddba774bb83fc7a0773a0"
-    sha256 x86_64_linux:      "603a3ddb51bc1a949fbc0169ac7b93406e20a657e1d5dfbaf0814e790612d54f"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 sequoia: "c6885eb283b6b20f61bfd5fafc68a9e55f0c05e0b44aae7137202e59d474dca4"
   end
 
   depends_on "cmake" => :build
