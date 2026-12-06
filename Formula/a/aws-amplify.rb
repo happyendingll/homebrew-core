@@ -6,12 +6,8 @@ class AwsAmplify < Formula
   license "Apache-2.0"
 
   bottle do
-    manifest_sha256 "1236ebc20934ce06189c421eeeaafaaf6cd67fcfc24a3af605137a0ce38c5e23"
-    sha256 cellar: :any, arm64_golden_gate: "1dafff4525722b702acdffc7606b2bf8e9cd0a146c8ddd1ad8023b68182f86cc"
-    sha256 cellar: :any, arm64_tahoe:       "1dafff4525722b702acdffc7606b2bf8e9cd0a146c8ddd1ad8023b68182f86cc"
-    sha256 cellar: :any, arm64_sequoia:     "1dafff4525722b702acdffc7606b2bf8e9cd0a146c8ddd1ad8023b68182f86cc"
-    sha256 cellar: :any, arm64_linux:       "8e1e5ec48250ce0546cf2acecc921147d215a2ef0fd64843cdcfbc0a6d968678"
-    sha256 cellar: :any, x86_64_linux:      "971fbc811bbf23e402ca99123a61036bc11130a5cf7dde4d4cd5abc8e2198f3e"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "406fb0b027bac77762fbc551e379fbc0f5dc3e7b7713cc54d49593d11d0d9e7d"
   end
 
   depends_on "node"

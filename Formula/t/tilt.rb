@@ -10,12 +10,8 @@ class Tilt < Formula
   no_autobump! because: :bumped_by_upstream
 
   bottle do
-    manifest_sha256 "a53080e1ac31d32948aa098c590ffa1d420ea38432082827982d84c22ec73b63"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "0002de66572d0b5883193314c30382adf9808db6ebcf15cfbc23363a41e42b8b"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "74382fbf7396a8a08257dd144c9e380f9ee0a8b74604a26eaa8d0da7c7084409"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "068a703995bac27751f84961ffcbaeecd25544f0ee7310e00a5ef0bfe4b486f2"
-    sha256 cellar: :any,                 arm64_linux:       "1c37f43c30cea57de3602d7cd7ba583c5706d85b7a7eacf7e7d708f18ea60675"
-    sha256 cellar: :any,                 x86_64_linux:      "8eda1111fadbea9ecce552f43fc5deae988377527ab2c57b698726b74bd3a861"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "8155e50420b2ab63257dd6783e2193ac9e32d7d65df7bcb9f42840d08e12f90d"
   end
 
   depends_on "corepack" => :build # for newer yarn

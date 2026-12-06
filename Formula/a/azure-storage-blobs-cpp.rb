@@ -12,12 +12,8 @@ class AzureStorageBlobsCpp < Formula
   end
 
   bottle do
-    manifest_sha256 "e0b872f412a76e6f066461d5c4fc252511d914f4ddaf484697433676fe17bfb0"
-    sha256 cellar: :any, arm64_golden_gate: "0fabcc228a842632f21264871ddba432a283d28fcf074d5ce70fbce85dd935f7"
-    sha256 cellar: :any, arm64_tahoe:       "a7ad6489caf8ee88209c8e47bd71788443f9e5b0cd146753d90f216df1053a13"
-    sha256 cellar: :any, arm64_sequoia:     "c0e0c58a8def77f6123c181db33b64501636be7fbd44d31bf5cd846cda7019ce"
-    sha256 cellar: :any, arm64_linux:       "d9d85c1f7bfeaee87293c3c66b4fd3616f7a5e3d22c91865f0d64960ac9b6de9"
-    sha256 cellar: :any, x86_64_linux:      "f60bd9db55003d748b3a03b7372cfb1f35ba6dd404f1398700c302e1a06318d4"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "20b9f861ad5a339b2f4fab44ff499151f78681281edaa1fb222e9d33da020827"
   end
 
   depends_on "cmake" => :build

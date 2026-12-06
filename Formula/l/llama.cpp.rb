@@ -16,12 +16,8 @@ class LlamaCpp < Formula
   end
 
   bottle do
-    manifest_sha256 "92394d39e1fa59c0728c1e1a1e0ecfa8e540b8ab1a9be01ee2e803ddec9ba6b6"
-    sha256 cellar: :any, arm64_golden_gate: "82fc5fa43ae525ce334580ad71743c01996b52cc5d8ab94e2e8cd03099bb7506"
-    sha256 cellar: :any, arm64_tahoe:       "cb6992b50d4f772e94ce8a05a901842f7ed78660aaa9073f6412bff63f791df1"
-    sha256 cellar: :any, arm64_sequoia:     "cf4828e3eab24210df3c9488330e8b4e1b2f59c09d8665c15017d9acf632253f"
-    sha256 cellar: :any, arm64_linux:       "8dcf2878cb69242bd1bf44eb6aa376e84919d9db70d771a0691dac4e3127666e"
-    sha256 cellar: :any, x86_64_linux:      "b2914989a2a486cc2e5b0b5282f66b52a486654261e6f1974dd896616373f676"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "dbc5964e74e400dc2c5c1e4028ebb3b4b03555e4b0ba6047b4e0c8fdf06650e9"
   end
 
   depends_on "cmake" => [:build, :test]

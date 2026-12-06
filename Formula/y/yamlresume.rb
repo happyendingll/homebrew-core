@@ -6,12 +6,8 @@ class Yamlresume < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "bb517277f0d146b4fdc9bd6045d52e029faa8451db72fa7a2f9c90fdbb232b88"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "fd0ce9e1a6938c1fa9562f1b3c77b1fb3c75d36294f1455f8304da224f5adba7"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "fbb45b910fa55721d2bcf1fef7256c0911b6e89ef662faeb2fe3ad87c959f6e4"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "45edada50dd05d443315de8abde04b3dae24728c928a764947e1fa94d9432788"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "01b536d570e54e48ab0692d120a44201a9475c65f2d1dcb5a6d85e98450a0b29"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "01b536d570e54e48ab0692d120a44201a9475c65f2d1dcb5a6d85e98450a0b29"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "54198b0e4aa993573c06e9bbf35024fcb56d4333f8d56e65ffc6142aa41a50a4"
   end
 
   depends_on "node"

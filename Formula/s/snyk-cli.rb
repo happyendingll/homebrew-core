@@ -6,12 +6,8 @@ class SnykCli < Formula
   license "Apache-2.0"
 
   bottle do
-    manifest_sha256 "71b45ebe6d631ec066ad45175cdfcec4b779d9007d7f7fafdbc46bc0fa80a1f9"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "b640c0b7c7abe6bdaf23f831fa76e193020d3104e8e1480e7ad4824b46f840a0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "b640c0b7c7abe6bdaf23f831fa76e193020d3104e8e1480e7ad4824b46f840a0"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "b640c0b7c7abe6bdaf23f831fa76e193020d3104e8e1480e7ad4824b46f840a0"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "fe28b58686a9f7bc7cbfd4c9acc0a89eeabf45adf2193e81c450b6f962d86951"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "63c4a9c0263fad1c2868ca5b12e18ba069574fa9dde1633bd9431130859abe36"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "801d81f83a6ce4d01101dde618d67d318da89b5e6773bbfaf7525c43988f7718"
   end
 
   depends_on "node"

@@ -6,12 +6,8 @@ class OpenclawCli < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "d20b853bfedf02c4e5c1d50938e527dce66e9094ba0d95ec6e58d8f922c52c88"
-    sha256               arm64_golden_gate: "0ccc1e32ccc8b8c55eeb943ee96adbd0239ff091951b1cea8373d11a0d66a192"
-    sha256               arm64_tahoe:       "0ccc1e32ccc8b8c55eeb943ee96adbd0239ff091951b1cea8373d11a0d66a192"
-    sha256               arm64_sequoia:     "0ccc1e32ccc8b8c55eeb943ee96adbd0239ff091951b1cea8373d11a0d66a192"
-    sha256 cellar: :any, arm64_linux:       "9ccbe24bd97a6cd37501fd9d52d11bb2e06f819bc59a4eecd7ef3cb40af5d222"
-    sha256 cellar: :any, x86_64_linux:      "c769ace3f9b82f34d9cccfa7326f4f884ee5119c472605546f1efd4c1934ce2f"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "16758ccdcf9abeafcf6b74c1dfd646c4fcf2ef24779b6906263d789887b85e72"
   end
 
   depends_on "node"

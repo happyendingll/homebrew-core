@@ -6,12 +6,8 @@ class Jhipster < Formula
   license "Apache-2.0"
 
   bottle do
-    manifest_sha256 "62af082b65f724ad5df69c5c23632cd995e6c737a2052615fedc3e95654c3e99"
-    sha256 cellar: :any,                 arm64_golden_gate: "5eb4e6e9fed211ac451ff0876ad528945997e752ea2996bbd88b1302432b83ef"
-    sha256 cellar: :any,                 arm64_tahoe:       "5eb4e6e9fed211ac451ff0876ad528945997e752ea2996bbd88b1302432b83ef"
-    sha256 cellar: :any,                 arm64_sequoia:     "5eb4e6e9fed211ac451ff0876ad528945997e752ea2996bbd88b1302432b83ef"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "dc7955dfd2eb00316207b590338a3211c73ac95f74caaba2f56580878459496c"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "d869e66b2203d295e6f685a80de66421073e29dd73756f6ff477342d067df0a6"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "5dea18f0518776186cf3256f3ce10109032c16ceac8ab6f1c41318d540b1b2db"
   end
 
   depends_on "node"
