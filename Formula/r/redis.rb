@@ -22,12 +22,8 @@ class Redis < Formula
   end
 
   bottle do
-    manifest_sha256 "1117aa18e0a37a1793590d1c6b91d20ad478f2b79787c8ef328fda71a1ede2c9"
-    sha256 cellar: :any, arm64_golden_gate: "3f36229693647a629eeb4aec9a46bfb638c14cbd8f1823e4291ba13535ae6e62"
-    sha256 cellar: :any, arm64_tahoe:       "73013bd431b6043a9b037b69b0b72775f22c03bd6a8590202aa85cb850f62415"
-    sha256 cellar: :any, arm64_sequoia:     "a7851c7e39fa852a0e60cd16d9be7799bcbdb8a6dc7685517e7cf44123352e34"
-    sha256 cellar: :any, arm64_linux:       "51775d89f427d7f7ff7a19cef020c4eba7d2fa942d2e8c15385916ca56a13f89"
-    sha256 cellar: :any, x86_64_linux:      "348a814b4ed097ca57df5aad48b597635332d7d8673b16499b3773ad67be8702"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "00e60531c96e2c82a25dbee88ddf022057563077bbd214b4b0762e1202757d50"
   end
 
   depends_on "autoconf" => :build

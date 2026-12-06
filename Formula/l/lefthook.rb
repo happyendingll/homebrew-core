@@ -9,12 +9,8 @@ class Lefthook < Formula
   no_autobump! because: :bumped_by_upstream
 
   bottle do
-    manifest_sha256 "1e4980f58a8f0ea0ef42baf02dc4fc39be9cd17c8b31f6fbcca303848d3b6e81"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "079a097d82b6a116d4b973473b6d24e4165f2342e7b951016094e643b260c245"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "079a097d82b6a116d4b973473b6d24e4165f2342e7b951016094e643b260c245"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "079a097d82b6a116d4b973473b6d24e4165f2342e7b951016094e643b260c245"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "e5a14f4a55e9589c9b42842a4022d2d3bfe460243b6b1d9eea282acf1bef3939"
-    sha256 cellar: :any,                 x86_64_linux:      "143cbc16199f6272f11c43c03230282284484eec87a76c9619a4fc4aa593e0c5"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "7b7254d3af312810ebf3df936a77c4855f2cf4d7fd669b0590e4e3f6f4b6a4fa"
   end
 
   depends_on "go" => :build

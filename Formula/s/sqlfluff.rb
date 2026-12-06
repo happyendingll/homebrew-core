@@ -8,12 +8,8 @@ class Sqlfluff < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "63d2fe704f552a861e99f607746c590dbcef9e9fdc70bcc184b2cf25c5ae394b"
-    sha256 cellar: :any, arm64_golden_gate: "9b90189f1853e75cd42b3e6ce6f364542ad6daea1c72baf011c0587c7a5ddd36"
-    sha256 cellar: :any, arm64_tahoe:       "da0f72de4abff28d01a480d3efbf376fe8f855b3b4a31fa1a9753fdceb94922b"
-    sha256 cellar: :any, arm64_sequoia:     "146432529293ef046c121850a5a754e3c85cdf405a9fb0f9c89e55bf64ed0167"
-    sha256 cellar: :any, arm64_linux:       "672ba1fc7543f508c24fa3fac1f95396771b9ba336e4b48656a8ccb5be3349fe"
-    sha256 cellar: :any, x86_64_linux:      "cd984a5afc4089b981f4a12019b1bd3b2b6408e51a3f4e6dfd38520ebd207dfc"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "0a44a25dfeedd5ebd77cd8cb857bf0071b081fb3bafeb61953b32c5c3aefc0c5"
   end
 
   depends_on "libyaml"

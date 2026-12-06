@@ -11,12 +11,8 @@ class Rumdl < Formula
   end
 
   bottle do
-    manifest_sha256 "8abd808e3fbf0b29a3db2e9f4d038e9b496c3dcdb94a9a8639f199cbf689ac8f"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "1cebe456b61a9d6123a8460dac7134ec82b683e2e168c7b656f97bf5c06b5cb3"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "c271b815555c9f50c1da86f6401615d66bcdeb355159d351721070274472934e"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "307bb86db5d56dc2a056cc4d8ebc88e3ef7b4a4c1678d3ebfe210589910345ee"
-    sha256 cellar: :any,                 arm64_linux:       "ca9e22ecfc84f06e1309724c42b88cf75e00f6917136829a1afa2fea5c0223d4"
-    sha256 cellar: :any,                 x86_64_linux:      "fbeb2376193a903c458a7bdb493fc76ac99e8a8399d6ec04bc4fdb6f689104b8"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "606964e09e5c728e491f42974b5a7dbfa98a58210152cd4bff1e514f2441ad9f"
   end
 
   depends_on "rust" => :build

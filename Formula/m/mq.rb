@@ -7,12 +7,8 @@ class Mq < Formula
   head "https://github.com/harehare/mq.git", branch: "main"
 
   bottle do
-    manifest_sha256 "c9aae1b0d5c28791d953d0edad839e3b0f9cfea8e70b509824960b45cefbaa4a"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "da457e38339e72e542be108739e8c0a3c351c14ec828fd53e39196088d276afd"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "9b3b14489c9957569ada9ca1b2fca0419b4f6f0c09b645871d41fe6d0864eabd"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "e276447679d669d6df7ed67ffe177f6cee7747e5f509797e38b6988000994915"
-    sha256 cellar: :any,                 arm64_linux:       "5eea43e5f8ba7e45dd467b851460ef0d9c168e004a684db8690304545c36e3c1"
-    sha256 cellar: :any,                 x86_64_linux:      "0310c9f169198a8ab2680cd8fd0b838daa7d20f15b89376fdf8e8d5c66f37d5a"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "af1959f73d2b54ee669d7def6d369007c3ef2f1aeaa0d903eac469369500e1bf"
   end
 
   depends_on "rust" => :build

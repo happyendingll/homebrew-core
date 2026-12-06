@@ -12,12 +12,8 @@ class Swc < Formula
   end
 
   bottle do
-    manifest_sha256 "85235ec471a10c42b4d2f42a6a2f9c97ebe2b05b42e8669b500c341809c3ae20"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "3b5e79740b32637bc68fb033dec30b1404f7b9e1c632692f79d7e9faf39a7e7a"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "4fdc382f9a5b9805d4620e5fc064a6d0303484fc5e4914a6b0477f6258c45be2"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "2686631c1313828b460bdba6c62541ca924c13052c19def7388b0c29cd83f468"
-    sha256 cellar: :any,                 arm64_linux:       "3baaa21cc9608dbf05b2c5e4753124bfc4acd92a3b6121894e6b0f750cfc0349"
-    sha256 cellar: :any,                 x86_64_linux:      "6e0d0194fec772b40954b87adb2eb5868e8d8f17d2adb25d6861b0a821477457"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "4f6195b67af58783725bc2b49cb7cc554e503cb1985e63f12a4f46a1677505ca"
   end
 
   depends_on "rust" => :build

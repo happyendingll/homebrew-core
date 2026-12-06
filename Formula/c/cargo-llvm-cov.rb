@@ -8,12 +8,8 @@ class CargoLlvmCov < Formula
   head "https://github.com/taiki-e/cargo-llvm-cov.git", branch: "main"
 
   bottle do
-    manifest_sha256 "d7e0b56e66e72597f92d7bd9cacc402adcb497da77d48a30a218f18855eeafb3"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a0bfd433308dc032cae1c7fed940181f9f99d1920c04f34f12161ecb7ad26566"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "e539e0ec6f8afb296332e5559e954924d9fb6e7fba8120167659273afc9d0122"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "b5d2bb23946d5de3a30fe9eb3f69c7a7128b66023cc96008e260c2bf31fbded5"
-    sha256 cellar: :any,                 arm64_linux:       "4d0b1c96f5d6fe81d0b26074ed815a634c1e79c4c591fd70593031d73b829430"
-    sha256 cellar: :any,                 x86_64_linux:      "346d1dd52fbe6b817d8070b1ffc1801328c010d5bcf89cf5a42f39bf868eb841"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "41a46bb4b36ef17f68703d4f0b02fe47c3abba557ff6ce48a14f7ba61a4399bd"
   end
 
   depends_on "rust" => :build

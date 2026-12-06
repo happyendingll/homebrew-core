@@ -7,12 +7,8 @@ class Diesel < Formula
   head "https://github.com/diesel-rs/diesel.git", branch: "main"
 
   bottle do
-    manifest_sha256 "e3d7e3d425ebe8ca583f36ce52ff4b4cf46d79f3c06fbecd50efcb111dcc6ca3"
-    sha256 cellar: :any, arm64_golden_gate: "ca35be3efdbbc7cf3608fbe43b3ad564c611757c02dae6ca006252154a13fbc2"
-    sha256 cellar: :any, arm64_tahoe:       "a10ba13b40bd09fa29ab756ee71fd5603d3cbd8090676b35fc169fbef62ff49c"
-    sha256 cellar: :any, arm64_sequoia:     "f12eb1f130091a6ed89d3881ab194cd4bd8d6562a69651bd4168e93f24ceeecb"
-    sha256 cellar: :any, arm64_linux:       "71ea4668a78757c47493bb1b7bfc3acbc251d19b5e45eaec1bc75a1dcce4a581"
-    sha256 cellar: :any, x86_64_linux:      "4694ed4aa5506086264db4c030f554809b728285dd06633f9a96492f362eacae"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "f48265081acdb811555cb4c9d7679584ba41d7da53182d94fc60bf744de09823"
   end
 
   depends_on "rust" => [:build, :test]

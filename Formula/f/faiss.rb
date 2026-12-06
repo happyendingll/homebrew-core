@@ -12,12 +12,8 @@ class Faiss < Formula
   end
 
   bottle do
-    manifest_sha256 "f32a6691cfa925700b799195bb2093acdb50229bf59e9bd2f73ee4610ba642ed"
-    sha256 cellar: :any, arm64_golden_gate: "9bce01ac6c21d21034e18e154bdf3974526278688a8e559a86adfc53a5f501b3"
-    sha256 cellar: :any, arm64_tahoe:       "1367eeb32f06b5b35f5624fa54b55aae1d41129922c0fbf1871c5d61d32ec9a0"
-    sha256 cellar: :any, arm64_sequoia:     "fd420265628ffcac1d9d081472fcadc67512eeeb6f5166205d29eae4e7d85ff2"
-    sha256 cellar: :any, arm64_linux:       "8c35b884b3c34b05d5df511d04ffcb5316c4d556ad16ab22b2e30195df5a7544"
-    sha256 cellar: :any, x86_64_linux:      "b784887888fdd32a355599b49abd0d4e00d210537f1f137a435ba4bd16801caf"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "b458d7c1802e14e941134368f82d3e98511b66e8e0a138b071ec047acd35b633"
   end
 
   depends_on "cmake" => :build

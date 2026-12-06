@@ -23,12 +23,8 @@ class Liquidsoap < Formula
   end
 
   bottle do
-    manifest_sha256 "3dff4e4a59eae8a46a98e09d9c398cd1168ebb1eceee8c6a94de24dc70ec288f"
-    sha256 arm64_golden_gate: "baf8712fcea43c9bf3e382f66cc8c65fc40a0a04beca1f16deeac0b7f5041ace"
-    sha256 arm64_tahoe:       "6f2b0221d8245ba7505767a715b416c0237e6c1d18b5f1856825da855981e5b8"
-    sha256 arm64_sequoia:     "e665788de5b2fdc2bac6ef60cafe554cc73599b70e16c6b299bccf8e7fec4670"
-    sha256 arm64_linux:       "194bd23174e8e09bbc71c568ce224fe9fae0027701dc6a729be57569d3e1bc4a"
-    sha256 x86_64_linux:      "fc1a1a90b852f0d252c78e9e1b86a90b4f609fcb08e3cf31bc6c09cb21df9abc"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 sequoia: "1467dfad004468d72a367d400a70171e65f15e8b71dc562bd35669fc2082e6ce"
   end
 
   depends_on "ocaml" => :build

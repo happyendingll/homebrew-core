@@ -14,12 +14,8 @@ class Lmdb < Formula
   end
 
   bottle do
-    manifest_sha256 "e05dbceb3b1499bd147adb622a75f355819c0c8aaed3d0d4cb84ec403bb05366"
-    sha256 cellar: :any, arm64_golden_gate: "ad0ca4903beec482644cd667eecc75f4bdd509a45093f49631856c28c7fa3a65"
-    sha256 cellar: :any, arm64_tahoe:       "3cdc7105a482e91ca92549fef002c40a021afe6c60e4f09414ad3f64fc0430c9"
-    sha256 cellar: :any, arm64_sequoia:     "4878a8057e2ec8d74aaad8b82a90e5caab03db9cd308c60af1601814b26d71fc"
-    sha256 cellar: :any, arm64_linux:       "ec2ba68b9d96b3c0e257b222ef2ff0c4b575b08af919d947745aff2801d1b3c1"
-    sha256 cellar: :any, x86_64_linux:      "3e757a532201c260b340692d720658395aa0193f11fb78ddebbf0cb88696704f"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "83cef629bb1ff84af6e3dab406ce5b22c881207d35a86567e962b01ba5b79ade"
   end
 
   depends_on "pkgconf" => :test

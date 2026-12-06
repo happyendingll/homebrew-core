@@ -7,12 +7,8 @@ class Flow < Formula
   head "https://github.com/meta/flow.git", branch: "main"
 
   bottle do
-    manifest_sha256 "0ffd4dda586f82743c669bedc14c0c9b08c8e20956795cb437ac5378ff5b2388"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a03ec1d7f5114677286d41140fedfca5a5c4fbcdebe0a76cad6e28e61f70a39d"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "dda6919a2b4e90aed3e6696f32da360241689962435e3bef445b0b6787f73c43"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "9d59438bf2966fcdfabbdd81e6016c745c0c9c0c3f178891d231a5325a467af4"
-    sha256 cellar: :any,                 arm64_linux:       "61b83bd0b06b7222a4dcb971b8b0563f5d1ca9e440b1f610c0d95abdb61ab216"
-    sha256 cellar: :any,                 x86_64_linux:      "bb2b1da60b366811c15e8317e5e2cb299d72d12d4b8997e2b231b12fc472443c"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "058c7c5f49d26f506af4c0c99bf03a265cec3451f4e7c273fa4f43449966a693"
   end
 
   depends_on "rust" => :build

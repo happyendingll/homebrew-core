@@ -13,12 +13,8 @@ class S2n < Formula
   end
 
   bottle do
-    manifest_sha256 "b7b0de32110a4d6970368defd1796bc10605d15bfb02dfda3da3d80afc56fc83"
-    sha256 cellar: :any, arm64_golden_gate: "fc5ab5636834e1846cbcc62bae8ad256742ff7bf2bb42562a6589730a66bd26f"
-    sha256 cellar: :any, arm64_tahoe:       "5d0f9c4cfca3d03e18f7db729ff9b5ddfa51356c0f70753f6db423f4bd929be4"
-    sha256 cellar: :any, arm64_sequoia:     "048504934da4fb7577dfd2c09c988223d93196b4478d295bc59b511c5c6b754b"
-    sha256 cellar: :any, arm64_linux:       "932fe49b97b9ee32854eb11dd72d43c494cd4e0a189fdd2ae76fbfbfbb9277a6"
-    sha256 cellar: :any, x86_64_linux:      "0c9cefbcb2d6607c67da199ea78e891c7ac1cda0f467b0d85ebf0306b1b9d8d1"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "fae39b3338c6843b4e9590221a00ed3c9bef5de57bc76be07ae393f33853e931"
   end
 
   depends_on "cmake" => :build

@@ -17,12 +17,8 @@ class Wasmtime < Formula
   end
 
   bottle do
-    manifest_sha256 "96b268597f00820e27c9ad910f4ab75852ca0c9017cc6fde75b86cecf30b9681"
-    sha256 cellar: :any, arm64_golden_gate: "a38bed210033e3a45365e837a11e01a2e8b7e7e9cc6fa732feb2fbe31381f2b9"
-    sha256 cellar: :any, arm64_tahoe:       "5f6181d0339e24fb79ede5f5d5f81e201ec6ab5a9f07897c9ab65fea4b27d298"
-    sha256 cellar: :any, arm64_sequoia:     "232cec6db30801622b6341aa7073b0ae541642f83911156a05cde6f9fb23a39e"
-    sha256 cellar: :any, arm64_linux:       "6d25f85bc534bbc735ffee3d89b1bd6bf04baaef24875f51316fca1e8ae11437"
-    sha256 cellar: :any, x86_64_linux:      "20a847ba8fc79bee0f4bd4320dfd8060df4f3cae41e413353dcfec7c0cdd6e0b"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "702db84af46d171404498dd74a6f27d2d619fe1c07593fa9380fc22523276a73"
   end
 
   depends_on "cmake" => :build

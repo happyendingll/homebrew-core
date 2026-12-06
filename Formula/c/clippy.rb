@@ -6,10 +6,8 @@ class Clippy < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "13cbae76d1a7f12108ed6324addfe42272372276fabfea280e2461196c31fe3c"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "558790bfac2fcb06eec68a9c40a78c5f46baf88b33c932d127395304e3abef1b"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "41dbce57d68b3d0ff92712bece4d6144a50799d00da64c0e9e39b9925c89d323"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "a309d0114fd40534720f5697b0c115940f99cff7b1213c488c4c846b1698caef"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "ba41730a40de6286b3a7fbf4a60952b41b8651ed382fdc645ad0daa72158a493"
   end
 
   depends_on "go" => :build

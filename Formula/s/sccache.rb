@@ -12,12 +12,8 @@ class Sccache < Formula
   end
 
   bottle do
-    manifest_sha256 "286a9d2564206238d84560ba3aaa0da424d1b1ace46dc499e2d8cffcce47070e"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "d92be9bcd8e40763bfbb084136ca41c3a5c7895df2db2882cfeb775918fab92d"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "adc6f057d117789a69d11c2499f6933022894aba921b8d740c735e2df845728a"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "3de147b02da621233ff502b4f6c7fbb789dedef1c186626d2fa1b4ad51de6a17"
-    sha256 cellar: :any,                 arm64_linux:       "04ec011cf8d36f97727d00a5b2a6b0d78040c9cd13480abc4a6979e013df6d2f"
-    sha256 cellar: :any,                 x86_64_linux:      "c950b443546442c9f8db8b12a0a50c7bcfbbb253f47f41562918a745070a8fa6"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "c65c64f9f16dc78a4ff7eefd6b43a64c12767fa6c7c3dfba5ff962f4fff99f82"
   end
 
   depends_on "pkgconf" => :build

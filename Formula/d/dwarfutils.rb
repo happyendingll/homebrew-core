@@ -13,12 +13,8 @@ class Dwarfutils < Formula
   end
 
   bottle do
-    manifest_sha256 "5912badc7c97c82571639cf281ba9af4f64cb5a3e468add5611d3c76b5e278f1"
-    sha256 arm64_golden_gate: "8ac7739814a82cbe0cebea3366403cc4f438dce8261d94f80e0deb7068c5514e"
-    sha256 arm64_tahoe:       "40f61b040c0dc5a0b0d580e73822070540805ec3ba1c23fcc39a24d8a375c636"
-    sha256 arm64_sequoia:     "55970a345a30b39994d6153202050a18d4b3a2ad8061729cacd5acea65a5ffab"
-    sha256 arm64_linux:       "bea6c8149c3c414f7f60e08bda8d82080100fdc172da82e708bb395aaaad0052"
-    sha256 x86_64_linux:      "05fe58083387a3ff925ef822cd91dcfab279119d4c187a41639dacdb6ed2f54c"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 sequoia: "b8b5cd8a7d47fba04545f0ebea606aa0638583f27d75f26e61025f799381bd91"
   end
 
   head do

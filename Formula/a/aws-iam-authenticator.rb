@@ -16,12 +16,8 @@ class AwsIamAuthenticator < Formula
   end
 
   bottle do
-    manifest_sha256 "9a8c8f793f85f20bede1539430a8b487521b538a7b1d2958a1feb98c40e8d7b3"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "99d92ef9c5b585053efe36e6c9b344b1d83c3812db38bcb1a04aa8efc9f35b44"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "95048e7833066b8fd97bf1f53d28897313ecbf2a1e5f2b0539a0f33973a7e23d"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "6eaec6bf97e4308d1a157b65a106257409d9ac1d77d3a99c7cd151669be579f1"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "a5a492df93640b3b7999e6145c7c8f51ab2f989711a9b203408e433b6fa739f2"
-    sha256 cellar: :any,                 x86_64_linux:      "a5f641cfc531737ea027e421f218c60db1eb47131762dc1c721f47f71ea14e0b"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "cd27fe6b13d4fb600513c89dc9927ff01dc1c51cc5500c06c075276592f1472d"
   end
 
   depends_on "go" => :build

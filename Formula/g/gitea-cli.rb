@@ -7,12 +7,8 @@ class GiteaCli < Formula
   head "https://gitea.com/gitea/cli.git", branch: "main"
 
   bottle do
-    manifest_sha256 "94c7493ec8247588fbe840a2514ec39b0991698f9007e2acddfeac9f0aa47980"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "7c649cffdb0360df7aa2414cd568f28b733be42a0cd5fdea1442900fd8fb8b28"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "7c649cffdb0360df7aa2414cd568f28b733be42a0cd5fdea1442900fd8fb8b28"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "7c649cffdb0360df7aa2414cd568f28b733be42a0cd5fdea1442900fd8fb8b28"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "e7fefa984859edbe1ea1a702308c50632bdcbdc52a58d35984f89dbde181bb1d"
-    sha256 cellar: :any,                 x86_64_linux:      "940add3d7104eb7518ba7f10f8a2d61ded49c594f377c897a32786d1a6336c51"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "83e5803344b5b0deeb035f7ac67d84748b9abfdfcd65a13984f8dd9f402c7fd6"
   end
 
   depends_on "go" => :build

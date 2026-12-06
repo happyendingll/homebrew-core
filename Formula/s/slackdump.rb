@@ -7,12 +7,8 @@ class Slackdump < Formula
   head "https://github.com/rusq/slackdump.git", branch: "master"
 
   bottle do
-    manifest_sha256 "d001c47df58cf8b57d4ed58416325b8d2f16b0122dddec1369b76f327999e085"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "8dab2c298c4c8ec383abcea256b11dfaf9ee8fb8687c99ccc7c4392cb1bbe947"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "8dab2c298c4c8ec383abcea256b11dfaf9ee8fb8687c99ccc7c4392cb1bbe947"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "8dab2c298c4c8ec383abcea256b11dfaf9ee8fb8687c99ccc7c4392cb1bbe947"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "58b660af4f53256318fce0685561146191793bcfe1506240e9fd7481be1cb8f7"
-    sha256 cellar: :any,                 x86_64_linux:      "085288e2f2fde1f0f4368949a83ec500adef093bab509249116b59cad580fa01"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "e67fb7442cdfb219973290504f0fb2b821f8facd0365d502ea235035bd778567"
   end
 
   depends_on "go" => :build
