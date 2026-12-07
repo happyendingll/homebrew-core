@@ -7,12 +7,8 @@ class Changie < Formula
   head "https://github.com/miniscruff/changie.git", branch: "main"
 
   bottle do
-    manifest_sha256 "ff6035d3b5554f8607de162d2f78ade10462f8a7ba165d10b29a25cfe93de540"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "6b60ac2c251f970047b2b5294343fd6de5779108c08f41db01a2128a9b30feb8"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "6b60ac2c251f970047b2b5294343fd6de5779108c08f41db01a2128a9b30feb8"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "6b60ac2c251f970047b2b5294343fd6de5779108c08f41db01a2128a9b30feb8"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "f97a38e55f6c7ac513cbc44cb9da66964c8cf7feba0c2d060fd02690fd369e9c"
-    sha256 cellar: :any,                 x86_64_linux:      "1e0f2a7c7a10708ca74620309e7aaa1865830d242c35297df368ea9d24c99883"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any_skip_relocation, sequoia: "584c9852e968cb6ffd57a256a3fbb6b5ad3cd6bbc2d83d1fb551ee271a16b692"
   end
 
   depends_on "go" => :build

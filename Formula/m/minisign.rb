@@ -6,12 +6,8 @@ class Minisign < Formula
   license "ISC"
 
   bottle do
-    manifest_sha256 "69eaa628277e83f00b8c9e4ff1b14d206e0fbe3bee78869b7e138725d6ead2e2"
-    sha256 cellar: :any, arm64_golden_gate: "ae0059dd5412ab815f7e5b2e677c97079789644831cee0e246d5ffd88caba1bb"
-    sha256 cellar: :any, arm64_tahoe:       "f7c921833b4dc1500413728c9e595ab9329b2ecdd54eca2cf081c4ee3cb9fab6"
-    sha256 cellar: :any, arm64_sequoia:     "150176c235b7da8d7346867320e3d0e09c0e2deb3c2575bd7baa4dd458969a03"
-    sha256 cellar: :any, arm64_linux:       "fb79f521c3ff540a289c39cf51814943fa2e68139cc1bf7060e8b8b09b94e337"
-    sha256 cellar: :any, x86_64_linux:      "861966d0e80b14126140bdb8c40988d09a071a029100cb9fb0ceeda41e5c79a1"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any, sequoia: "3fcf73c3b759f71d846943764f865dba89a169693f035623b8a3004411943fed"
   end
 
   depends_on "cmake" => :build

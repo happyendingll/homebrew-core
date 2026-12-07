@@ -13,13 +13,8 @@ class Cabocha < Formula
   end
 
   bottle do
-    rebuild 2
-    manifest_sha256 "c4cc4401ff704549f5257fdfa471cfe5566b9e0039fd5b0d882eb56d2ec981a1"
-    sha256               arm64_golden_gate: "0dd47ce95870c8be76793f7be4eb49ec59b55ba093a68c73e8c0a1579cfddda7"
-    sha256               arm64_tahoe:       "070e36b3670c5d89b8f217c924de3da27b358488b1b39deb2684791b09549f9e"
-    sha256               arm64_sequoia:     "6ac90595daae3a6cbe988bfcc2f2ce94f40e3aecd5b5786afd7cabc8ee8c0e89"
-    sha256               arm64_linux:       "7251614a0aad00119f55afd61310866213a6d02eb842033818cece25174ca766"
-    sha256 cellar: :any, x86_64_linux:      "0de2d74a6fb97b001bcbc4baea5c9432d12e8858705e66b2bbe6468185a10d0c"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 sequoia: "d820c3a35fe9d19c5d05ba652161225c11eecda828407740219251c9c09bec90"
   end
 
   depends_on "crf++"
