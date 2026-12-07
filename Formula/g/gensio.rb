@@ -7,12 +7,8 @@ class Gensio < Formula
   compatibility_version 1
 
   bottle do
-    manifest_sha256 "c47131621d2e0880fa5194b3c865079ef0adc2132246a4dc0757fa127cee1227"
-    sha256 arm64_golden_gate: "bd0527aff30e5a4e1343330e1680f1ba4931702e702ea256750ca6cab78c7b8f"
-    sha256 arm64_tahoe:       "f872347d278c0f6879c3560a3a3714e49b7ce67dd22c8bff9ae887b88315a8c3"
-    sha256 arm64_sequoia:     "6abb3b3a4c2a6c9bd7694e3bbfbb2e970fdd44c456acf2b9500281c5479e4b9c"
-    sha256 arm64_linux:       "1263a0836c145a6962d14164c5c3aff06fc5a8b88ae8de7a65d962af54fa5b33"
-    sha256 x86_64_linux:      "8e1dc3eb8d6991a8a394378e1afe9957ba7443a30b6d0ac22232ca9d25f2b35d"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 sequoia: "7427dbc34c90fcfe15aeba3fe15c544531465da628592d039aae4b869492aa64"
   end
 
   depends_on "go" => :build

@@ -7,12 +7,8 @@ class Gogcli < Formula
   head "https://github.com/openclaw/gogcli.git", branch: "main"
 
   bottle do
-    manifest_sha256 "7504a1649c31bd3cfb36b95e9081bc12a817df7ba1ecf3e0f963c5b9e045639a"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "cd35e652104253df6af8833ad03a7bfb90945577821097946ef3ebf7cd47293e"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "479a36c3bd3e3532af0e611709675e69d89f1eebaf1a843698082cdf20533b13"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "0dc7cb3dc2244a892cc32aa1ae2bc509cc277ca6262354a5bb55eca277261c8d"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "31009e2919acc0179407adba52abea071a6ca59710aeef29c9fc67e9fa4e2921"
-    sha256 cellar: :any,                 x86_64_linux:      "2587839c0f7530b98d3a8f18e0cb2de34c9a0e25ebb93feafb309ccd883cbcc0"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "ebcb0f5df1ce91274268514d67ebb7bc07b2179da005cdec491c675c4432b7d9"
   end
 
   depends_on "go" => :build

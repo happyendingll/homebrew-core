@@ -9,12 +9,8 @@ class Nox < Formula
   revision 2
 
   bottle do
-    manifest_sha256 "4b1aa58d94fe60bc02feb6b63a774576e224a6a95c73f5e869add5c6875fab99"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a795290838962b2a95496985d7faa9f1f341f1963820317cede7323903465835"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "a795290838962b2a95496985d7faa9f1f341f1963820317cede7323903465835"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "a795290838962b2a95496985d7faa9f1f341f1963820317cede7323903465835"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "e49d5bcfa5a2014359448530e432d376241c1e700e34c1652d63f69dc2ca4fe1"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "e49d5bcfa5a2014359448530e432d376241c1e700e34c1652d63f69dc2ca4fe1"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "234f71916f04c086d54436978e5ef590024ecb5aca80bb263ec7c5dc4aa7f56b"
   end
 
   depends_on "certifi" => :no_linkage

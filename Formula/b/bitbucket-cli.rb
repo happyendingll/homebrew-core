@@ -7,12 +7,8 @@ class BitbucketCli < Formula
   head "https://github.com/avivsinai/bitbucket-cli.git", branch: "master"
 
   bottle do
-    manifest_sha256 "a6e21c7f8d5d7a4e671363807dbeafd4d5dab07e9d9232ae194f770f97f676b5"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "bb9c564998b20fb8c6843d4fec12e826a6d5b91a2102140cf3488f7b45f185c4"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "e2ccaea355a45a6c36956ce4a9c43a27056a0160d5a78c475c2899c32259f32c"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "1bd1bc0b6aeb498508a71ab5c8db6b21a9dbc51fc3ef872ad9dd212e4b38fbb5"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "3583ae34cd324253b7dcad6ad443589dfbc6dec83e71bb6f331127415cb3c6f6"
-    sha256 cellar: :any,                 x86_64_linux:      "819e6623d702d4f20198093a2e10e9b7ce33026123c7317c96b79be0d25d8482"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "9926851565ab81589af4747561eaeb4eae2d85c9bea6eec138e63314f12918c6"
   end
 
   depends_on "go" => :build

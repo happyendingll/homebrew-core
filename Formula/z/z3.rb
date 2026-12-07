@@ -14,12 +14,8 @@ class Z3 < Formula
   end
 
   bottle do
-    manifest_sha256 "40dedc4f1d5f1d6c729177547b7fcb732a48d8d24056e44aade7d46c2128a21d"
-    sha256 cellar: :any, arm64_golden_gate: "3f701b128694e43b8470d3214d48656055521c99f36c27921e179387e1d7053e"
-    sha256 cellar: :any, arm64_tahoe:       "09411c294eee312bdb0344e2cfce2496f3e7033755811edde68ddd6295672662"
-    sha256 cellar: :any, arm64_sequoia:     "9d81b4530fdd9a5c98cd0874f992f960fecc1408c2f367784b6ac513706d2326"
-    sha256 cellar: :any, arm64_linux:       "cda485742d609b711df8d358450043c5bc054417c1cc87e6ff34e0f7bcbaa8fe"
-    sha256 cellar: :any, x86_64_linux:      "047b780652ebb32e12b5e384945343145f00af789cea376df4048a5bf8924875"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "a35aa8cb7bb45c57e20bd60676e6fc98c8653245a8bee6d5d791d331eb49cf07"
   end
 
   depends_on "cmake" => :build

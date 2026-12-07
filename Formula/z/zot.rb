@@ -7,12 +7,8 @@ class Zot < Formula
   head "https://github.com/patriceckhart/zot.git", branch: "main"
 
   bottle do
-    manifest_sha256 "b54bfbfdfba52d02935c696876745ea4c87d0fde7ff999e10a616308ba5a23ad"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "c8aa22caddc65486a4972aa31b21b3d2359a2481260a675f89eab1397330d614"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "c8aa22caddc65486a4972aa31b21b3d2359a2481260a675f89eab1397330d614"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "c8aa22caddc65486a4972aa31b21b3d2359a2481260a675f89eab1397330d614"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "c6bb6b24c6d6a8366c97a411998ea1059afd8de424f7e6bfae0f590a00657495"
-    sha256 cellar: :any,                 x86_64_linux:      "4a688a909dd657dc521d66fef4dc7c6cbed05dc11fdbaa46b7f81a98d60d7eeb"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "05843d1e9495a61f3959bbe94841174a2ef8e4de1f4fe6fc76ed002b4ac8c2ac"
   end
 
   depends_on "go" => :build

@@ -8,12 +8,8 @@ class Supermodel < Formula
   head "https://github.com/trzy/Supermodel.git", branch: "master"
 
   bottle do
-    manifest_sha256 "31d46788265e54db5c6f6bf147dd4e67eb5a79b47b146e167308776439ba1ccd"
-    sha256 cellar: :any, arm64_golden_gate: "f3ed0e7124baabe5e2eb0cd405c2d13aedf0a1b3535e4542b4fde1cfebe3d2cf"
-    sha256 cellar: :any, arm64_tahoe:       "0a9f1c20a622f12c81abe0beb8cd20c5faaed87f8bbdc63639bfcf3117d082ff"
-    sha256 cellar: :any, arm64_sequoia:     "1fa8639a1595e0c5c4dbd25afec665946b71556a97144205f130532af4510584"
-    sha256 cellar: :any, arm64_linux:       "345319b92c0835eb7140f212e532a2aecee9782887a3c4c25859572db524472c"
-    sha256 cellar: :any, x86_64_linux:      "f64a06cc1d92ef20d8bf3895820d80d8ef2e8f81766e442b81b5ffff8d558033"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "f454a8460e42da99a7a984644440affda1bf77da1e85e7c896c889e3058bc4da"
   end
 
   depends_on "sdl2-compat"

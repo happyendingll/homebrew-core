@@ -9,12 +9,8 @@ class Virtualenvwrapper < Formula
   revision 6
 
   bottle do
-    manifest_sha256 "a05c30bd44865beab331b3677206d1bc64dfc745685a2ca1ace03e005d28d83c"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "0f0e7fbed9bf2a2b0bf32bdb10014bcc603742b130a89306934b8a3283d53d44"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "0f0e7fbed9bf2a2b0bf32bdb10014bcc603742b130a89306934b8a3283d53d44"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "0f0e7fbed9bf2a2b0bf32bdb10014bcc603742b130a89306934b8a3283d53d44"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "ff404aff386dffb26d8a819dfdd1b78d71bbb4c80b30b4af40c49411818478b2"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "ff404aff386dffb26d8a819dfdd1b78d71bbb4c80b30b4af40c49411818478b2"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "69b7002dfe4976f7bf9436082a5948eedb487abccb8d39424ea34be909e32f39"
   end
 
   depends_on "python@3.15"

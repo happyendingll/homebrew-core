@@ -12,12 +12,8 @@ class Redress < Formula
   end
 
   bottle do
-    manifest_sha256 "77e2257c53a72d765cf6822aeb01f319898dd20cec5e2a2f787d045499961bb8"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "e33bb946e99c911562418c69500f7b77dddee6f13ee25db2ed4506e81914b0b6"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "d980660f7634fbc0b4d6a9cdf681f1fe39a2121ad0a1a9ce0d27cf1920f80ce5"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "53e80fd5e4aa695645241381d78af69e8142a9847649c36b08ddd375fd2f04d3"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "16a8f34be206aa5193b8f1296e9037fc0ce0c34f16265de583af7030e82a4cd2"
-    sha256 cellar: :any,                 x86_64_linux:      "9cd971f69b2519a1169ebf4820c5a74e5a4caa1c2d250a8229168c4b6031b135"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "807cb07abf2d21ec5043fcd26473fb7ade8df63749b84011950e40257c5e51ed"
   end
 
   depends_on "go" => :build

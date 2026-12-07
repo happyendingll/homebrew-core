@@ -7,12 +7,8 @@ class Vals < Formula
   head "https://github.com/helmfile/vals.git", branch: "main"
 
   bottle do
-    manifest_sha256 "6e41fd61b0b77fa0d448a45b4a25713af693659742e408443856361ef7a65129"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a3658fa9ca228af7cf3c3f4797cb8b0d06dac463b835392bae2c7a8a03afbd7e"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "fef08098626981329e4135c3ea35942971f118237df8d23e3ca2aeb029ab4d50"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "41a1848fab14d338e0bd5f1bca2281d3e87c8127b6d7338494003fd509a40452"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "0c35ee738b987a778a28a7aeb6820d85e5923acb370d6849e6e07aeaaa389c32"
-    sha256 cellar: :any,                 x86_64_linux:      "385bd44e511790b26081d14b28b85f1b2d835abacc55886c451e98ee8fa91f9d"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "cd73227c0d8177c7dbe9f6903636283cb3c502dd85f5445cf7a8af1e68ad1b9c"
   end
 
   depends_on "go" => :build

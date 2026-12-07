@@ -7,12 +7,8 @@ class Minizign < Formula
   head "https://github.com/jedisct1/zig-minisign.git", branch: "main"
 
   bottle do
-    manifest_sha256 "7ebb8ddd1d4343fc82a7be8d3a062f77c4edbbd92f0697f791a9aa68d759d26c"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "88c0cf6ee25f73ea5c56b27e72b86dd81e512a5d87d251be3452a85a0d89b159"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "38e06ff7c552f2daa29159650f15415865f0de520c8d23567bbcb3eee1a3a56e"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "0948a0117d7b360feab794b1a7ae8fe2a767801fbcfad6b7b241a3fa251afd91"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "ff1a1c69a91a00fe493ac8d648ef39ffd5c1e94694f5dd1214f425b29bb3d2a7"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "e0c38ea2740709993771931e9ec40347a3620a9bfcb8242c10de973a24e21439"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "e14acd58dd4a8dd96919a2a63692af5e7c11f838b841a3cfd7520c029e1ed1ee"
   end
 
   depends_on "zig" => :build

@@ -7,12 +7,8 @@ class FabricAi < Formula
   head "https://github.com/danielmiessler/fabric.git", branch: "main"
 
   bottle do
-    manifest_sha256 "8b5285732cf0ad70c5a022819277992bad3a4fa60ca8fdbbda8cb5ee8a33f35d"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "58a815ed201e9c13828303658acff5a9b1e88ba8dd7a75704b5738bceb139831"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "58a815ed201e9c13828303658acff5a9b1e88ba8dd7a75704b5738bceb139831"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "58a815ed201e9c13828303658acff5a9b1e88ba8dd7a75704b5738bceb139831"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "60133d431ee61e2bdc6b4f55ee72e7756933ec2c27d1db46e4890fdf17af3cf4"
-    sha256 cellar: :any,                 x86_64_linux:      "be64538d0dbde7c3e70d9a5fb255032e3288e1594a76a03fe041aadcab36adea"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "e38c5cc12d6605d8e4dddef6bc7e5f963cec67ff192c68fe746a3bec12a1238f"
   end
 
   depends_on "go" => :build

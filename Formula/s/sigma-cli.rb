@@ -9,12 +9,8 @@ class SigmaCli < Formula
   head "https://github.com/SigmaHQ/sigma-cli.git", branch: "main"
 
   bottle do
-    manifest_sha256 "10958ecc71ee1b9d00496b9736b87dc13df4cee6844899722567897d7daad5f6"
-    sha256 cellar: :any, arm64_golden_gate: "cc7f71144a111c06b6dd3bf37af7c11cefe615d0a7691886a47867acb689f333"
-    sha256 cellar: :any, arm64_tahoe:       "4fa07a98dd4ba9d2985f2de9b1a8556e130f1d3d2fa521a62dc77ae73dce364d"
-    sha256 cellar: :any, arm64_sequoia:     "5dcd3788dde45271cffda737eaa8cbe0288e9e393bd933bf8abf04e7afd4b89e"
-    sha256 cellar: :any, arm64_linux:       "a916d09ff658eb4169f6914460af9483efa93a41a56f5252ab915196d70d4aa0"
-    sha256 cellar: :any, x86_64_linux:      "fe55f2e7ee498ce670c179a90e86e3ee2ce97b79e7ad873d0ccdca826221b36e"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "0b016e662093b26a0b82dbd0c3bb14c066367eb8199936b955adab92adbba464"
   end
 
   depends_on "pybind11" => :build # for `google-re2`

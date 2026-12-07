@@ -6,12 +6,8 @@ class Witr < Formula
   license "Apache-2.0"
 
   bottle do
-    manifest_sha256 "e5a05ac90f1b3a4c79d6023a71c87f69a753eacca4c6acdcc5a5e50a04e75264"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "1a9a48dc4930fc1c92aad1e40f0a1204b59783fd632519bbc20ba1358e81f829"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "1a9a48dc4930fc1c92aad1e40f0a1204b59783fd632519bbc20ba1358e81f829"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "1a9a48dc4930fc1c92aad1e40f0a1204b59783fd632519bbc20ba1358e81f829"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "4f84a523a463634acf8e4aad5290d2ebf1550c381b55bccd405046767430cf42"
-    sha256 cellar: :any,                 x86_64_linux:      "d67046931c73171f57874cd3164ef1d6f2c3c2ad1c5e42727a222f4bcaccac69"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "276f11cd22770217b4e266be71e6a78081dff95a20a4eda88a4632211890be4d"
   end
 
   depends_on "go" => :build

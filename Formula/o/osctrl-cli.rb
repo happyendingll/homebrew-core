@@ -7,12 +7,8 @@ class OsctrlCli < Formula
   head "https://github.com/jmpsec/osctrl.git", branch: "develop"
 
   bottle do
-    manifest_sha256 "4a26ce3418694592d91dd01fd53adf4fc6bd3d7b1d6956631c28f53fdfdfac9e"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "d49b4ddfae309378c989e774b6958de7086436898cd4d045f01f6e7849972033"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "0e1fa5c06964efe2ce8d4cbf86b16154267bb074b20fd40fd0e22376ee4ca095"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "2fc6b4cf9848b74cee689ffe27c3622bc35a77c03e4bfc8f6c691c1a668af66c"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "822647f8d5254071f306f5f00b6b4243f2e83105b38e33673ff8a9ea25041827"
-    sha256 cellar: :any,                 x86_64_linux:      "07cb8877985420db7004eea01f1de4d86873847ac826a55a1bbce2189edc5d79"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "c0ba0c19f649a16f855ff8d8ba57be9cd94be26b2c216465bdaef5ff0be65bc9"
   end
 
   depends_on "go" => :build
