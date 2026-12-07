@@ -12,12 +12,8 @@ class Rustledger < Formula
   end
 
   bottle do
-    manifest_sha256 "b955c9eb845e7eae458e77f37a65b526dcbc97f67567f0e077430a6841073e9b"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "95a640a3531584d33f0305719cc4377515b9e9bf8850795177d7962df809a88c"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "4672e50134a823747e4205b2a753d160a7fd79aaf36f7ffdc287fb13cb742cb5"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "fed19807aa1ab20ec9d88ec1f10f32a65e41a77b22e56a0d3681d5bb67cd5abd"
-    sha256 cellar: :any,                 arm64_linux:       "5b678dbf23500616c95a6fa9101b7f69d2a7b982edc1436ac354bf7aa06dd742"
-    sha256 cellar: :any,                 x86_64_linux:      "748db0a9c877035530f900bd9cf43f392d2fe36ef597484dc9ee0fed1ac96335"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "5acc6c2b2f0effe75622a6c0aa379f5b68e97efa01a765a566964c9bfcf51579"
   end
 
   depends_on "rust" => :build

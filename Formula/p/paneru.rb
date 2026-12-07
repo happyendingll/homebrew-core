@@ -7,10 +7,8 @@ class Paneru < Formula
   head "https://github.com/karinushka/paneru.git", branch: "main"
 
   bottle do
-    manifest_sha256 "685dc362ab3fac15e6a91fefe7fd9078e30f95f93d9ec3088441d18c5b25c061"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "229768c0b2a9af624539cf33f9bcaffa36707a4de966e67190721102af45547e"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "377e57af75601f29a997f927e1a069f203eb05489b0574c820ba9403d26eba5f"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "e8fced2d1cb2d862b2334ed5cd962329d9aa68a54063b8a63c549d15807c6d1d"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "27dda4b52ad0e0cba6d6ac00010cba1f183e151e6a0a5eb38ea535331ca15e91"
   end
 
   depends_on "rust" => :build

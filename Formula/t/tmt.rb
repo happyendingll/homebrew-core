@@ -9,12 +9,8 @@ class Tmt < Formula
   revision 1
 
   bottle do
-    manifest_sha256 "ea7cd7b00e0bfe71b7cfe91c2453401952d6f2aef546e1f23fd9abefd983f76c"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "88ea79ffb1dfb65de10c779b7157c1826fc39acda87a1e055c82b770216d6233"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "33562ed444217a5871244e99e876749239c55afb22b15d703f3da36be479c5af"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "5509a28fad6fceeee7e6c3d17f2ee575db31286fe10fa6a249f948b7c58c0062"
-    sha256 cellar: :any,                 arm64_linux:       "46658756fb5bca73bfd87aa50d6c8134d35bda44741db1abcc9eea977de2f2e5"
-    sha256 cellar: :any,                 x86_64_linux:      "1ae5d545beb25a5c62fa9033bec0824efdac26c2587c430e3faa6a256c06a658"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "1626c13fb4cdd6f8e9fa459e94a259bb3d89e3d17ffb8048089d5634405108d2"
   end
 
   depends_on "beakerlib"

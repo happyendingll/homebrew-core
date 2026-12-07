@@ -10,12 +10,8 @@ class Poetry < Formula
   head "https://github.com/python-poetry/poetry.git", branch: "main"
 
   bottle do
-    manifest_sha256 "d0513d6d0c044232291c589acbf79b3d96cea0d09a208843b4a2d108c2507aa5"
-    sha256 cellar: :any, arm64_golden_gate: "af60c8e7e9ed227111286a043cc0e9c20080aed13041014b88d43573d5c27a78"
-    sha256 cellar: :any, arm64_tahoe:       "96093a3536319117843d9d21d31d39423e855191f7dcf20c3a915a0f57504ac1"
-    sha256 cellar: :any, arm64_sequoia:     "027a049cc9bc69adee0b2ee1ffe22f0cbaf32b05910ad955545ff8c721f87ad1"
-    sha256 cellar: :any, arm64_linux:       "8656e5d4fce67c7b8736cae77f7606d623d1bfd5a47a1a776055414d4e634d7e"
-    sha256 cellar: :any, x86_64_linux:      "fe6c1eaa7cfe372428fbffcef06ade669b876a976daaa111c3878aca5c2c68f0"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "d49f9f486f596c07d3c8e8cd1405bb248dfa08bad95d9555f646f0b05c5232be"
   end
 
   depends_on "cmake" => :build # for rapidfuzz

@@ -10,12 +10,8 @@ class Lexicon < Formula
   head "https://github.com/dns-lexicon/dns-lexicon.git", branch: "main"
 
   bottle do
-    manifest_sha256 "d333d43bcb0fcf15f133d842beb3a2d376c4d59a256ec873b4f22569d03a7442"
-    sha256 cellar: :any, arm64_golden_gate: "32fedcc3d6c3a48b8af863c3dfdb468ada8234cb8bf74046f92edb1cb1fde10b"
-    sha256 cellar: :any, arm64_tahoe:       "91d0c16492e734a77ff0127c6c72f96fa9587a3229bfe62f973517d01693531d"
-    sha256 cellar: :any, arm64_sequoia:     "10d99bd8417a386712c9ce8d2064dbbd9111a6ab1000659c903e350957f9afc6"
-    sha256 cellar: :any, arm64_linux:       "f1449a15229cebf6be7671bba73d1365bd56e9b221ca69334ccdf44c76a12c9c"
-    sha256 cellar: :any, x86_64_linux:      "bdb746961eb84dcc7932846270bc796db15e32bb67f2021ef8ae1d122f969b53"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "915d194aedb58ed2daa593352bdc8fbf9451fb639fc4e7dfd2d0acc0ec6046ca"
   end
 
   depends_on "rust" => :build

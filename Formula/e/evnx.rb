@@ -6,12 +6,8 @@ class Evnx < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "c6c43871040d8890c1630c90ad8a442860448a23d301cdd6a5aa5d8eb81b598a"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "0a80fa1695cd66ef84ba6b48de309232c0433b7ae5c94497e59a222e653b46f4"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "68d21a84d9774397211accfffb619948fc574b438f5804e4cbbd6e7e68c63557"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "18c4101afd6fb6ac81763586c5d7f896a9a1302c8c216f50c3de2762125842b9"
-    sha256 cellar: :any,                 arm64_linux:       "7a586bf0e308913f5b12137ddf9f294bafa86c72e5623bdbc1e3352dd373b554"
-    sha256 cellar: :any,                 x86_64_linux:      "19342253d04b76e31183cfead3eeb28d40c63dfe17fabbe30657038bdb358c48"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "c94822e3aa88e5cc4b6abe1a63bd8e353124d0d6007f1678a6ae2c2cb7a311a6"
   end
 
   depends_on "rust" => :build

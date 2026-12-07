@@ -10,12 +10,8 @@ class Dnsrobocert < Formula
   head "https://github.com/adferrand/dnsrobocert.git", branch: "main"
 
   bottle do
-    manifest_sha256 "e20c7da10ec2bb3f920d8d70d8f30f60357f8e75732ddf55d9b917445ec480ca"
-    sha256 cellar: :any, arm64_golden_gate: "539f7e1873c4c21836bfb1ec7b56236b1554c0b587cc1ae406316c34dca14c35"
-    sha256 cellar: :any, arm64_tahoe:       "0e4fe31b4927e63753e087d370340813e62be2e2df7d3e885765ba7acbbb0b30"
-    sha256 cellar: :any, arm64_sequoia:     "c453577f3f78424f67596291246dd3ae3e10704ddffe27aecc7dd2e76ee7ba40"
-    sha256 cellar: :any, arm64_linux:       "14ebf55f0069f7e3ce9d3b53b5978a5d846dac59194f4d6dce46822aff5c6922"
-    sha256 cellar: :any, x86_64_linux:      "1692746ba685ddcd767a1f0f54328b4532b8688d18559fa91ef9d429d7debae0"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "4547b42713102c696b42ba8e5cda0c9bfa59f2a8daa6d6f411c146ab69a248c8"
   end
 
   depends_on "rust" => :build

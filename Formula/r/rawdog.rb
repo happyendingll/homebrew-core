@@ -11,12 +11,8 @@ class Rawdog < Formula
   head "https://github.com/granawkins/rawdog.git", branch: "main"
 
   bottle do
-    manifest_sha256 "50c0ee4200ea462fa4b779ce34061e3a3b4f760dddb3ea2ec86f4a2aaa7d0bdb"
-    sha256 cellar: :any, arm64_golden_gate: "a7ad9be61030f728c1424e1cf829a8f8f2e4cc0b4b9250a03096b3140aaf8f46"
-    sha256 cellar: :any, arm64_tahoe:       "aaff5346da8d588210d770169190de3971a982c120c48e71410c2ee3f8408716"
-    sha256 cellar: :any, arm64_sequoia:     "9e4121515fbdaa509dad5e295d51bc7f90c3dd87eacde83c5779006ac9b387c9"
-    sha256 cellar: :any, arm64_linux:       "f0f9630809441c4bb4698a056c03b25dd93a43f2bc77a3964f9b7418b6a74dca"
-    sha256 cellar: :any, x86_64_linux:      "94ac26e8b6f24af58a8fd3341affd2f59ec3a2f2732e5275e81fde988085b5cb"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "1bf42c34eb5710254796d1426be45a397b4db8ebbe9303aa770b971d95b8e9db"
   end
 
   depends_on "pkgconf" => :build

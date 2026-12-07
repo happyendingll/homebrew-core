@@ -10,12 +10,8 @@ class Theharvester < Formula
   head "https://github.com/laramies/theHarvester.git", branch: "master"
 
   bottle do
-    manifest_sha256 "ad91812d2eb8e81961bd76aeed682698bbc5afa333f98fcfd69fd842df8b1839"
-    sha256 cellar: :any, arm64_golden_gate: "4bf61dfe76f238329b970d40a2017c28e7286ac35b2eda29f304ad8a4a6e685d"
-    sha256 cellar: :any, arm64_tahoe:       "b1a60941503164a8b3a03792291aa0b8d12c18e3f83555ee03a3e0fa039a1e3e"
-    sha256 cellar: :any, arm64_sequoia:     "7456feab232f3fb44370a5be289f59273b4ba604e47e3231c64957e8ea139ecf"
-    sha256 cellar: :any, arm64_linux:       "0ee1b66776e028df3058488045ba9e185caf2342ec2cc01504ddbe3bf998d8f1"
-    sha256 cellar: :any, x86_64_linux:      "951d9a63d68c76536f6b54058f95ef2f8a66620d506aa3d2e9cbfc34ffd4f759"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "d68395b4e851ddb2596aac07e4af0a4bb5fe9b8b2519c2d4fcc4b0795a54716f"
   end
 
   depends_on "cmake" => :build

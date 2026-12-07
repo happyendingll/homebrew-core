@@ -7,12 +7,8 @@ class Localai < Formula
   head "https://github.com/mudler/LocalAI.git", branch: "master"
 
   bottle do
-    manifest_sha256 "5b97457177d6047e994240f32e5e08bf959026c194c40b797531a2cbc35aec04"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "84730d205868d650af8fbcf0c4a8d86865f3123de129be69cebdb2124b3f361b"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "fa1c4e5205a1a9941b05c5f2c6d91f4a799e735c6135c6d30bec9ec795041de2"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "d6e01a53c18e53a1b9f694e86245c7afde6ea4fc89d19f2f7c941d135584e35a"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "78d03dbfb71b5aab1c53dcc3acf867a5a0c34d61501f50f98670e6d0ca9619da"
-    sha256 cellar: :any,                 x86_64_linux:      "280d5c8741e23877935fda2b9a8b5951e8f384903441283a5e706ebf4d3d661e"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "d3c72de0722fe351b824a4a78d668173e9a22490584f877b7570772d6bca7c19"
   end
 
   depends_on "go" => :build

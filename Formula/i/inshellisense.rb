@@ -6,12 +6,8 @@ class Inshellisense < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "c9ad9626083710901404f27c428531f130360be2d52bcb84cb770075de1c5dc7"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "e84fe14e59e102f20761de649144aef5a3c577312d283e9f9664dc0e4bd5799e"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "e84fe14e59e102f20761de649144aef5a3c577312d283e9f9664dc0e4bd5799e"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "e84fe14e59e102f20761de649144aef5a3c577312d283e9f9664dc0e4bd5799e"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "49b8f948e8d803ede6cfee4de1b540bf2671ce05b9cbcd11153b3292509922c4"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "05775543adcf014300b3b539c1255e6ee3a21699b4aa46ef2b16c16f6cf22742"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "4615ec82cd2d44619cb0f725f47e3d7162a34a6f8687cc64f3f999db332ff3b6"
   end
 
   depends_on "node"

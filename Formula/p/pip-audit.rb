@@ -10,12 +10,8 @@ class PipAudit < Formula
   version_scheme 1
 
   bottle do
-    manifest_sha256 "55a429146de5df7ffebbb7c6c1fa11631ddc9f0d925752cd6406acdbc7ea423e"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "eceb61ad83a4caefae595608b8eefd73d67c97b37f47172c6e9da9d1fe50755b"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "45b7e2051f5df41f8d90023773ffd5b436b137650d492477ddecbf58f75fce56"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "4af4328e8ce4f910ee894172f9e9de6c659c1ebee26af7356aadd6e7affaa4d7"
-    sha256 cellar: :any,                 arm64_linux:       "ae925e3b57cae6616f0e221ba74637d55dd770258e5b3fa0aefb61adb4519849"
-    sha256 cellar: :any,                 x86_64_linux:      "f5a8c1acb90b471e70a7ed107ab67cb82fd6a21e9d070ac5ee1a005095024b63"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "e22829a7c5c772c97f85cb6bda4ac9c8178e807fdf1d6f6e1f00274c5ed4c7b0"
   end
 
   depends_on "rust" => :build

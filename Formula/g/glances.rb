@@ -9,12 +9,8 @@ class Glances < Formula
   head "https://github.com/nicolargo/glances.git", branch: "develop"
 
   bottle do
-    manifest_sha256 "32a36e93f4ba88d9ae287f951e9125c48bc53cd9031ae9f8b4bcf32c23e2f717"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "dc1016817682ee49028d2561ce51201ef6f5bf7e7e5530bafa2099aab6b1f9c7"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "36d34437a7bbb341d5d35e7c8f2bbcdd1cdcdeb2f5ae488ba221b18f4ba2ae42"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "27419cd9442338ac2c6c69e3247ef6594f383d2afb4b6c499defed3eec7d28a6"
-    sha256 cellar: :any,                 arm64_linux:       "fe1bb775bd299866f9064abccff7fe1632482a034a5cda6202d4101d671bda25"
-    sha256 cellar: :any,                 x86_64_linux:      "0f245cb60ac88a8b37c581da6b98ebd259ce17dc27601335b85947088c18f0a9"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "007b7bcb204fa3f7fc7f02231f51133938fa757a818b82fb8928206f66323bd5"
   end
 
   depends_on "rust" => :build # for annotated-docs

@@ -6,12 +6,8 @@ class McpInspector < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "b4caa2a62d52bb1465871ddda2614ddf6ba783facf0ab6ac0f492b5174bcc8c7"
-    sha256 cellar: :any,                 arm64_golden_gate: "f31e1ae7815391f9910cded41c27b90dd59098d82498da39ed017145cbf0f1f3"
-    sha256 cellar: :any,                 arm64_tahoe:       "cc9ebce6c5ada8dcdff01c97d569212578be9e7eb3960644def3b02bd7b537b0"
-    sha256 cellar: :any,                 arm64_sequoia:     "7d452edb3dd7a2f4aedb59c29aad4e15f602e172a9a90039fc8cea8f1715a2cb"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "cc4b0c69b0057ae9182dc74c9925ccb3c9495b256924ea7c8acc96b993399b61"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "b237338158f0b5672a0c4f8269e3f1519044ba4cdbb0933d733df2a96ea0716f"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "55cac9d3d21a841858f01a0fef58f61cfd9f9ad8bd8b7f724b4424c691dd4bd0"
   end
 
   depends_on "node"

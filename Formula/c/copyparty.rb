@@ -8,12 +8,8 @@ class Copyparty < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "ccdbb10e0d8eca15150932e4ef61c0b96aac21ded5ee9910b8da42bffa09fe21"
-    sha256 cellar: :any, arm64_golden_gate: "f5541562c900b36fc75b03150b415f532d26c96676ace3c384f374df8374d279"
-    sha256 cellar: :any, arm64_tahoe:       "0506a9b49b783c21ed0ea3a325e94abbee3811022f0e9a44987ce413b90bff8f"
-    sha256 cellar: :any, arm64_sequoia:     "2bc8830b23ca97b19ce085d1fa506596c1d20466c68a8ba08f263b4ba4648007"
-    sha256 cellar: :any, arm64_linux:       "efadb507405b03aa1ab6191ddcced35b1a74071379ed87a2712aedcdf08279f5"
-    sha256 cellar: :any, x86_64_linux:      "aea611f62c9fb8698870a5b6d167e6d4b56d75716acb9f9e8488a2fc76669629"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "127596324c5895c59b622b65319caf7355c6be7ace87cded963c54e1a320472a"
   end
 
   # `pkgconf` and `rust` are for bcrypt

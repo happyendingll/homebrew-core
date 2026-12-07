@@ -9,12 +9,8 @@ class Hatch < Formula
   revision 1
 
   bottle do
-    manifest_sha256 "dd5a31a7a188e9d70627ca85bac3f3de04a3c3e08c546e0f3b6c763ab2f2c88c"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "5a8177e8083ad440e7081bcd1259521013a85869c34b01120c1b1ced652073bc"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "5a8177e8083ad440e7081bcd1259521013a85869c34b01120c1b1ced652073bc"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "5a8177e8083ad440e7081bcd1259521013a85869c34b01120c1b1ced652073bc"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "f0af3a16e37ca2ad4d09a830d650c082dcb1dee31c2001042e050e2f8977803e"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "f0af3a16e37ca2ad4d09a830d650c082dcb1dee31c2001042e050e2f8977803e"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "5b3455bc477e29e1e07a4fec060a88e62bbc3b3878dcc2a8692f9b81eec2f6f4"
   end
 
   depends_on "certifi" => :no_linkage

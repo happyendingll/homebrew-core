@@ -8,12 +8,8 @@ class Ocrmypdf < Formula
   license "MPL-2.0"
 
   bottle do
-    manifest_sha256 "d237c5c29239430c37e3514ad2426ffe6d6bc8ef33514cd13d83d7d65c5ff1cf"
-    sha256 cellar: :any, arm64_golden_gate: "27eb78ef2d4f55fb2f6f1160193a04ffd3dd4b51f9656d99ebcfc10119f97c18"
-    sha256 cellar: :any, arm64_tahoe:       "b8eeacf38cba84de708d6c4d261e496194420e43c43a9ac47815c1c6c4668c6d"
-    sha256 cellar: :any, arm64_sequoia:     "d0b770a514345be47e2eb99c5ee57be66e9b7a7129eb298662ffaa6011f7725f"
-    sha256 cellar: :any, arm64_linux:       "1d95f59d224ac0f4a68b49393762b1ae7874cc8cc08c07881187d2dfa8b63b70"
-    sha256 cellar: :any, x86_64_linux:      "4e4f30399193644a52007902d3efd5877c1eaf4ca530749ea3e36423789d16e0"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "7d963a224299bbbde52a495995d0c874da451eb3bdee1436d6de126901cc57dc"
   end
 
   depends_on "cmake" => :build # for pikepdf

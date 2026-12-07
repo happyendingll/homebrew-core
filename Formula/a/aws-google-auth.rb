@@ -10,12 +10,8 @@ class AwsGoogleAuth < Formula
   head "https://github.com/cevoaustralia/aws-google-auth.git", branch: "master"
 
   bottle do
-    manifest_sha256 "12b8669384f1ebd136c5eca58b4fb2348c1ae6d8b19232a447298d2a8ed9b604"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "72d2d2d093ec11d5a4f8a5d86f23fdf06202747df1c3062fd1c0b11057320177"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "d59720c818822ebca0f00d945b0f1e06775b3e0ba120415a3af165c01843ec72"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "4dadf067096079d11887523334b1e089aacfb70d0aa562d580f0c4370e055771"
-    sha256 cellar: :any,                 arm64_linux:       "f5576abaf1d1c90b24edd7f513a3f3256a446d363c8037c087f601fbb66814de"
-    sha256 cellar: :any,                 x86_64_linux:      "53025b03cd164e2b868d3fe8ce202f12abae187b55f0be2277d5bb7ea01af341"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "f0821ccaa556b8e8ea25c28b213c3fbbbffaa4f6e9a8711cf9b36e7018b56b57"
   end
 
   depends_on "certifi" => :no_linkage

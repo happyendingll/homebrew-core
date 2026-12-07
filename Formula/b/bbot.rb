@@ -10,12 +10,8 @@ class Bbot < Formula
   head "https://github.com/blacklanternsecurity/bbot.git", branch: "stable"
 
   bottle do
-    manifest_sha256 "4a69639aaf8760f053a991c811dc98344f96c3a0d445ebd789d1e273536455ff"
-    sha256 arm64_golden_gate: "ab5b29020402e16affcf041193d96119f3dfb9b10c18fd6060eaa416509a50ac"
-    sha256 arm64_tahoe:       "e8d347b31552dddab188ae2ea5c50c5bd5f426ff46e551f75f4de3d50988a636"
-    sha256 arm64_sequoia:     "a9941632636004b697fcfe42825d3a9815dbd6669a9b29366e38908ca059f57d"
-    sha256 arm64_linux:       "573d50214582fb2715cff2bde8d3a06ff3169a400b38647ffa1f060988568f1e"
-    sha256 x86_64_linux:      "8f2b285a84ba8428ce1f2758b7f8e01dbd9a8c8e117ca86bdb0a60a5cf9c590f"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 sequoia: "c840288de04bb1ab42e03577e6d03a019012301391b1e10f99c605ebe0e0732f"
   end
 
   depends_on "cmake" => :build

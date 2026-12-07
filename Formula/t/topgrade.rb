@@ -14,12 +14,8 @@ class Topgrade < Formula
   no_autobump! because: :bumped_by_upstream
 
   bottle do
-    manifest_sha256 "c160b2be9bae6eebf4a02436921533ed752c28cec352f6a8359bdfe94d192c18"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "749aaf4b3e8b7110c5f11a10b0419cb689fa6ed4bf7e68febc9d3a01ff74d56d"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "b075aca6decdce2c17c6940e9b39a2192da724f29ed5cfc1bb879b5c561eb229"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "f39608881ded6b79a59ad6a51d05c00277cddafb9bfae693eda8e58042252906"
-    sha256 cellar: :any,                 arm64_linux:       "ce31018a316b6b24f3e69df85488f0d69d93dc2397923e121ab04696268c2674"
-    sha256 cellar: :any,                 x86_64_linux:      "5c4f609dc09e34c931a6f400f63f7810ca4ec7e0c597760f89851788d345472a"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "987c797998cdf7d0ee674c4ca4d2c4478943aaf908a4110d2b605149fca6689d"
   end
 
   depends_on "rust" => :build

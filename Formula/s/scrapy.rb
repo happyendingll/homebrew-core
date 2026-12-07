@@ -10,12 +10,8 @@ class Scrapy < Formula
   head "https://github.com/scrapy/scrapy.git", branch: "master"
 
   bottle do
-    manifest_sha256 "1f7593d80993ebbf8924fee915d1849be53832a31c1686153234b477f6b792d0"
-    sha256 cellar: :any, arm64_golden_gate: "76dd101a6d2874dc0a021f256ba015df7af7a6f92d1b5c048c3518a73b4330f1"
-    sha256 cellar: :any, arm64_tahoe:       "ee40eb8256b592deba1b9eb2eb7c12537d05f64e2657fb13516b6ad71afb89cf"
-    sha256 cellar: :any, arm64_sequoia:     "7c6b0e2ec7abff7ac526855f214e424588f516ced3ba5516d2ccc1d3b442fa2c"
-    sha256 cellar: :any, arm64_linux:       "23a80aa158b837e2b0c72c3f1042bcda00bea08426ab892150ed79f79727e19b"
-    sha256 cellar: :any, x86_64_linux:      "afa2172ad54512071249ec01433950dd0c4c143e6d5c8b1d20b51e2e209da2e4"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "a141bc2ced0f699494fd2db3cb4fe148ca4d41d4315112425ca171efba4f62d2"
   end
 
   depends_on "cmake" => :build # for pycares

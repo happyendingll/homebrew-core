@@ -10,12 +10,8 @@ class Virtualfish < Formula
   head "https://github.com/justinmayer/virtualfish.git", branch: "main"
 
   bottle do
-    manifest_sha256 "406e4d57f2a8def4a85b0067c9b4c136ec1a208ecca51a8dbaab3a62b1d26551"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "9c600b460bf8b4db268d38722130cfe2d0b54f665cd24fa940eb2630728e3d85"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "f9e1abcadc28dc30618174ec29bb6875a8ced901eba80057bb36b09dc2d5166e"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "c855107344f7c56805c569dc64a140b63c56979e25842ec7ae240eaf3fb3ba04"
-    sha256 cellar: :any,                 arm64_linux:       "e332f90392915ebe895825b093c5eb8f446994b037cd3ae24baa45f2e129bdd5"
-    sha256 cellar: :any,                 x86_64_linux:      "803bed17b5fab7c97e39385fee415db27b337598f56243ec310133a1eef969db"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "293ca1b12e729a27579cdc64d415d6d0270f79906a0b483a4e9b56d30b245bd7"
   end
 
   depends_on "fish"

@@ -7,12 +7,8 @@ class Wuppiefuzz < Formula
   revision 2
 
   bottle do
-    manifest_sha256 "2342498a7b61810c637a5c1faeca8e1e846c91954454b76a62c0f95b7625bc92"
-    sha256 cellar: :any, arm64_golden_gate: "96c55153d46f1d950aaab93d213fe81e1ba84a63bf8bde74853df7e2e8bd4b53"
-    sha256 cellar: :any, arm64_tahoe:       "826a4b1b7939662a2af8559e5a1b589c9026e4243a6e8fbaac395fd5e6ee5bf4"
-    sha256 cellar: :any, arm64_sequoia:     "0e4f7c9f4fb7f31389a437af71ec8cda2f2affa4cc79bcd56235d9e8e4062054"
-    sha256 cellar: :any, arm64_linux:       "f22285903ecf8ef0eb9f659f89318ca415c6861a396d3c55a75bd5894e53d52c"
-    sha256 cellar: :any, x86_64_linux:      "e2dbeac2713953daf58057f3ba9a10c3f78ea5f8d6a7a3df99a3c4971b4405c5"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "3ba3d902d9669138ab963473a3b3147c6efa400fafddd32b5839fe71589abca4"
   end
 
   depends_on "cmake" => :build
