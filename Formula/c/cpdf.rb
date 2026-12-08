@@ -6,12 +6,8 @@ class Cpdf < Formula
   license "AGPL-3.0-only"
 
   bottle do
-    manifest_sha256 "f851eae9fcefd55092eed86903f811021a1acd8c60f23c3fc25dde1b5b0c23b9"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "858bc3b61755407f5331e27a95f393db5a4c1cc334b33f4a5452752d7a322ca7"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "871c626dceb7083b8cb9b6532258fd87b5d59ea3b20f00e32ae736f1dc4eef8b"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "4a338208368e7ba82e3581141beb9a86ececfb66557a2b108b3f6349208894c7"
-    sha256 cellar: :any,                 arm64_linux:       "f5192eb06c427a36dbdb5336927a5549b28efa6ddf50d9a9a2178668f64e0072"
-    sha256 cellar: :any,                 x86_64_linux:      "97b928f54df6b051e9051b6b0f79ee2258580ebe899381d2c43954825b7f3a6e"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "901dd8b3a9f9eb946ef81e74b02e8a60b9ae0dbee8301dd9487c9002a5f7d930"
   end
 
   depends_on "camlpdf" => :build

@@ -7,12 +7,8 @@ class LimaAdditionalGuestagents < Formula
   head "https://github.com/lima-vm/lima.git", branch: "master"
 
   bottle do
-    manifest_sha256 "94ac8da779ebb2020ca2bff107b203f420ca102f2a3c497547bd8c32d534ceb4"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "1eaceca5dd8ce10b5771182c8cda53d137d07ee0a3f8808fec94e9759bf50522"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "815f4be19a9d36a0db84971500cd5d99556a0c1f128be9a9d0c895f1cb47b704"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "30df8592c802c09f6d6ea4830af1a52573df3be069f9c4c4c60eb13c8aaea0c1"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "8a97f535ab78f2028ba19255b9077374bcf1c495d8244aef3f511fae5a4dab5f"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "2118646dee16ee584ff5ef66ae159d9ddc23132427ce4edef6da90ff6dcc755a"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "7aafba1fdb46dd2ce9918f1513138c097295af137bb86e949f11bcb1daa9b1a6"
   end
 
   depends_on "go" => :build

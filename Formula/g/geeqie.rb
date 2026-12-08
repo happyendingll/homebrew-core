@@ -11,12 +11,8 @@ class Geeqie < Formula
   end
 
   bottle do
-    manifest_sha256 "1e849530c02d7057582c9e816b8e5229dcc3675e190d03b93526d86c237ddde0"
-    sha256 cellar: :any, arm64_golden_gate: "26b927df1d886b0412d2f88db39e9334d634a5b310cf2f156316203805b5c465"
-    sha256 cellar: :any, arm64_tahoe:       "5a9ac2bc3224e61e81cdce752ff46028a8c2f1709eb7ac1ead19eb65e0f097e6"
-    sha256 cellar: :any, arm64_sequoia:     "406f1a4e46be398427547f2029feffed0d9e7ad55cb9882d29366738624eadd9"
-    sha256 cellar: :any, arm64_linux:       "18f9aa25c34f93bf3e8e7134574e01f43b75f482bca8abbd853ec30c58a74d26"
-    sha256 cellar: :any, x86_64_linux:      "54add2d996c2c3f9a74d3adb3c4298cdcf25e9a545ea0c586ecac3c5d7f98985"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "1e45fa1ecb48d51b7b65de7edb9f990045a9cd9a9829ed72665c20ba00554988"
   end
 
   depends_on "gettext" => :build
