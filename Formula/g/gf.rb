@@ -1,14 +1,18 @@
 class Gf < Formula
   desc "App development framework of Golang"
   homepage "https://goframe.org"
-  url "https://github.com/gogf/gf/archive/refs/tags/v2.10.6.tar.gz"
-  sha256 "d3617fd80f4a697702b4a0136201d39e45f1ab7872f5f57b4b6e893896b078fb"
+  url "https://github.com/gogf/gf/archive/refs/tags/v2.10.7.tar.gz"
+  sha256 "8be2a944762b0ed682a6dff94d73d54e7d618a7770accd4dbfa573caf3a9eee6"
   license "MIT"
   head "https://github.com/gogf/gf.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "ce819431a9cc7adaef2a52aadefe7cca44387468733bf5dd788237c034b724ee"
+    manifest_sha256 "f846da89bd0aac729622cd0f80cd76dcd40dee4d219ee6866ac04353666d5e92"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a0103b50e0ae719b40ef17a1bede4957802ed01514d16f083f1411425c0b02b6"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "a0103b50e0ae719b40ef17a1bede4957802ed01514d16f083f1411425c0b02b6"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "a0103b50e0ae719b40ef17a1bede4957802ed01514d16f083f1411425c0b02b6"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "1837c074498aa2bad2790bc4a9d759dea705cff1e833947f02e26eb5ba860db5"
+    sha256 cellar: :any,                 x86_64_linux:      "9c429a5504ffcdca3ea8a8533ed8b4a3d3337f2aa5eff9000e45588e68062fb6"
   end
 
   depends_on "go" => [:build, :test]

@@ -1,13 +1,17 @@
 class Kfr < Formula
   desc "Fast, modern C++ DSP framework"
   homepage "https://www.kfrlib.com/"
-  url "https://github.com/kfrlib/kfr/archive/refs/tags/7.2.0.tar.gz"
-  sha256 "4f1603d5b6e609c25d25cff58fe7154a371583fd6d379615b342e44223be0763"
+  url "https://github.com/kfrlib/kfr/archive/refs/tags/7.3.0.tar.gz"
+  sha256 "4341bb0876816869a4d590ddcc9a21f5100510760f27c969a27fdf20a4afbd1f"
   license "GPL-2.0-or-later"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
-    sha256 cellar: :any, sequoia: "8ea4985bad760ae543b8ca7f57bd1b00eff0b5474c20b9bad029720b908731fa"
+    manifest_sha256 "543083a9bc4829cf79aa1af56e5ffb88fe4e38e5aeaa6c84636fc52305eb8d47"
+    sha256 cellar: :any,                 arm64_golden_gate: "70fa46a1f96ceb5bd46fe6f6e261ad29092ca40ef92f44be28cb6cb8327a9e85"
+    sha256 cellar: :any,                 arm64_tahoe:       "1d948d9243452e815b91df0d4f3a9460446a546d6b5c6382eedf23afcf4b7467"
+    sha256 cellar: :any,                 arm64_sequoia:     "02d84e3bef42d1846fa708c0ca18e50b9c899a66f0cd342652f35be7c135f0b4"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "83ae13a92bbad5fe27236fc3312e5561a03222f3019f8d5daa740aee9090b618"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "3a730e8e56d74d5390efae00a764107d981e89a7817f95ed53bd028d6b412777"
   end
 
   depends_on "boost" => :build
@@ -29,7 +33,9 @@ class Kfr < Formula
   def install
     args = ["-DKFR_USE_BOOST=ON"]
     # C API requires some clang extensions.
-    args << "-DKFR_ENABLE_CAPI_BUILD=ON" if ENV.compiler == :clang
+    if ENV.compiler == :clang
+      args += ["-DKFR_ENABLE_CAPI_BUILD=ON", "-DCMAKE_POSITION_INDEPENDENT_CODE=ON"]
+    end
 
     system "cmake", "-S", ".", "-B", "build", *args, *std_cmake_args
     system "cmake", "--build", "build"

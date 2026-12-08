@@ -1,13 +1,17 @@
 class LettaCode < Formula
   desc "Memory-first coding agent"
   homepage "https://docs.letta.com/letta-code"
-  url "https://registry.npmjs.org/@letta-ai/letta-code/-/letta-code-0.34.90.tgz"
-  sha256 "d75a978535ad23260c7305935719a8596001c199320bee70baa57320a592c08c"
+  url "https://registry.npmjs.org/@letta-ai/letta-code/-/letta-code-0.34.93.tgz"
+  sha256 "0fec44d7763f94686d85162e0842af7c7a598e4a82022ddc7ca74ede6076a770"
   license "Apache-2.0"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 sequoia: "4294dcf16373e5b8d0ea57d5d525c8f73a65f3ed3cda69866521b125df9e8eef"
+    manifest_sha256 "b75d5a985b2c050972ffda6d61e9c3e184e4518e61f96fe6de062cb2646c0ac6"
+    sha256               arm64_golden_gate: "572bcda1bfe3b7653d8e6891f5f33bfa744f1287b8b54ee0f711dd2744f5539d"
+    sha256               arm64_tahoe:       "002ab5f4865c7cb6c6c9a791daa2a0e8af6bc2581ca470b238c723bbf13ef379"
+    sha256               arm64_sequoia:     "a86ab0c4a57c7f5080c3b045372078780e30cedbae156b4de18d03419b5f0fc6"
+    sha256 cellar: :any, arm64_linux:       "d9f6994fc4736f9f257b9d8dc6dfa832be61afed74455c7a905082e17cf407bd"
+    sha256 cellar: :any, x86_64_linux:      "9d3af1e066d714b3378291d586bb39c14649f8d3998b9af733d28463fbb4c8d5"
   end
 
   depends_on "pkgconf" => :build

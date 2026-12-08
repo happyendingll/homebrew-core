@@ -1,14 +1,18 @@
 class KubernetesMcpServer < Formula
   desc "MCP server for Kubernetes"
   homepage "https://github.com/containers/kubernetes-mcp-server"
-  url "https://github.com/containers/kubernetes-mcp-server/archive/refs/tags/v0.1.3.tar.gz"
-  sha256 "536d097878e8cf27e26cdca1355431b6c7e91a18b18c5dc416e205a435e14346"
+  url "https://github.com/containers/kubernetes-mcp-server/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "13b71a7fc5fb0c7f5037b72187a19cbc83a53eb511e12ab1b4d962b48c57da36"
   license "Apache-2.0"
   head "https://github.com/containers/kubernetes-mcp-server.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 cellar: :any_skip_relocation, sequoia: "9a9f87d3d8a750f1ebf832c610cf25f777f7c50a8af403b0d16efbeac7bff150"
+    manifest_sha256 "53c0c462f4f72e2c545c4146d913cb4d1c19d4836988dbd6746f220bb865d480"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "66b55d5752a8d318cca27d2e112dc7f2b49b00b29986deed2a779c5d379991cb"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "867dda480f3781ead90353d6a71a6b2bcc0e48485de4ad5f806d2dd5283ffc70"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "e1a4cf16b45a4d26e24b8739e3451901c0ac7c8d7c0baae480329334f67dbb09"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "df51f5df29756296c673c00d6b49d445da57e797e315765b1c458983a2f9d396"
+    sha256 cellar: :any,                 x86_64_linux:      "acc79b9fb855618f367e4d2281639de715ad9c14754660c2e9fe310c6f3c70ab"
   end
 
   depends_on "go" => :build

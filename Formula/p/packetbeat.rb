@@ -2,14 +2,18 @@ class Packetbeat < Formula
   desc "Lightweight Shipper for Network Data"
   homepage "https://www.elastic.co/products/beats/packetbeat"
   url "https://github.com/elastic/beats.git",
-      tag:      "v9.5.7",
-      revision: "9455ccba703306aae4ed36b86a03976c963c0186"
+      tag:      "v9.6.0",
+      revision: "65c673ed2474c0d30a862712d7d5289c0f169e9a"
   license "Apache-2.0"
   head "https://github.com/elastic/beats.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "d140d5ee37c9d35b371c2a590ffda85e032d8effeeadd4705757c2aad02071c1"
+    manifest_sha256 "c0e5c8f41039d817a10960046f40750397afedbdc6d6d4b7087975ae47d4abeb"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "77f7e416f3ec5b1bea335f7e1aba0b47dc7e4e43b374e3dcae9875003aade105"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "f83b2539cb4c624dced2f076d696e6a673e718d11dcb9dd09b5b12346ad34b9a"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "d8dd5b533c5fda05268827b2d4461bce08993df516e5d7c8c46a81ad27f8d516"
+    sha256 cellar: :any,                 arm64_linux:       "3267e9e944bd94a8233daaef66b30d2a42de1b366eebedec1ff098871d09c38e"
+    sha256 cellar: :any,                 x86_64_linux:      "8aa7414d0fab69bf56bd9e6498e35046b64266b1730909cd04fcf629e73d0a79"
   end
 
   depends_on "go" => :build

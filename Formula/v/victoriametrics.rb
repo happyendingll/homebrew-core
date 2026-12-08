@@ -1,8 +1,8 @@
 class Victoriametrics < Formula
   desc "Cost-effective and scalable monitoring solution and time series database"
   homepage "https://victoriametrics.com/"
-  url "https://github.com/VictoriaMetrics/VictoriaMetrics/archive/refs/tags/v1.157.0.tar.gz"
-  sha256 "6d07d13a2ffce44e49fb6ddce61f04aa304c7b3d5b8128b098a9e6e04e3e9ef0"
+  url "https://github.com/VictoriaMetrics/VictoriaMetrics/archive/refs/tags/v1.158.0.tar.gz"
+  sha256 "92be3f8f08b3ac98345cfe3af4bec9e884a6155260c3f239479f3cd1097de0fe"
   license "Apache-2.0"
 
   # There are tags like `pmm-6401-v1.89.1` in the upstream repo. They don't
@@ -14,8 +14,12 @@ class Victoriametrics < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "677ebf302880c253acd9ee32174aa62ec64be6698c8389ae4576eb5379236dd5"
+    manifest_sha256 "da11664f7a2dcf6574710da15eb14a69588260b6b257a7f969bdc60307be8665"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a0c336c68e539108e6c9282f72eb4fd373f770ae4e7a33873ef05315aa8ca446"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "ca0e7a90e314f49c4ea98614454797d414b990e87252a7f959c6e0e2dcb3c240"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "3c31e0a8bf10906f9a3277681615fc4ef6d44d933f5d997e2eea9021226ceb69"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "5abc90306da92fd955d297995c1816bfe5cdf052e3782232da446281602468f5"
+    sha256 cellar: :any,                 x86_64_linux:      "240b9038bdd4a20975d6ac940589d884cee08cc00912a63c18bc80e8382d102f"
   end
 
   depends_on "go" => :build

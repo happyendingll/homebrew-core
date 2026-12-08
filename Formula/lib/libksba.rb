@@ -1,8 +1,8 @@
 class Libksba < Formula
   desc "X.509 and CMS library"
   homepage "https://www.gnupg.org/related_software/libksba/"
-  url "https://gnupg.org/ftp/gcrypt/libksba/libksba-1.9.1.tar.bz2"
-  sha256 "9afdd398b4a076735e1e7fd29c7f6e7670b6c382aee2d3a55aa937b283f43e5b"
+  url "https://gnupg.org/ftp/gcrypt/libksba/libksba-1.9.2.tar.bz2"
+  sha256 "c7e7cf0fa8c556bcd80758bf2dc842bc023fd07461ea684789029db4252c1122"
   license any_of: ["LGPL-3.0-or-later", "GPL-2.0-or-later"]
   compatibility_version 1
 
@@ -12,8 +12,12 @@ class Libksba < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 cellar: :any, sequoia: "362b5f64ef2e375ab67733424d1e823f9399ad9803ecbb22cee82e1a3c33f3da"
+    manifest_sha256 "fde93838f51c8068231c91c5ff78ff896246a8039141c15f79156bb8e76e7621"
+    sha256 cellar: :any, arm64_golden_gate: "13d2770972d7d3ebb6320b6ba12c1aaa7d74625284c1645e16ea2e3a67880a4d"
+    sha256 cellar: :any, arm64_tahoe:       "5072fbea28186f99786679e69cb63263c4ea01134147ed82ca2d091c5cc21eaa"
+    sha256 cellar: :any, arm64_sequoia:     "ad8ea6de9d005f55ffa96edef63cdca7d6ad6670aec99f9cfa1b97b0e499f091"
+    sha256 cellar: :any, arm64_linux:       "ed159621b1c8430a445b5b688b775cf842c39e9c198be27981be57a6f8190000"
+    sha256 cellar: :any, x86_64_linux:      "8b3ca3ea058946717828412be754e7774ac3f4947af8ec8815408cd46e151b94"
   end
 
   depends_on "libgpg-error"

@@ -1,14 +1,18 @@
 class Dprint < Formula
   desc "Pluggable and configurable code formatting platform written in Rust"
   homepage "https://dprint.dev/"
-  url "https://github.com/dprint/dprint/archive/refs/tags/0.66.1.tar.gz"
-  sha256 "a8a8619fc9f99f3561d090b7e530c4ab6f1ce565ba51e2cd1b12083afb00bba2"
+  url "https://github.com/dprint/dprint/archive/refs/tags/0.66.2.tar.gz"
+  sha256 "7c900386a06e9b7bf57741015e5cbbac62d5454bafea8ca52df8d667cd4e593d"
   license "MIT"
   head "https://github.com/dprint/dprint.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "70a7ab061520287018ab92b371b6081d79e92118d0ea58696f22155a31737dd5"
+    manifest_sha256 "737baae4b945c3bd6c189b7bdfde4893eab0f10418fae9db0cf86e2cdb4c21de"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "636c4788326c62b36304801786d9e79294faee8454e9764f6bc05f93374ad4ba"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "54ded7dcbac31932dbe1ecc79cd4dcbeac41efd29a7b261141180d714f3b781c"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "df0c014dbaddf60e4dbb974d0a6031c39e58a1fd9aee6c6daa382d3991902f1e"
+    sha256 cellar: :any,                 arm64_linux:       "30a0711712bc76c5b34fd953391fd987b512044490c45207dab7dca0ef19eb22"
+    sha256 cellar: :any,                 x86_64_linux:      "b23a12c84b543f7ce122b063a5a8f92edda86dcb6d1b6b93a8d75e30cd080348"
   end
 
   depends_on "pkgconf" => :build

@@ -1,15 +1,18 @@
 class Camlpdf < Formula
   desc "OCaml library for reading, writing and modifying PDF files"
   homepage "https://github.com/johnwhitington/camlpdf"
-  url "https://github.com/johnwhitington/camlpdf/archive/refs/tags/v2.9.3.tar.gz"
-  sha256 "b90f79dacd9cfbae140581c8548b3d2e5cdda7176ce62d2724e616f94750f6cb"
+  url "https://github.com/johnwhitington/camlpdf/archive/refs/tags/v2.9.4.tar.gz"
+  sha256 "7537e41ca837f0f0eeeee9b29b7a074cd566dbca8d5bad165b1bc3f3ef5745ec"
   license "LGPL-2.1-only" => { with: "OCaml-LGPL-linking-exception" }
-  revision 1
   compatibility_version 1
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-4"
-    sha256 cellar: :any, sequoia: "34b2e0b3e8c230d8973d5711eeffc2a2abc55f37c18953b7c8619a0a5b59db36"
+    manifest_sha256 "421b4fc327d653def68a2c8888c1c41ba8a9c491cf0677addfc0e13a05c1e1f0"
+    sha256 cellar: :any, arm64_golden_gate: "8bc6ba8989c40ad1b08b1605cb7a07a149b728aed42371ec9507f8635fe23b0d"
+    sha256 cellar: :any, arm64_tahoe:       "c0b0420b32080af825327a858f856b910323152d5cb12bed4860533084c37b32"
+    sha256 cellar: :any, arm64_sequoia:     "17a649bff475c32e2af07601960a19f0bcf4ffb5ac9a6707db5e234a9c994f79"
+    sha256 cellar: :any, arm64_linux:       "8c217ae82b231cbd44a6623fe6b5b24f40b968d4fa52cb66415782e4a2fd27cc"
+    sha256 cellar: :any, x86_64_linux:      "139fe9dd8f41edba50e0ac8753fc8c34bde01e3ec17de0077bac701331b94304"
   end
 
   depends_on "ocaml-findlib" => :build

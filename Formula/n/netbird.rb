@@ -1,8 +1,8 @@
 class Netbird < Formula
   desc "Securely connects across any network with one identity-based platform"
   homepage "https://netbird.io"
-  url "https://github.com/netbirdio/netbird/archive/refs/tags/v0.84.1.tar.gz"
-  sha256 "57edadc2f5f05cf906bb2a8630ee04f5a59d918bd6ae73dde1f4e16fd4db8ff1"
+  url "https://github.com/netbirdio/netbird/archive/refs/tags/v0.85.0.tar.gz"
+  sha256 "3ba36721ce69ccba261ee0b977eb75e75536328dbfdf2d58c1cc8b1ecc7575f9"
   license "BSD-3-Clause"
 
   livecheck do
@@ -11,8 +11,12 @@ class Netbird < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "b59bdaa83cac562dff682e0cf8f0d3de80ea3e795ea4c769e792f9166f33b866"
+    manifest_sha256 "b25367140cebc42afd1e021b13bae7286817108a073c97a2dd144eb80dbc1c22"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "f4458eb4fa03a74bec7b6fb878d76f4c9acba3329faedd78339774eaf68ba880"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "f4458eb4fa03a74bec7b6fb878d76f4c9acba3329faedd78339774eaf68ba880"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "f4458eb4fa03a74bec7b6fb878d76f4c9acba3329faedd78339774eaf68ba880"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "8ddc96d61082e197f03edcd4f4d7d444ed48a41c0182172feaa03aa9b58adab6"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "f97b438f5e69e6cacc0b02fc93e614733c2725369a1ce814e65ee0d21a87a824"
   end
 
   depends_on "go" => :build

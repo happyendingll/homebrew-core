@@ -1,8 +1,8 @@
 class Conduit < Formula
   desc "Streams data between data stores. Kafka Connect replacement. No JVM required"
   homepage "https://conduitio.github.io/"
-  url "https://github.com/ConduitIO/conduit/archive/refs/tags/v0.22.2.tar.gz"
-  sha256 "be01ec15dc8ff4de2c41ef233e854317277fd42d8edc077ad8d8f876c6e16877"
+  url "https://github.com/ConduitIO/conduit/archive/refs/tags/v0.22.3.tar.gz"
+  sha256 "676c126fbad1ada79e1df66b1cae3bfc583706f091fd79c120a78e9e64b860b0"
   license "Apache-2.0"
   head "https://github.com/ConduitIO/conduit.git", branch: "main"
 
@@ -12,8 +12,12 @@ class Conduit < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any_skip_relocation, sequoia: "95e092b67cc4c71950f0a32b3888346c8d46d36d106294fd5fe2c2683d42116e"
+    manifest_sha256 "41b90fdbfe7cf1b974a41a783978ecd85c905e395519134392b6f0552c1173ef"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "dac0ccd96513736462dcde02f518f23612a4fb42e529f086848f2c3e1207ff96"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "f98dbac412801289785b2d4ede92d87c41aa36b4f97584fbacfb997984c904e8"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "4de34ba5921aee4b27568834191d54767fdded1e39a28911ee3e7204d9c4df1a"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "25bdcb97af4d1296651ed40117978d64abfc12edb555a8207230e44c3b4ec3ea"
+    sha256 cellar: :any,                 x86_64_linux:      "700089235919d14542deb9d9ac332b25089d72e04c4b37d8179d1aa41816dd33"
   end
 
   depends_on "go" => :build

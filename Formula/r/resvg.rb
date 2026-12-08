@@ -1,15 +1,19 @@
 class Resvg < Formula
   desc "SVG rendering tool and library"
   homepage "https://github.com/linebender/resvg"
-  url "https://github.com/linebender/resvg/archive/refs/tags/v0.50.0.tar.gz"
-  sha256 "ea6629ecaf8ae523aaa42b23217db7fdbed5d4bb070a2574af0d01040195beb1"
+  url "https://github.com/linebender/resvg/archive/refs/tags/v0.51.0.tar.gz"
+  sha256 "ea1217acbbc07a5260ebf824503cb75d4080493485235cbe67f97e7921b076ba"
   license "MPL-2.0"
   compatibility_version 1
   head "https://github.com/linebender/resvg.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 cellar: :any, sequoia: "100a0b1492914eb9507a5869186d0f4d8037a72f8ec443f0a13c9b5b3b625150"
+    manifest_sha256 "4aca9e81ccecb5652b3b1539c4d7984aaed09b674880dbe9d2b1c6e3026822ca"
+    sha256 cellar: :any, arm64_golden_gate: "7de8b5c5b7b73d6f2a330b7d7483a39fe7f36d72358fc9972afc8497e6fa9d6a"
+    sha256 cellar: :any, arm64_tahoe:       "af74a8750f8cc43e8c625f36f104b375743c5a1f5022fc9739da4bcd163a8304"
+    sha256 cellar: :any, arm64_sequoia:     "dbb2d64f38a44c48818c67e1980184c39844b37f81f465986a671d30f1c11c06"
+    sha256 cellar: :any, arm64_linux:       "05615460fae26ab89895c245c4479d99d636b0da32be8bfd2748fcff8afbfd44"
+    sha256 cellar: :any, x86_64_linux:      "b53034316b4215cdd9029711dee5ae873827a15f34642ca32b56820a39b8ae29"
   end
 
   depends_on "cargo-c" => :build

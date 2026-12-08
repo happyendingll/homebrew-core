@@ -2,8 +2,8 @@ class Seaweedfs < Formula
   desc "Fast distributed storage system"
   homepage "https://seaweedfs.com"
   url "https://github.com/seaweedfs/seaweedfs.git",
-      tag:      "4.56",
-      revision: "604d3910123912cf3e0e4208b0bd38f117373fa7"
+      tag:      "4.57",
+      revision: "7ccf7edddc94ae5a5a86ba8fa34acefbb8a706e1"
   license "Apache-2.0"
   head "https://github.com/seaweedfs/seaweedfs.git", branch: "master"
 
@@ -13,8 +13,12 @@ class Seaweedfs < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "170bcf463d8f934b27f377d75999c5ef3379dda07f8bec35d0e6bfa4e52ac337"
+    manifest_sha256 "aa84bcb289a62f48f06d3dab57d7a43fd3ca02724d689131149f446a30c7f676"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a8f0f6e06b0d0f1eeaa302737d16e7c777cc121c15b9cd83e8ab3889253a1eea"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "3317dde21c5fcf16fb519ce3b41b4fda0c0af6eddb7cdaa88b16249cb1b12788"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "a2f549ee564a229fd7d41ac2c1c026a875c2992de6c63419de6adfdf96456485"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "5707c89d93cd313711a10e4a67b038f0c227503a975fbd3f26b1af707950d11e"
+    sha256 cellar: :any,                 x86_64_linux:      "0eb5306f07330cfc86ec546ba6779a8a2b93d16142989d4995a128f01c5f894b"
   end
 
   depends_on "go" => :build

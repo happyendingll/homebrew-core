@@ -1,9 +1,9 @@
 class OpenshiftCli < Formula
   desc "OpenShift command-line interface tools"
   homepage "https://www.openshift.com/"
-  url "https://mirror.openshift.com/pub/openshift-v4/clients/ocp/5.0.1/openshift-client-src.tar.gz"
+  url "https://mirror.openshift.com/pub/openshift-v4/clients/ocp/5.0.3/openshift-client-src.tar.gz"
   # This project employs synchronized versioning so the sha256 may not change on version bumps
-  sha256 "58e63e4aaf8059b7c9edb28570eba1f105ce3c15897d3a4bb4bb7d7c1a3a730e"
+  sha256 "6acdaff67c91809f3b6bcd79d60b1c9cc658454b1ffd94420af47891e067763d"
   license "Apache-2.0"
   head "https://github.com/openshift/oc.git", shallow: false, branch: "main"
 
@@ -13,8 +13,12 @@ class OpenshiftCli < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 cellar: :any_skip_relocation, sequoia: "41458c834dbb8f75d558ac896ddcfc6b4317c4e7a041ab4be57ad1f0b9573eed"
+    manifest_sha256 "f439b6605847113fc39c8f227cc1b6ebf150dfe8f756c35399bddaf1e3346901"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "b15ed1338f0316ab25f24d15f180b60447574a982f4907ba78db7f7ac1e1c267"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "8d2317b7cb988d046958e65741aacc233d613d3a957b7de9a3840ae4c11acd8e"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "2b310e7614e2d8ea4ac14ba5efd708d82ef024ef517f46f9956d2f2e23668443"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "be0ee9580c9a55fe16799fd3f1eb7f35f5b2a1ec9945236a682d4ddabe5a7ffa"
+    sha256 cellar: :any,                 x86_64_linux:      "adc6856fe37bc1c3b5c01da1076ee377833a0164324420d8bf05322ffbfc5096"
   end
 
   depends_on "go" => :build

@@ -1,8 +1,8 @@
 class Tfswitch < Formula
   desc "Command-line tool to switch between Terraform versions"
   homepage "https://tfswitch.warrensbox.com"
-  url "https://github.com/warrensbox/terraform-switcher/archive/refs/tags/v1.20.0.tar.gz"
-  sha256 "9cc776761add1d3a07f55db5ae0e53834341ec7b1ae8ec2dfa4e748907350761"
+  url "https://github.com/warrensbox/terraform-switcher/archive/refs/tags/v1.21.0.tar.gz"
+  sha256 "d439d200b2ba3c2477da073a1de6e8103efb8740cdab9d7eb0ec5c70dc697a56"
   license "MIT"
   head "https://github.com/warrensbox/terraform-switcher.git", branch: "master"
 
@@ -12,8 +12,12 @@ class Tfswitch < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
-    sha256 cellar: :any_skip_relocation, sequoia: "81fdb839325c2a563a81ebf03b1156ccf2e4fdd7862c66a9f10a25a3d36992b1"
+    manifest_sha256 "d3585d6829aaf242ed26880e8419f2e820c3fd02275bacd4505269f676e91451"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "979430fc9af800b465ae15a026decfe418a4162dea89d83faa45148b52df37b0"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "979430fc9af800b465ae15a026decfe418a4162dea89d83faa45148b52df37b0"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "979430fc9af800b465ae15a026decfe418a4162dea89d83faa45148b52df37b0"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "7b3e914535587b8986db1dcfab0d988dc44eee8fc24df6a888cbfbfd09b9bf79"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "414c022bf60956fb072cc036de67a42d427532f9380a19c1cc2ba6f631e5fa09"
   end
 
   depends_on "go" => :build

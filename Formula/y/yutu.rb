@@ -1,8 +1,8 @@
 class Yutu < Formula
   desc "CLI, MCP server, and AI agent to automate YouTube workflows"
   homepage "https://yutu.ifor.dev"
-  url "https://github.com/eat-pray-ai/yutu/archive/refs/tags/v0.11.1.tar.gz"
-  sha256 "ed7606328bd4012d50417f4611076d9a908f07f4d3e5e7f81d032301d21aeda6"
+  url "https://github.com/eat-pray-ai/yutu/archive/refs/tags/v0.11.2.tar.gz"
+  sha256 "2c1088514bc5944ad7803a8bdc92734a85c493daddc9e5d4986954e0768de80e"
   license "Apache-2.0"
   head "https://github.com/eat-pray-ai/yutu.git", branch: "main"
 
@@ -12,8 +12,12 @@ class Yutu < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 cellar: :any_skip_relocation, sequoia: "c1b567fae43439df76d094ef6b6364770930143aa3552631b8b190c78224ed8c"
+    manifest_sha256 "ed921f44a56bc76ce7a9a17a3821eff7d5b098a5d6241a9971df2899b10e657a"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "f992925f5f1b861ded6b6f84c0250ed31102ef625ac022a00412082f3d469dad"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "f992925f5f1b861ded6b6f84c0250ed31102ef625ac022a00412082f3d469dad"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "f992925f5f1b861ded6b6f84c0250ed31102ef625ac022a00412082f3d469dad"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "ac89c2f3ecd3d4a5b6b8003e7f980c4ff5bf1cca8eca47e2cbc959c943d2374e"
+    sha256 cellar: :any,                 x86_64_linux:      "40d6d7fb0f26dfb7f6fee6f5c7748bc8c691abd7ba7b98cd73bf749521fc735e"
   end
 
   depends_on "go" => :build

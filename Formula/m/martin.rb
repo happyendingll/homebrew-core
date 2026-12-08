@@ -1,8 +1,8 @@
 class Martin < Formula
   desc "Blazing fast tile server, tile generation, and mbtiles tooling"
   homepage "https://martin.maplibre.org"
-  url "https://github.com/maplibre/martin/archive/refs/tags/martin-v2.0.0.tar.gz"
-  sha256 "f1db204f2428bf035368ae5f48635b482b3c809e6c6b522e19e0fa8d9d620845"
+  url "https://github.com/maplibre/martin/archive/refs/tags/martin-v2.1.0.tar.gz"
+  sha256 "41e42622c690ef411080faeeb5d9e6a3c85dbbfcafa520ad27e6e6b26d7a3724"
   license any_of: ["Apache-2.0", "MIT"]
 
   # There can be a notable gap between when a version is tagged and a
@@ -15,8 +15,12 @@ class Martin < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any_skip_relocation, sequoia: "906f34bf9bbcd4bb7e2305dfcddfdb559d6152854ab2b984b336118fdca3fd47"
+    manifest_sha256 "d74ff26c2351d8bda447c9d81fdc54228675bbebbbf2fe7117ebd61699e5d5dd"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "f418c254b1b48deb8afc842a7c502aac0c02d6508a28c18e115ac42fd6375e92"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "492a481913eb42ef8b2c56da4f3e80cd9afb60e31476453eea2d87e010830550"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "8f03780b4416a576ed89a43d0140196e52b65d8c61d9387818e88e8c6e7596b9"
+    sha256 cellar: :any,                 arm64_linux:       "a87cfb3d40454a57a35e891e3bee5808ddce558d8319cc21e8c21ecaf4a956ee"
+    sha256 cellar: :any,                 x86_64_linux:      "589b27bd638c71656c80c1b962d32e26c95f1b5c2fe3e4f46c0494c1255f982d"
   end
 
   depends_on "node" => :build

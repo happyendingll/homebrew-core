@@ -1,16 +1,20 @@
 class Lefthook < Formula
   desc "Fast and powerful Git hooks manager for any type of projects"
   homepage "https://github.com/evilmartians/lefthook"
-  url "https://github.com/evilmartians/lefthook/archive/refs/tags/v2.3.1.tar.gz"
-  sha256 "4e8d1a48f6b9a83693ce8c7c02b4eab84160a5c5483f9ed070a4d7a04899f074"
+  url "https://github.com/evilmartians/lefthook/archive/refs/tags/v2.3.2.tar.gz"
+  sha256 "bf5d73e74d0e6fdfe0590581f90c98eee5510960db1151221317fccbe8e8e267"
   license "MIT"
   head "https://github.com/evilmartians/lefthook.git", branch: "master"
 
   no_autobump! because: :bumped_by_upstream
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any_skip_relocation, sequoia: "7b7254d3af312810ebf3df936a77c4855f2cf4d7fd669b0590e4e3f6f4b6a4fa"
+    manifest_sha256 "e1086576d36bd58cecdd9156dc5c30b13d7e64d05ff101969adf7c4e8e9c09a6"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "6928b04250b419034090ca405af1fb13c8b74207b0063f1515d925794bcf93c6"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "6928b04250b419034090ca405af1fb13c8b74207b0063f1515d925794bcf93c6"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "6928b04250b419034090ca405af1fb13c8b74207b0063f1515d925794bcf93c6"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "0f09da0f80a4ef3fb6493b999da65e70267a80a498f34f58ae6a779e4a621ea4"
+    sha256 cellar: :any,                 x86_64_linux:      "f5a5ee0755aad4dc67cba5cdca11bb67d2a70598f3f39b07a298373c349b89f9"
   end
 
   depends_on "go" => :build

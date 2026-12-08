@@ -1,14 +1,18 @@
 class Firefoxpwa < Formula
   desc "Tool to install, manage and use Progressive Web Apps in Mozilla Firefox"
   homepage "https://pwasforfirefox.filips.si/"
-  url "https://github.com/filips123/PWAsForFirefox/archive/refs/tags/v2.20.1.tar.gz"
-  sha256 "97ee2e61698f79629871b7eeca1d70c32ccfc68a49902b9ecd6da05b142bfe19"
+  url "https://github.com/filips123/PWAsForFirefox/archive/refs/tags/v2.21.0.tar.gz"
+  sha256 "de88cb61365d529c517de4fc41fe0e39a3635454b43ae9127ec936f9d6227b2d"
   license "MPL-2.0"
   head "https://github.com/filips123/PWAsForFirefox.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-2"
-    sha256 cellar: :any_skip_relocation, sequoia: "1321c1c9bd3a4b0b597f9e0ba1d92b24147390b35af6d8755ac34c9474c0fa51"
+    manifest_sha256 "b04a52ddcd8136745b3080782355506f8ba26c76f2baa1a7ff623501fcf92593"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "094570e1cb571d9c87087beb0a8f61b5401ca55791b6dbddbc1bc9454a4a495c"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "933e06e57aa94484c8bd46a5ad2d6926c8dd455fe4637af7cc8baef95b228967"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "3a9e3f61e7c5f6020d7bea93389cc5342ad07fca0bc23afae646caed3dcd860d"
+    sha256 cellar: :any,                 arm64_linux:       "1306c68723441a388781a847f46c88f0bdd9526930c7898dd73d50efb5267323"
+    sha256 cellar: :any,                 x86_64_linux:      "80c06513c947a2d106424d893f5672563da6643d4b1ab019a5ffed8ea6b34be7"
   end
 
   depends_on "pkgconf" => :build

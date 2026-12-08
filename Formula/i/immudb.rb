@@ -1,8 +1,8 @@
 class Immudb < Formula
   desc "Lightweight, high-speed immutable database"
   homepage "https://immudb.io/"
-  url "https://github.com/codenotary/immudb/archive/refs/tags/v1.12.2.tar.gz"
-  sha256 "67548f96d9b9a1c337a8b424a62c8d330694260b721ca31b98cee060b29773f1"
+  url "https://github.com/codenotary/immudb/archive/refs/tags/v1.12.3.tar.gz"
+  sha256 "f7ce7bfa0d941b8d3c98a36a3374af3fef42ed563678b17a94e0c3c6fdc248cf"
   license "Apache-2.0"
   head "https://github.com/codenotary/immudb.git", branch: "master"
 
@@ -12,8 +12,12 @@ class Immudb < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "c083522cb6c2e9d9dd072f11737d5e9aa2c1106ebf51da841b0cc78c1889ef96"
+    manifest_sha256 "c1558f8684b86529ac01a1fabbea8a3ca9b1bd9011462e91dfcbc5cd8501f441"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "8ffdaa8da0126778b6c7695f97f5331dddb63498144ea3645a6f702a657b614c"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "fcb8658143629e60fc34106477ee4e31edf04af036a081b8b402bcd53da15e94"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "26adf49f091bc51c3694ec1048a7c9a7d3d7c51277e713064471bd4b86e175b5"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "52dc5c7788e99dbf579d32073fadeefdbca91cf1208e73b3a8de17098cce7bad"
+    sha256 cellar: :any,                 x86_64_linux:      "825f3a1283c170981e2e5ac33884c1bc36ea57623a804b502030eafa977a10b5"
   end
 
   depends_on "go" => :build

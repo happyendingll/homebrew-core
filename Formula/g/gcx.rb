@@ -1,14 +1,18 @@
 class Gcx < Formula
   desc "CLI for managing Grafana Cloud resources"
   homepage "https://github.com/grafana/gcx"
-  url "https://github.com/grafana/gcx/archive/refs/tags/v1.9.1.tar.gz"
-  sha256 "a40ecede1c53ebc7b876456ea3d417cccc08b1adefb828f2587d7abb7402abc6"
+  url "https://github.com/grafana/gcx/archive/refs/tags/v1.10.0.tar.gz"
+  sha256 "e3f405927675e8e95c4bffc02e12a6c028457bb5ea860b40add307e949cfea67"
   license "Apache-2.0"
   head "https://github.com/grafana/gcx.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "a2422e15d266782ffff073359e2d657ca3abc785210c949451666b44af52dc4b"
+    manifest_sha256 "e81af801457be0ab4c63a8f0e0d9cd4890630dfe2ea009b2c377b754fc279da5"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "f419550246fd956860b5430c3f054781f4edd5fed464789c8ed98dd6422433c1"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "d4f15a6acb3d0b5e006559478c6af1e709f1a5f1aea01880d75b9f476488bbc1"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "458caf22422e247bf6b7a36753e55b14927919611173748d08a0724c656f478e"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "f53ce8f9921b3ab273e46f5b682cd059bfd39698a56a47935ac9e9df43b1ba56"
+    sha256 cellar: :any,                 x86_64_linux:      "26b81ebbdfcb55ce0692e3854b5e83ccb1fb06aa1f6cd7437edbd8bd7cb42b20"
   end
 
   depends_on "go" => :build
