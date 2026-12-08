@@ -7,12 +7,8 @@ class Dprint < Formula
   head "https://github.com/dprint/dprint.git", branch: "main"
 
   bottle do
-    manifest_sha256 "737baae4b945c3bd6c189b7bdfde4893eab0f10418fae9db0cf86e2cdb4c21de"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "636c4788326c62b36304801786d9e79294faee8454e9764f6bc05f93374ad4ba"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "54ded7dcbac31932dbe1ecc79cd4dcbeac41efd29a7b261141180d714f3b781c"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "df0c014dbaddf60e4dbb974d0a6031c39e58a1fd9aee6c6daa382d3991902f1e"
-    sha256 cellar: :any,                 arm64_linux:       "30a0711712bc76c5b34fd953391fd987b512044490c45207dab7dca0ef19eb22"
-    sha256 cellar: :any,                 x86_64_linux:      "b23a12c84b543f7ce122b063a5a8f92edda86dcb6d1b6b93a8d75e30cd080348"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "f87b4d28ef5558161f2c875a08b8d3c54b5a607f82280d1c5828123eb4f618ab"
   end
 
   depends_on "pkgconf" => :build

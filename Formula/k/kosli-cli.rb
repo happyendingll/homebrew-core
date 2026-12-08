@@ -12,12 +12,8 @@ class KosliCli < Formula
   end
 
   bottle do
-    manifest_sha256 "4a8de29e9cb4cc77fc1c1377667da35e141feb6ac18d53e8e2452d19a0bf7d31"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "6189fc0a72f179fe146288e815b1ab50e70f56b24157fbe426a3ba80cbfc4a82"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "c406e78f1d686c6e94fede2c72803bfc894c047597e8433067715634708cc513"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "ddd5be4dce233c9fcf6c777b745b3af0e57b9626201ca965e91fe3abc6384953"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "af3b21774c36e2a9e2d39e92d05a54136f5cc2d09e17b824412a66fedf75b431"
-    sha256 cellar: :any,                 x86_64_linux:      "cf5ced1bf66e1a6bf12d16ad223ecf7f829a175e3f5fcf65db67887a8475889c"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "a76cd733df817e94e19c1f2e0a649c6fc30883130b12933082e367e6914203fe"
   end
 
   depends_on "go" => :build

@@ -12,12 +12,8 @@ class Ioctl < Formula
   end
 
   bottle do
-    manifest_sha256 "0e27a1cedd77c647b93e2277bc8c99a3f6fbcfb70ebbf48e8e9ca7c7a818b296"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "d266b61334a45c52a22496392921fa2a199461a88cbaaac30b3759583432ccfe"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "90ad15014b8e27e64b5a33ef69af37e923f771ee212d6573887365b7635c2325"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "1f94aa6cb94f630134d5c9c4f974c5050790e71f4a3e2c436e20d67d68b967da"
-    sha256 cellar: :any,                 arm64_linux:       "bc71dbaf4d5053831d81c73eaee1ba064b045a77a965b013fd970b14296db992"
-    sha256 cellar: :any,                 x86_64_linux:      "22a28044df5e19f3e686fce948e6612c76bf0bc44dcfe1e9e86443517de57a3a"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "94bc6e96951ba129d51fd3d141e86ba6275d81908ca83dd16d7e3e6345b4a39e"
   end
 
   depends_on "go" => :build

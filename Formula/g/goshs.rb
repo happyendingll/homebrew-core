@@ -7,12 +7,8 @@ class Goshs < Formula
   head "https://github.com/goshs-labs/goshs.git", branch: "main"
 
   bottle do
-    manifest_sha256 "cecd83f3ddc82c606b23a1a1719921828c5cee3b1293184d2b05641b279b4d7a"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a2263fb80e2c911359d28b7b57e022054c990c25611a755ac2691eaa140491fa"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "a2263fb80e2c911359d28b7b57e022054c990c25611a755ac2691eaa140491fa"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "a2263fb80e2c911359d28b7b57e022054c990c25611a755ac2691eaa140491fa"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "48a624e45222e25599d8999ec334b5050c5c74eec18682d4516b5d1247d56037"
-    sha256 cellar: :any,                 x86_64_linux:      "51b18d0aacc8110646de3f4fd37b628d9a43e00a105afbacf9fd60a400f82792"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "7a4fc59e12427da3771d14dc8ad0411aa72552f2c9c0506465ed701070868a16"
   end
 
   depends_on "go" => :build

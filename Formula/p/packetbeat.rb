@@ -8,12 +8,8 @@ class Packetbeat < Formula
   head "https://github.com/elastic/beats.git", branch: "main"
 
   bottle do
-    manifest_sha256 "c0e5c8f41039d817a10960046f40750397afedbdc6d6d4b7087975ae47d4abeb"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "77f7e416f3ec5b1bea335f7e1aba0b47dc7e4e43b374e3dcae9875003aade105"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "f83b2539cb4c624dced2f076d696e6a673e718d11dcb9dd09b5b12346ad34b9a"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "d8dd5b533c5fda05268827b2d4461bce08993df516e5d7c8c46a81ad27f8d516"
-    sha256 cellar: :any,                 arm64_linux:       "3267e9e944bd94a8233daaef66b30d2a42de1b366eebedec1ff098871d09c38e"
-    sha256 cellar: :any,                 x86_64_linux:      "8aa7414d0fab69bf56bd9e6498e35046b64266b1730909cd04fcf629e73d0a79"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "c4ff6cb41a5d7d0e6a1977f2d048ac7bfd9d84e5a6f1aef534aefe9100726620"
   end
 
   depends_on "go" => :build

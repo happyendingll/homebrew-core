@@ -12,12 +12,8 @@ class Libical < Formula
   end
 
   bottle do
-    manifest_sha256 "09497b92c89276840ef9ba67f52842f57b7e3d185e993d44d90ab544fdef7f7a"
-    sha256 cellar: :any, arm64_golden_gate: "5607a71ad2f46c010ca2a4cb546fd8d08e0f33136b601ac6073c7c363105882e"
-    sha256 cellar: :any, arm64_tahoe:       "8ff6bd2f15462885aea5c975d1d3bd6a6e1f46b6084d81bb861e0cfcc4339d1f"
-    sha256 cellar: :any, arm64_sequoia:     "7aeb4d0bea445cac14877f108abaed9f0e23a274e093b7d24be388d152bbe3da"
-    sha256 cellar: :any, arm64_linux:       "e958db055c11fbd9dd35d671b2cc79ceef8f0229d37aedd39b171124a6330df4"
-    sha256 cellar: :any, x86_64_linux:      "d88f5db665b6847657cb749fb65abfd76675c63bb7357f54a35105ac418e96d1"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "f1adfaddf344b4191bf80bb3045d2047ad8418d2d10d02dedbce8eff4f8acdcc"
   end
 
   depends_on "cmake" => :build

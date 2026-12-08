@@ -12,12 +12,8 @@ class Jupyterlab < Formula
   compatibility_version 1
 
   bottle do
-    manifest_sha256 "158d09a40f0ac06cb6eafec78d67ba8114babcb8a59b641fb65353e9c3fa48bd"
-    sha256 cellar: :any, arm64_golden_gate: "f36110f56fbbbd27ba2feea061d3be4a38214772ba6df5aa35be979b9a0c3213"
-    sha256 cellar: :any, arm64_tahoe:       "7c014a899a63759309949b12de18d3ddf95ee7769bce8cfa8e503847cbe8cc22"
-    sha256 cellar: :any, arm64_sequoia:     "32be875ac2c799f237c93d4d0099a5ed9c6f8caafedf75044b9b494f5df3eaa2"
-    sha256 cellar: :any, arm64_linux:       "0a109ddefc1489c723286599c821c54b31db737e4b12ecf2af155c682ad2c337"
-    sha256 cellar: :any, x86_64_linux:      "6c3898518c3968bef13a7336b7e2978f79f605f87de95135df96584c9dfc9ac2"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "d3ea90d6f15b1aff10287b28bf33815931cb481d168c73b92c37c916efb1af08"
   end
 
   depends_on "cmake" => :build # for ipykernel

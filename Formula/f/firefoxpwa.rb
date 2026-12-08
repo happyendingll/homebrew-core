@@ -7,12 +7,8 @@ class Firefoxpwa < Formula
   head "https://github.com/filips123/PWAsForFirefox.git", branch: "main"
 
   bottle do
-    manifest_sha256 "b04a52ddcd8136745b3080782355506f8ba26c76f2baa1a7ff623501fcf92593"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "094570e1cb571d9c87087beb0a8f61b5401ca55791b6dbddbc1bc9454a4a495c"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "933e06e57aa94484c8bd46a5ad2d6926c8dd455fe4637af7cc8baef95b228967"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "3a9e3f61e7c5f6020d7bea93389cc5342ad07fca0bc23afae646caed3dcd860d"
-    sha256 cellar: :any,                 arm64_linux:       "1306c68723441a388781a847f46c88f0bdd9526930c7898dd73d50efb5267323"
-    sha256 cellar: :any,                 x86_64_linux:      "80c06513c947a2d106424d893f5672563da6643d4b1ab019a5ffed8ea6b34be7"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "9c4c9d9f3e6e797497d07003e4f5b57cea02d74970c67d848de67d0d22f16b35"
   end
 
   depends_on "pkgconf" => :build

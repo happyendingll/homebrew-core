@@ -10,12 +10,8 @@ class Filebeat < Formula
   head "https://github.com/elastic/beats.git", branch: "main"
 
   bottle do
-    manifest_sha256 "0f541ae4ebe207d9a4754e9c81be8b7b375469d1e9b581cfcbcca25ee1865cce"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "f7ed63d13273f45e8dc064c09ff7fc3d6fe4f1a3179183db39182240542a946c"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "9d1996a70ea2cf99712f1d285e2bfe57aa4cc45dd2f11434a28d4ccf48511c24"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "c20afda8d119171ff1c9f356c29b6e957b57deab2201c76f0003d09a48b4fefb"
-    sha256 cellar: :any,                 arm64_linux:       "a4bcf8d3cf96dc7df4c85aa2f26505e309135bf8d33f49493af21106614d2576"
-    sha256 cellar: :any,                 x86_64_linux:      "31402afde6beccf08077db36784c68892a2a842848e4feb18e1dbb62d02db6e2"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "4bfc8d0414747252706d76ba87c516ea32b518222f2cf34a75159892e7b75d6b"
   end
 
   depends_on "go" => :build

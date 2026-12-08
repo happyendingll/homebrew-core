@@ -7,12 +7,8 @@ class Camlpdf < Formula
   compatibility_version 1
 
   bottle do
-    manifest_sha256 "421b4fc327d653def68a2c8888c1c41ba8a9c491cf0677addfc0e13a05c1e1f0"
-    sha256 cellar: :any, arm64_golden_gate: "8bc6ba8989c40ad1b08b1605cb7a07a149b728aed42371ec9507f8635fe23b0d"
-    sha256 cellar: :any, arm64_tahoe:       "c0b0420b32080af825327a858f856b910323152d5cb12bed4860533084c37b32"
-    sha256 cellar: :any, arm64_sequoia:     "17a649bff475c32e2af07601960a19f0bcf4ffb5ac9a6707db5e234a9c994f79"
-    sha256 cellar: :any, arm64_linux:       "8c217ae82b231cbd44a6623fe6b5b24f40b968d4fa52cb66415782e4a2fd27cc"
-    sha256 cellar: :any, x86_64_linux:      "139fe9dd8f41edba50e0ac8753fc8c34bde01e3ec17de0077bac701331b94304"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "48e5191cd1916b8cd7ef89a18cca7051e234e084891e73563a35f94894d51146"
   end
 
   depends_on "ocaml-findlib" => :build

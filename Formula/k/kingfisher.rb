@@ -7,12 +7,8 @@ class Kingfisher < Formula
   compatibility_version 1
 
   bottle do
-    manifest_sha256 "9a3909eee1bd8f39a3aac714ed7880ae13666431ed046679d2d0cd0d80efd312"
-    sha256 cellar: :any, arm64_golden_gate: "fdc18098aa40f35a7a18d7e43c64929a3acb38b9eb24bed1218c53a80538bda9"
-    sha256 cellar: :any, arm64_tahoe:       "ad2e5542f801d040c5091bcd0fe92235d16fefd8970b02dacdf0476945c75b35"
-    sha256 cellar: :any, arm64_sequoia:     "538923183c124e6d473c766049dfd0f8ef24ca37d5a042ac7ae6ac0d60fcfc33"
-    sha256 cellar: :any, arm64_linux:       "e32bae408daf80199e719d180955029283dab6aa402c9efeed8f049fcad92331"
-    sha256 cellar: :any, x86_64_linux:      "a87a0f3c32481056131e1c1a20a2cd3dbdf2646e7a78c7721c163622d83aae4e"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "b841e3b24e0c388e7e6a1357b71ece68cd7dcb6ed5440468a8628402ddb2ce08"
   end
 
   depends_on "pkgconf" => :build

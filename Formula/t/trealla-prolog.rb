@@ -11,12 +11,8 @@ class TreallaProlog < Formula
   end
 
   bottle do
-    manifest_sha256 "1b31d2c2c7eaadecf9a440e75e220df9fbf8e0c94f62b4943e5b920fe346ea06"
-    sha256 arm64_golden_gate: "8517f2ed51b0292d46ce49423da81465a23aeca17eaee6808d459c862f864d25"
-    sha256 arm64_tahoe:       "8af46e9e2617b874870cf400262078941f153549827c8ff3d29ea9b8fba55e9e"
-    sha256 arm64_sequoia:     "194c329ffa5199e9fc22a2159602e43e4786d918831a77b5cd37d1477306cd30"
-    sha256 arm64_linux:       "325921f1edaa17b10a24d399d220de226752d59200522d8a714bf9bd1efbe88e"
-    sha256 x86_64_linux:      "2b70d5dd85252dcb54422415c9bc94264743bc3209c77231c534a6b12f22c4fa"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 sequoia: "a0f42491ae7722d4076de812a17fccc4cd3de6f140b581b10d632c9729cb2afa"
   end
 
   depends_on "openssl@4"

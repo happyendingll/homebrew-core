@@ -13,12 +13,8 @@ class Seaweedfs < Formula
   end
 
   bottle do
-    manifest_sha256 "aa84bcb289a62f48f06d3dab57d7a43fd3ca02724d689131149f446a30c7f676"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a8f0f6e06b0d0f1eeaa302737d16e7c777cc121c15b9cd83e8ab3889253a1eea"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "3317dde21c5fcf16fb519ce3b41b4fda0c0af6eddb7cdaa88b16249cb1b12788"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "a2f549ee564a229fd7d41ac2c1c026a875c2992de6c63419de6adfdf96456485"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "5707c89d93cd313711a10e4a67b038f0c227503a975fbd3f26b1af707950d11e"
-    sha256 cellar: :any,                 x86_64_linux:      "0eb5306f07330cfc86ec546ba6779a8a2b93d16142989d4995a128f01c5f894b"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "4f46d1f98291ca4ded4de8bcb6d965162eaf0ab9c4fd5b29e36007836280f9b4"
   end
 
   depends_on "go" => :build

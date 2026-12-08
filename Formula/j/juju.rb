@@ -8,12 +8,8 @@ class Juju < Formula
   head "https://github.com/juju/juju.git", branch: "main"
 
   bottle do
-    manifest_sha256 "fceb790df0dd9c4337f6b3217c170e6ab9dd74e759b72d9f02647a0179766ef0"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "9bca0aee25a51eaaf42834148e634e61912b7271c3c93d2d45eb8b876a288d8d"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "7f21cddbb231a9cdf0917ea4537415a0fe12591fb3b64870865ca33bcdc2f100"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "9c88972267cc8adf9b124dc34fa90436b3e9dbb2240cb04fbadb4f4462cf6ef6"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "c133f4d2a9a0c15fd220fb607dddc300deaab48a1e57317cd9b089d5a8b1d559"
-    sha256 cellar: :any,                 x86_64_linux:      "1af021fbad8b726501555cfa7c5e9c7565b89caa960dd57c75f82305de88e458"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "71147aeff11d5bdc35e6ae0d4b9a9ad7a1ebc2678f44c047b1a0ce8933203ad5"
   end
 
   depends_on "go" => :build

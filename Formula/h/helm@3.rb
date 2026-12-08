@@ -13,12 +13,8 @@ class HelmAT3 < Formula
   end
 
   bottle do
-    manifest_sha256 "f154a42a56bc34e6dedfe856035342ba3510acd6e7f939a64a9f1d1c4dcda56c"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "af44901a4bbd902ce538127bd364f3d850b9b4c69380079a147ac19b1519d0a7"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "af447102c37545cf85cee86e13d3f0bc31d5c5fa95d30c977deaf65424a8c71c"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "b5eacb53e46d6011e3b8559abbdfeaad95f1c5be6963aa60c5d3a88cc0008b0c"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "c282c5fe201a9833d168431e90ce6ecc4a4782d55c3f8b7c2b14fd531adcab53"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "92cdb21bff716af041b37125ca77edff53b7ce8bedb765d6841a1be026685200"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "3e30317a4a555cd6c37e9281d691a7636f0a24197c1c897bbe65e6c24ab4cf55"
   end
 
   keg_only :versioned_formula

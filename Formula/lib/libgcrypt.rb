@@ -12,12 +12,8 @@ class Libgcrypt < Formula
   end
 
   bottle do
-    manifest_sha256 "e92ad33407ae83516a945fa22f7b0f331230e7241b080ba6be056b1dda0880d6"
-    sha256 cellar: :any, arm64_golden_gate: "902143a4847c9e1b24fdfee18ca50b9b6a241eeeafeff04ce843b4fe2d2c3e00"
-    sha256 cellar: :any, arm64_tahoe:       "439c1b2d3e13be48b89cf3bc50237062c969f57265a0089cb91164fc9b12f7be"
-    sha256 cellar: :any, arm64_sequoia:     "452b70db44ac1f61bd517b583229a67d63c7c594ce272be6f728734a5d964ed4"
-    sha256 cellar: :any, arm64_linux:       "34cdd8aa6c33f6619c1673a70cd3d01b8629f2b7ef4ff3e7df282c806069fed0"
-    sha256 cellar: :any, x86_64_linux:      "2c9fe47503c3f0e2833cbf5f33ab93fb051098360e1da6cf9902ca40f9084937"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "c2b9ec48b361c708c64067ea65ec8a665db21afb54dba50155251f5ece437bcc"
   end
 
   depends_on "libgpg-error"

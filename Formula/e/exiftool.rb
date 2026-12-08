@@ -19,12 +19,8 @@ class Exiftool < Formula
   end
 
   bottle do
-    manifest_sha256 "911928b63e8ca6f4d3f2c7802d19a0df9da1e05c5861eaf06f53d9e44ec89908"
-    sha256 cellar: :any, arm64_golden_gate: "716603536da16ae0c0785318d20aaa2f40e3fed36debbf6421d8767ce6189899"
-    sha256 cellar: :any, arm64_tahoe:       "792e4ffeca22e115bc90f5f3a9ee6817c349e922286161463a047016fb460430"
-    sha256 cellar: :any, arm64_sequoia:     "c3d6377bb5fa6dfe10e4dc0917e96816fb1656e4314c5f1a894e6f6dcedc6577"
-    sha256 cellar: :any, arm64_linux:       "f0ce2796e15bcec5e8e20fad00707cc83be694019f7605057415624e9a91dbf5"
-    sha256 cellar: :any, x86_64_linux:      "afaf130d61eb86c2c2fbada6916a7e612cac49a9bae18197867aa3e4c9dc4f15"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "223281772e4fa2d4f06785457af23d96d812a32ce8478b637d7f598b58b89442"
   end
 
   depends_on "brotli"

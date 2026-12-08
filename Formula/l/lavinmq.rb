@@ -7,12 +7,8 @@ class Lavinmq < Formula
   head "https://github.com/cloudamqp/lavinmq.git", branch: "main"
 
   bottle do
-    manifest_sha256 "1438de647ce06258ff8ea58368492d1152e8cc9e522324345fce373cb3e307a4"
-    sha256 cellar: :any, arm64_golden_gate: "c0a2ab8d64d102d273f17c56f71577266e1bae5145ae745cc1e7762db70da776"
-    sha256 cellar: :any, arm64_tahoe:       "5eb2c8cba887a1114c59244c91a867db7ce661db38262a9b178efcc9763b7da1"
-    sha256 cellar: :any, arm64_sequoia:     "fc3411cff6330ea59948fee483507305a039f0b54e11a05a09365adc82c153a8"
-    sha256 cellar: :any, arm64_linux:       "602691696d6d06145dba1afdea700d07c6e4a674f2df9bbc9929e26e651f2113"
-    sha256 cellar: :any, x86_64_linux:      "5bb294854eae495be727fbc182acee2a5d74c10141d9d66a235ccf6831aef7ef"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "82d53cdcbe07762efb2a58c324ed57a7002d60272f6dcd639a2ff15329f76caf"
   end
 
   depends_on "crystal" => :build

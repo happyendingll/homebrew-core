@@ -6,12 +6,8 @@ class Sylph < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "57ee4074e4e02e3c7b6d4066939d2097be4141ded27dabc876d2948cb1a2d7f2"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "ef66d364a7cac14533307288286aa1cab09d827ae23cfe20a7b8e7779fa6cb7d"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "bfae85f0877628ca38706e6abf2748d36cb260d3924e1cbf2c36e2ccb29e6a97"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "f6224d7f424be70986164e227b301aa8df1d7a246d6e2767bd64e0177e37f074"
-    sha256 cellar: :any,                 arm64_linux:       "0b83f2559d4e2235501508bfd080872045b861828b8fa583f2f78bccb6c34487"
-    sha256 cellar: :any,                 x86_64_linux:      "d7526daea620e23aeee5f968cb5f31da20513650ddca9a3756bf3f9af90edb69"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "a1f4eb24cb7c834a7d151d84f0bc4cf7df2d81850e3e7fe7a1b7e9037d2d7528"
   end
 
   depends_on "cmake" => :build

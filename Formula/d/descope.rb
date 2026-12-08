@@ -7,12 +7,8 @@ class Descope < Formula
   head "https://github.com/descope/descopecli.git", branch: "main"
 
   bottle do
-    manifest_sha256 "bd3ef244c959cdf01b9a18044c490b67fd93b25032e68fcb5ae41cf6292a773e"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "489737648bd475088fdcce8404569e0e793b2e22c746270766cac063b427288e"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "489737648bd475088fdcce8404569e0e793b2e22c746270766cac063b427288e"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "489737648bd475088fdcce8404569e0e793b2e22c746270766cac063b427288e"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "eba808ada4f69804e5932fd0f00050b9d24d1da18164765c33c884dd1bdfd16e"
-    sha256 cellar: :any,                 x86_64_linux:      "10d0cf75cbb4289a62309b17517981347c8e753ac5ac37b367fd10f369649edf"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "b7364fd97676c3828c2f5ba6ab37ff1922bab56d3b9ef84ab11418f5b56640ff"
   end
 
   depends_on "go" => :build

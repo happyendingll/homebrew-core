@@ -11,12 +11,8 @@ class Libplctag < Formula
   end
 
   bottle do
-    manifest_sha256 "6f0ba3a0ae4a95e5c908547fb530d9a215c59534ab852b23e0dc3b82b8bf6bcb"
-    sha256 cellar: :any, arm64_golden_gate: "f7cc2e1032bd267ba735d6c680b7e6f5ffddc16d8fb14f039383cd7808198c39"
-    sha256 cellar: :any, arm64_tahoe:       "a1a4777648a9cdf79275419b2275e6bf9dc0c89ae2d4269f1349da1401b29e1e"
-    sha256 cellar: :any, arm64_sequoia:     "c4491a38a9ed5948585b72910083c5581482f3fc9fbf0b701e72a5eb148494df"
-    sha256 cellar: :any, arm64_linux:       "8a3df8cdfd65ccf82335ffab36d39f80eab411938db50740f20f85c14a06cdf0"
-    sha256 cellar: :any, x86_64_linux:      "fe653c423dab9cb810b19a3a095e355344904264fe42585e4db9ec8e98e37a8f"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "6c69627ac65c1205a76989604a8a73c3cd9fbce2d0c0c9367c06838e6c2fe3ec"
   end
 
   depends_on "cmake" => :build

@@ -18,12 +18,8 @@ class CurlImpersonate < Formula
   compatibility_version 1
 
   bottle do
-    manifest_sha256 "506844f63b96e0856e83a9745f07cd375589978140d7dc973b78e7354d5d7f6f"
-    sha256 arm64_golden_gate: "43cd9ee69cf1bff54d5053a71911bb3b7abf728fe21576eaaa16f9b6acc9798c"
-    sha256 arm64_tahoe:       "89e7c4df625c8626845f9ad7f7f4873700d015a6a8084f0a76eab3cab6e04dfd"
-    sha256 arm64_sequoia:     "ca208d8018daeebc4b5fca1fd2dc055614d774f3e4c8f7c8ebd6e224f9231433"
-    sha256 arm64_linux:       "e0597c912359eb0b0345da5fa8201012a395ee3b30eaa4cc6a234a208cb853bd"
-    sha256 x86_64_linux:      "0f7e5cae89ae7c22ebea3f8e0d88ec8f46e15d987fa851244ae72e9da60a4f12"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "adb3ecd6223f6de1478fcc7336889dfddd9086c5d4cdf73e82c6594711cb15f8"
   end
 
   depends_on "cmake" => :build

@@ -6,12 +6,8 @@ class Kata < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "3ab38b11e40b1ed1105774023632dad46e93d9a26a7ba090932e003e1a07dad8"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "d8ba8f9ccbd6a0cebbc8b8779e28ee62d4d76cec8ac00f95a691707a65ee15be"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "d8ba8f9ccbd6a0cebbc8b8779e28ee62d4d76cec8ac00f95a691707a65ee15be"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "d8ba8f9ccbd6a0cebbc8b8779e28ee62d4d76cec8ac00f95a691707a65ee15be"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "75286db565754e31a22ad581a1abfeaa8d479c92d1aa00f5a5dee9b12902969d"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "67042bc13901ffe8b4d4f6ab70a17c047e3b5128f651fa91826b86e3cc14b675"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "6085890cdcd4ea4043cfd81ad7cfcea32fb330e8f55fdb4c4d6d21fd433b95b9"
   end
 
   depends_on "go" => :build

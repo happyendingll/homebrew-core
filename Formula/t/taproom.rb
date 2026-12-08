@@ -7,12 +7,8 @@ class Taproom < Formula
   head "https://github.com/hzqtc/taproom.git", branch: "main"
 
   bottle do
-    manifest_sha256 "3bd372aef8cc74f5eb301264e953b244a47ad16360a3e78f0665957f1cba7642"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "dd85a0f11e1e3a2d529b6c7486ac7696a1826a808917d098322d9171a04fbe19"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "dd85a0f11e1e3a2d529b6c7486ac7696a1826a808917d098322d9171a04fbe19"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "dd85a0f11e1e3a2d529b6c7486ac7696a1826a808917d098322d9171a04fbe19"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "4fa00cc41f0bfc63d1ea34fa4aa12cd246c09020ef16fd674f665929e85727ef"
-    sha256 cellar: :any,                 x86_64_linux:      "6eabb414b08406c2ad14e4b4e4c1b7961216262ffccbe5473bc050db81556f65"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "869aac073210b10c121d84336f6b946d696242ef39e7089117b679ee75971f0a"
   end
 
   depends_on "go" => :build

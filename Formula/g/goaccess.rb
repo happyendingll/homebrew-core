@@ -11,12 +11,8 @@ class Goaccess < Formula
   end
 
   bottle do
-    manifest_sha256 "1675e0fb46acb73d8a0f85ab9f504a5e25d20435658d9629661e25e170367dc5"
-    sha256 arm64_golden_gate: "66c64f018680313ad9758dc56ff73d8f9767a9c22a454b80397fc923eed71eaa"
-    sha256 arm64_tahoe:       "78290245830cad1a1c0cb46746c990027fb68df669f44f5c1779105428fe11f0"
-    sha256 arm64_sequoia:     "b69648df4014f490ca81587814fd3835d5455c40de329179a95dd256f2e9c426"
-    sha256 arm64_linux:       "485ff238c66309794a5f9a6192d290f1b9e8e4b2ed1840f275d502f7b8097422"
-    sha256 x86_64_linux:      "0153eae97a720d00d3a74f7667fdf0c8a9b2930e99aa38d1d3fdd651492b30c3"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 sequoia: "efe2fe369e06971ae4fc68d9606c3f4910b0315466e349b57284bb1b3f332933"
   end
 
   head do

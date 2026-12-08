@@ -7,12 +7,8 @@ class Swiftformat < Formula
   head "https://github.com/nicklockwood/SwiftFormat.git", branch: "develop"
 
   bottle do
-    manifest_sha256 "db1c9a9279d6f0a0870204a0a02d10da5e3308a8b281406460966e56d093a88f"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "e766a1d97c9071211828db50f5cca39e0e1b786c533561ff79a18bcf6ab68715"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "736a89648f733dfa4d6f631d9d1741e86f2dbf8b5abad0ebc730df61f5f707b6"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "bc604cbad6a043f2da667e2b15cebb87b1e939fe6363867b5dcc1d1c33ffdcab"
-    sha256 cellar: :any,                 arm64_linux:       "8de5a9a2a252786cfe8b9eb5fd7311e380caff1b95fcf835eca9b64a5c60fe6b"
-    sha256 cellar: :any,                 x86_64_linux:      "68920a8abc925c389f1873c6a39759ccff3bd6bbddb7e2c6470869d71fb14163"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "03e2dac0a166c4c9df660c01500063354cf63e3aa9751c0fb8c7fd382d853982"
   end
 
   uses_from_macos "swift" => :build

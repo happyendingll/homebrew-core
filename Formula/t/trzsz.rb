@@ -8,12 +8,8 @@ class Trzsz < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "a3b1c27415a084c0e479573dc97af0b71e7ca4d1be0fb8c35470d10753e5b915"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "119c46b5e0526f9dfe1a29db59e317e3479a6f4992906ecb4c162b3b09506a7f"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "8d1fe94101e2412a373ebad8beffce0cb51ec4d3c130853a0ca0d4788690a9c3"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "0100f54b432e0463b040d8650e74f555138e361ba8dd9e33d43e0b7ee782487a"
-    sha256 cellar: :any,                 arm64_linux:       "642aa32d1b72d27b653bd4f7c050321a2ca59709a5fc8495afc6bab7dc4f1d19"
-    sha256 cellar: :any,                 x86_64_linux:      "a9e9000c24ab65cdbfa47a8108749ce4fe8dfd7b6cd582c42868634c514affc1"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "b71c8aa219976c087a8471ac5cd51da9a5b8aa5b2d77142f62f8243270763bba"
   end
 
   depends_on "python@3.15"

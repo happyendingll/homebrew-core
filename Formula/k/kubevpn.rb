@@ -7,12 +7,8 @@ class Kubevpn < Formula
   head "https://github.com/kubenetworks/kubevpn.git", branch: "master"
 
   bottle do
-    manifest_sha256 "73cc3dff8ec8927ca0f51278e54540e929cd02434f9d10ada0a970465bd22295"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "82dc697d4edcf3cb2803b224d2c22926bfd0ff26e745acc6c7afd51475508db8"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "e89221ff214012bdfdb345341564b6785f64619541bf0a220799edb6c3dc50f4"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "af712d135d86bcd3b973d54c78284c0f7b6a93cbf0cf605f274580378ba7dbe4"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "16d3653841e96e26b7f491a7149183c121d0978cbe494f60dc8a87593d260774"
-    sha256 cellar: :any,                 x86_64_linux:      "87eed99ac61ec979926387b5ae74d74b9f3f12b1d52cb38dd2b102bf373ce058"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "ef6efdb0aa11ceeec1cda81ef86eda5f11be8e148173d5ca9e22badd5b95b9cd"
   end
 
   depends_on "go" => :build

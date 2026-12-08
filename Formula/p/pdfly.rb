@@ -8,12 +8,8 @@ class Pdfly < Formula
   license "BSD-3-Clause"
 
   bottle do
-    manifest_sha256 "2d3cba71256f4df115d29a9f48c623769de20b86f5504c6cf3fa1a06f963c847"
-    sha256 cellar: :any, arm64_golden_gate: "89e6e6aa25dfc220d6fae577a974049bca4a26e9b8818df29f961bbe3615eb65"
-    sha256 cellar: :any, arm64_tahoe:       "a602cb20e35319bf14a6e8acd92f4023f4e9a80c4984a3ac1cd8b2fc12b1c8ee"
-    sha256 cellar: :any, arm64_sequoia:     "0818467690aa5d945a38df437d1ecf6f456b80a00e49706d187dc0c21bc5cc00"
-    sha256 cellar: :any, arm64_linux:       "ce50cf49cfa2dc82c05b14d3d98501c3170ee2c1fd427094c64cb89d15f67107"
-    sha256 cellar: :any, x86_64_linux:      "d779f36bf83699e2eeb3c5cf3e20b64526f3d85f35d72f436d490ab4dabf5505"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "4284071ebcd708a6e8af517b39cb1554318cdfa41dacc891d05688e036aef2cc"
   end
 
   # `pkgconf` and `rust` are for bcrypt

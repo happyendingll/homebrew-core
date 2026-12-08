@@ -21,12 +21,8 @@ class Vim < Formula
   end
 
   bottle do
-    manifest_sha256 "31502e8b5f4d54f1c98c0d6ff049a4a45574fdc427ce98a9208d661b0a294c2b"
-    sha256 arm64_golden_gate: "dae4b8a702319c8f2764e90f71a347daa9bcd74993fe933bc02fe8038cccc75b"
-    sha256 arm64_tahoe:       "8558ce71b6c041ff48de4002ac619f2c1973c9e47d6f5df564f34d83fc5675b1"
-    sha256 arm64_sequoia:     "26e49b86c695da80bb555d6717f735d4e621e59f5a9fa85f81e69d12cc9c5a73"
-    sha256 arm64_linux:       "3820ba47905d7246d50474b6177f8461577cbde3e910adcaca0fdef54622e555"
-    sha256 x86_64_linux:      "9fd05927b489e2cba9622072057a6439cf70a7faf08cdec0d83029c280d71fae"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 sequoia: "97086da8632ffba031230911a68be71c5b52b7d339a9faf08b83df8a57e46655"
   end
 
   depends_on "gettext" => :build

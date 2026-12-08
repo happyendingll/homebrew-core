@@ -7,12 +7,8 @@ class Gf < Formula
   head "https://github.com/gogf/gf.git", branch: "master"
 
   bottle do
-    manifest_sha256 "f846da89bd0aac729622cd0f80cd76dcd40dee4d219ee6866ac04353666d5e92"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a0103b50e0ae719b40ef17a1bede4957802ed01514d16f083f1411425c0b02b6"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "a0103b50e0ae719b40ef17a1bede4957802ed01514d16f083f1411425c0b02b6"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "a0103b50e0ae719b40ef17a1bede4957802ed01514d16f083f1411425c0b02b6"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "1837c074498aa2bad2790bc4a9d759dea705cff1e833947f02e26eb5ba860db5"
-    sha256 cellar: :any,                 x86_64_linux:      "9c429a5504ffcdca3ea8a8533ed8b4a3d3337f2aa5eff9000e45588e68062fb6"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "3488a671815a0e96e5cb0df6aa2e883043e56dda6276ae5187ba1a67cdfec6c1"
   end
 
   depends_on "go" => [:build, :test]

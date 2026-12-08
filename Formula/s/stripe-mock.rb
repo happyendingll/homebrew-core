@@ -6,12 +6,8 @@ class StripeMock < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "67b2b8958f3bf5998cfa07a43103fbf24e762ccaf56c6b189e07943d75755324"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a341f875f42f72951d1452926f1b4a9249ca60b7482c1c94269e705b6f6f4aa0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "a341f875f42f72951d1452926f1b4a9249ca60b7482c1c94269e705b6f6f4aa0"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "a341f875f42f72951d1452926f1b4a9249ca60b7482c1c94269e705b6f6f4aa0"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "271f4dbdb3ea71da7ed880e038784d932b9965e9dec72beb8abbc856af330c88"
-    sha256 cellar: :any,                 x86_64_linux:      "eb47023f8400ef4c03a6ac393a0a3033d17af4b937e97ef32999183aa6ffa72f"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "f0d3bb0e8e39697eee9cafa030b7aee42b8052270ca6aa07e19cf2bfb1ac5f3e"
   end
 
   depends_on "go" => :build

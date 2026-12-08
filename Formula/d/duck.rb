@@ -15,12 +15,8 @@ class Duck < Formula
   no_autobump! because: :incompatible_version_format
 
   bottle do
-    manifest_sha256 "7a04c725b78822422d008f24ecebb339696915bd50974a8eee7cfa0a12995e67"
-    sha256 cellar: :any, arm64_golden_gate: "9c621c590ed681efb4b04611c38bea956188c41ac98c52e2a8656c4a576940c8"
-    sha256 cellar: :any, arm64_tahoe:       "4788f4c18971e3c2f4faa78033968e682cdcde58d7ea231ea760e53549a1ef44"
-    sha256 cellar: :any, arm64_sequoia:     "c3bf3ef4d2989a21302e7970fd6ae2036a81ab8b120613eb47f6b44b52a59fef"
-    sha256 cellar: :any, arm64_linux:       "c4f08a754662f86980174bf2044732df6f0f03f3d152380f41a80115096e83db"
-    sha256 cellar: :any, x86_64_linux:      "b29c69145a7a5a12001cf77efe0050d2c5944d37c221f5d639d2cbcb28da779a"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "08b8925081f60fce54387a2050815d5ba619044d83744c6e3ebfedb30038793a"
   end
 
   depends_on "ant" => :build

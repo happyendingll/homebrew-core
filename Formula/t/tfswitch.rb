@@ -12,12 +12,8 @@ class Tfswitch < Formula
   end
 
   bottle do
-    manifest_sha256 "d3585d6829aaf242ed26880e8419f2e820c3fd02275bacd4505269f676e91451"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "979430fc9af800b465ae15a026decfe418a4162dea89d83faa45148b52df37b0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "979430fc9af800b465ae15a026decfe418a4162dea89d83faa45148b52df37b0"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "979430fc9af800b465ae15a026decfe418a4162dea89d83faa45148b52df37b0"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "7b3e914535587b8986db1dcfab0d988dc44eee8fc24df6a888cbfbfd09b9bf79"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "414c022bf60956fb072cc036de67a42d427532f9380a19c1cc2ba6f631e5fa09"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "3f73cdf7d12f1dc291a6ab67648a5c9e4007e9d0d7efc19dec910a2c057772bf"
   end
 
   depends_on "go" => :build

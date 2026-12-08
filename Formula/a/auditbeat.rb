@@ -8,12 +8,8 @@ class Auditbeat < Formula
   head "https://github.com/elastic/beats.git", branch: "main"
 
   bottle do
-    manifest_sha256 "0b9ce61b16a207488514cffdd49b324dd9b84aab5c57170c89c2aa269c12950d"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "79710f647a603f5f1b54a9ffd1c8003c1ac5ceb88f8cc524aa07392c91096149"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "da47d5880adacf54ed9b0e476bbc385a559d8191b4bff2382a02c82d29bdb0e6"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "778d4f565a3df3efa47ce025b6582ac8530cd10c857710598483108cc1281b87"
-    sha256 cellar: :any,                 arm64_linux:       "ca6ee4389e772fe084fd613c238f2d8ca29286220ecd66ca58f713f58577b4be"
-    sha256 cellar: :any,                 x86_64_linux:      "87802c19e33f3183b3433a6649c0bedc53d5f1682767f898089db12bdad982ff"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "629cdb42bffa45ffda85b15475649456ad1aaa96fb0327efc99a8b154478666d"
   end
 
   depends_on "go" => :build

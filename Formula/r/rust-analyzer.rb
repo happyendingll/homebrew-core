@@ -8,12 +8,8 @@ class RustAnalyzer < Formula
   compatibility_version 1
 
   bottle do
-    manifest_sha256 "638b636e34a38f521bb33a86c94e1d31b9bd888292b3775fcb87bae6cca584e7"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "d3f7f2f04e4e8962ce6b2c1769438e351e954f950a94ae141d4fa1a4e9f68156"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "3e87b8fc510d439383d3931cceaa21837ebce403aeefc818e0ba73712d70509d"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "354d1dcc7a17e025921e5e3877f35ba080ade0fc59b02f1c6d7160a579bccecf"
-    sha256 cellar: :any,                 arm64_linux:       "97dbcfc8040f28e0b5708922746a3391123eccff9a326ea91e875ce1a2fdd2e2"
-    sha256 cellar: :any,                 x86_64_linux:      "e31d5479545f2a9bc5b795de28fadf2e18a2115ef6762bffcae81499b53662ab"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "181b783730ffc58534ce531df39a1980045e5e10e89a845207ce21088476deee"
   end
 
   depends_on "rust" => :build

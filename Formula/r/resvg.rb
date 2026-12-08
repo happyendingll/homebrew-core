@@ -8,12 +8,8 @@ class Resvg < Formula
   head "https://github.com/linebender/resvg.git", branch: "main"
 
   bottle do
-    manifest_sha256 "4aca9e81ccecb5652b3b1539c4d7984aaed09b674880dbe9d2b1c6e3026822ca"
-    sha256 cellar: :any, arm64_golden_gate: "7de8b5c5b7b73d6f2a330b7d7483a39fe7f36d72358fc9972afc8497e6fa9d6a"
-    sha256 cellar: :any, arm64_tahoe:       "af74a8750f8cc43e8c625f36f104b375743c5a1f5022fc9739da4bcd163a8304"
-    sha256 cellar: :any, arm64_sequoia:     "dbb2d64f38a44c48818c67e1980184c39844b37f81f465986a671d30f1c11c06"
-    sha256 cellar: :any, arm64_linux:       "05615460fae26ab89895c245c4479d99d636b0da32be8bfd2748fcff8afbfd44"
-    sha256 cellar: :any, x86_64_linux:      "b53034316b4215cdd9029711dee5ae873827a15f34642ca32b56820a39b8ae29"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "635a759f985bf4e05124b375d78426b34ea770a39a2525aebc7ec0abf80790cb"
   end
 
   depends_on "cargo-c" => :build

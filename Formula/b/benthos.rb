@@ -7,12 +7,8 @@ class Benthos < Formula
   head "https://github.com/redpanda-data/benthos.git", branch: "main"
 
   bottle do
-    manifest_sha256 "ff903ff7220483e5894e000ce2de0e749597a8de5938b5a200058948be727442"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "093059e75c05e2968704bb56e92ac6dc98cdd56d924be9ab25902009e71f7404"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "093059e75c05e2968704bb56e92ac6dc98cdd56d924be9ab25902009e71f7404"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "093059e75c05e2968704bb56e92ac6dc98cdd56d924be9ab25902009e71f7404"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "ec495093828b947a227669087e333aa0b463b7e7aeb0bec803002b6799f8d0ef"
-    sha256 cellar: :any,                 x86_64_linux:      "487f75389609ef6c7e3638939e850d83af5476a0141c644fad970b6491d329f9"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "49bddc556c49d2d748c9cf434e17335d36fab49b6e78d590cbd9ef908b6a1d88"
   end
 
   depends_on "go" => :build

@@ -7,12 +7,8 @@ class Carapace < Formula
   head "https://github.com/carapace-sh/carapace-bin.git", branch: "master"
 
   bottle do
-    manifest_sha256 "361e24736cd97dc2a6e13b6f4aa5d81db3de470ae38586cb70df5a72916f8811"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "5bab2cd24b27e7d3a2e70a2acbceb54cf3828dc54a7eecc36917bb1685b14a02"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "5bab2cd24b27e7d3a2e70a2acbceb54cf3828dc54a7eecc36917bb1685b14a02"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "5bab2cd24b27e7d3a2e70a2acbceb54cf3828dc54a7eecc36917bb1685b14a02"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "16797d8e8927faa2f0dbadacc068d090d0c96f902181ed24963fb62329df9718"
-    sha256 cellar: :any,                 x86_64_linux:      "d2b9a14ae30882af6299e47c40360506585008c1acf3c529416d706249a0b9fb"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "c7132706534cc1ba8ebf4985c26ec26bed498846e0776bd7af224e7e7adb36ba"
   end
 
   depends_on "go" => :build

@@ -11,12 +11,8 @@ class Strongswan < Formula
   end
 
   bottle do
-    manifest_sha256 "e29800cd54609fe1e9ddfc1150fcb52e08c3b3a35d554ddb7117c1508ba01773"
-    sha256 arm64_golden_gate: "3e96b0f5b33368bd13424da7257299771b1ebf14e51e797c374cc8e866caf92b"
-    sha256 arm64_tahoe:       "cf9a84a7fbc9b97ae6ead8515ae3c3001fc86c30ac6b4fd912f27c8391a8d387"
-    sha256 arm64_sequoia:     "802d14105145d15a4b47ea666dfebf1fb59df72acb32d4844c644342c6b31cec"
-    sha256 arm64_linux:       "69354248f1acfa419a8c6c23bed1b8592da4ddfcb36257d2ddd400a30bd174b6"
-    sha256 x86_64_linux:      "14eb788a27cbb0b519583095e0881be02fdf3bfa90133ef082c9a9d327e78bf3"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 sequoia: "2aafac6212f84438a0714582ddc6854588b47b3c41c1d7295de848818ae364b7"
   end
 
   head do

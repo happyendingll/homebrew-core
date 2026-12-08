@@ -12,12 +12,8 @@ class Vfox < Formula
   end
 
   bottle do
-    manifest_sha256 "3b2cf1882d2db1a1440008402fbd198b5f338fb42096da58cf9faf999a18bcea"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "179d5c0498fc1e962eef8e020a3ecfd698798a3e52f1ad4026308739f50a509c"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "179f3758fa4e619c9b4621366d5a3a3ad2439cf4b394306a7ee3efdcc2f5352f"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "e75bd63368d825ebc5b56fb5a3b5d8e66d04fb60a317ab872b4377adfc96fcb0"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "e7c6ee3738708e906ed1248430d832448fa89cc1a1c79d2ad9686e7c7fbcc4d5"
-    sha256 cellar: :any,                 x86_64_linux:      "13d22e82683b817460b1cd1ab6d0a3e69d1f5fd022580e26ad13088c7328d6e5"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "6fa8f1b29e6102e98acd92ca1800334489983cf07b9e955b730574032fd0520f"
   end
 
   depends_on "go" => :build

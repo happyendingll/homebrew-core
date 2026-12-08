@@ -8,12 +8,8 @@ class Apprise < Formula
   license "BSD-3-Clause"
 
   bottle do
-    manifest_sha256 "7837a17a94803a59eb6b954707e067257f8576243873a8554c74226bca90afd6"
-    sha256 cellar: :any, arm64_golden_gate: "59a592a3461809b735712199dc95b6eb5e1eb2f48e7afc1a5abf764a890d65f1"
-    sha256 cellar: :any, arm64_tahoe:       "a7f3652b2d01a07a66aab84be38ebfc1ac0fc51c7c76c503ba9dfcebae23e226"
-    sha256 cellar: :any, arm64_sequoia:     "d8dbe31aede131050c9a1f3614c093258b44e47ef2269fa604c9934b689f130f"
-    sha256 cellar: :any, arm64_linux:       "f74c49eb7e48485e09ff0d76c150baac1248e800851c33c592c2fe39850fe155"
-    sha256 cellar: :any, x86_64_linux:      "52ede8127965ccd0dd9a093fe546ff2a8e1b59b6b74b8a48202405844df6b7c5"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "d54b99b79e052896b580db4c41cb45b0233e8db507c265362af258e4c9348d3a"
   end
 
   depends_on "certifi"

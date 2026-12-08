@@ -8,12 +8,8 @@ class KeepSorted < Formula
   head "https://github.com/google/keep-sorted.git", branch: "main"
 
   bottle do
-    manifest_sha256 "dc6a9f0ba6b4195a705109d92dc92a32ae867381c5645ccd204892c7c188c086"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "39eefa6070ae305c37bddcae23b6e361dadf0848b66414c4ff44256b99239a1a"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "39eefa6070ae305c37bddcae23b6e361dadf0848b66414c4ff44256b99239a1a"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "39eefa6070ae305c37bddcae23b6e361dadf0848b66414c4ff44256b99239a1a"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "d808c98a293d733a1c16521554a3973fc147e911c66670fc4edea2c6e9b6fc9c"
-    sha256 cellar: :any,                 x86_64_linux:      "5e92c70cf0038bb8edc70ec3e8f4e27471ea3012185bf1f7ea9870c33d276fde"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "bb9bf4dfd956d7d55eb609b3f981093204c7ea07b4016742a3ed9c0982064b72"
   end
 
   depends_on "go" => :build

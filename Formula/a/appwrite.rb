@@ -6,12 +6,8 @@ class Appwrite < Formula
   license "BSD-3-Clause"
 
   bottle do
-    manifest_sha256 "190037c1fe8ea0e10952da80c8936ec11e1cac60029c8bb34c0bd52131218c13"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "bfaed5abd55223731f658760422117bd8e68c5f11dc6ba88443885dcf343e987"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "bfaed5abd55223731f658760422117bd8e68c5f11dc6ba88443885dcf343e987"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "bfaed5abd55223731f658760422117bd8e68c5f11dc6ba88443885dcf343e987"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "fef49de115b08e6656a08fac8fe52182ad9f33524e1f0826a1deb9f2010dc76e"
-    sha256 cellar: :any,                 x86_64_linux:      "8ca3f4f88640066048c7087c6443e3820353ab25fcf54923127346829bd7210d"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "b24bef98c801a26e94e3059131200b868e7d2462e07311474a7fc7dacaf1528b"
   end
 
   depends_on "go" => :build

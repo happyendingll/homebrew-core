@@ -7,12 +7,8 @@ class Httpx < Formula
   head "https://github.com/projectdiscovery/httpx.git", branch: "dev"
 
   bottle do
-    manifest_sha256 "95edad3fc649e8abd935428b6afbe9335db1ffadaa1080f17d5145072145742d"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a4be0470f5a74b5b881d652d6091d03c20e8f4cfccda90ea2482e481752e7811"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "b566e3afd298b8c6cc60413f7400d92b8a0a647a2df72fa0251f0a37c33c829c"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "5f6e428beb90cd2ae3664f6d1d8e28361bb49f3943ff7338b261ca1db43303ae"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "7a67dd9e573d70e0475c4001be6c975c92825b5c9a31c239102d4cb344d70903"
-    sha256 cellar: :any,                 x86_64_linux:      "4d7eff1de22a6e60d3fd0ef9172e2de9b68accad4c525d7bbc9fde9d8b82e906"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "0ce5a0e05e3aa9f7837b923f3b7ecbaa2866cc36d6a7b526ad48a1e1f1c5843a"
   end
 
   depends_on "go" => :build

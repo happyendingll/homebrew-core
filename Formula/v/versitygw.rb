@@ -7,12 +7,8 @@ class Versitygw < Formula
   head "https://github.com/versity/versitygw.git", branch: "main"
 
   bottle do
-    manifest_sha256 "1dbb14c2c8af2d77b3bf24d43b6f30be34027ed1bddbda92fdee07d861e99a08"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "28b94614d0b933937877ee3f11edd31a659c0f5fccf478ac373d7ab669703493"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "be1169e0ef50e51f14e967be7e5751a4d2a221c0bd0096c2b1f87c4eabf855b6"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "e4724eaf89de01459818550c844f5723bafa79fb08dd8ccbaea321fcad9ff40a"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "7f0383a77902742869233d4d95077419c7688d2689dc686405ce4a97b288155a"
-    sha256 cellar: :any,                 x86_64_linux:      "b9c1d33743f91a9ec309d34dfe45dadd2a9462b1ce57961912a063b11e2bf3e7"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "ef4ca45bb6c2c426c88deefd9c2e63bb3f97e603b67c69f14a447457f70b9123"
   end
 
   depends_on "go" => :build

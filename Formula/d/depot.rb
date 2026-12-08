@@ -14,12 +14,8 @@ class Depot < Formula
   end
 
   bottle do
-    manifest_sha256 "fda3c26403061affb0c48c55f57020f2e19fc069c7cdaa75981372dde90f8aac"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "b1081c2b670a8a13d77e6b97a944219a722f1198f29797105fc809cc3952c54a"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "b1081c2b670a8a13d77e6b97a944219a722f1198f29797105fc809cc3952c54a"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "b1081c2b670a8a13d77e6b97a944219a722f1198f29797105fc809cc3952c54a"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "afa2e73e51f8943554fe5117182c997756e28524976a4c4679f80dae69c4e9af"
-    sha256 cellar: :any,                 x86_64_linux:      "a73a41eda6b30365f448f271ac347f9619623056d7acd29f2317afddec70ba2b"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "fcd349b5850632ef2fe5a38d074681396655a6b675cc26df3f802009aeae4861"
   end
 
   depends_on "go" => :build

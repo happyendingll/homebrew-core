@@ -7,12 +7,8 @@ class Doctl < Formula
   head "https://github.com/digitalocean/doctl.git", branch: "main"
 
   bottle do
-    manifest_sha256 "eee28f176a55962b2607993e3c40aea2748b18477377ce2e9102b7409ed4eecf"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "160bf967b517ff6c9459c00779fb35774f72557abfbd986ec5d9b7e5c3f1d748"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "160bf967b517ff6c9459c00779fb35774f72557abfbd986ec5d9b7e5c3f1d748"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "160bf967b517ff6c9459c00779fb35774f72557abfbd986ec5d9b7e5c3f1d748"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "def8e7818e0d7d205fb50ad066e8ad53af1a4c3f07acee3530c5daa414b05fde"
-    sha256 cellar: :any,                 x86_64_linux:      "c304b250b2819d88cdeb545b9c0afb5af59d61aecfc330e0dd6592fe8821db6d"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "23500ec000038bc0fa3fcea8a57cd6b9fea804e1f2ae812b64de7ff0fba0ca0d"
   end
 
   depends_on "go" => :build

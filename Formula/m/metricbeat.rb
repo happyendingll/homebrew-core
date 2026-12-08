@@ -8,12 +8,8 @@ class Metricbeat < Formula
   head "https://github.com/elastic/beats.git", branch: "main"
 
   bottle do
-    manifest_sha256 "905c158942ae2310226254f121e5334a939d4d780684041efe1b0dfc3996153d"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "e769f4fddf1f0d224433311a7c3dad03549f36a8e321ef5b1536c86345dcb83d"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "89a0498944aaa7278041b122e5b60b24daa8df242641c3ff10f92ca1decf66dd"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "76b84933605ba0bf0fb0204bd6d449bcf67db6055b91cafbe43ce8110da963f2"
-    sha256 cellar: :any,                 arm64_linux:       "3c6020edefff9bde1188d7b0d9f74f2f31692c7f8ce7339a0a81af2e5e75a890"
-    sha256 cellar: :any,                 x86_64_linux:      "02058dbc213cce22def3fa2b81829e2a65059224e6fb17a36dd6772825b514c6"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "3bfc7ea907cd855ed9e727c8fa34fd654e91590b8b9828ef1619077e7b92bb2a"
   end
 
   depends_on "go" => :build

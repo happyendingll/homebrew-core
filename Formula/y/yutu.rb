@@ -12,12 +12,8 @@ class Yutu < Formula
   end
 
   bottle do
-    manifest_sha256 "ed921f44a56bc76ce7a9a17a3821eff7d5b098a5d6241a9971df2899b10e657a"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "f992925f5f1b861ded6b6f84c0250ed31102ef625ac022a00412082f3d469dad"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "f992925f5f1b861ded6b6f84c0250ed31102ef625ac022a00412082f3d469dad"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "f992925f5f1b861ded6b6f84c0250ed31102ef625ac022a00412082f3d469dad"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "ac89c2f3ecd3d4a5b6b8003e7f980c4ff5bf1cca8eca47e2cbc959c943d2374e"
-    sha256 cellar: :any,                 x86_64_linux:      "40d6d7fb0f26dfb7f6fee6f5c7748bc8c691abd7ba7b98cd73bf749521fc735e"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "45cd04fa5056836850b61cb549ff89976b4860bc5c5fb453bd1557cf0cf289d7"
   end
 
   depends_on "go" => :build
