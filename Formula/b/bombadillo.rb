@@ -9,13 +9,8 @@ class Bombadillo < Formula
   head "https://tildegit.org/sloum/bombadillo.git", branch: "master"
 
   bottle do
-    rebuild 1
-    manifest_sha256 "72185d984eaaa6539a0be3650e4eac5cf878d29a32f4c95faac7c8a56058140d"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "08f82189c90c04031eb945de7d8e5b0edc159476405f47361a56a1d6138c6cf9"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "a24dcbfe794c273ee102dd79be8061b883dfbfbb346e8b2fe2f422703bf812c5"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "d60bf1f21559d46388bc36163c9c00985aa39310bc962634a2ed0a6ef57f6674"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "b11f3d6c01fef60f71b3e79da70508cd7978596b3753d327a837ca6104e22c6c"
-    sha256 cellar: :any,                 x86_64_linux:      "6f91f0bd5c7cb9324f15c12221df0bcdd894cc45d4bcc7d982e257c21ad5f59f"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any_skip_relocation, sequoia: "c4dd68240089665acfe7f850c755b4b0f5e2e887eed5634e7184352ffcf98887"
   end
 
   depends_on "go" => :build

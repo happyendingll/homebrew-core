@@ -6,13 +6,8 @@ class Libchaos < Formula
   license "BSD-2-Clause"
 
   bottle do
-    rebuild 2
-    manifest_sha256 "970d977da76bb778568b50016174fec41c23c7d110d91e562d9156e7f6b6d28a"
-    sha256 cellar: :any, arm64_golden_gate: "9706ece163861cc014a496e7eee0a49e15807dc2a34930a67c602bae31889f3e"
-    sha256 cellar: :any, arm64_tahoe:       "d3e7ed5d312fa77c8042167e2236dcee58fb397a4be92649aac31bc5a35976e8"
-    sha256 cellar: :any, arm64_sequoia:     "1d6608c3dc043b5dcbcba58b887f1b1c342fe301bbd511884ce65a8d96ba7433"
-    sha256 cellar: :any, arm64_linux:       "dc1d5a2cc9fd265d47836501f47b475c37b7073e8301c11dd07e1fab195a9d26"
-    sha256 cellar: :any, x86_64_linux:      "e8f6cc740a10bd01e772d27ce892a067d8e42ca8cda203a22c67bb543c4da357"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any, sequoia: "376c1d5917ab1079f4d76cc8ce7de8883f28f4ac5ee3d87382d0ca888692c32f"
   end
 
   depends_on "cmake" => :build

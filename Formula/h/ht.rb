@@ -6,13 +6,8 @@ class Ht < Formula
   license "GPL-2.0-only"
 
   bottle do
-    rebuild 4
-    manifest_sha256 "56d6271c943e01de5f455bc1b1bb49b657fc63c8b2e63a2e21c58955c99417ce"
-    sha256 cellar: :any, arm64_golden_gate: "76f44a86e483088f5f002b1dc3617cda39f6482d79bad7119efca247162826cb"
-    sha256 cellar: :any, arm64_tahoe:       "742708967e9cc6331c0f3a79f7d788ff63a148abb06dffde26980dbdb74c2cde"
-    sha256 cellar: :any, arm64_sequoia:     "96f795ddaddc643eb03a7e7b0fe604cfcc0bf4f2a2c049d8f1464292f0a54465"
-    sha256 cellar: :any, arm64_linux:       "1d2bd49c6a1702d3b8de6d440c3c921851e0fd75aad1d276dec647c8c0fc6264"
-    sha256 cellar: :any, x86_64_linux:      "d5fe75f7516221e6bc80added9035d88d766bd965771aca8bbefec66b3491e94"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any, sequoia: "dcac1681cd33398664b72daa800bfad474891cb64cb321c2df166b8ba2684d41"
   end
 
   depends_on "lzo"

@@ -7,12 +7,8 @@ class ClaudeCarbon < Formula
   head "https://github.com/gwittebolle/claude-carbon.git", branch: "main"
 
   bottle do
-    manifest_sha256 "153743e9ae29ed16429d6857c1d8b7a14587a49dd9443526f8ea5c0df806a86d"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "7b627120197ee76c9f7b1d0a068d1995b2be9dcb73a4e755dae617eb109cd5b6"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "7b627120197ee76c9f7b1d0a068d1995b2be9dcb73a4e755dae617eb109cd5b6"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "7b627120197ee76c9f7b1d0a068d1995b2be9dcb73a4e755dae617eb109cd5b6"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "c7cb7a38385310145fdc38c5de7f4d66f7ab3bd09edea2f33a9be5fac01f98ab"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "c7cb7a38385310145fdc38c5de7f4d66f7ab3bd09edea2f33a9be5fac01f98ab"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any_skip_relocation, sequoia: "bf383b45835d7c180abea3e9c87bdf786b72c3cd360738b31f6afe26ce6b9eff"
   end
 
   uses_from_macos "jq", since: :sequoia

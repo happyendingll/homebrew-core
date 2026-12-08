@@ -7,13 +7,8 @@ class Recutils < Formula
   license "GPL-3.0-or-later"
 
   bottle do
-    rebuild 1
-    manifest_sha256 "e7b144ba6138c713e57eed468d091bc7d17a447ce7aa54ba205f5b9f58f372bf"
-    sha256 cellar: :any, arm64_golden_gate: "3fa012f616ffd044f68247e149d143f54497444e7ae24c2f08337d56c1b9850d"
-    sha256 cellar: :any, arm64_tahoe:       "9781b706614300a962f85904927e648be871a7ae6ee39d422753fb09106d3efa"
-    sha256 cellar: :any, arm64_sequoia:     "0be5d48369b7d7e74157d7c05b03b20898c6ec27a78e0f2583d5eed84c642f12"
-    sha256               arm64_linux:       "2e49f0359f6dacdea6a1764f01c8c5e19d5ee6b0117fb679da7b1f6679660b6c"
-    sha256               x86_64_linux:      "fa79e62a829a4b9b9f9ae0eff7819b5db7c20b1b9f6bb25c914c77c952493ffb"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 sequoia: "f02dcffbe8443267bbb4dc9b8ec7c7ca8abdf0015ce7fa3d69db378c644245c9"
   end
 
   on_linux do

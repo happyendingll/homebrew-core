@@ -16,13 +16,8 @@ class Slashem < Formula
   no_autobump! because: :incompatible_version_format
 
   bottle do
-    rebuild 1
-    manifest_sha256 "4f9d6839212ff3ffb7cc7b85563febe55346654515563bcb3d4014500e4d9bc4"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "4ba3f7b9627a3d9aafa3fce84107c5cd80de8cd97ab34ca341ae474bfb0fcd96"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "c68b152e6d62ff2cf69be5862aeaa1ebf4d960cdc398588249f3f2dd10afcf7a"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "8c565b891f3c456b357074f3349e9643f03795b4e50e466270f0323742c5f300"
-    sha256 cellar: :any,                 arm64_linux:       "91c5b9cd2f1872a3986bf3e61e5caa71982803f55d9574f6217fb20fc66146c6"
-    sha256 cellar: :any,                 x86_64_linux:      "68234dd53821fcee5dab25b447279d09d70ef88e5f0baa51d16336fc64371580"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any_skip_relocation, sequoia: "4b132c058f4c723ade6e200f4ccf60b179e7fcc91ebda211bbaf1df26f824110"
   end
 
   depends_on "pkgconf" => :build

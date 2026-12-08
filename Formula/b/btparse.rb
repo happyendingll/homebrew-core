@@ -6,13 +6,8 @@ class Btparse < Formula
   license "GPL-2.0-or-later"
 
   bottle do
-    rebuild 1
-    manifest_sha256 "b23bceeeb2d7aca4205f4a3d11a67773f80dff73bbe35d7e3339874610ad0339"
-    sha256 cellar: :any, arm64_golden_gate: "ed21f5ae41ae731b7b09fcbd41ec3de1753a90683ab114fac541241c2ea15da5"
-    sha256 cellar: :any, arm64_tahoe:       "3328727c6845d552da87a1fc1d5f7c42e16a978608b1542552ea049fafc07199"
-    sha256 cellar: :any, arm64_sequoia:     "51bd5fa978cdd2fdd63f089269d1a93c66d1284f63fb7a77312f0781b71ee916"
-    sha256 cellar: :any, arm64_linux:       "d46aa89ce25760501096ccf1886c963fdd139690cabab44d97b72f6e08838f92"
-    sha256 cellar: :any, x86_64_linux:      "aef217eda2c7eb689d37f0fa5f3b8458fbcbc3451486d23df985deca02281c85"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any, sequoia: "e8bd3d687ecb96fddc61f75c486d638bcd4f890e17a3c0c8b3fe3106267a2633"
   end
 
   deny_network_access!

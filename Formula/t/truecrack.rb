@@ -7,13 +7,8 @@ class Truecrack < Formula
   license "GPL-3.0-or-later"
 
   bottle do
-    rebuild 2
-    manifest_sha256 "4d6755c9a28dd1a1ffc5775743a2ea2e8dd58b4a633a3175a50606614b30be13"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "261cbef1db395e9213a3ee880f35ba0f48fdd6bc32214ea0445dabe3b954dd19"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "ea28b2360b68781af0a4e94bfe6595cbca50b9a0185a8eedda02ffc465229120"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "294978c5b1b5f24a9603c722477ffd09c334bd246ee93af0ee1cbcc17864c27a"
-    sha256 cellar: :any,                 arm64_linux:       "acf10f988b2436b51a5ff008054d7114e4849700de7f8d77839d7c2d99337510"
-    sha256 cellar: :any,                 x86_64_linux:      "1958ece1c68cfa8b683680e6ca523855dc6b3ee8ccdf2236d33058b8ffb07a7b"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any_skip_relocation, sequoia: "c92655d45cc4ad38425692684e5a345aafc7863f2a622cf141fe1899884ef4f1"
   end
 
   # Fix missing return value compilation issue

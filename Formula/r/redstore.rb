@@ -11,13 +11,8 @@ class Redstore < Formula
   end
 
   bottle do
-    rebuild 1
-    manifest_sha256 "73840aac3bd29e84c18a5642e14d616662c75e27efd584213603e86e75ccbe0d"
-    sha256 cellar: :any, arm64_golden_gate: "41955e3b7691542aacab9edf4f06fa9700df1c2d7b744c42b749765611e15dd9"
-    sha256 cellar: :any, arm64_tahoe:       "6fb55f6264de6f2b5836d996f29e82c363736ac316c11266ed9ce7aef99aa4ea"
-    sha256 cellar: :any, arm64_sequoia:     "18b7383e083d510b295bf4d900cbac2b5f4b6cdd3c2cb9e9cb345937c3a2329c"
-    sha256 cellar: :any, arm64_linux:       "68fdc72da2658f6893e0a2ee8dd18adecaec7198b8d18b3fb5ac7a78e6dd7389"
-    sha256 cellar: :any, x86_64_linux:      "b8107ed44fa923b6997664288dccf2b7ac910537ea01914aab6f259a3ff558b7"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any, sequoia: "4cd6cf67a62db4c560f37392d03c8c18c961e692e0d127cbb1b12447d3ac1738"
   end
 
   depends_on "pkgconf" => :build

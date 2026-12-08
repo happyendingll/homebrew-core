@@ -19,13 +19,8 @@ class Juman < Formula
   end
 
   bottle do
-    rebuild 1
-    manifest_sha256 "9642318a4ed4c0f37ac8ffa013a14d7e4213810e55c21bad1a76c31fc3a8c790"
-    sha256 arm64_golden_gate: "d4273036b8e60db38580951b23eeaecfcd0edff619c12f6edc6ee91206f26743"
-    sha256 arm64_tahoe:       "cd5ada217c806c782b0a2b33dd34a3fa04dbbefaa0f424a16ea6267667e7369d"
-    sha256 arm64_sequoia:     "614b92be34d4242b89c235ad9ca7477a97e7a911195f973670aab193998900d6"
-    sha256 arm64_linux:       "b97419745c1a8cf425f43bfd32aceea5c7aa3480a1ec273802dbb1c05b5f6138"
-    sha256 x86_64_linux:      "10d984ec8aa0a25343ed6f86aa5823cfbe7e887b61f571a263730a2ec7352b4a"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 sequoia: "a28666eded3b735f84ab96bca335cf0031b90424fa275146d9d6719b57e5efbc"
   end
 
   head do

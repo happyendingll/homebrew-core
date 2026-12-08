@@ -12,13 +12,8 @@ class SblimSfcc < Formula
   end
 
   bottle do
-    rebuild 2
-    manifest_sha256 "fb79d8f2a9ef617f51748d9a182394d32f5da9158e9f09801eec1f414a5d83bc"
-    sha256 cellar: :any, arm64_golden_gate: "9c0a791354fa0d99d89653bd3696c6971ab0890f58a94f0a94c68a754482a1ac"
-    sha256 cellar: :any, arm64_tahoe:       "58b0cb3b14c9ec2bd55dbc48bc0e718538f28784ebe397344ce36e49ee0519f2"
-    sha256 cellar: :any, arm64_sequoia:     "4a04389ce3f5f9746767d0d5b22e720febc1e9223b8358a220961c62b52bcb48"
-    sha256 cellar: :any, arm64_linux:       "6b5e8fff6246e4c28fc7cbd6b6be71b31fcadc40300dd5a2c9d76f185fce3d51"
-    sha256 cellar: :any, x86_64_linux:      "ba3ed40b66a55a06f1add76227eca8fd6e1149392f8028752edb1087a65ff264"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any, sequoia: "85cfbeda5c31ec018e3f5539aba0915bdd422ab7b5f00d08814abc5e35697d1f"
   end
 
   depends_on "autoconf" => :build
