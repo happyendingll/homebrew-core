@@ -11,12 +11,8 @@ class Sslmate < Formula
   end
 
   bottle do
-    manifest_sha256 "60b2db9f92be1fcfd4e3bf7d046821823b08b2aa16093d9b1cc1befbfc7b9d86"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "04d4906956e2bcbbf890167d8144a343f9e68f1814ef2273f2be65a367adfbbe"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "04d4906956e2bcbbf890167d8144a343f9e68f1814ef2273f2be65a367adfbbe"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "04d4906956e2bcbbf890167d8144a343f9e68f1814ef2273f2be65a367adfbbe"
-    sha256 cellar: :any,                 arm64_linux:       "bf47ef25d5f0b0b0a5607ab1c5e5969d219abda90542612938baf2fedba88873"
-    sha256 cellar: :any,                 x86_64_linux:      "ff9e711338d5c2eb950dbbd0c9fb00216cc1f540b1bf98a99c9a0076b44a5af7"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any_skip_relocation, sequoia: "92eb91d2976d2a714cf1787541481adea9ca26121f4a2c2167489a124863a924"
   end
 
   uses_from_macos "perl"

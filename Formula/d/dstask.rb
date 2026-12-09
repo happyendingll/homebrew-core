@@ -7,12 +7,8 @@ class Dstask < Formula
   head "https://github.com/naggie/dstask.git", branch: "master"
 
   bottle do
-    manifest_sha256 "97fa0edc8c30fb14e81d35305811e0e10433e1e27a0eda27158100cd196a1c50"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "72ebfda7ae53958394f27525f42452d3bd8050cbc0c69aaf7dfd55c34ce037b9"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "72ebfda7ae53958394f27525f42452d3bd8050cbc0c69aaf7dfd55c34ce037b9"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "72ebfda7ae53958394f27525f42452d3bd8050cbc0c69aaf7dfd55c34ce037b9"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "32f12d09a2321fbb5bf8e5ac05725e16255b6aa688eed3f1f5bf080db5d44244"
-    sha256 cellar: :any,                 x86_64_linux:      "c32ece04a0d23c2367b57f0915e985b12b186f27bc65ba16edd1c32d829414c5"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any_skip_relocation, sequoia: "7593a44d7825326c5a206ac75d2ff6cba2e13517769abddcecafef9f5e683bb2"
   end
 
   depends_on "go" => :build

@@ -7,12 +7,8 @@ class PgSchemaDiff < Formula
   head "https://github.com/stripe/pg-schema-diff.git", branch: "main"
 
   bottle do
-    manifest_sha256 "e7a9f3e4df58db04e713360033bdca073ab62bb4e6734342d01f95aa09d00902"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "17f11f2d36d475613b57a6e26f679a584fec0518aa80573d3a8649ed9ef37432"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "17f11f2d36d475613b57a6e26f679a584fec0518aa80573d3a8649ed9ef37432"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "17f11f2d36d475613b57a6e26f679a584fec0518aa80573d3a8649ed9ef37432"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "d7fe0f9e7ecdfb88af35bf3c6d680f0ef5186a2dc42f2f3512e438ef2942ca03"
-    sha256 cellar: :any,                 x86_64_linux:      "89278edc08e0e2192224334db4fa6b5d5d2d9f8e4c7dd72acc24113afeb6211c"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any_skip_relocation, sequoia: "6c7976836aece08c55c10b196b8272372ac96c23f1057d24c9e1fcc261f40e79"
   end
 
   depends_on "go" => :build

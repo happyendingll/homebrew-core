@@ -7,12 +7,8 @@ class Goodls < Formula
   head "https://github.com/tanaikech/goodls.git", branch: "master"
 
   bottle do
-    manifest_sha256 "be0667c9ccbdf430a8d37910fb8d34af647a4d20deae8e775ae9531ef8e59a34"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "79d3b7a44bc0b05dda43edf026bd38c681bb16db55369c1e65198c43349d99aa"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "79d3b7a44bc0b05dda43edf026bd38c681bb16db55369c1e65198c43349d99aa"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "79d3b7a44bc0b05dda43edf026bd38c681bb16db55369c1e65198c43349d99aa"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "a660c5a126c7e78ab884ba8dbf4b1525f214852ddf3fba5ee6976382cde5c103"
-    sha256 cellar: :any,                 x86_64_linux:      "0aec7137f52f4d31696e1babe893c2203b01555e5f5c49cb2430bdd76f019892"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any_skip_relocation, sequoia: "9beb89ce6873b71d414dad3012ca3544eff67a0944e6d756e8d3986cc94285cb"
   end
 
   depends_on "go" => :build

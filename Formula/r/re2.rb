@@ -14,12 +14,8 @@ class Re2 < Formula
   end
 
   bottle do
-    manifest_sha256 "df58a67a219a261921b71ebf7087f860940178fed0ffad1e4499842e6bc6b642"
-    sha256 cellar: :any, arm64_golden_gate: "e48197d1a9849e09715029b1afa146d6f88c2f1fd4d0ee3181142b85cc787e7d"
-    sha256 cellar: :any, arm64_tahoe:       "cd6a07490f747acf74b9f897a01d007870347f97a6245f6bf8582ebc3732f5c7"
-    sha256 cellar: :any, arm64_sequoia:     "b71330725c339d6ff7ac93df15317cfc40b29f5fb8030f380a12e483f7814907"
-    sha256 cellar: :any, arm64_linux:       "278341e81f3bec3bac6069c1d48555167218da0a17128145022bbd19ec44a5c6"
-    sha256 cellar: :any, x86_64_linux:      "fcba29cce4e3c77db9e424e982c0d23865666b203a9c2bd05477420a5e3bf5b0"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any, sequoia: "476783287552c1f329d33d7219932220f29ecb5c3dfca8d74cec5f85d4bfd2f1"
   end
 
   depends_on "cmake" => :build
