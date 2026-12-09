@@ -11,12 +11,8 @@ class Monero < Formula
   end
 
   bottle do
-    manifest_sha256 "deed907be5d44be6b7cfbe61eb409855b9c0dbe6cd31f209f499eaba8114d530"
-    sha256 cellar: :any, arm64_golden_gate: "2cadb3eaf5a0e9bf14900a66806db6fdd60a8b737445ec28169e9d8503540d61"
-    sha256 cellar: :any, arm64_tahoe:       "c327e0f65bdf25951bc63cefa57147cd5e479e5b05f693d9578b6f90a335c8ed"
-    sha256 cellar: :any, arm64_sequoia:     "4ba42a24571b2ec7d449551addd4f8c3bce28dc6b13d19ae560b6066b1528157"
-    sha256 cellar: :any, arm64_linux:       "a35ee7d54cbbb4e971f5235e7c700bbf5810bad40a4027f7c64690a85bc7afcd"
-    sha256 cellar: :any, x86_64_linux:      "5795c68ad24490dd8f990136598e468a373f571a25f5944c22f36303208dfc2c"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "c150b9eab799fe1faf20fdfee2788194ad1373369018c3c6fe6c0ced72a51a2c"
   end
 
   head do

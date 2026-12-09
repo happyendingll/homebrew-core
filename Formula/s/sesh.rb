@@ -7,12 +7,8 @@ class Sesh < Formula
   head "https://github.com/joshmedeski/sesh.git", branch: "main"
 
   bottle do
-    manifest_sha256 "a1fe2fe6a85e889ddd128222aba4752c0a596f94b3812271b4254196e625ff8d"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "766ef8062760e3918f09c2bba7921c5e53a4e838b536a1859d007893b04714fe"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "6e10b37df4e5ee796d146012c6ae9f4fad3be5d00702ef615f748e87682ee475"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "68a8a5a7184aa6d31eb92e4772540fa8be411519a0b3f2061acefa60a5388907"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "8a0228d465c5340159bcd751e80c22f849edb8359c4de6a513fa4af951cd5d9d"
-    sha256 cellar: :any,                 x86_64_linux:      "ee79b988124838a965167912b82f512d70dea1903aa35eb3b4391f7604a57977"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "a616ad9e7b4fac69d4a86daecacce9875d6e727c0543d650331b032bd6f59b77"
   end
 
   depends_on "go" => :build

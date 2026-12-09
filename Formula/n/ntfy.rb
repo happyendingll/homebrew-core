@@ -7,12 +7,8 @@ class Ntfy < Formula
   head "https://github.com/binwiederhier/ntfy.git", branch: "main"
 
   bottle do
-    manifest_sha256 "282c40779979c85597529b6ee76220c7047773f0ba8468428907288b292783d7"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "7f1faa62a3b2959433c67fd0eb19b29b9c3292d942f7c8ad1436ae292a012a4d"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "7f1faa62a3b2959433c67fd0eb19b29b9c3292d942f7c8ad1436ae292a012a4d"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "7f1faa62a3b2959433c67fd0eb19b29b9c3292d942f7c8ad1436ae292a012a4d"
-    sha256 cellar: :any,                 arm64_linux:       "5737d0db587a85b1ff4c7b16537635638f397c53bf2dc4fc734008b6c5513abe"
-    sha256 cellar: :any,                 x86_64_linux:      "8b9f872dfe6599b848d8a7054163ab7cf6e80ef2496daaddd18c1e870b890c42"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "107fc9b486eda2d07b2b6a993abe5db69301399ceb708c33433fe42cb33da588"
   end
 
   depends_on "go" => :build

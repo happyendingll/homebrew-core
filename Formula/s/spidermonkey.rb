@@ -16,12 +16,8 @@ class Spidermonkey < Formula
   end
 
   bottle do
-    manifest_sha256 "f0f6f0f7585fd265149987132def43fd6dcff05d1a61ced21f1f22df7a34ff22"
-    sha256 cellar: :any, arm64_golden_gate: "dc76343c8e5f786af553b2e0e857f429a9f3fd917a01fd6c51e1850c251ef949"
-    sha256 cellar: :any, arm64_tahoe:       "aaad1352f5c42178b5628b5cc77e5268d59d76dd9de432b312d2c87773269e64"
-    sha256 cellar: :any, arm64_sequoia:     "40283bede7a23961d908641bb6355817545fbe033ed14e5a3f9869e7cd55bc28"
-    sha256               arm64_linux:       "18ad4e7db91447140e7c287268f77df782118aed7ad2359a46b1a5405b88e25b"
-    sha256               x86_64_linux:      "5d92138a3084aba8f057633699f09bf51ec569b0ce6aeb7d772322d727f3a92b"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "0923766b049fd08a8ed938f53821fe1bf5b5573d056598c4c65206e4393d4677"
   end
 
   depends_on "cbindgen" => :build

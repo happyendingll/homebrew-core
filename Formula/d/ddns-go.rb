@@ -7,12 +7,8 @@ class DdnsGo < Formula
   head "https://github.com/jeessy2/ddns-go.git", branch: "master"
 
   bottle do
-    manifest_sha256 "db292c11ccad59f8c4d17c422b957e746af1f4fbf713e96d5910211909068ba7"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "e24e18be329d5e62ba58e9218a3bacf645a0e78845d25e1e2fbdbe59a6371942"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "e24e18be329d5e62ba58e9218a3bacf645a0e78845d25e1e2fbdbe59a6371942"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "e24e18be329d5e62ba58e9218a3bacf645a0e78845d25e1e2fbdbe59a6371942"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "cd7b089b90f1adeffefddc46e25902dc2ae7007a8a38897b90c7a56c7d221c34"
-    sha256 cellar: :any,                 x86_64_linux:      "0c641ac24be765bddfab6c7603988270dac56db6d8cede8cbade7889cd4a127b"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "3342ce09d1a2135cf01aeb5a3b5d50f022ed028ac9aef8cf48139d02949a7c6c"
   end
 
   depends_on "go" => :build

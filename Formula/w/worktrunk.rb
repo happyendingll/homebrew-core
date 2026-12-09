@@ -12,12 +12,8 @@ class Worktrunk < Formula
   end
 
   bottle do
-    manifest_sha256 "c857c68177c29d58fc628539110de745dadfee91dddb7c31d7daf3580355f294"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a851a48ef528b1fd5dc2815d31bbbf8ad7e17ed72d65288b2756a8bd67280109"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "1cab811b417ffcfa775df45fd5bd0bd03cdc5bd1a497506cc4add8ebe4afdf69"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "fb82d5da7334d408a179122786b2f7d8549ed93a1a3959f0b86f658b94b9f6dd"
-    sha256 cellar: :any,                 arm64_linux:       "54f183d13c75f216db1a913ae2284b4a86c2ea4fea0fe93b16fd75770c364342"
-    sha256 cellar: :any,                 x86_64_linux:      "1b4a36bcf351b31cf1e807b28c9fe19b0449b43d1a4f2a4b19575660660275c9"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "9beeba3efe9a1514fbbefac8b8cd6f49a1c09a9a9f3194506145d6b4eda02191"
   end
 
   depends_on "rust" => :build

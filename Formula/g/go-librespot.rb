@@ -7,12 +7,8 @@ class GoLibrespot < Formula
   head "https://github.com/devgianlu/go-librespot.git", branch: "master"
 
   bottle do
-    manifest_sha256 "d63e533fe66ad3e4bb3e6593e41527de61e90b1529be45e6390d74fa8cfac0cb"
-    sha256 cellar: :any, arm64_golden_gate: "230dbe68d96af73b23e30e7ad74db8fd1176212c8abc437a61d1e08c716d0f50"
-    sha256 cellar: :any, arm64_tahoe:       "7009860dfde39edf2c069e97a9e33252a07de89874a5848a0c4981a8856a9c92"
-    sha256 cellar: :any, arm64_sequoia:     "7b2153d1b892ba7868e301e1877470a5eaf65df3b9772ad03436aa34d93aebc2"
-    sha256 cellar: :any, arm64_linux:       "b506e769ffd177d4b97c626d497f27e9121d139f5115807729f3f9adeea7fc66"
-    sha256 cellar: :any, x86_64_linux:      "548e392a36aad022c6389098f56b6c4604ae275a3686b197e32f5b38e6785caa"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "c76ed6b5b3c136eb250ff3cad3b577b5af99a1c594da2afd8e726ced7d87a4f9"
   end
 
   depends_on "go" => :build

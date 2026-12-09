@@ -16,12 +16,8 @@ class Emscripten < Formula
   end
 
   bottle do
-    manifest_sha256 "d755285c81e1c66a4cd6e064e3ffcbed83e50076cf235c719ad451feb925a41d"
-    sha256 cellar: :any, arm64_golden_gate: "a2d7f6cd6ccd891bb077e81877b0cd27451d5c5e42b55de96f4b4608ba62da10"
-    sha256 cellar: :any, arm64_tahoe:       "1968564fc879d539ea583accc7f7ce04638374c3c79fa133258c55688b4efce4"
-    sha256 cellar: :any, arm64_sequoia:     "39ca5660e01d1480a54e94fd4d32101d67adaf65042a46fd95b8bc9c34c3297e"
-    sha256 cellar: :any, arm64_linux:       "0fec5137fada925f004d285bf17bb9ba6f7c1841ada96ba09111079bb79f04f5"
-    sha256 cellar: :any, x86_64_linux:      "df627c8149a7e6d0bc891ec2eca318eab98d6dd58c91edf52c4e3a7af3c7c2a6"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "d50ed4ad2dea7043c2a64e5bc6bc7f39bfaa490db2af080a4f31a56823796016"
   end
 
   depends_on "cmake" => :build

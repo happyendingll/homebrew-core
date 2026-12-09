@@ -7,12 +7,8 @@ class PolicyEngine < Formula
   head "https://github.com/snyk/policy-engine.git", branch: "main"
 
   bottle do
-    manifest_sha256 "daa0aa8a2ad6244812319cf603906c4784a0632b7318d96a1e8212175283add8"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "7529266a00870cf0ddb8d015bcc36e93eae5b827d40d1cd20b8ad9571111f48a"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "7529266a00870cf0ddb8d015bcc36e93eae5b827d40d1cd20b8ad9571111f48a"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "7529266a00870cf0ddb8d015bcc36e93eae5b827d40d1cd20b8ad9571111f48a"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "32bf44acbd1847aafed0a615baa99880aeaeb4895005d702bcccea21edfcdd32"
-    sha256 cellar: :any,                 x86_64_linux:      "969303e42a31bb9bbc0eec6e73ff1fc0d3c5256fe5135b7fc0a6bad782646998"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "3a2e102ca038bc88d20c03d9adb063faa856ae6fb291ea03c854171d5aae0cde"
   end
 
   depends_on "go" => :build

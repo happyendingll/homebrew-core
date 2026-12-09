@@ -7,12 +7,8 @@ class CargoGenerate < Formula
   head "https://github.com/cargo-generate/cargo-generate.git", branch: "main"
 
   bottle do
-    manifest_sha256 "2f90149bfedff2ceb664e719a7bc7920d76c3c32213cfaa87b2d712580a844a1"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "d0153e131ffeff6da20b653d48227d9a3dee2aa5bbfa2f5ed6361e04f9f24f3a"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "f9f79c13ffa32b7afdd6134e9a039e23ee19e8e782a0d89346bf3551aeb9f71d"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "22269b650de01625d4a2606f664469089e49f21be3c6661b9271558a94d5b99a"
-    sha256 cellar: :any,                 arm64_linux:       "15445ae1a5139edacb50741f99f0766ce2141e1c8ff6e54803451a22b79d9b3c"
-    sha256 cellar: :any,                 x86_64_linux:      "a09afc64e05c3914a64dc7a89e6819bbf2c9be649369901b63fa47f8033055d9"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "a5322491ad9d638e14aa1772060551c75fd6e23d7215a2f0aa52b8a9a0fc01bf"
   end
 
   depends_on "rust" => :build

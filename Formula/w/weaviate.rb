@@ -11,12 +11,8 @@ class Weaviate < Formula
   end
 
   bottle do
-    manifest_sha256 "a551c562e357b77971a3f62000472c339cf40394503d804cf2dd36301af1b5be"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "06a6ca019227bfa6b16dfcb67dc6e8a75b7850347dec5583cc61e2c40d3ede88"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "06a6ca019227bfa6b16dfcb67dc6e8a75b7850347dec5583cc61e2c40d3ede88"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "06a6ca019227bfa6b16dfcb67dc6e8a75b7850347dec5583cc61e2c40d3ede88"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "9b0cb84220d8e2a11e6a311dba19b792dccb6646fbd2a85ae3109f5d97a99d62"
-    sha256 cellar: :any,                 x86_64_linux:      "dc66a36670fd65dd692ad8419646262ee63af69ab62b5af62b526f0a5842ccd6"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "8d7133f96727c10ecd011401dfbdf873ec27a10d12585e26ad6a09b3a625a583"
   end
 
   depends_on "go" => :build

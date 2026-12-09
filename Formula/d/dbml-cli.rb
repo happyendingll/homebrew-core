@@ -6,12 +6,8 @@ class DbmlCli < Formula
   license "Apache-2.0"
 
   bottle do
-    manifest_sha256 "aa8815ed5f2259c0b082fc542dbc407eaa996bfef585f516b46831b967d0b4d0"
-    sha256 cellar: :any,                 arm64_golden_gate: "8e875f01d70c92701bff39ae8318dc4a56823a752fbc8ffdb22acab734cb215d"
-    sha256 cellar: :any,                 arm64_tahoe:       "8e875f01d70c92701bff39ae8318dc4a56823a752fbc8ffdb22acab734cb215d"
-    sha256 cellar: :any,                 arm64_sequoia:     "8e875f01d70c92701bff39ae8318dc4a56823a752fbc8ffdb22acab734cb215d"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "088a5fbcb9a83bb322d5745ac58c25d61d7531f8639e8be0044623c7f31fde91"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "48207245175bfaeb68475c3f5845d1d50998c3712185e45789c33f3f2361e997"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "7ec774ec386bfde664d43b03353660869198dcf4c2f7f23550719ac40002bbfc"
   end
 
   depends_on "node"

@@ -6,12 +6,8 @@ class McpServerKubernetes < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "55bc956c30b32baec7d85486fb757a6a0e7ef168fdccc5657de14f80631d43b7"
-    sha256 cellar: :any, arm64_golden_gate: "8be8508c7a18eb1ac242fcc8d9b3974bfdd65300950005a0c772d8c0c62e12f6"
-    sha256 cellar: :any, arm64_tahoe:       "8be8508c7a18eb1ac242fcc8d9b3974bfdd65300950005a0c772d8c0c62e12f6"
-    sha256 cellar: :any, arm64_sequoia:     "8be8508c7a18eb1ac242fcc8d9b3974bfdd65300950005a0c772d8c0c62e12f6"
-    sha256 cellar: :any, arm64_linux:       "b7a50395fbf52530a849fa3f1b6f2cafb44fe41133a550b6badb4f1e0d16d8ce"
-    sha256 cellar: :any, x86_64_linux:      "70f24016286a19601daa19dca80c8a2dea4272d4a1d6e10841393f3d1150fe7f"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "7ad53c2a2d26395417410a31b840b91491037eaa0b313efac4aa5b80a6cfc6e6"
   end
 
   depends_on "node"

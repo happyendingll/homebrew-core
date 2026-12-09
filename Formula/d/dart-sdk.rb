@@ -13,12 +13,8 @@ class DartSdk < Formula
   end
 
   bottle do
-    manifest_sha256 "056abd02531760f9339a0ec710f3502e4b9bbfa9268ffe374621c604cbed685b"
-    sha256 cellar: :any, arm64_golden_gate: "9ed59d67d50ed94aa811eb0c1d55b3d112cc9da620a858c44109bb4a81d7e6f3"
-    sha256 cellar: :any, arm64_tahoe:       "b0a00900d5082d80336bd18b12dbe26149dc21d3ef3ed19b374246153fb1d39d"
-    sha256 cellar: :any, arm64_sequoia:     "bb5cad671def284ac3b346db77496324cb8014fd8acf444b4b2e92447c71dd1d"
-    sha256 cellar: :any, arm64_linux:       "6bf20cfe5e489e030c8a0c735ec33920cf2eeaca6e8ef96fd5b25d335b63b254"
-    sha256 cellar: :any, x86_64_linux:      "6b50fa6eb5b957f11dfb46df2372bcf27ca4d91bf182cf3fafad3be5a5ea1ac4"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "a2c577bb46e0f4831551f8de0a4b49a0eae6b5ef539d8f1e29b0ac271b9f09c6"
   end
 
   depends_on "ninja" => :build

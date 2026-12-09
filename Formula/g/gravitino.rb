@@ -11,12 +11,8 @@ class Gravitino < Formula
   end
 
   bottle do
-    manifest_sha256 "5a5d0d9d4f5c5f99ae138caedcbd8d96d37aae96738a90cef303287226541845"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "2bca78738aaaf3cd3b9c927ebead951da3c540be60ea2da88cd88ce675e92664"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "298bde87ef667648b8a0017eb39c9aae8d96faf6e7bab83bb30c8a6dd9988e36"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "0bdaba4fd688ead8d432132e30e60bebdc620dd75846ee3db25ee2ec53c33aaa"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "23412bd5babdb2d0e72dc8f0d52c1e0cadf553b3da45271cc7ad3c1f4f357a44"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "8985f022117dffefdbe4b8ca74ce6df259ce202d84532ce4e4ef8850e1fc8664"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "ea6302c9673a06195ce9ecaa60f0bcfa2bedb6e4b8926e8873fd5a3857fae33f"
   end
 
   depends_on "gradle@8" => :build # Gradle 9 issue ref: https://github.com/apache/gravitino/issues/8571

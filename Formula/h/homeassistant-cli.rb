@@ -9,12 +9,8 @@ class HomeassistantCli < Formula
   head "https://github.com/home-assistant-ecosystem/home-assistant-cli.git", branch: "dev"
 
   bottle do
-    manifest_sha256 "e4be8ffc51c19df110deeba60893d42bf2de46d6b1e390c8f9d0d5f5120de9f0"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "29bffa45db88e9f4153b6de2daecd18eec3fbc02a3ad330df4880ee9e6667c36"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "0459dfb1f5c411e599e08db27196219d29c9f74b6fc387f4b7537814fcea80fd"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "426aad00f2649166d1634321203445eb74d9b5ebcfbe0c2d5605cfd2ef877b3c"
-    sha256 cellar: :any,                 arm64_linux:       "b9205a0fccb17d472cd61b381982238af1a17060adc9d44d29978e7d7963053e"
-    sha256 cellar: :any,                 x86_64_linux:      "fb601d124bd1b15fcceaabd699a871eb0e586ab17c4207c3d5d6bf80f826ec4b"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "65528a2e07f5dba1d144d6c5ecbc5e4a7dc7f762e081d9ef5bf3e4869cd580b6"
   end
 
   depends_on "certifi" => :no_linkage

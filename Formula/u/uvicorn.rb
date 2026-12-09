@@ -9,12 +9,8 @@ class Uvicorn < Formula
   head "https://github.com/Kludex/uvicorn.git", branch: "main"
 
   bottle do
-    manifest_sha256 "342dcc12e662a868f9735d90a6b2c9e7231a37a7b0cb53b3888fe01e0d989664"
-    sha256 cellar: :any, arm64_golden_gate: "6be015577ce72f7399420423705257e1b403c6353d34b60f680276ba9388b595"
-    sha256 cellar: :any, arm64_tahoe:       "b79b1c66b5a215db9a09e670174b8fd901b26824924a1609c3129eff684e19ed"
-    sha256 cellar: :any, arm64_sequoia:     "a0d4fdcdb7f17b46a48e638ee59cc98338ec389b30e2fe2d385d87d99ff68596"
-    sha256 cellar: :any, arm64_linux:       "d0a09e11c6aecf0d5f33709827f5c28ee26af881407c6058df86b7ef4b720693"
-    sha256 cellar: :any, x86_64_linux:      "d926c99cf11fff017b0f9ece0dc9b8bb02662914e9dc2961f52128da513acebf"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "91445bbb43f892ef69cfc1b15d8cf0409b4fbe7faf3700d8e214c434d61a6973"
   end
 
   depends_on "rust" => :build

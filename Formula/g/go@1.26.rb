@@ -21,12 +21,8 @@ class GoAT126 < Formula
   end
 
   bottle do
-    manifest_sha256 "20fa7c49ed5a53615931a6f38c3b96c8b5da5045c580762b34b38ceba9b69988"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "9b9f7e06d6331baeb2e15fe44a70b5777dc8fdbb8a2a712f7ca030ea1506dea6"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "9b9f7e06d6331baeb2e15fe44a70b5777dc8fdbb8a2a712f7ca030ea1506dea6"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "9b9f7e06d6331baeb2e15fe44a70b5777dc8fdbb8a2a712f7ca030ea1506dea6"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "56add54352c92d6e8d2754e668907e7984e77232b1dfe16bb85f6c30a76e7173"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "604a5dea4d432abeee535be84fcc0ea7bf32e256609b20d1bccbd2f9a54dc886"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "7e11c3e26983f368896372db6705c5c1bb4eaf3b7257c02cb3f9228200cc2e25"
   end
 
   keg_only :versioned_formula

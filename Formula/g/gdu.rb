@@ -12,12 +12,8 @@ class Gdu < Formula
   end
 
   bottle do
-    manifest_sha256 "1d97940d0d6de995b8e9381cae36f66af97a51f5dea5b64efac7f1adcfc25c96"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "711d3d81dc64fc40d9808e41ae796ed3931ed5d5ea35d183be08aa6af5901ff5"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "97857314d2a370ecada659d9e883edb4a1734124eb9794f9f1d0d3b443746579"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "0fcb4a46ae700dc7642a631fd2e529409c5df44a17fd94a32df08eeae08a2605"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "07ab6d0cf7d7f86b4541cfa7eacebe023521c55938485e36fcc63a948a2adb1f"
-    sha256 cellar: :any,                 x86_64_linux:      "e6e68d002023714829eb8b76ed709041d8148135f74e8e2a78f5b4cbc7ef07d4"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "301f1b72d67ec0cc0f815606f12595e290116ec52a865955dbf8ff2eec21980e"
   end
 
   depends_on "go" => :build

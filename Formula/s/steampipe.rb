@@ -12,12 +12,8 @@ class Steampipe < Formula
   end
 
   bottle do
-    manifest_sha256 "6e9620a211c0b958d7c18d42743b55a09b3a1d98e80714e099fe9ba8d37cbcbf"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "730c8c234dd383aff1e80a9418ef75e7be060bc00b55b56266342e5a6d6c6057"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "0a3c0039f5f6f0bfee2fefeb04bcde5329d626533ef4194baef1a18399b2d556"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "0dd7fd326a549ddf4bd992e6502c40d1162e5113eb159bb88e14e8684f4c0d6d"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "501e3e85db48859f1644646974c48de466d08aa52aeb995e15681b4ac065d1e0"
-    sha256 cellar: :any,                 x86_64_linux:      "02285969c6b24967e7dc10b71fdf180a768adf3f67ceec44c406a837a05cda99"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "707e82813836ec449853f5bbfac27e34e9ba7f2698cbf54ea790997bc67dba88"
   end
 
   depends_on "go" => :build

@@ -13,12 +13,8 @@ class Cliproxyapi < Formula
   end
 
   bottle do
-    manifest_sha256 "eae3453add12375e457b2408ec13b63acdb97252fd1d7df8f0d2253e6f0176c7"
-    sha256 arm64_golden_gate: "eb53841eab2f4dfee72a1663134e13d180513ecb4b1b30543d372bacd2dde6f6"
-    sha256 arm64_tahoe:       "8b808080275420cab001c9a57051ddbf4ea7a50cf953b737a1db9bd5fd8c438c"
-    sha256 arm64_sequoia:     "63c9aa1a5e2dd741186b1034ab0c5db3e3c951e932bc7685c268d9eff749e72b"
-    sha256 arm64_linux:       "afeac86b8489026211b8fe5b40b5ba6c5dcc5f3fb4cc322759ed16caf4e1b006"
-    sha256 x86_64_linux:      "0275651bbd51e56aa0498d4972b4d62e0e2871f30fe708007253132de0709b5f"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 sequoia: "ae59bf1aca5e39a4520b7970d0e66585de3023013f03667e2e1b7573bb9fe90d"
   end
 
   depends_on "go" => :build

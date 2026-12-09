@@ -8,12 +8,8 @@ class Ttl < Formula
   head "https://github.com/lance0/ttl.git", branch: "master"
 
   bottle do
-    manifest_sha256 "4924a5b062905a2d211e61139fa092d0a051cd754ed6338cf60ab26a3ac2b130"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "080c959d7883454bf0032ffea2848274b2dafe3cfa39276b258ac995d564780b"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "87a6a232fd546c3e43bf33379426542f050359a571c2a49faea8a9f533dd084b"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "dcfe59908c6e9a8de1e20eb3a44f72fa4ff4beec7ee4f0d694d8bf6deed57deb"
-    sha256 cellar: :any,                 arm64_linux:       "c13507034b92fa6503d04a3916739e7f5ea490ee90927b63fa76aaf250ac32e6"
-    sha256 cellar: :any,                 x86_64_linux:      "d31fbc230a693a3f43ced0bd6dfe39e9f078c3aa83e39d6b864a8149f52c48f0"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "ec390c3aa13ab85dd292f51115d32f5d68ab3da606f0bf01157e1c9e58d8368f"
   end
 
   depends_on "rust" => :build

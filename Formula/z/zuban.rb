@@ -7,12 +7,8 @@ class Zuban < Formula
   head "https://github.com/zubanls/zuban.git", branch: "master"
 
   bottle do
-    manifest_sha256 "a060fd51cbc7220dcbe1712b7a0f5cecd79f2733b6184184f8189ab9e6980dbd"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "53ae9a8f59875ceef3aadc0de7a6548e0600f5521fd0462d1eaeb0abd58b9f83"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "9cc3640fb2cbfba8e7f36d166fdca020e641331d828d070398094692eb1621c0"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "0a6671e5dcde17f6a3c1446c91f6f2cf7a589783ab5f682977d833732e66b064"
-    sha256 cellar: :any,                 arm64_linux:       "fcee924de1f243f785988d622e3cf66b26dec7c59c351f746b31e763c9b9b40c"
-    sha256 cellar: :any,                 x86_64_linux:      "3e994cccc9a428d9d61a7a58a07a1e147ef13fc5129089ad69c0e345925dc459"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "5a8edc1e8fb636ee47e5af8c10d92ce59040e516f87a9c679cdeb5c63cf379a6"
   end
 
   depends_on "rust" => :build

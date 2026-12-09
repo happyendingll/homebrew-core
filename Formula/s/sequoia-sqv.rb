@@ -8,12 +8,8 @@ class SequoiaSqv < Formula
   head "https://gitlab.com/sequoia-pgp/sequoia-sqv.git", branch: "main"
 
   bottle do
-    manifest_sha256 "59a26237be6a5702b0b76180a839a67f22f4e9a5b242dcf2830ee6563314bd51"
-    sha256 cellar: :any, arm64_golden_gate: "ed185eb0bb5b8119193955e326a043bae2d897032b34aa2a1f4f39d86f52df33"
-    sha256 cellar: :any, arm64_tahoe:       "e4cfa68d0e23506ef35026e7656c4063e50fdb4e063b501368e04c2368fa285c"
-    sha256 cellar: :any, arm64_sequoia:     "53352b7d65f659005d3da60e35984ab4dcc3bfe49ce89dafab91e4dea0a3ec09"
-    sha256 cellar: :any, arm64_linux:       "9e460e49f006db0b23947505eed0551e362cbe70e107e792dfec14e359b6ecd6"
-    sha256 cellar: :any, x86_64_linux:      "c6a061e31395edcda1b3ca6a2668c1e391a8d0d3499dac5a8b182d9158506a03"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "a38771dd974f7d3a468be42356cb4c360fe7233bf978dbd74c2b1fd96e758cf4"
   end
 
   depends_on "pkgconf" => :build
