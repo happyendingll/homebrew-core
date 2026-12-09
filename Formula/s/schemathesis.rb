@@ -8,12 +8,8 @@ class Schemathesis < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "5dcd0c49ae7c4280321ec679b2473f6b97682ad5dbec94462d90e59a1f73c3a5"
-    sha256 cellar: :any, arm64_golden_gate: "e6e84df8d82595164f27ade7cd0753be670de9da0a4bcbeaa0d0d4635522e69e"
-    sha256 cellar: :any, arm64_tahoe:       "1b14e914c1b0e2edd51d9dfa90bcc45ee9702d4617b803fdd5d77f0fd5783e0d"
-    sha256 cellar: :any, arm64_sequoia:     "ed210284a2ffdedfca94ef646175f52118c290a2b58daf2bbbbb15a0b5db4ffb"
-    sha256 cellar: :any, arm64_linux:       "b7150406c8032b74b482f0b844c7308009fa8ebecc852ac44eaba9cc17baa27c"
-    sha256 cellar: :any, x86_64_linux:      "acd75b281cea47d730a495d1de1b83aff477d757b6ba3d36cac268ad746fd94d"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "98e64f8b310d1ba5833f9f13e58c5563daf62e0d71fe7d0a25fe4c23aa6e0aef"
   end
 
   depends_on "rust" => :build # for jsonschema-rs

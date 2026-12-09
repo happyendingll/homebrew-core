@@ -9,12 +9,8 @@ class Beets < Formula
   head "https://github.com/beetbox/beets.git", branch: "master"
 
   bottle do
-    manifest_sha256 "f2e62aeeba738dbff9a60b8e6f79616926c988f5b1911eb884be271b24ea8467"
-    sha256 cellar: :any, arm64_golden_gate: "f5e306d198b1f4be6477b6c9f59495c97c308dc10ac9ee4247f41289b706df4f"
-    sha256 cellar: :any, arm64_tahoe:       "1454c7912254f1c5d12e8fa2fa431a68d1c83e8f3dbd6495b992406882d22b36"
-    sha256 cellar: :any, arm64_sequoia:     "53f648d8b900512750cbbfae639679f6d5bf0341f1b3998672fa7bfc6f085160"
-    sha256 cellar: :any, arm64_linux:       "f95fec86f32c5e3dc080d00c2204aea4ab9aa4fc6d39f5aba36f47a592114ab3"
-    sha256 cellar: :any, x86_64_linux:      "06aab65f66c25d1bfc33aca0d2313b25a44f89cce02251694d1a7cb67ba1685b"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "16c53d0f5e785a1b67e4e64fd4d9778428d3a9521da6052c0f0355e4b7698d89"
   end
 
   depends_on "cython" => :build

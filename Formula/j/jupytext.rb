@@ -9,12 +9,8 @@ class Jupytext < Formula
   head "https://github.com/mwouts/jupytext.git", branch: "main"
 
   bottle do
-    manifest_sha256 "5c1ba432ae6c5d1c42856bf40dc39d60ec473f0c074c3fc856ff1327c4999ff8"
-    sha256 cellar: :any, arm64_golden_gate: "00a677aa20a3032cc8d401202f00769ff46e9bcb0be95c317e8ee7fe8d5d2eb4"
-    sha256 cellar: :any, arm64_tahoe:       "597d8fba9f5b8ff574e86728df26efd03eec08eaba901bd418b53124b368e9fe"
-    sha256 cellar: :any, arm64_sequoia:     "32a960afb1c8a92bfe137736fabc314020f641e1172521ffde8577e22d070462"
-    sha256 cellar: :any, arm64_linux:       "ebaeb33c7fa1aa35c4a7e8c8485595ef49873a25f8d39e6957e9ffa2c5ee46de"
-    sha256 cellar: :any, x86_64_linux:      "e855b966954a0c120993850cfd9414443a1e4bdea7989f8d87b27d137b4f7829"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "a202430abb9c72cd1bc8ffe481378b4731013036bbb730194563c4481673c9e5"
   end
 
   depends_on "libyaml"

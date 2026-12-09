@@ -10,12 +10,8 @@ class PythonGdbmAT314 < Formula
   end
 
   bottle do
-    manifest_sha256 "c365ac879b4afa5db0aa275b1922e05ead57431f0c1f4f356497ffb4546eb486"
-    sha256 cellar: :any, arm64_golden_gate: "7a7dbae62589762a14925d3c1996de2341bba9b4c39432ac3f7e4335d4815c39"
-    sha256 cellar: :any, arm64_tahoe:       "a1dc03ad8de5440475a620737e9b4728b61f7f34c140a1ea5c928e3a691eea4e"
-    sha256 cellar: :any, arm64_sequoia:     "2fa61106e2b7c6aef89c06fd2ed252a35519b6c6e8649dfe2dd233455cd6efcd"
-    sha256               arm64_linux:       "c40011b03d9e0d0c907ea8acb1fba7c5de5325fe662444068f8d462c355ef827"
-    sha256               x86_64_linux:      "635f72cce52b5d8a75a186da9a83f0aa648890be8f26c8beed464063f5d2eee5"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "bbc25b91c2aef67539f72b55de564408378e76cc88cbe502c800ee7bb08e582a"
   end
 
   # https://devguide.python.org/versions/#versions

@@ -8,12 +8,8 @@ class Moto < Formula
   license "Apache-2.0"
 
   bottle do
-    manifest_sha256 "3a9e17575fef12d1e9249d5422e1d47514669d3e3f0e9d717c2d95bdf0b9a9f6"
-    sha256 cellar: :any, arm64_golden_gate: "1b2668ab4ccacc8bf813423f5d4ca21f30196feed4bf7dc882a6677a663af3ef"
-    sha256 cellar: :any, arm64_tahoe:       "6e667e94c42523a36f5493877bec48ea98e7021c6a27cb478a20201ad4222689"
-    sha256 cellar: :any, arm64_sequoia:     "49e0b8619b9b8bb75ad05c9287d94cf1556845846123d51f35aa1cd03cdb73ca"
-    sha256 cellar: :any, arm64_linux:       "5c71abd54d8b43ad08a1858d093088190aa37ca7d9ce03dbf0ede7e703d4239e"
-    sha256 cellar: :any, x86_64_linux:      "fa581094ac2fd8aa3ca1912c1bcc7de1e6a6bcf17bd71c68465066dda5525f5e"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "c38d721543fbe4c268bc96c0de1e50170f0b8e1adb7969ca2ffc262a51957cf4"
   end
 
   depends_on "rust" => :build
