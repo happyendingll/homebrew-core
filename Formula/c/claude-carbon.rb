@@ -1,14 +1,18 @@
 class ClaudeCarbon < Formula
   desc "Estimate the carbon footprint of Claude Code sessions"
   homepage "https://github.com/gwittebolle/claude-carbon"
-  url "https://github.com/gwittebolle/claude-carbon/archive/refs/tags/v1.23.0.tar.gz"
-  sha256 "de2d01b6ad70e240115ae16787ed3bf460b3959c83d86eecf0c3734de26464e8"
+  url "https://github.com/gwittebolle/claude-carbon/archive/refs/tags/v1.24.0.tar.gz"
+  sha256 "cf01255e5b5319fa24dc0dafaf1ca6a81720538fd7b6da60ae3392ea83cb5540"
   license "MIT"
   head "https://github.com/gwittebolle/claude-carbon.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
-    sha256 cellar: :any_skip_relocation, sequoia: "bf383b45835d7c180abea3e9c87bdf786b72c3cd360738b31f6afe26ce6b9eff"
+    manifest_sha256 "a122b199bc82f0bca9d9977c5f4be23448144f4068273c1f89826e688d3aac44"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "cbffbcba2320ce6e25959a75f7e6aa7cdba4a83033b1f0b3fc3e62cd231f9a68"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "cbffbcba2320ce6e25959a75f7e6aa7cdba4a83033b1f0b3fc3e62cd231f9a68"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "cbffbcba2320ce6e25959a75f7e6aa7cdba4a83033b1f0b3fc3e62cd231f9a68"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "1787076c2c9c1f4e91c0abc455790f5efdf38359331ff6191b7cb7cf30b92926"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "1787076c2c9c1f4e91c0abc455790f5efdf38359331ff6191b7cb7cf30b92926"
   end
 
   uses_from_macos "jq", since: :sequoia

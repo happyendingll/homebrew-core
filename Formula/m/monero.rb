@@ -1,20 +1,9 @@
 class Monero < Formula
   desc "Official Monero wallet and CPU miner"
   homepage "https://www.getmonero.org/downloads/#cli"
+  url "https://downloads.getmonero.org/cli/monero-source-v0.18.5.5.tar.bz2"
+  sha256 "8f50ff05ec98187168c21d938beedf284a75e5bf12edd33b12e71e4eb4195fc4"
   license "BSD-3-Clause"
-
-  stable do
-    url "https://downloads.getmonero.org/cli/monero-source-v0.18.5.4.tar.bz2"
-    sha256 "3c5aabb6e8abcabb58169cf4ad60b11be23cd7384c051a40ed2b23490d842bab"
-
-    # Backport support for OpenSSL 4
-    patch do
-      url "https://github.com/monero-project/monero/commit/4f73cfea6d37bc1eccab1e395fc526c94cbb99ba.patch?full_index=1"
-      sha256 "246466b0ce14c4b6f2ec7f424ca80c08369a87950be9cafefeec6171dc05c9cb"
-      type :backport
-      resolves "https://github.com/monero-project/monero/pull/10908"
-    end
-  end
 
   livecheck do
     url "https://downloads.getmonero.org/cli/source"
@@ -22,8 +11,12 @@ class Monero < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-3"
-    sha256 cellar: :any, sequoia: "5b372abe1553fb912c0713695fcd74471e5e36b28d19c51ece7d7ca7b8497f2b"
+    manifest_sha256 "deed907be5d44be6b7cfbe61eb409855b9c0dbe6cd31f209f499eaba8114d530"
+    sha256 cellar: :any, arm64_golden_gate: "2cadb3eaf5a0e9bf14900a66806db6fdd60a8b737445ec28169e9d8503540d61"
+    sha256 cellar: :any, arm64_tahoe:       "c327e0f65bdf25951bc63cefa57147cd5e479e5b05f693d9578b6f90a335c8ed"
+    sha256 cellar: :any, arm64_sequoia:     "4ba42a24571b2ec7d449551addd4f8c3bce28dc6b13d19ae560b6066b1528157"
+    sha256 cellar: :any, arm64_linux:       "a35ee7d54cbbb4e971f5235e7c700bbf5810bad40a4027f7c64690a85bc7afcd"
+    sha256 cellar: :any, x86_64_linux:      "5795c68ad24490dd8f990136598e468a373f571a25f5944c22f36303208dfc2c"
   end
 
   head do

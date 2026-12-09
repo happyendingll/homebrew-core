@@ -1,8 +1,8 @@
 class Gravitino < Formula
   desc "High-performance, geo-distributed, and federated metadata lake"
   homepage "https://gravitino.apache.org"
-  url "https://github.com/apache/gravitino/releases/download/v1.3.1/gravitino-1.3.1-src.tar.gz"
-  sha256 "d9f4abda3d8397cc38cc116c86c796fc634eb15c040dcafa286b3c02455331a2"
+  url "https://github.com/apache/gravitino/releases/download/v2.0.0/gravitino-2.0.0-src.tar.gz"
+  sha256 "e95ea5f999a5137ef06cb0d1d84f3f96dedf3d6eec0bd7e4ed8cb4d4d21bf836"
   license "Apache-2.0"
 
   livecheck do
@@ -11,8 +11,12 @@ class Gravitino < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-2"
-    sha256 cellar: :any_skip_relocation, sequoia: "95492fe70ba410cd41321761818bbfb327fd01c1beda5866e98c165d733023d7"
+    manifest_sha256 "5a5d0d9d4f5c5f99ae138caedcbd8d96d37aae96738a90cef303287226541845"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "2bca78738aaaf3cd3b9c927ebead951da3c540be60ea2da88cd88ce675e92664"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "298bde87ef667648b8a0017eb39c9aae8d96faf6e7bab83bb30c8a6dd9988e36"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "0bdaba4fd688ead8d432132e30e60bebdc620dd75846ee3db25ee2ec53c33aaa"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "23412bd5babdb2d0e72dc8f0d52c1e0cadf553b3da45271cc7ad3c1f4f357a44"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "8985f022117dffefdbe4b8ca74ce6df259ce202d84532ce4e4ef8850e1fc8664"
   end
 
   depends_on "gradle@8" => :build # Gradle 9 issue ref: https://github.com/apache/gravitino/issues/8571
@@ -21,7 +25,7 @@ class Gravitino < Formula
 
   def install
     ENV["JAVA_HOME"] = Language::Java.java_home("17")
-    system "gradle", "compileDistribution", "-x", "test"
+    system "gradle", "compileDistribution", "-x", "test", "-x", "check"
 
     (buildpath/"distribution/package/conf/gravitino.conf").write <<~CONF, mode: "a+"
       gravitino.entity.store.relational.storagePath = #{var}/gravitino

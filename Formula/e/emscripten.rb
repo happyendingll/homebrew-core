@@ -1,8 +1,8 @@
 class Emscripten < Formula
   desc "LLVM bytecode to JavaScript compiler"
   homepage "https://emscripten.org/"
-  url "https://github.com/emscripten-core/emscripten/archive/refs/tags/7.0.2.tar.gz"
-  sha256 "52bd4a7334168d6a9414960a87f712d65e15a228769606c4dc804615c4325249"
+  url "https://github.com/emscripten-core/emscripten/archive/refs/tags/7.0.4.tar.gz"
+  sha256 "c8b454ee3a62807cdcfd074465d61e44ae04f5ae34f689da4a1466ae1215dd3e"
   license all_of: [
     "Apache-2.0", # binaryen
     "Apache-2.0" => { with: "LLVM-exception" }, # llvm
@@ -16,8 +16,12 @@ class Emscripten < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any, sequoia: "832258f7d5cc4ee8c8bbafbf772cdff7135d6e2e5f2a2ed464b8387e66c4fd8d"
+    manifest_sha256 "d755285c81e1c66a4cd6e064e3ffcbed83e50076cf235c719ad451feb925a41d"
+    sha256 cellar: :any, arm64_golden_gate: "a2d7f6cd6ccd891bb077e81877b0cd27451d5c5e42b55de96f4b4608ba62da10"
+    sha256 cellar: :any, arm64_tahoe:       "1968564fc879d539ea583accc7f7ce04638374c3c79fa133258c55688b4efce4"
+    sha256 cellar: :any, arm64_sequoia:     "39ca5660e01d1480a54e94fd4d32101d67adaf65042a46fd95b8bc9c34c3297e"
+    sha256 cellar: :any, arm64_linux:       "0fec5137fada925f004d285bf17bb9ba6f7c1841ada96ba09111079bb79f04f5"
+    sha256 cellar: :any, x86_64_linux:      "df627c8149a7e6d0bc891ec2eca318eab98d6dd58c91edf52c4e3a7af3c7c2a6"
   end
 
   depends_on "cmake" => :build
@@ -37,9 +41,9 @@ class Emscripten < Formula
   # https://chromium.googlesource.com/emscripten-releases/+/<commit>/DEPS
   # Then use the listed binaryen_revision for the revision below.
   resource "binaryen" do
-    url "https://github.com/WebAssembly/binaryen/archive/33cc6e97e5e5af2e60536f7191d0cea41411917c.tar.gz"
-    version "33cc6e97e5e5af2e60536f7191d0cea41411917c"
-    sha256 "a364113610abccc28da3d32546812858aa0cd1399191e949e1be058c95d7b4e7"
+    url "https://github.com/WebAssembly/binaryen/archive/f087ec2fe3a06257875c10aacdca9ee449d1d926.tar.gz"
+    version "f087ec2fe3a06257875c10aacdca9ee449d1d926"
+    sha256 "efe98a804e89aa25ba2d346269dd77f9fdd5aab2a6f7dd140a3e749cd7562cae"
 
     livecheck do
       url "https://raw.githubusercontent.com/emscripten-core/emsdk/refs/tags/#{LATEST_VERSION}/emscripten-releases-tags.json"
@@ -63,9 +67,9 @@ class Emscripten < Formula
   # See binaryen resource above for instructions on how to update this.
   # Then use the listed llvm_project_revision for the tarball below.
   resource "llvm" do
-    url "https://github.com/llvm/llvm-project/archive/fb48f35ece1e70ab2bdfac1e6273fafabefda2bf.tar.gz"
-    version "fb48f35ece1e70ab2bdfac1e6273fafabefda2bf"
-    sha256 "734eb52b917a06aaabaec23b28a2d4912c58b2dd221c9720d6e557ee783ab8d1"
+    url "https://github.com/llvm/llvm-project/archive/79063a6c194881d4d13e04e57e91d4d2e7bc431c.tar.gz"
+    version "79063a6c194881d4d13e04e57e91d4d2e7bc431c"
+    sha256 "b87a4dbc5931f5c88d67f81d6a212bcf1f14067d59725a0ccb248acd2bdf8795"
 
     livecheck do
       url "https://raw.githubusercontent.com/emscripten-core/emsdk/refs/tags/#{LATEST_VERSION}/emscripten-releases-tags.json"
@@ -82,14 +86,6 @@ class Emscripten < Formula
         match[1]
       end
     end
-  end
-
-  # Expect binaryen 134 from the pinned revision to avoid the version-check warning
-  patch do
-    url "https://github.com/emscripten-core/emscripten/commit/c463efd9a832f249cae0d8a585014431e19146f1.patch?full_index=1"
-    sha256 "e2dd40ad6d6097938dd6c40fd3ac5f5b2f033cb3f2a3e1f9541c701ad2dac8f3"
-    type :backport
-    resolves "https://github.com/emscripten-core/emscripten/issues/28568"
   end
 
   deny_network_access!

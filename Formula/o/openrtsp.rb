@@ -1,11 +1,11 @@
 class Openrtsp < Formula
   desc "Command-line RTSP client"
   homepage "http://www.live555.com/openRTSP"
-  url "https://download.live555.com/live.2026.12.04.tar.gz"
-  mirror "https://download.videolan.org/pub/videolan/testing/contrib/live555/live.2026.12.04.tar.gz"
-  mirror "https://pkg.freebsd.org/ports-distfiles/live.2026.12.04.tar.gz"
+  url "https://download.live555.com/live.2026.12.08.tar.gz"
+  mirror "https://download.videolan.org/pub/videolan/testing/contrib/live555/live.2026.12.08.tar.gz"
+  mirror "https://pkg.freebsd.org/ports-distfiles/live.2026.12.08.tar.gz"
   # Keep a mirror as upstream tarballs are removed after each version
-  sha256 "de382d1270076a3b5cbf27954d990609b54985e887f4177f7172064afaa46888"
+  sha256 "8a7503bcee3f194c7a10cb737c66f402a508c99b0fa84601dbcffd5b3949f75e"
   license "LGPL-3.0-or-later"
 
   livecheck do
@@ -14,8 +14,12 @@ class Openrtsp < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any, sequoia: "477bfa2183cc00ee10f88ac01eb18c853e8e74f5543209766b3c875a1705d246"
+    manifest_sha256 "f5e5efaa01ccbbc3cc71365e7a58bc7ec0ae1d99ee0b9dc8d8451680d577df3d"
+    sha256 cellar: :any, arm64_golden_gate: "4360c642c42925659113fa0167872588806725935efc5262ca0f24974f41ed6d"
+    sha256 cellar: :any, arm64_tahoe:       "4ec0f012b6857c1128e197929c73dacf6f93eb857f0db8397e9fca2683755e7d"
+    sha256 cellar: :any, arm64_sequoia:     "d089bc8ae13a08f23c763f2b29aff5dca7f7fdca361a433acfede4d5d35eff28"
+    sha256 cellar: :any, arm64_linux:       "e63843597a8cb1515a722d6575e2d7bca8290cd60596d02ad65fa41fd5b78896"
+    sha256 cellar: :any, x86_64_linux:      "480633bf1a9ff7c13dd70f3de1d4129ee5f0d011022c91c075c4c9538f54798c"
   end
 
   depends_on "openssl@4"

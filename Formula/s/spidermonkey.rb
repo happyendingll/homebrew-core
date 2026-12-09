@@ -1,9 +1,9 @@
 class Spidermonkey < Formula
   desc "JavaScript-C Engine"
   homepage "https://spidermonkey.dev"
-  url "https://archive.mozilla.org/pub/firefox/releases/153.8.0esr/source/firefox-153.8.0esr.source.tar.xz"
-  version "153.8.0"
-  sha256 "824d5e0bbcae30825ee4ec3267d21018b01d33ac2fda50065de8c41153d4ec85"
+  url "https://archive.mozilla.org/pub/firefox/releases/153.9.0esr/source/firefox-153.9.0esr.source.tar.xz"
+  version "153.9.0"
+  sha256 "ddfc6ee6a3c1ee1af70630a09e1273325dfaec3de3ee42dd56e0c5397b04fd56"
   license "MPL-2.0"
   compatibility_version 1
   head "https://hg.mozilla.org/mozilla-central", using: :hg
@@ -16,8 +16,12 @@ class Spidermonkey < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any, sequoia: "db6180420c297828e07cb334ebe3ff91d4383ba6a9b160e571a08aae31127cef"
+    manifest_sha256 "f0f6f0f7585fd265149987132def43fd6dcff05d1a61ced21f1f22df7a34ff22"
+    sha256 cellar: :any, arm64_golden_gate: "dc76343c8e5f786af553b2e0e857f429a9f3fd917a01fd6c51e1850c251ef949"
+    sha256 cellar: :any, arm64_tahoe:       "aaad1352f5c42178b5628b5cc77e5268d59d76dd9de432b312d2c87773269e64"
+    sha256 cellar: :any, arm64_sequoia:     "40283bede7a23961d908641bb6355817545fbe033ed14e5a3f9869e7cd55bc28"
+    sha256               arm64_linux:       "18ad4e7db91447140e7c287268f77df782118aed7ad2359a46b1a5405b88e25b"
+    sha256               x86_64_linux:      "5d92138a3084aba8f057633699f09bf51ec569b0ce6aeb7d772322d727f3a92b"
   end
 
   depends_on "cbindgen" => :build

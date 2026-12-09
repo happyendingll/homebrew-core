@@ -1,9 +1,9 @@
 class Dbhash < Formula
   desc "Computes the SHA1 hash of schema and content of a SQLite database"
   homepage "https://www.sqlite.org/dbhash.html"
-  url "https://www.sqlite.org/2026/sqlite-src-3540100.zip"
-  version "3.54.1"
-  sha256 "387e7f6cad4797b17848c07d453dc6606917bb356a6cfe5a3abafd38c240c71b"
+  url "https://www.sqlite.org/2026/sqlite-src-3550000.zip"
+  version "3.55.0"
+  sha256 "253298b330bb5c78035db3334610b7aad3f03f92f6079a667ab22d58e3c91a8f"
   license "blessing"
 
   livecheck do
@@ -13,8 +13,12 @@ class Dbhash < Formula
   no_autobump! because: :incompatible_version_format
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-3"
-    sha256 cellar: :any, sequoia: "5fd65da0f395f31491531e968e9f088b318d4dc2193aadcc23eb5e2f35dd8fc9"
+    manifest_sha256 "5ef5ef6ac25fd75a1219a5ab3afe0ec85864ef7983ea3127b09d88df2870567e"
+    sha256 cellar: :any, arm64_golden_gate: "8b8c3efa5410ea2cc875ec0bbdb6b04e5b8856103154268eefab6899a1b9b520"
+    sha256 cellar: :any, arm64_tahoe:       "d9f1732f22d74076ac7bdd4d93b7083d33fcf993fd8e35bfc4e87c93c097d213"
+    sha256 cellar: :any, arm64_sequoia:     "4a1e747f7bf11006f263a0a3cba0a46b1bcf999f183804657c63d80ee9460427"
+    sha256 cellar: :any, arm64_linux:       "383d9a53b4ef0bfd8907157e8c4db9a3e88b77ac3a85f7b5e78e9d055e2bc3b9"
+    sha256 cellar: :any, x86_64_linux:      "008896686cb6ce661bf0987d4dfd91e22ecb7f4723cf703f1bd8cba28c474153"
   end
 
   uses_from_macos "tcl-tk" => :build

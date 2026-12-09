@@ -3,13 +3,17 @@ class Schemathesis < Formula
 
   desc "Testing tool for web applications with specs"
   homepage "https://schemathesis.readthedocs.io/"
-  url "https://files.pythonhosted.org/packages/04/d8/2947bf8b233c17ec8aa18f4e492d9659af6cc9b2c13e20afd4ceb4d49d57/schemathesis-4.35.0.tar.gz"
-  sha256 "2797124fea4160f6695254c93d1b51a03028f583ef6fa890892d96e443b71121"
+  url "https://files.pythonhosted.org/packages/bf/c8/1cc32054fc3603d3a427d1a5fa5f89945bd670f657026d736b036a176a96/schemathesis-4.35.1.tar.gz"
+  sha256 "3824a300512c8172fd1ebe00b458f15dcd15398d9bcda311135c2a41a705f3f0"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any, sequoia: "5e3ff8276229e53b189f7714b5eafa2494c97319f8171a3d02e2cdfb670e3a38"
+    manifest_sha256 "5dcd0c49ae7c4280321ec679b2473f6b97682ad5dbec94462d90e59a1f73c3a5"
+    sha256 cellar: :any, arm64_golden_gate: "e6e84df8d82595164f27ade7cd0753be670de9da0a4bcbeaa0d0d4635522e69e"
+    sha256 cellar: :any, arm64_tahoe:       "1b14e914c1b0e2edd51d9dfa90bcc45ee9702d4617b803fdd5d77f0fd5783e0d"
+    sha256 cellar: :any, arm64_sequoia:     "ed210284a2ffdedfca94ef646175f52118c290a2b58daf2bbbbb15a0b5db4ffb"
+    sha256 cellar: :any, arm64_linux:       "b7150406c8032b74b482f0b844c7308009fa8ebecc852ac44eaba9cc17baa27c"
+    sha256 cellar: :any, x86_64_linux:      "acd75b281cea47d730a495d1de1b83aff477d757b6ba3d36cac268ad746fd94d"
   end
 
   depends_on "rust" => :build # for jsonschema-rs
@@ -48,8 +52,8 @@ class Schemathesis < Formula
   end
 
   resource "hypothesis" do
-    url "https://files.pythonhosted.org/packages/02/5b/a544e631b08387fc86f2bc4ba5664d08a9a16e62ef1a4db7e37b440ddd63/hypothesis-6.170.28.tar.gz"
-    sha256 "4569588ccbb9d30218c1674a4fa4e0060fb5ef4a975b9a3787f1b4686ebb6682"
+    url "https://files.pythonhosted.org/packages/82/96/9b41580e9ac2b38e10ba9c7cd2b5bc62423667672b498750e05a93273414/hypothesis-6.170.32.tar.gz"
+    sha256 "d1a9e293b25ccd08f72f32a56a778170c934203cdecf01509c83d821aad51394"
   end
 
   resource "hypothesis-graphql" do

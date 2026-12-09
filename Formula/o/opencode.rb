@@ -1,8 +1,8 @@
 class Opencode < Formula
   desc "AI coding agent, built for the terminal"
   homepage "https://opencode.ai"
-  url "https://github.com/anomalyco/opencode/archive/refs/tags/v2.4.5.tar.gz"
-  sha256 "053bcf461a4a9e9fdaa61a78e3b184689da1dbf91bded696b6dc29cd4843a20f"
+  url "https://github.com/anomalyco/opencode/archive/refs/tags/v2.4.6.tar.gz"
+  sha256 "8a668bac150f92ded63132800a3e6a93254b85dc9f1b4154406fe927553960a9"
   license "MIT"
 
   livecheck do
@@ -12,8 +12,12 @@ class Opencode < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any_skip_relocation, sequoia: "d38b1cff06cd64e1e2a99a456b67b7bace2dcff30cb425d5841eff8f61d4709f"
+    manifest_sha256 "f2c1fdbd7b737cae24e387333a6c015d147f093895e9c09d0bed86c0c21a6c9d"
+    sha256 arm64_golden_gate: "86b085eadbffa4f2439c03402fff0ab84ac661d46e1afce25b041142e7db0cf7"
+    sha256 arm64_tahoe:       "0f4201b34dc196527877f5a58a97bdc839b639186c317f0acf438ec5b9a764a9"
+    sha256 arm64_sequoia:     "a8298f0228c3d379e75f4e235a2d952d935f792397a69fda7889443d22295c2b"
+    sha256 arm64_linux:       "4d68ec14114b05d702e10fdc40f12aeee6b422b0d5855bdebf6146b4ea64d340"
+    sha256 x86_64_linux:      "86f1a5d4dc786d277d141dfe62beee92472c66d14ed3aa36becdfdc54b69aa9c"
   end
 
   depends_on "bun" => :build

@@ -1,14 +1,18 @@
 class Packslip < Formula
   desc "Signed release manifest for vendor binaries"
   homepage "https://packslip.dev"
-  url "https://github.com/jdx/packslip/archive/refs/tags/v1.11.6.tar.gz"
-  sha256 "f5a2b688f35b9e94266598f2f6fb993f3fdda1de148ec515c71b87a74d41d49b"
+  url "https://github.com/jdx/packslip/archive/refs/tags/v1.12.0.tar.gz"
+  sha256 "402f7ae5ee7ab2be0fb4f6aac424f768b99907d05e0e1a4a4b3f91fe0a9f2adc"
   license "MIT"
   head "https://github.com/jdx/packslip.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "bf7805b78ed9f10dfc35205cc3dcc1e3c150e62510cffd41b25f7108749bd37e"
+    manifest_sha256 "700395b11afd51ff9baca87a73fcdc11ff61c7a569ac9e2f542e24755dec354e"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "94d11f53712f7ca9e169498ecc3d98c2efc1ca4b040289e453bc0515b9c2a2f1"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "0db5e884d5ea63d86705d2c03351e052dd3ba18a7d58b43e0ce5fc63e645e284"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "6c4889ac7d9be2e054664a15d0af12611c94aa16ed840827407b8bd9fea11c3a"
+    sha256 cellar: :any,                 arm64_linux:       "141df2212612d4e47f3adb17714d81fd388bd616de820d6ae256932b76de977c"
+    sha256 cellar: :any,                 x86_64_linux:      "b0a9ec196c90190f520869d47fd9a15dbef80c9a9fc30a4f29298683bbb1fea6"
   end
 
   depends_on "rust" => :build

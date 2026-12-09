@@ -1,14 +1,18 @@
 class Jql < Formula
   desc "JSON query language CLI tool"
   homepage "https://github.com/yamafaktory/jql"
-  url "https://github.com/yamafaktory/jql/archive/refs/tags/jql-v9.0.5.tar.gz"
-  sha256 "ff717f7966b4ffdaa78ae04f89b782ca380de67ec997672652dca3afe096c1d0"
+  url "https://github.com/yamafaktory/jql/archive/refs/tags/jql-v9.0.6.tar.gz"
+  sha256 "e04520c8058b6973a65e80fbbb30fc2d89ef161eb974cb66b8e9fbbf04f4aff8"
   license any_of: ["Apache-2.0", "MIT"]
   head "https://github.com/yamafaktory/jql.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 cellar: :any_skip_relocation, sequoia: "ad8d611d3fbaec8c43710f5ae43293b7a6135a21e2eaaccbab3719ae9e2cd19a"
+    manifest_sha256 "39a33dbf761db926c2f7ac6e347ce107715b44c1cd4f4da5c579ae75ac56f64f"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "bf92cd130d63b994fd90ca5a5de6451ffd5a72250f811d97f44ac63bae326ee7"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "786627a37771131340da9f57c0d8b91c79853a245cf1fb77e37dba64bd9b5d3f"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "30f714668b9d2883edcce35cefbe756cb2e5f812165de492a573c6e7db0e7625"
+    sha256 cellar: :any,                 arm64_linux:       "cc7ff5969f15473481b0e7cbb51dbec2b5cb3f47b9bdf9aab52f251a524a3f6a"
+    sha256 cellar: :any,                 x86_64_linux:      "f49d666c2741bc1c9effecec0ba725b46bd63a41450db8f65294e68797422adf"
   end
 
   depends_on "rust" => :build

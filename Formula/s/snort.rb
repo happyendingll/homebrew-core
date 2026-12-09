@@ -1,8 +1,8 @@
 class Snort < Formula
   desc "Flexible Network Intrusion Detection System"
   homepage "https://www.snort.org"
-  url "https://github.com/snort3/snort3/archive/refs/tags/3.13.2.0.tar.gz"
-  sha256 "298367524a31f0d4725ef12b2b06265b4e76e6545f990ae3dc3b5e4c10f6e0ea"
+  url "https://github.com/snort3/snort3/archive/refs/tags/3.13.3.0.tar.gz"
+  sha256 "4fd9c7a7b5c9a705d6026c9819f18d51220ed9b72debb3e1dd6163c805b3c992"
   license "GPL-2.0-only"
   head "https://github.com/snort3/snort3.git", branch: "master"
 
@@ -15,8 +15,12 @@ class Snort < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-5"
-    sha256 cellar: :any, sequoia: "0059bcbd99d1d0ec956a8b7a0bf545dc7c88a532a1c9d73b747c5b2eda628438"
+    manifest_sha256 "0268e8f86f28ae8b3bd180bfa4f56b8360dd5fe521c386b8de251d2eb2e7e1a1"
+    sha256 cellar: :any, arm64_golden_gate: "b588cde68d0db0a57b8c55ee0161cb81f15161616be36d8b3c93d5574115edd1"
+    sha256 cellar: :any, arm64_tahoe:       "afabbfc732e52c07b8c2eda43c33cee8b79ee986c58561c3f2c8b2cac5945160"
+    sha256 cellar: :any, arm64_sequoia:     "c414fb7098a68d7283d9bc245dc8705091a730900992aae9239426514b7a31fa"
+    sha256 cellar: :any, arm64_linux:       "fa8aa052a38fea7957d6898a92282134de4e5e488ee6ba01aafb0c5698b8869a"
+    sha256 cellar: :any, x86_64_linux:      "c058cd25b15c07861ab0b228b479053096f27c555e0222b892629fec0b347512"
   end
 
   depends_on "cmake" => :build

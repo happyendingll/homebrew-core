@@ -1,8 +1,8 @@
 class Redis < Formula
   desc "Persistent key-value database, with built-in net interface"
   homepage "https://redis.io/"
-  url "https://download.redis.io/releases/redis-8.12.1.tar.gz"
-  sha256 "cc8664f360d88e96d1a8ab49c389becf212a8701d0333d3d39feea4f0f8ca8b6"
+  url "https://download.redis.io/releases/redis-8.12.2.tar.gz"
+  sha256 "4e8d8d5d9922eff2357a1c091bf1dc88438c3cded5dd1a826b38d0a8dd667c00"
   license all_of: [
     "AGPL-3.0-only", # modules: VectorSimilarity, LibMR
     "Apache-2.0", # modules: ScalableVectorSearch, cpu_features, friso, cndict
@@ -22,8 +22,12 @@ class Redis < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any, sequoia: "00e60531c96e2c82a25dbee88ddf022057563077bbd214b4b0762e1202757d50"
+    manifest_sha256 "72a5eaf28dcc2bbb6cf19e71d1577624639d06cf35720265555f0133f165f18f"
+    sha256 cellar: :any, arm64_golden_gate: "a7afac81fc6662c8a24dccc90b5c3f228f8c22b9d873659b7b092b2f9485c420"
+    sha256 cellar: :any, arm64_tahoe:       "3ba0c133a53dca4f588884d9452e9501dee4abd76882cec50a4b7104271f8bfc"
+    sha256 cellar: :any, arm64_sequoia:     "b3e886856a93cd4542da6b1fa826e1c9abcdb9d53aba979b482f0cb6e4992b8a"
+    sha256 cellar: :any, arm64_linux:       "6d265bdb7e1bf25510df9bfa50c14b9147aab9fe71c035e318701ee0269ca84c"
+    sha256 cellar: :any, x86_64_linux:      "92757c3522a4aeb16d68aeef364ac3b4b12bf137435f13c7d0547fb5f69b0845"
   end
 
   depends_on "autoconf" => :build

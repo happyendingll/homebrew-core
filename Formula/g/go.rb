@@ -1,11 +1,11 @@
 class Go < Formula
   desc "Open source programming language to build simple/reliable/efficient software"
   homepage "https://go.dev/"
-  url "https://go.dev/dl/go1.27.4.src.tar.gz"
-  mirror "https://fossies.org/linux/misc/go1.27.4.src.tar.gz"
-  sha256 "73cfb8571aec0c01177687db87163d46aa20e9779672772891aa17654d9a6099"
+  url "https://go.dev/dl/go1.27.5.src.tar.gz"
+  mirror "https://fossies.org/linux/misc/go1.27.5.src.tar.gz"
+  sha256 "72b8bac669666b1a72706f0703babf8936f316183afd4cdc479adb2a59b34779"
   license "BSD-3-Clause"
-  compatibility_version 14
+  compatibility_version 15
   head "https://go.googlesource.com/go.git", branch: "master"
 
   livecheck do
@@ -22,8 +22,12 @@ class Go < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-5"
-    sha256 cellar: :any_skip_relocation, sequoia: "4bc6591569d8257ec714e9d04c452a8be4741d084d2836e3339fae230382e376"
+    manifest_sha256 "2786a85e16fdbf3883755337bd849d85b0cd6e302dfb6da0e4383b3d50190480"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "26d67b1ae0bfe5cacd9abdf6c01894f10fd1940df5873b01fc2966ab5e78c86a"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "26d67b1ae0bfe5cacd9abdf6c01894f10fd1940df5873b01fc2966ab5e78c86a"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "26d67b1ae0bfe5cacd9abdf6c01894f10fd1940df5873b01fc2966ab5e78c86a"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "90e3894e244580afe37c29caba40d7205c042b431e1af74886f85cb30b733b96"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "45a5725ed90be6e825c51d1fdf32c379bdf9a06a6c45d62bbd1ebd0ed5aff2ed"
   end
 
   on_macos do

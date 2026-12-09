@@ -1,13 +1,17 @@
 class NetlifyCli < Formula
   desc "Netlify command-line tool"
   homepage "https://www.netlify.com/docs/cli"
-  url "https://registry.npmjs.org/netlify-cli/-/netlify-cli-27.23.0.tgz"
-  sha256 "7198b09442ddd3e9a53a4a626294133c13676cfb529a19ecbfd7a68c70b8f342"
+  url "https://registry.npmjs.org/netlify-cli/-/netlify-cli-27.23.1.tgz"
+  sha256 "4db540ca076538bf59ea46fb3ffcf24c505983c29d41ee9ee3715e1df3393ba2"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any, sequoia: "082c4d243e0e18e6afd8537ab9bc3357203316c8027442465dc6477702173da0"
+    manifest_sha256 "520e126f0e21f881443335002276c9511da1621755a0cd909b5c6dd8b3dfa494"
+    sha256 cellar: :any, arm64_golden_gate: "c9b6ef19cb609f2bccfbb11a82fb6e22d3fac8f528d1c114f03dc661017bf3eb"
+    sha256 cellar: :any, arm64_tahoe:       "7bd2044e35cbf616737512f824f9f70f3aaa30716a8ff4d2b70ef40b237298b7"
+    sha256 cellar: :any, arm64_sequoia:     "9a07aa17952beb789a144c80b62e429b195acb13b7d14f4ca9f63d62381b7ca4"
+    sha256 cellar: :any, arm64_linux:       "e01e78c21248ff4ef765b50f378c8db08757a01c221f9b94455ac19f97da3da6"
+    sha256 cellar: :any, x86_64_linux:      "50c2cf9bf748d98bef0e23a232f44d422939ef0d59dc420121c855c91117e362"
   end
 
   depends_on "pkgconf" => :build
