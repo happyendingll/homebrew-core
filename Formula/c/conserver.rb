@@ -11,12 +11,8 @@ class Conserver < Formula
   end
 
   bottle do
-    manifest_sha256 "ad1048e32512dc56528f4759e7441fc5ca0c33dec4fb18bf9418c66b1563cfb7"
-    sha256 cellar: :any, arm64_golden_gate: "e4fa0d08cbe8dab5c85ac3101d5ab4449c81845c3b43f484a2e7ecb8710e1885"
-    sha256 cellar: :any, arm64_tahoe:       "91dee7ddcc14217f409a36dfde845ac2b89fb53a1c109ffe5ff59ad6b8da4b3d"
-    sha256 cellar: :any, arm64_sequoia:     "e4ff5462ebc9f51c5266a6b909d3818f0cf080a3dd59993e13bb4e5927c7648a"
-    sha256 cellar: :any, arm64_linux:       "b537a8fcfc274cf56abbba6a0f294f730db1cc3b0ee79adaf4a899652bf48d20"
-    sha256 cellar: :any, x86_64_linux:      "127fa8f6879b46efed36b4727425573cc26f3a1611597e487448a8aa620a16d7"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "64aba7e6f2db9e3d2b9e8f25bbb84d8b3e551a207a1c7bb225425d9c473169c1"
   end
 
   depends_on "openssl@4"

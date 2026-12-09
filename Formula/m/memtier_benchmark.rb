@@ -10,12 +10,8 @@ class MemtierBenchmark < Formula
   ]
 
   bottle do
-    manifest_sha256 "f000d27fd0dbd4061f82ddfde11503731fc76cac64060b4df7a8e4775ac6e328"
-    sha256 cellar: :any, arm64_golden_gate: "c8dfc31a8b8fb738e15f008b06dcd41a8148fae6a6b5d150dfc8688f737b44de"
-    sha256 cellar: :any, arm64_tahoe:       "17bc11778aba5911433d83d0d8352b3fc6d15a2b88dda3d7cabd271b753c2635"
-    sha256 cellar: :any, arm64_sequoia:     "422d4423b569e126093abf14d5e434688c84be88dab69e633a3dadd23a092ac5"
-    sha256 cellar: :any, arm64_linux:       "59c434d5695c4b5fa8e1ca29cf428bf217c9a429118aab397dda352ca8bff76c"
-    sha256 cellar: :any, x86_64_linux:      "89adead37cfdc054d114d958e25d5b5486b04236d6b7f9d750cf2b9ffb49bc46"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "5745c743034285d18c76da9a796b57f9d9d5e9ed4c234b7de528ae6cf029961a"
   end
 
   depends_on "autoconf" => :build

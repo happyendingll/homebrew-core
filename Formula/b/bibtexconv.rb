@@ -7,12 +7,8 @@ class Bibtexconv < Formula
   head "https://github.com/dreibh/bibtexconv.git", branch: "master"
 
   bottle do
-    manifest_sha256 "e75abcbfdbd2ed5d599ff293a2de0fa97bc5530baba427b580e189a569488b65"
-    sha256 cellar: :any, arm64_golden_gate: "eb533124fe0201f4d3737d008ce0b8349d9169c5cb76e5289341b46f390fb240"
-    sha256 cellar: :any, arm64_tahoe:       "00fc44e8bbf97beef89cba1ce804dd308843728d60a1b73951f040bd66fb4f10"
-    sha256 cellar: :any, arm64_sequoia:     "d59b053805324e7d8e030fef5c749dba5172576d1063cbd6290076a9c4058fc1"
-    sha256 cellar: :any, arm64_linux:       "f37f0caf2153941ec29d04bcc6f3b8f57dbb6f9d9efe666b724f7e00544907cd"
-    sha256 cellar: :any, x86_64_linux:      "59a2e60f5580d72b4a46b7e1ec6abcaa344181df5df77fa2b7fd423e8887fcf5"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "c8d60bf9b9bf92b0895b8072ef109ed587ce54a4db71777e702b61d57d10d4cc"
   end
 
   depends_on "bison" => :build

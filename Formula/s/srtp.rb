@@ -13,12 +13,8 @@ class Srtp < Formula
   end
 
   bottle do
-    manifest_sha256 "dd3121194f47f229eb96332572e82dda38b5f709b1154b3ae1fc30ce84280cce"
-    sha256 cellar: :any, arm64_golden_gate: "e22894a51b3ed36bd4a6c2b624f36475c5e6d1832a65f3e86e246f02a6492f09"
-    sha256 cellar: :any, arm64_tahoe:       "449cae6c909bc8e91a4ea0fadd3aaf3789ce6646bbb58c4e0b27e17d04dce10e"
-    sha256 cellar: :any, arm64_sequoia:     "118bf2178789ef50a6d362b66cb5121ace1bb91cea8f76da5732ee0ac8644ad7"
-    sha256 cellar: :any, arm64_linux:       "21947753ea0efc49cb7086f6cb3ffb9b488dfb52024808379ae85fafafe783df"
-    sha256 cellar: :any, x86_64_linux:      "96960986d489cc37063eda6488208bb6adf7814703967ba40436349c8638fa0a"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "e4cc6db1bca040c915580bb7164674981b1828f42087767a89527c6affc0dfb3"
   end
 
   depends_on "pkgconf" => :build

@@ -11,12 +11,8 @@ class FetchCrl < Formula
   end
 
   bottle do
-    manifest_sha256 "ccce51137240ab67b1e560b0f4a1bbcb62ded9a96579c4e3626bffcaf2104776"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "f7e9c52dbadd95738aec3aa01ee43ecc541c959919bb2453e3750a4552b8b7b3"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "f7e9c52dbadd95738aec3aa01ee43ecc541c959919bb2453e3750a4552b8b7b3"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "f7e9c52dbadd95738aec3aa01ee43ecc541c959919bb2453e3750a4552b8b7b3"
-    sha256 cellar: :any,                 arm64_linux:       "2c8047bfef2dae0a856aaf485cec083cd8f44f41cb4206310013eac2041e3a7c"
-    sha256 cellar: :any,                 x86_64_linux:      "5da8819fd750cb0f6db41b291b2a9172f1e2539d755d5394c9350721a7b9c3aa"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "6563972b13a32f25c4f39d0c1a90bf3cedb3d58eaa7e08a4c3ffdf4620961bbe"
   end
 
   uses_from_macos "perl"

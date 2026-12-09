@@ -15,12 +15,8 @@ class Snort < Formula
   end
 
   bottle do
-    manifest_sha256 "0268e8f86f28ae8b3bd180bfa4f56b8360dd5fe521c386b8de251d2eb2e7e1a1"
-    sha256 cellar: :any, arm64_golden_gate: "b588cde68d0db0a57b8c55ee0161cb81f15161616be36d8b3c93d5574115edd1"
-    sha256 cellar: :any, arm64_tahoe:       "afabbfc732e52c07b8c2eda43c33cee8b79ee986c58561c3f2c8b2cac5945160"
-    sha256 cellar: :any, arm64_sequoia:     "c414fb7098a68d7283d9bc245dc8705091a730900992aae9239426514b7a31fa"
-    sha256 cellar: :any, arm64_linux:       "fa8aa052a38fea7957d6898a92282134de4e5e488ee6ba01aafb0c5698b8869a"
-    sha256 cellar: :any, x86_64_linux:      "c058cd25b15c07861ab0b228b479053096f27c555e0222b892629fec0b347512"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "4058822fb91f46afcd35ff8a2c09da892f415be926a43233ed274e04b227c038"
   end
 
   depends_on "cmake" => :build

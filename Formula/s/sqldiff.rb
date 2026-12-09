@@ -13,12 +13,8 @@ class Sqldiff < Formula
   no_autobump! because: :incompatible_version_format
 
   bottle do
-    manifest_sha256 "e4bfc9e004609de93914a45c0334c777d07aa386b31acba39ad929cb75f4ee64"
-    sha256 cellar: :any, arm64_golden_gate: "50acfa331f436133b9d17574719b746e507fc87009263736c07ebcee1efea553"
-    sha256 cellar: :any, arm64_tahoe:       "ca0e3fc4dfdb2931e6a86072101412fddf28db03b28aca894b2fe33b4372074e"
-    sha256 cellar: :any, arm64_sequoia:     "2fd419b0197d8f291a54f2dbaf7464a8bc702c82b64437f78ca66adb85774e12"
-    sha256 cellar: :any, arm64_linux:       "b290bbed04839ec1ea42e80025b4d0a9eefb1a5de96bcbca57281651c3e5a774"
-    sha256 cellar: :any, x86_64_linux:      "b41d378322aa56d9ae1a40dc8cf4e8b95a8c1d9180c66dee34f47fe387107743"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "42557a613912713b46b2a92dbfcbef30659e4f27a8bc4647386e81234ac80329"
   end
 
   uses_from_macos "tcl-tk" => :build

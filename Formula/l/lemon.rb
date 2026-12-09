@@ -13,12 +13,8 @@ class Lemon < Formula
   no_autobump! because: :incompatible_version_format
 
   bottle do
-    manifest_sha256 "fea327d7ec19341db69fa65fdc4749cf1aaa4f7c9795088aa5c37514fc2a9f23"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "0661f74c1a47e6e59b6ef1b9d96843cee2df2ab55d164975de9a74e3a4925182"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "d6b7ae654b81a50218213283a77b1c76b0c5f59c95dc71d46ce30769536ab8da"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "a85e2634ec360c592ea0395957a1cd2ab58a79227bf1444572ad1ccc41b1582b"
-    sha256 cellar: :any,                 arm64_linux:       "11c9f6935bc29834a716d58a2a2235762474edd4efec4f8151e27b9fd921ff99"
-    sha256 cellar: :any,                 x86_64_linux:      "a90dde2ee3c21dd52d8502806d7eb5c79dbec59b75c6ec2b205dfa9c973a6fe5"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "3938dccc4bec013e88710d14e9c772bcaf3a79c0c7d1c9ef39944e7b5c77dc05"
   end
 
   # Submitted the patch via email to the upstream

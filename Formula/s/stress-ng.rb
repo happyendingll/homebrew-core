@@ -11,12 +11,8 @@ class StressNg < Formula
   end
 
   bottle do
-    manifest_sha256 "1797876f7d328c4819787596ddbd2572cd453002ac62d5f35f92a586c795b6f1"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "e8a27b45fb2dc95876a0faaa57544081b5035f73c49f46be4f477dcdedb88a5c"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "5faaece3f9000c06295c1122ca4fa289891fbcc4aea42f42a76725e9351eb6c3"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "f80fd8aea900ddc6358ec7cf969d0aed9a65eccf116be01906c2d871f7f414c5"
-    sha256 cellar: :any,                 arm64_linux:       "426c18647e3fc728def605c43a73d5d0c531994041e633554b5a163676364461"
-    sha256 cellar: :any,                 x86_64_linux:      "68e3a304e1dce9af5718cc88996c4b6927ddc586732c825d674d97b22c84952b"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "b3e80dcdd7945e92ddc5995b12bf5743fcafaabcd0bda929927792ba1a1fd0dc"
   end
 
   uses_from_macos "libxcrypt"

@@ -6,12 +6,8 @@ class DuoUnix < Formula
   license "GPL-2.0-or-later"
 
   bottle do
-    manifest_sha256 "3f41b45f3480d0e1fb119e251185cf209e521ba9f8db840cf8ad3063f72d59b1"
-    sha256 arm64_golden_gate: "ea5aa4ee86cc224aec0ee17c648404c8a853408dc525edc8cd4bf080d4e939d2"
-    sha256 arm64_tahoe:       "ed478ef3b387d189fc3941fa967c4eea260a10d5ccbd8121b7ce472babd3e2e0"
-    sha256 arm64_sequoia:     "7f3b86a2f1a4ad9d7c569a7d436bbf0d343f90fa332b268c8c031ee4da7b38b5"
-    sha256 arm64_linux:       "efb7cf606f5744fcb3f533cddc90927913946c8f50c3fd5ff9347fdcec019c0b"
-    sha256 x86_64_linux:      "7d7d6756a7228f617360bd68b5ae9be0adc9a5f441765b56aaf3d393d5924bc1"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "e7eb8208851c0a42c3e59dbde1be7a5b4db2155eceaf538d0efb91af256e7354"
   end
 
   depends_on "autoconf" => :build

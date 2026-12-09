@@ -8,12 +8,8 @@ class Blink1 < Formula
   head "https://github.com/todbot/blink1-tool.git", branch: "main"
 
   bottle do
-    manifest_sha256 "eab6296db583b9b977fbad578942d579739941972f6d19d2b4a6e0eb6a1c1b78"
-    sha256 cellar: :any, arm64_golden_gate: "abfa60e5a532636c8336eb963090f91fea13a55fcda3147e9a42449ab194a7fc"
-    sha256 cellar: :any, arm64_tahoe:       "6fcf2dd7fc40e7e7d3c7b1e875e89edc0abeb7c2f3889cb93e45ce98ecfb18c6"
-    sha256 cellar: :any, arm64_sequoia:     "8b5af4f2da13910881a1b6de6de216b343d74ea3dbec026dce5d7f30115c69e6"
-    sha256 cellar: :any, arm64_linux:       "7a99cb947e2f9bc1339bfe10588ce5df6a7a189365b36b92bb0afa3b035c6903"
-    sha256 cellar: :any, x86_64_linux:      "3c83b229d097ea9d07a0cffc429278401864185b9ff47e64106f8b27a5a5889d"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "8e8436ba5d686d4744b2a3de057199bb3a89badf0f860a6c9c1d226bb566575a"
   end
 
   on_linux do
