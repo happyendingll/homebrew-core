@@ -12,12 +12,8 @@ class Grafana < Formula
   end
 
   bottle do
-    manifest_sha256 "c249fdff70442466b4620f812523be90ec56913993d125ba3827294dd885f149"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "5f67f5b90cfbc77f3e9be4cf8befe6418bdb763af2bb0c4be431b7a90131573c"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "847c6b050b65cd841ef6401a3f2ee4e9fc0aa44a34a1c29500a09dbc4893c2f2"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "5af03ab6ec6877a61f0b573325dae7b23f59d8e3156fb6361da153b26df57ddf"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "ae7b11eea02b118bd2508f74653b1c1ea851b530f3b8bb1f77aab13fd71ea372"
-    sha256 cellar: :any,                 x86_64_linux:      "e407cf23a1e1747ea1c06e2d6c1d7584c115ca67fd48ad8fca8c588a9be585d5"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "776a381d1fd43cdb5ab44e4ae2e80f444e974608eed3f5d5f2d74127dd976773"
   end
 
   depends_on "go" => :build
