@@ -8,12 +8,8 @@ class Tox < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "fb211e08bda3f94f94ed06962a83d554c3094a387ec489e5372c618c49877d70"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "e1a7c928d8811dda152090d148014d9484422c01173a5781dd3d7cd37cb71cc3"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "e1a7c928d8811dda152090d148014d9484422c01173a5781dd3d7cd37cb71cc3"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "e1a7c928d8811dda152090d148014d9484422c01173a5781dd3d7cd37cb71cc3"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "6b7e6346ab9c46eca3280810ebd2c7ccb51e13c44163d9673ddf7254bbda9f03"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "6b7e6346ab9c46eca3280810ebd2c7ccb51e13c44163d9673ddf7254bbda9f03"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "d6fc583b79b94275477347e906db2649c3a686627da35c517ddd50d193850ea3"
   end
 
   depends_on "python@3.15"

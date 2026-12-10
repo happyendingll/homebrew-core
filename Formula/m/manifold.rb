@@ -6,12 +6,8 @@ class Manifold < Formula
   license "Apache-2.0"
 
   bottle do
-    manifest_sha256 "b5bcee11b9234d424d77431e3ce11afb44fbbdb12a2a94be2a31ab5e7d4aaff3"
-    sha256 cellar: :any, arm64_golden_gate: "d16f1c8c82abcd82de1147c6d281b84c3948ce9567ab437952fd7ded873f7adc"
-    sha256 cellar: :any, arm64_tahoe:       "209132c1dbda4cd5b0c0b44192879ea0b4ff947fbeacc6a6b2837974073bc3e8"
-    sha256 cellar: :any, arm64_sequoia:     "9c96f565e50e16844dbc1bae38fa771a0319767475c66e293dd7f14b89607136"
-    sha256 cellar: :any, arm64_linux:       "5632a1a10aa8c31110f348c138a03f6e34bf4f80b2fbc5752029dd762b175fe5"
-    sha256 cellar: :any, x86_64_linux:      "0c3a073e9f21eb2486f4a15dd4cb982ee477c1ebf60e05d2b1c23176035143c0"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "5f96c5d6c03b71d591f68664c73c3cedd28fa0070962ff36e98cc2a71a897e8e"
   end
 
   depends_on "cmake" => :build

@@ -8,12 +8,8 @@ class Passenger < Formula
   head "https://github.com/phusion/passenger.git", branch: "stable-6.3"
 
   bottle do
-    manifest_sha256 "d0cedda93536a4f7eaffe6865256aa171d90a7282b616a5dac04126adfa23f62"
-    sha256 cellar: :any, arm64_golden_gate: "27fc2c2fd7173c7c6eb61471ca5a1497534878b0f7c60fe701b5a8d9552dceb0"
-    sha256 cellar: :any, arm64_tahoe:       "1040883dbfba5b44c0197af2ca95900ab2ea069382b80c63690b7010e12754dc"
-    sha256 cellar: :any, arm64_sequoia:     "cf78b03bc66e210433b5264165cbfaa4377fdcf8f4d933f3eae3a4a1dafb24eb"
-    sha256 cellar: :any, arm64_linux:       "a997f6ca7a54fa21c0962f26959b20afff4727cfcd6485d12abc8b7238af9a6d"
-    sha256 cellar: :any, x86_64_linux:      "4f44d4fd065c7fc3c31b30cd4beb178c1a34f0d137047d6caa884e2f4f4fac02"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "164d99e7d36f8088b0685310d0d3eef4600ab7ce8c32e8a9d7842f59387cfd82"
   end
 
   depends_on "httpd" => :build # to build the apache2 module

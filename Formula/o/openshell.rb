@@ -12,12 +12,8 @@ class Openshell < Formula
   end
 
   bottle do
-    manifest_sha256 "8368bd7c98ce3caa4f3eb2e940b7b239b953f36c9ebdfad72265b121f573e749"
-    sha256 cellar: :any, arm64_golden_gate: "30f746be06807a8846c235227939803a8f9bf551dd6455fa836c136eff0eb861"
-    sha256 cellar: :any, arm64_tahoe:       "6c7d8a31f14670140b1c033589dad5bf9be365da4c24b95784c9191538d8cf19"
-    sha256 cellar: :any, arm64_sequoia:     "bce2564821b4b6fdf306c59e54155465384590fe1b82dd183e31c3db5b9a063f"
-    sha256 cellar: :any, arm64_linux:       "416c77be4c6724ce00db9b2774089acfc125bd9c48e9cc2c5603979023455587"
-    sha256 cellar: :any, x86_64_linux:      "110cc8b27ec808034e5afd8c0994e34862e2a059f7069a6a72712b608de74369"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "1eddbbfc40a65644ce993b6c5c542064ea9c7e257dba358a77b6da34ab24afd3"
   end
 
   depends_on "pkgconf" => :build

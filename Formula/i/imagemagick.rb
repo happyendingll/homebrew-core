@@ -14,12 +14,8 @@ class Imagemagick < Formula
   end
 
   bottle do
-    manifest_sha256 "0f15a3298e9f15d61f4b37eed97f8a32c1783473c89a0ad63ac623b5ccb4450b"
-    sha256 arm64_golden_gate: "8d0bf28b2fcde9775f63f525f274a6fee3435e90d7e3c91c4b79fd2befd1fe77"
-    sha256 arm64_tahoe:       "0c9ea890140303592f24bafdb3d5d0d54ea954b10da9fc0cb4b9e3c9970f789a"
-    sha256 arm64_sequoia:     "46636ecba53cdebb089439e98e8ac085546de9d763a986dfcba31e6ef0b56d89"
-    sha256 arm64_linux:       "bc1d2e7c2fe7744701dffc931e0bae4d213e1de0774cce3dbb7520cb3eb9e8af"
-    sha256 x86_64_linux:      "9c9ce2b569edc7d3d9cf2ce9adbbaa06b0e85b8c1452d7672967bd94008c394c"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 sequoia: "d24a70277aa97a402630aa1bc2ffcc55fb23ee786dbe6a6ac1cf69332e05c01e"
   end
 
   depends_on "pkgconf" => :build

@@ -24,12 +24,8 @@ class Mesa < Formula
   head "https://gitlab.freedesktop.org/mesa/mesa.git", branch: "main"
 
   bottle do
-    manifest_sha256 "3d2386cede28082cd9370a6e5269227c30ceaa74932bc419a7e6b5ba3e260bc6"
-    sha256 arm64_golden_gate: "33174dc76a2001f1c4ab9b9043ee3b54b7dc50a39f99ed304c1d353900b68cd8"
-    sha256 arm64_tahoe:       "38ec429c837ffeead78a142eafaccb5ad1c53f8baf2ed22f861d5192b10b7292"
-    sha256 arm64_sequoia:     "30607f189c8fa61dfa87596239dceca5ee5236f5a554bcc18311c28657e986b7"
-    sha256 arm64_linux:       "e4c0e214836182ff2d1e6dfec219e0692b2abe4e78fae04b085832561494c10e"
-    sha256 x86_64_linux:      "1a165027a7ef4a8dc1671757a617b5dae577a0e77a7c1b287af8aea9fb9cd3db"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 sequoia: "2525790bd86e20b2016561b93ac979b8084a30ec0c043bce8390b661fb09259f"
   end
 
   depends_on "bindgen" => :build

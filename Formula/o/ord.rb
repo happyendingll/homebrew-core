@@ -7,12 +7,8 @@ class Ord < Formula
   head "https://github.com/ordinals/ord.git", branch: "master"
 
   bottle do
-    manifest_sha256 "645893a8aa4db98c6cc452d3dc678fa42f7b8f92ea2ce4ef2ffad1086fe789bd"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "4daed86440f21d840755a65ed4e328443e854f65c1df07f1cfcc35bb24559af7"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "e2debcfe1714242d775964fd596d37001df6028f2ebf48438afd5590a3570c6c"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "57ed367cb23158f70375e26404ae38a7c123d054a64d89dbf74a66684ba72315"
-    sha256 cellar: :any,                 arm64_linux:       "a7e79491b296fb6ffcdcdca5197c5b275e9ce575c5aeaab180f99ea7f38451fe"
-    sha256 cellar: :any,                 x86_64_linux:      "70cd6ecc3370776077e881a5acb06c0004442552ff417e97a982cf27566c3158"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "c34b82f82c892c1eac72fc266f2fa858abd602594bd406f28867c766ae377fde"
   end
 
   depends_on "pkgconf" => :build

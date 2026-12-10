@@ -12,12 +12,8 @@ class AwsLc < Formula
   end
 
   bottle do
-    manifest_sha256 "e5cc4ea6e62070a427c20b1767e0001b9061ca20f7f07c359736c61d729d47f0"
-    sha256 cellar: :any, arm64_golden_gate: "b6bd701b8a82231c3158efbae1838fb02531fcdf5d0da9b702cf8b39c2238cb3"
-    sha256 cellar: :any, arm64_tahoe:       "50e463f1d01057f356e70cf3bf1fe403d26a11fb89ffabd2308616f09127042a"
-    sha256 cellar: :any, arm64_sequoia:     "0f7a096faab5178d4d6aa775564fdb47d265a51e04b7647287f38c66864934bd"
-    sha256 cellar: :any, arm64_linux:       "f9e45b63b87465c588d78b34a5fd88e9a2acd2aaa9465cb8b49e60371bedd404"
-    sha256 cellar: :any, x86_64_linux:      "d3909e6763e2c9f9bc049c62f9f33b2b02df07f65373f44174c4bab862099d7e"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "e9b8acacf9b12c92c8d12855bf9cbe8228f8ec20cf99b99cd5fee82d0465844f"
   end
 
   depends_on "bindgen" => :build

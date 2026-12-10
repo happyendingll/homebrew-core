@@ -16,12 +16,8 @@ class Snapcraft < Formula
   end
 
   bottle do
-    manifest_sha256 "3062c851a13b76b5d4fe7fd99514e6269dd91fe05ec6782d7473641b400ee4b2"
-    sha256 cellar: :any, arm64_golden_gate: "91a3a6af9076481c30ade90d97bf245ecfdd7ff85fbf7092cc4826a9d4d2e9aa"
-    sha256 cellar: :any, arm64_tahoe:       "8f9648102aff71bd6a3ce615b0463f90c4b6447b4ceb290b598189f7f9460891"
-    sha256 cellar: :any, arm64_sequoia:     "e9336549248a1f652ebaa543f0934fb26d9f186a6a53fc1a2ba64bbbaaf37dff"
-    sha256 cellar: :any, arm64_linux:       "4e70a79afa1bba7468707dfc6c0b9893d4ca2179a6f347e3643548a95b3bbc19"
-    sha256 cellar: :any, x86_64_linux:      "d2737fc29474cd299bb98f1c97dcce838a9b68db573b5aa8358ae2a1388acc58"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "2394935aef207fe0eb32ad6e02bd00d58d9de77bde554bf45d3b94020fa83675"
   end
 
   depends_on "certifi" => :no_linkage

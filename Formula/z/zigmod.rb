@@ -13,12 +13,8 @@ class Zigmod < Formula
   end
 
   bottle do
-    manifest_sha256 "6a165a9291b5be2cc5f8655ad56a4fe53d9951ea3d5c07ada3e796168ee8ec6d"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "01c307610766390ff554a5963cb2b28d9202cb1d6b2f907c366fd50a17884531"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "094ee70ac4800a172d93ccfedaf9ccc8298f91c444aac417565b6ef345c3f0aa"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "abc524cb6249b4ad16dd0a075f5533df69316bdf3e4db3d74f932f14364c9ece"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "8d50ae042edb8ee6387d910a42db667f7359b67dad181c59934e36321b89c603"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "edd926ff1fabbc44b9919a7765283b4713f49253c357f7a714a6a63afc2cae58"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "2faf0281ef82de7af45ef60992aa52540a6834770709a0fbcac8387974027f56"
   end
 
   depends_on "git" => :build # `zig build fetch` runs `git clone --revision` (git 2.49+)

@@ -12,12 +12,8 @@ class Knot < Formula
   end
 
   bottle do
-    manifest_sha256 "83a85f1452696b4da3607b60ad91ebfcae6e7e44287b3621819d7b41957447c7"
-    sha256 arm64_golden_gate: "45f19fa309f50d704d0a06ea591edd9d93ad62144c5abe2713faf55a8d3e831d"
-    sha256 arm64_tahoe:       "ef192584ae3eba6b6a9084d24afa4122f27f4ffe4acfe9d18ad75b3eababdcd7"
-    sha256 arm64_sequoia:     "398999dcb987cf31184cd234f37bc39bb9f6b8eb6ca979fcdfed944f7ddc3f63"
-    sha256 arm64_linux:       "0556d9302e672c12383c511f44bdd37e87da145e63035beeb15e64a573abb01b"
-    sha256 x86_64_linux:      "dca577abb9adc3d97d1bd0ffd91d7881cd0b0e0943ba1da7e25e5b420c82e567"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 sequoia: "048039806fc80dc0f642d134f118a1e8b310a4ab26763a9865bf0e58b2320f20"
   end
 
   head do

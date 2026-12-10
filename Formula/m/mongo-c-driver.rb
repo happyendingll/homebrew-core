@@ -13,12 +13,8 @@ class MongoCDriver < Formula
   end
 
   bottle do
-    manifest_sha256 "2042de3dfae03ef54c7967c937a9c49a9e5a95e261832fa29307482defcf3719"
-    sha256 cellar: :any, arm64_golden_gate: "f3e2893a797da3395a9b5dd1c32b1b93b782c89c657caec5915db5d2b985f151"
-    sha256 cellar: :any, arm64_tahoe:       "8f49aa684ad882881cd8b72dcb0bc8c091bdab3af66978096ca331c601b0e739"
-    sha256 cellar: :any, arm64_sequoia:     "454f2ec3d7d458231d2aab5a5393bfc1cc5598f91b005ea5df221959bd05c908"
-    sha256 cellar: :any, arm64_linux:       "6f03c38ea1d1151b902bac7b75962775554ea6a2ecb7c85db192a26acf15af00"
-    sha256 cellar: :any, x86_64_linux:      "eb007840147568373d4594434b00aebfcd42d27c36999019ad9581eb53892677"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "662a873f2995f7888a463c8a32b7cf2debf1753eda5d72f2b262f3af3e732256"
   end
 
   depends_on "cmake" => :build

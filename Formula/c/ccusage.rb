@@ -6,12 +6,8 @@ class Ccusage < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "eb53ec13f06a0e6b061e1bbf386f3246f3f5c08f7ddc1f9f66de68ea4a4e663a"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "224eef115fd364d0daafea7c7423b60285f380acf8ec8cd19d4052e40475f8cf"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "06254eea3f18b9eba37a29a6ede952622a4221a27e68f695c12c928fc28fe035"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "3844831d00ba94a8afb2c71d5eae317ab25fa97930d1842882c607348008e90a"
-    sha256 cellar: :any,                 arm64_linux:       "7a141fde14b07bdae460ff55ec6d3ffe6303a5d3c8f2002efa57bc060bd35808"
-    sha256 cellar: :any,                 x86_64_linux:      "9fc8840145b51e64710085dbdc9873893fb795d6fbe13e087f501725fa6def32"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "db84ab761494b7e2a765ac1e90f1cbdebffd72794c692aee74b7cf8da8108562"
   end
 
   depends_on "rust" => :build

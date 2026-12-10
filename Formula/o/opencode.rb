@@ -12,12 +12,8 @@ class Opencode < Formula
   end
 
   bottle do
-    manifest_sha256 "4e06345f1269c511cee14070aa525e4d1f652275b477ace681f6176c8d6916ea"
-    sha256 arm64_golden_gate: "fcbc394db92b08f272147006029761dd145b10eca53587034c8302722ec3cd44"
-    sha256 arm64_tahoe:       "c5f2388fe1768a5ac421c6fd2d08d211485b22d5b599a105bb0d7a59a953881f"
-    sha256 arm64_sequoia:     "d7c4262184bf1cd61ed0565edf2650edf26cc6719cf811e6b63659860b2f9827"
-    sha256 arm64_linux:       "88d54acb5f8e911cce9fecb89b344b39d1d36b167ddae2b6ed4e35185762463b"
-    sha256 x86_64_linux:      "6e0b21e4540b150616d40eff53b60efaac2d14c4caaab7cd5792e85533d098d8"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "71c02c5b21cb3e98bbcae1a8d54c38b9c34311b3de2a8bd328d68b3cb4dbea63"
   end
 
   depends_on "bun" => :build

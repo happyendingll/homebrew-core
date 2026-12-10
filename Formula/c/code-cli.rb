@@ -12,12 +12,8 @@ class CodeCli < Formula
   end
 
   bottle do
-    manifest_sha256 "f631cc8bfd8273ed24ec31d7de7502a1016d0e318054571aacc2365cf607060a"
-    sha256 cellar: :any, arm64_golden_gate: "1f597f4859f4030b9ba84f46cb131d138968a15aa40a0053a10ca8fd6a5a021f"
-    sha256 cellar: :any, arm64_tahoe:       "63b86c286237babe27b1ecb38ecbde57b7070110682e72f37828779ca904bfb0"
-    sha256 cellar: :any, arm64_sequoia:     "1f9b1c68749d273fc23542f6837170ad6cb93de97e9e17db21868ca100231f50"
-    sha256 cellar: :any, arm64_linux:       "1278d0ded5183b75eaeff8d72814c95155d0956772482163b141a79d17ebe63b"
-    sha256 cellar: :any, x86_64_linux:      "ee9f4b565347a6efd072370412daa3b73342d7d7ecf79f94d6b885905020deb9"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "3533cb97d6b53850893bc3b67d24c294d916ca822917f91b5c6ed08e9cfdc291"
   end
 
   depends_on "pkgconf" => :build

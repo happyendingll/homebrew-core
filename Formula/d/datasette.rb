@@ -9,12 +9,8 @@ class Datasette < Formula
   head "https://github.com/simonw/datasette.git", branch: "main"
 
   bottle do
-    manifest_sha256 "50b156fbc9b87081eeba1fc854f573fff452cfc0c7aabbefafc6119a071499dc"
-    sha256 cellar: :any, arm64_golden_gate: "f2e3f59b96d429577fcc7df73733991d714e7b88a93944e164bb69605a842ce3"
-    sha256 cellar: :any, arm64_tahoe:       "61be33a319e0463e8cbf7e6d5ea4646708cdbf4c0120cbd4c69ab64581c8f0a1"
-    sha256 cellar: :any, arm64_sequoia:     "1ee0f6909b980ee33415ebfbfd93d8bedf60950d1c11f4755f1ad8f8aa070466"
-    sha256 cellar: :any, arm64_linux:       "7b1a5bf3c9bb415884e544f7d49cf6dc89a9be3e51d19933aab16a8a319ecc5c"
-    sha256 cellar: :any, x86_64_linux:      "637aa7a351d05ccdcd8627e274367a180c28aaa4075bff839c91967557fe98ed"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "d8f759a2ada5aa84b362ad9b6dbd82c649935f6916523d7342e03daba999bcfb"
   end
 
   depends_on "rust" => :build # for janus > uv_build > maturin

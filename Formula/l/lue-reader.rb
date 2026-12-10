@@ -8,12 +8,8 @@ class LueReader < Formula
   license "GPL-3.0-only"
 
   bottle do
-    manifest_sha256 "2396bb5087ec6bb7f63274fe989b3b9dc43be9ea74c9fab0ce9a461c285fb7d5"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "c809afd35fdd34a6d61c389d1936d3c0bf7ee8aa68ea90fe15c1b14622427c5a"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "a3f55d1fdd567adfc37c29f3bb38af85bc62eee957c6ac81ea8ad2d198cba7b3"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "4cd04cdaee4cfea64ab361d5abbeeaefc755b9b6c442ad53ceaae2b3a78b5037"
-    sha256 cellar: :any,                 arm64_linux:       "5eb817188edce724600087082446bbe94010b13044f5e49a40ccce6a816ed7d2"
-    sha256 cellar: :any,                 x86_64_linux:      "62de9db1d670e985c8e50041d99b3a9fd6b92905293215433dcf416d3ec7c9e1"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "1c9cf7f231fcd7dba4e76d156ae17b7e7073b3349b37ab60fd843bd12bea7baf"
   end
 
   depends_on "certifi" => :no_linkage

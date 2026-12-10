@@ -7,12 +7,8 @@ class Fourmolu < Formula
   head "https://github.com/fourmolu/fourmolu.git", branch: "main"
 
   bottle do
-    manifest_sha256 "5a806012d9e546171c5b76a7346ca7dad25ae44e9cc1592fae4be56d18793ba0"
-    sha256 cellar: :any, arm64_golden_gate: "31b7346d236728b8b47157267bc376b3dab2ab6a2f8c029f03db0ef328a359dd"
-    sha256 cellar: :any, arm64_tahoe:       "5d411e643be8f0a58f888f2f455de641c54d3eecbbc4ef29601aaed86570ec55"
-    sha256 cellar: :any, arm64_sequoia:     "67993f1ebf462ff53bb1dd7e4107e7243a32bf6a5d6a4a9e770640117fb5a5e8"
-    sha256 cellar: :any, arm64_linux:       "597a73bfe8dabfa6718a344f75c150028f175889eb88affa8b1c49fd393107f4"
-    sha256 cellar: :any, x86_64_linux:      "061ab564ba9f58fda32cc2193304926dcbb025112aaa60f2eb47286fec67464c"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "6b6290310d4a32f484cec9fcd04b63b4e5656e0850261ddfa570aba3056782cb"
   end
 
   depends_on "cabal-install" => :build

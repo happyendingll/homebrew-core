@@ -11,12 +11,8 @@ class Sui < Formula
   end
 
   bottle do
-    manifest_sha256 "ac4dbe169ce35a3304dae1c69a6fbcef490bb641b82a44fbf7cdab33243a3702"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "ce74fd71e595de4391043ba09c692a99c19687b8208d34bf80c72e740053323d"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "f012e75951f1bcef5feca9f9f787d72be36abfcc2c73876f29d15422379bc97d"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "9812736c8503bacf5d54f23e280ce62903dce34cb8cfbd0bd8f59d509eb312b9"
-    sha256 cellar: :any,                 arm64_linux:       "0ca8bcb8a1fa9ec1dc1f11087f40a90b0f3cbac4e5ea3de34be08881b17fc6f6"
-    sha256 cellar: :any,                 x86_64_linux:      "0325d528ef9fdd7a93cba978fa28eacad0cf6d52cfecfca5d09d808ea9696305"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "f16daa6f63e0fc3599a8016e68642507db6816eaaa87ef22f76faff42ec224f8"
   end
 
   depends_on "cmake" => :build

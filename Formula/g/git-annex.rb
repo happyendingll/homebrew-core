@@ -14,12 +14,8 @@ class GitAnnex < Formula
   end
 
   bottle do
-    manifest_sha256 "8f860cdd8798c8046373b2bcea3f09c8d2b0729586bb34994d59dc5a22345ddb"
-    sha256 cellar: :any, arm64_golden_gate: "bd9975486052b91ded92b713b5abbb69281f5a64531dd8db46731d4a9c41cb94"
-    sha256 cellar: :any, arm64_tahoe:       "7dae49f7921d0eb470eff7abb66725cc7db0771f37e898a236d0d61bdbf00210"
-    sha256 cellar: :any, arm64_sequoia:     "2c3b78f94ca96d1dc549d108c07c5bbc0bc84986649090d43322e983f9e29562"
-    sha256 cellar: :any, arm64_linux:       "fe5b6f737a2cf4abe438db0cf2986bcd7a1cc50393f75a0e8652689c7edc2bd9"
-    sha256 cellar: :any, x86_64_linux:      "0bf3727a19aac806f9c2836b7326651605c81aae9bcd1ffa96a8ded1fb48710f"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "8f6263fe80c4caa4313787d9f188987687bd03588908c77395a6f5675daf3ac0"
   end
 
   depends_on "cabal-install" => :build

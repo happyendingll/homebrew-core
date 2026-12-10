@@ -7,12 +7,8 @@ class Atuin < Formula
   head "https://github.com/atuinsh/atuin.git", branch: "main"
 
   bottle do
-    manifest_sha256 "8eed7780cf084f0afad4a0102cefdc0fe918906e6f17daa970a30caa101007fe"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a740f6fd7850cad2c0507c628c1bb700e76e582efe6671e12d77098cd86c68b7"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "009fe8cdc2a7af94d6f2c4f257f27af131d03c9e9af65dbc67de06a4191455d4"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "d28b012f4fdda550a6be67396e73d85ae5c9dcc04d6e2322635ca74468bf8c88"
-    sha256 cellar: :any,                 arm64_linux:       "f76b5be1a81f12ee8c7174a19fe71cc04c3ee588eb835fbd1d68590d6991ea13"
-    sha256 cellar: :any,                 x86_64_linux:      "7e9f119aa52382a2e139dad2541574007acf5e976280e31d3ceb9eebea31df95"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "6f55d44d415add6d335764b4fe1d39bbff0e0fdfa5ca45cf5bbdab59051e1be6"
   end
 
   depends_on "pkgconf" => :build

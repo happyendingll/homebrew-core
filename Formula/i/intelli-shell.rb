@@ -7,12 +7,8 @@ class IntelliShell < Formula
   head "https://github.com/lasantosr/intelli-shell.git", branch: "main"
 
   bottle do
-    manifest_sha256 "45c29fe86f5aba3a7e3a9254943c8c861c5e18796a8c6703d728425479800f02"
-    sha256 cellar: :any, arm64_golden_gate: "c521fa26ed58c2a537cb22b5f997f6343c522a76d1657234f2ecaf707606bf8c"
-    sha256 cellar: :any, arm64_tahoe:       "37890ba649f2abba074c7ec69297b8c29f18c68c77e6af05515962e37ee50f3f"
-    sha256 cellar: :any, arm64_sequoia:     "7275c88fba890953d5b5887e7f22b10ab7af2b96a554ed419a6fc97289dbda2e"
-    sha256 cellar: :any, arm64_linux:       "3cb6188e12d871efa82405d9399e6552d2840203fb9059d5368837c3c886ae64"
-    sha256 cellar: :any, x86_64_linux:      "ff3932ff2f5081fab67b835135600c827790796c8193434d8aea5132c4d7d200"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "147ac1f676f9563470e7ca0c5cb0c604fe83ff7044d23af47546e7e0260999c7"
   end
 
   depends_on "pkgconf" => :build

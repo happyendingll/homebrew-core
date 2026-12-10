@@ -8,12 +8,8 @@ class SnykAgentScan < Formula
   license "Apache-2.0"
 
   bottle do
-    manifest_sha256 "8f0e58ac263529bea5178663f313548afe892470d4e347b730268ee8a2664d61"
-    sha256 cellar: :any, arm64_golden_gate: "295a2b7cde726294303c6d3602ea0b3ce26da7fb0da9f8c15abaf5884aa9f9fe"
-    sha256 cellar: :any, arm64_tahoe:       "69efe9f623f47b54986333c967d6dd61ab594356124b4da62899889ad2490765"
-    sha256 cellar: :any, arm64_sequoia:     "e74f256715b4b20544f362a6a2f3c501e3d436728326cd27cd5ab3e37f045433"
-    sha256 cellar: :any, arm64_linux:       "612c6d2bb7784b162c95f742dd9e6fab5c99a1d29e7cffa3fca37d799e026dfe"
-    sha256 cellar: :any, x86_64_linux:      "6c3b3c001524fbeba7b0d98977f7abdfc00d7a62c876cdc6832417518ecce741"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "be8810cdb3bb5c6cb233cfa686a1356edaabc6a75a273d7c5584b68f721d907f"
   end
 
   depends_on "certifi" => :no_linkage

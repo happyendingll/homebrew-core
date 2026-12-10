@@ -9,12 +9,8 @@ class OciCli < Formula
   head "https://github.com/oracle/oci-cli.git", branch: "master"
 
   bottle do
-    manifest_sha256 "a7e0ad1dd9b2b2267ccaa9c386ca96a8e5431a7b87772a0773142e25f725b319"
-    sha256 cellar: :any, arm64_golden_gate: "e65ca15f740d9cc8cb30453dea96899f7aaae96594028562df4527962ea170d5"
-    sha256 cellar: :any, arm64_tahoe:       "b3a8a2fc530a0e02e7d6680ff9b3a98262ed2311c2d966ee8963c30ebbef78f4"
-    sha256 cellar: :any, arm64_sequoia:     "e04f61d6feac9ac2b49dbce741244c4455dc6e84715c79888305ca88a79f51cc"
-    sha256 cellar: :any, arm64_linux:       "c44df3a2d2ba5167082110b3d56d6cca02360de3004e5e4ec384e1287b9b860c"
-    sha256 cellar: :any, x86_64_linux:      "f7223689f2895a85990e3078515f7ae3f75e748e01a3fdd12180cd1b396ce663"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "85e267863b7b59a3d8bb20edb110ffdeb9f120ea20d8d2dad7f06ec30de0a0d5"
   end
 
   depends_on "certifi" => :no_linkage

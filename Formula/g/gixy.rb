@@ -8,12 +8,8 @@ class Gixy < Formula
   license "MPL-2.0"
 
   bottle do
-    manifest_sha256 "5671597d0ef5b2b4e16b03bb0acaf450894e0f51360b71360b482df9edd5f5fa"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "e4efbb7efed56d4c5e7e526e6cb0c6d7831566d60d1e4ddb4d72cfea2e35b8a4"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "19b98c6df6af08fe5c641194a4216a514f43130e90a54040a8aec315b31d4479"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "fb3c4bd69191a0aa8207f4988c1e70f2d9c634d8b2e21fe06ecde579d173703c"
-    sha256 cellar: :any,                 arm64_linux:       "7b207f17a19f9474748c3b79c536a4ffabbe736a247c4d9c33bdeac28417a5e8"
-    sha256 cellar: :any,                 x86_64_linux:      "17e59130648c8f25085b88220d3e4aeec9d46365b0424b7c2cd377a2cca78a78"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "cd327989074b5094ef253bed9e39345ef78cde4f0e9aa29308247b570af56793"
   end
 
   depends_on "python@3.15"

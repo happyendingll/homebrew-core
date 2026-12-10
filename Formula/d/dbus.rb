@@ -15,12 +15,8 @@ class Dbus < Formula
   end
 
   bottle do
-    manifest_sha256 "205f11945f99407f6e46fdfcba1f6dd8e24d3528bb4e69721a6dd482cc3ebe57"
-    sha256 arm64_golden_gate: "db96de4b778d134a604d4848c9dbc990715c0d98601b30fe0af96630c7c96698"
-    sha256 arm64_tahoe:       "43921b9f5eb2d6d402dd8555cea1a1a0eb07367691c04ba4a7c35e622c681a81"
-    sha256 arm64_sequoia:     "9a0ebaaff8c5d166dd947d3763cd43284dcb767034f03a64cb3ace48414f5320"
-    sha256 arm64_linux:       "9624f11beb5f06035422fa3b0f506daa47c380e0eebfceda93040fdaa9a6ae41"
-    sha256 x86_64_linux:      "e1135c56e9f93f8e8e266d13a78f2ca456a7f04abb7c34d88422ff665752cab4"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 sequoia: "9c87953f999514fc64e4b37d1ca09474f564379b4af92d474a35177e347ce823"
   end
 
   depends_on "docbook" => :build
