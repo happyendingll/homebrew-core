@@ -7,12 +7,8 @@ class Dasel < Formula
   head "https://github.com/TomWright/dasel.git", branch: "master"
 
   bottle do
-    manifest_sha256 "d343889ea2a62031bd589843963863e71eb2d335ff18de91ab75bb8425444bab"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a564f91ca632965d1c0a613c5cb03a1380c7b0c8ae96cfc0d235ad8d63a8ad13"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "a564f91ca632965d1c0a613c5cb03a1380c7b0c8ae96cfc0d235ad8d63a8ad13"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "a564f91ca632965d1c0a613c5cb03a1380c7b0c8ae96cfc0d235ad8d63a8ad13"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "4547e9809fe00114d4a4fe8869328354f620ea2256e4957e6fdede084be96fc1"
-    sha256 cellar: :any,                 x86_64_linux:      "79e108514944042e250856aa60a3411a8e22ccedf0bb5a43daa0310f9e31c73d"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any_skip_relocation, sequoia: "06c4edad7166343e35087a74236c0f9d3e9aac29e3d9e23c2485e2ba60f4812f"
   end
 
   depends_on "go" => :build

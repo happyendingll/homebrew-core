@@ -11,12 +11,8 @@ class Ttyplot < Formula
   end
 
   bottle do
-    manifest_sha256 "c1bd23e2b9844ad3ed724f164bc5dc832b2da08584eedf14b93037fc0b247b3c"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "65f6e6da032250a83454f589c0208c46fe545f694268263a5df15ef691ccf234"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "229a316bf9484877c1885cf38e07254adc7444e3c2cf5c98b146a8dba8c8630f"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "b6296129b54975bf32c749b69cbd52ac988d87771e9d3bc5ac9972ddf398a4f2"
-    sha256 cellar: :any,                 arm64_linux:       "e59c92297d37bbd48c1b5d1f55d58469b7aa5066513eadf704abb7ade8b4b1cc"
-    sha256 cellar: :any,                 x86_64_linux:      "bb677b31f244f701521a643f0f3f2603abedb7e5dee46f154ae4be22099bf162"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any_skip_relocation, sequoia: "8e427fcf3efd78b15c7d4e402da70aa92fef2a763fc6f10bcbd297cdbc8b0989"
   end
 
   depends_on "pkgconf" => :build

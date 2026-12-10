@@ -8,12 +8,8 @@ class Libspiro < Formula
   compatibility_version 1
 
   bottle do
-    manifest_sha256 "a3a250f8a912c1e652434f4c4aee96bbd6a08f0bf8fa019e1170595bcd5f195a"
-    sha256 cellar: :any, arm64_golden_gate: "41c783e42e734683e2cea915948b21c2ea709337b9ee50a74483995fd1af2b5e"
-    sha256 cellar: :any, arm64_tahoe:       "385cd095ca848cd3ee2eed331da91a284ea09e1b9beb8662a0a4fb3c05779e3b"
-    sha256 cellar: :any, arm64_sequoia:     "079e3568e855bcc6bd2f145ad5f172f458c9fc9eb86777a2b493ff512e3880bc"
-    sha256 cellar: :any, arm64_linux:       "61131e98a444a0adb43de3e1d7ddfed26c75f3145e4888ebffe57fe305a559c7"
-    sha256 cellar: :any, x86_64_linux:      "2c91bc8a92f9297ef4342454eac99398d3661b2bd25b7d7922c98c9b08a3df6c"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any, sequoia: "cc31c02593934e00a3eb791d527b20a81e7686d5c5f806926d11c850cbc14eb5"
   end
 
   head do
