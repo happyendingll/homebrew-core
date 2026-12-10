@@ -2,8 +2,8 @@ class LaceworkCli < Formula
   desc "CLI for managing Lacework"
   homepage "https://github.com/lacework/go-sdk"
   url "https://github.com/lacework/go-sdk.git",
-      tag:      "v2.23.2",
-      revision: "7143419d1cd920743ea373998559937f69cc3451"
+      tag:      "v2.24.0",
+      revision: "183f4f733737551ab968c6d41a5488a92b683a00"
   license "Apache-2.0"
   head "https://github.com/lacework/go-sdk.git", branch: "main"
 
@@ -16,8 +16,12 @@ class LaceworkCli < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-5"
-    sha256 cellar: :any_skip_relocation, sequoia: "3edc6ffa8f32bc893098004fcfb1047612beacd3cc0e4d3e1ce4993bfcff2ab9"
+    manifest_sha256 "b9b7ef112fe5caf20c18d0d3235b69590c65c38b6c68578db2fbe17eb95dc08e"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "72a82c5f712b54f55bf68f31b7a5928c080feb47bc3f94acec7276aa4b0ad40f"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "72a82c5f712b54f55bf68f31b7a5928c080feb47bc3f94acec7276aa4b0ad40f"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "72a82c5f712b54f55bf68f31b7a5928c080feb47bc3f94acec7276aa4b0ad40f"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "12323dcb312a9f196ce1ebe75c52cbb5e14e5e14fc311f2cb74dadaa2b082735"
+    sha256 cellar: :any,                 x86_64_linux:      "cd8fdfa4113cf5e87a1305ca3d4e8eebebcd1719fe75da8e8efd50ee2c0da305"
   end
 
   depends_on "go" => :build

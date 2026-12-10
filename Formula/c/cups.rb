@@ -3,10 +3,9 @@ class Cups < Formula
   homepage "https://github.com/OpenPrinting/cups"
   # This is the author's fork of CUPS. Debian have switched to this fork:
   # https://lists.debian.org/debian-printing/2020/12/msg00006.html
-  url "https://github.com/OpenPrinting/cups/releases/download/v2.4.20/cups-2.4.20-source.tar.gz"
-  sha256 "ab4d9cd7f3e58060091d2b24972223d6401675f11c49b65abf4f6ef31dea22ff"
+  url "https://github.com/OpenPrinting/cups/releases/download/v2.4.21/cups-2.4.21-source.tar.gz"
+  sha256 "7ec48cf2a818266a31f8c38cb4c986c689f7776605de83b352a55e7281bea70f"
   license "Apache-2.0" => { with: "LLVM-exception" }
-  revision 1
   compatibility_version 1
   head "https://github.com/OpenPrinting/cups.git", branch: "master"
 
@@ -16,8 +15,12 @@ class Cups < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-2"
-    sha256 sequoia: "fed4d34879a1c78804391295690e3bc5e7ca6df5ada1c6cc8c92cc583df6d133"
+    manifest_sha256 "11760179243ba6b53854696f364530b4e2962418ff80f0f7e62f5fbcf8fb6b37"
+    sha256 arm64_golden_gate: "b78776dca9872daac6f5bae78149d3eb5b18a2d5b390729f25bd7971ede2172b"
+    sha256 arm64_tahoe:       "8678a04062866cef2329b095c1798765e97ce620b01f573879025b1f2f445e04"
+    sha256 arm64_sequoia:     "ee80cf7f2f0615066abd60ca0858eb0130d2b71148aa9f4c1bcafc520e5269bf"
+    sha256 arm64_linux:       "81d74895adc8aed76cc02df85dbdb365aebcd39db7ba2eb0d9faeaa86fcf82cc"
+    sha256 x86_64_linux:      "6ac0647a5897b41c33c183e70a4c7847dfe2aacb68c3c10aa33ace6f6e7c4fed"
   end
 
   keg_only :provided_by_macos
@@ -27,14 +30,6 @@ class Cups < Formula
 
   on_linux do
     depends_on "zlib-ng-compat"
-  end
-
-  # Fix builds without DNS-SD support, upstream PR ref, https://github.com/OpenPrinting/cups/pull/1740
-  patch do
-    url "https://github.com/OpenPrinting/cups/commit/23a183b63a4c94ae7cd0f36c63ee7eb905be60fd.patch?full_index=1"
-    sha256 "8168c6048065abea242af383171b08b4b16b58d7b9831819f75b05c0d52ae0c5"
-    type :unofficial
-    resolves "https://github.com/OpenPrinting/cups/pull/1740"
   end
 
   allow_network_access! :test
@@ -50,7 +45,7 @@ class Cups < Formula
     port = free_port.to_s
     with_test_process("#{bin}/ippeveprinter", "-p", port, "Homebrew Test Printer") do
       sleep 2
-      assert_match("Homebrew Test Printer", shell_output("curl localhost:#{port}"))
+      assert_match("Homebrew Test Printer", shell_output("curl 127.0.0.1:#{port}"))
     end
   end
 end

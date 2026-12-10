@@ -38,6 +38,8 @@ class Gtksourceview5 < Formula
     depends_on "gettext"
   end
 
+  deny_network_access!
+
   def install
     args = %w[
       -Dintrospection=enabled

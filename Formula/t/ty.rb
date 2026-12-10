@@ -1,14 +1,18 @@
 class Ty < Formula
   desc "Extremely fast Python type checker, written in Rust"
   homepage "https://docs.astral.sh/ty/"
-  url "https://files.pythonhosted.org/packages/71/9e/a903fa1846395c643f101398bdb73b4efbee5f7480c3333c45f8f2236de9/ty-1.2.0.tar.gz"
-  sha256 "d61897ac30eb93be3e5bf70a3f51f96a07e0fedfd500a39eae50d578e8a92b16"
+  url "https://files.pythonhosted.org/packages/7f/83/0d4323fb0db14d3bc85aea9f0cc64be800a669c1945a60eeea5d00464104/ty-1.3.0.tar.gz"
+  sha256 "3d623e17951f882b279317e4b55b81b04f30b1e0a291edb1f253273e694c2179"
   license "MIT"
   head "https://github.com/astral-sh/ty.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any_skip_relocation, sequoia: "8b81e08c5409b24174d7fd346461c5b3359b4855198b211348a25981d18e999f"
+    manifest_sha256 "bde8dbd96437c65d837b07c6d89d4753bbfe93518a8b15a847703a79876f641b"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "9d7f547207b2f3d0cb9ba761af47a366223670dbba5cba90fe1b0325c67587b5"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "5a4b0950e4767ed60fae99349906d5b62e030ffb676190b0b8ebe09f170970d4"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "1309036a80cef3db0c76e7e120e39c535f0fe57a3470f902d2debfe05d7719da"
+    sha256 cellar: :any,                 arm64_linux:       "b7b2745128c09c068d1191dadda78c5743941358d7589c767c8773056e908aa4"
+    sha256 cellar: :any,                 x86_64_linux:      "1f29de694984b630b3d52666fb99ce36f048d3f9d2253d35d3556208657dba27"
   end
 
   depends_on "rust" => :build

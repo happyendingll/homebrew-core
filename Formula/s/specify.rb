@@ -3,13 +3,17 @@ class Specify < Formula
 
   desc "Toolkit to help you get started with Spec-Driven Development"
   homepage "https://github.github.com/spec-kit/"
-  url "https://github.com/github/spec-kit/archive/refs/tags/v1.4.9.tar.gz"
-  sha256 "065a5413bba9fa0ec5e2c9d045c4d00e1f12cfc080dbe139479fdcea31757bd7"
+  url "https://github.com/github/spec-kit/archive/refs/tags/v1.5.0.tar.gz"
+  sha256 "7ce4911042fb994990bd128475947be7847a8d777ae533dfe327ba3556ce4daf"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any, sequoia: "5efb7e498def29bcbd01357f96b850e3019e500140ef232831f3f8a51250006f"
+    manifest_sha256 "735591e9fc36841ea8accc9c0e0d4f7af557800ba4669eaadc81025260ed9fbe"
+    sha256 cellar: :any, arm64_golden_gate: "8cece74e566e0150c189818ccc884f59372a3d1c58980e9b8516f301649d2315"
+    sha256 cellar: :any, arm64_tahoe:       "5c250842d2575006fd432db23fd9a689f34da7baeed3944fb49b19d0e21a0beb"
+    sha256 cellar: :any, arm64_sequoia:     "d50b291eadbf2d70f0209953c150e6523b397432ac774c189615432dc7afdba2"
+    sha256 cellar: :any, arm64_linux:       "e0d4e6239643958eb3f5e9bfebb816cebf0e2391081ba0e747cb2fb8a217f272"
+    sha256 cellar: :any, x86_64_linux:      "50ca9f9b14fe62bd872c0a22e40afdfe2c6ad9b5a99eef8f678dcfbb44042559"
   end
 
   depends_on "certifi" => :no_linkage

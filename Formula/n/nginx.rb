@@ -3,10 +3,10 @@ class Nginx < Formula
   homepage "https://nginx.org/"
   # Use "mainline" releases only (odd minor version number), not "stable"
   # See https://www.nginx.com/blog/nginx-1-12-1-13-released/ for why
-  url "https://nginx.org/download/nginx-1.31.10.tar.gz"
-  sha256 "a9b690957fca84abdae8a9b52d66b1bb459282d7f01fe4b94b498ed8e977bdb3"
+  url "https://nginx.org/download/nginx-1.31.11.tar.gz"
+  sha256 "70a9423c0adb82c6092ce2aed7b724c0fb5a50ca15749b1be36f5d76eb19915e"
   license "BSD-2-Clause"
-  compatibility_version 15
+  compatibility_version 16
   head "https://github.com/nginx/nginx.git", branch: "master"
 
   livecheck do
@@ -15,8 +15,12 @@ class Nginx < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 sequoia: "3118b5cf3f0ec91eda35ca8c247a874c5788ae8c80ea4c0de9b441dc2804b768"
+    manifest_sha256 "b43adc991da60642ee304d37d44e782fbdbc3b8bd80e1a7deaafa9b76e202192"
+    sha256 arm64_golden_gate: "286a07f09ee4f5bd556c6a638d8fd66943615f82551cce19c841d63eb6627a3b"
+    sha256 arm64_tahoe:       "49b395ff82ebf72ba8f9515aebdfe91d810ac7d546fffe761b61d0294c88eb6b"
+    sha256 arm64_sequoia:     "00cb7cc0086a1d318740b84020207177dc7c2a92783422732c535a9869c153ec"
+    sha256 arm64_linux:       "add9c1eac69363feac203709a44f44dde923c3783dfa6f6ce9b4938bfa924b30"
+    sha256 x86_64_linux:      "bc92f70ed39143a3f2c959571cf39714cb91ebace85537b20371f851df07f761"
   end
 
   depends_on "openssl@4"

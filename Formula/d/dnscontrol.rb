@@ -1,8 +1,8 @@
 class Dnscontrol < Formula
   desc "Synchronize your DNS to multiple providers from a simple DSL"
   homepage "https://dnscontrol.org/"
-  url "https://github.com/DNSControl/dnscontrol/archive/refs/tags/v5.11.0.tar.gz"
-  sha256 "305dd713ba9faf44e233805aa1f90b1bb75c19a552b033fc313ff93e3db80460"
+  url "https://github.com/DNSControl/dnscontrol/archive/refs/tags/v5.12.0.tar.gz"
+  sha256 "39c12122053d14362f1dade3a1b23e91a6829d7aab56d53452f0e063408ea2f7"
   license "MIT"
   version_scheme 1
   head "https://github.com/DNSControl/dnscontrol.git", branch: "main"
@@ -16,8 +16,12 @@ class Dnscontrol < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "5948f444b32fc6d9ced6a5fb1997fcb777d3508f2beb11de58eed5b39ca50b5b"
+    manifest_sha256 "0a34c4a9b9d4ea9c396937d6dab9e9f262569dc9a6df42b38fe1aa1b5483a1c0"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "e644b4067880fa473e588a366209a326c5dff49c9d2f4599e37f819ebd935a9c"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "8ba00c79da8d75dd164213dd7631b7a018019498c500dbc697a2bf47e7f695b6"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "8a70512af7f09940a269c45d21db320859e8e55e7dc5a046783e64f5a9ab7122"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "f2fc6eccd9a0433d3684790f89f31722e91920203698001257dc2ccf3f00ffc3"
+    sha256 cellar: :any,                 x86_64_linux:      "8ac17946798f11d18755d03735fe5bbd2e2ceed4c18ace24cacdfb26be75d177"
   end
 
   depends_on "go" => :build

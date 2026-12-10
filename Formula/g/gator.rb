@@ -1,14 +1,18 @@
 class Gator < Formula
   desc "CLI Utility for Open Policy Agent Gatekeeper"
   homepage "https://open-policy-agent.github.io/gatekeeper/"
-  url "https://github.com/open-policy-agent/gatekeeper/archive/refs/tags/v3.23.1.tar.gz"
-  sha256 "8d49585365c26e809754850b4119b0f97eaba608071b1c99bc3e68b41038272e"
+  url "https://github.com/open-policy-agent/gatekeeper/archive/refs/tags/v3.24.0.tar.gz"
+  sha256 "94307777681a5e1fade92bea282aa2431996cb11b98240117a25187000f9053b"
   license "Apache-2.0"
   head "https://github.com/open-policy-agent/gatekeeper.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-1"
-    sha256 cellar: :any_skip_relocation, sequoia: "f26fe2951ec45a5fb91a53e859da75c05d487b9d4c77de42360f6e1ce711cc54"
+    manifest_sha256 "2132a801507a21273ab5211c93955edc342bc7712878a6f9cdfa3c740986638d"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "fe4a609539f45433138659bb6921404340aa29b197bcfaece5d9f895baf0faca"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "f1dc5aa82f994524a07813395b2b2b280bb9aa6816ed3c55f0c2abf5853e9d85"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "5a3d42b3be437e03d675826807eb5c0602b8dda6d431d736f792a7e819fdded1"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "21cc6bc5f40c336a935ba2a5edc12323fa2e8587f3ea60751260f8a12cb9fc33"
+    sha256 cellar: :any,                 x86_64_linux:      "3d361673ed30a9de5313cec7fdf85c3a8145f078cbdcc8420b147ef900f8cae4"
   end
 
   depends_on "go" => :build

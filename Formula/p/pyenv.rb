@@ -1,8 +1,8 @@
 class Pyenv < Formula
   desc "Python version management"
   homepage "https://github.com/pyenv/pyenv"
-  url "https://github.com/pyenv/pyenv/archive/refs/tags/v2.8.15.tar.gz"
-  sha256 "85546cbdaa5f4431d98b6412e359ab2abb28f7d94df56bba35240b59c3b111f3"
+  url "https://github.com/pyenv/pyenv/archive/refs/tags/v2.9.0.tar.gz"
+  sha256 "9280cf717da66c278d3c555aee9fc9281d4e187a9b13295d12d755116fb38b9b"
   license "MIT"
   version_scheme 1
   compatibility_version 1
@@ -14,8 +14,12 @@ class Pyenv < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 cellar: :any, sequoia: "09da8ebd2a8cd0bc6950e4650e6f22c44753873426112248c5c23b18b084e807"
+    manifest_sha256 "8960d8c307e59f77a081aeba902a749fef0b3a988b646a328a4d4c16fabf06ac"
+    sha256 cellar: :any, arm64_golden_gate: "c70d6dc39b04cde4c1dd77b296a755f1e5d9b0b1e59d12d0957ee4d914574f4e"
+    sha256 cellar: :any, arm64_tahoe:       "2ab551e1726e7d4b512568b41adaeb0385767c22ab8788975021d83176be41fd"
+    sha256 cellar: :any, arm64_sequoia:     "953dd450a56d3bd9e84e92faaba860451d6e6adaf372a570986a40d4091367b1"
+    sha256 cellar: :any, arm64_linux:       "fd906d6da8d5f80882330da12536c4c378bade746abe1cfc5fac03abe3640ead"
+    sha256 cellar: :any, x86_64_linux:      "75433cdff8faea68d5a0bc94d3834479f7c74ed6d944d49bb89a74025cb7a047"
   end
 
   depends_on "autoconf"

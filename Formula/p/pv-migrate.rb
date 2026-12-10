@@ -1,8 +1,8 @@
 class PvMigrate < Formula
   desc "CLI tool to migrate or backup/restore Kubernetes persistent volumes"
   homepage "https://github.com/utkuozdemir/pv-migrate"
-  url "https://github.com/utkuozdemir/pv-migrate/archive/refs/tags/v3.8.1.tar.gz"
-  sha256 "6a024e404fcb7cae732a685a701ff81bf8d781d360d1494a038ad63961896f79"
+  url "https://github.com/utkuozdemir/pv-migrate/archive/refs/tags/v3.9.0.tar.gz"
+  sha256 "59a8dd97850573a86057a62fc820ff073b0705f6f7021f0f6492cb5316305b4a"
   license "Apache-2.0"
   head "https://github.com/utkuozdemir/pv-migrate.git", branch: "main"
 
@@ -12,8 +12,12 @@ class PvMigrate < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "ffb5284da4ef331d5dd7e22b21a0eadb19ae425cba39509d4827a81f07aa51d9"
+    manifest_sha256 "49b1145cb98d1c26dc251ffaa166642196f83550b44e937f0aefabf6bd75ffaa"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "1a8b5a631f6ce687adfb50742612be788d9af1b1c7a8bd9e02638948c2a6dce3"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "b7d5903717cc18a86232efea69e3f8b2c2689edfd46e2e404fc97dde5445dcbb"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "ec37722c3cf05a02d6df7be899bb76386621d1591bd70c4648747797bf8ffa1b"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "c6f73bbb7b6a385167b94fe79c3d98957d879f573ee1db0f2d830afda035835e"
+    sha256 cellar: :any,                 x86_64_linux:      "881e33698c0f5229c9d24eef315944c20f321a4d4ec301b73a35fb1740e1479b"
   end
 
   depends_on "go" => :build

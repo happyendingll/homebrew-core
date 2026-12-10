@@ -1,13 +1,17 @@
 class HelixDb < Formula
   desc "Open-source graph-vector database built from scratch in Rust"
   homepage "https://helix-db.com"
-  url "https://github.com/HelixDB/helix-db/archive/refs/tags/v3.9.0.tar.gz"
-  sha256 "deda936f64300ffa1f2d8c3b2fb5a713ca46704e37ea42c2fda092a7f918e66a"
+  url "https://github.com/HelixDB/helix-db/archive/refs/tags/v3.10.0.tar.gz"
+  sha256 "248d6b440421f5ac7bb70ae1871e741a0534afec0159f2fcaac7f0380aed569e"
   license "Apache-2.0"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 sequoia: "1d70b4baf8b87d4b441c5fc08051a8977bf29a154bdae27ae51074a74ebffe9a"
+    manifest_sha256 "62b2973a36a5e6ee329bd7a34b5a6deae99379f3fa39b8c919eceee1d145b7fa"
+    sha256 arm64_golden_gate: "38501ce8385ea27a0adda4f0676422dd15ed983b98f7fc62f38c19e086d682a6"
+    sha256 arm64_tahoe:       "d7ffc5f821db7967115b230e00b002946aef271b032e95f58bde3d9728557418"
+    sha256 arm64_sequoia:     "cdf5a0c7240ab6363ec55ebd17836b99b1a6eabd65d58c5a4afe93e58257c3f7"
+    sha256 arm64_linux:       "7926a51513f9c92c5f1d749b11980d4eb90960333042e6412bd0b2b6a4599e30"
+    sha256 x86_64_linux:      "92271c96db1d1fb9d6161e90c4e35878fd7c2e8e9ee5db946bdb11fd72a46645"
   end
 
   depends_on "rust"

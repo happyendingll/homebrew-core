@@ -1,8 +1,8 @@
 class Dolt < Formula
   desc "Git for Data"
   homepage "https://www.dolthub.com"
-  url "https://github.com/dolthub/dolt/archive/refs/tags/v2.8.0.tar.gz"
-  sha256 "733cbb1cc7cdad8ea539524b0978a354ecf5743d43d93b362c7ea79a48d9d5dd"
+  url "https://github.com/dolthub/dolt/archive/refs/tags/v2.8.1.tar.gz"
+  sha256 "6f7f03dbb1c369456bb35d6c10a0cecf2ce593ca1f81156ec9d7e4fc26af14c1"
   license "Apache-2.0"
   version_scheme 1
   compatibility_version 1
@@ -14,8 +14,12 @@ class Dolt < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any, sequoia: "7ede568eabe7ef2c81ceba7289c9966e5596ea306a3678d272462f705b6600ea"
+    manifest_sha256 "e269c928dc3484c9b3bfe894a575a82e767f8ff9225b620eb0d9e344f93c4cc9"
+    sha256 cellar: :any, arm64_golden_gate: "868d004f8f1a0af6f24041e6fb244dfc312656f2b68fab097d634fca2178ba74"
+    sha256 cellar: :any, arm64_tahoe:       "5ec6a581422908b4ba00cad10e796c9d878dd47b6fca21cc8117ed6ef4d528f2"
+    sha256 cellar: :any, arm64_sequoia:     "f4f6314e5c35acf5ed3ead3d37fceabf56df30a7e1459ba1e6fa9a4fbe1bf025"
+    sha256 cellar: :any, arm64_linux:       "1eece880d14281c2336d115037b28b179d97b4232f368673b29910058938acb2"
+    sha256 cellar: :any, x86_64_linux:      "01060bbc00c1d1489092fa0ba874492af232b45b3ad0ef175364c9cb42194cca"
   end
 
   depends_on "go" => :build

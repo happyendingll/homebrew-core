@@ -1,8 +1,8 @@
 class GrafanaAlloy < Formula
   desc "OpenTelemetry Collector distribution with programmable pipelines"
   homepage "https://grafana.com/oss/alloy-opentelemetry-collector/"
-  url "https://github.com/grafana/alloy/archive/refs/tags/v1.22.0.tar.gz"
-  sha256 "26c103c3ab10ee3b67d3e9a6245b1bed29f48bc846eb6a1e7ccda393e4568fdd"
+  url "https://github.com/grafana/alloy/archive/refs/tags/v1.22.1.tar.gz"
+  sha256 "efb371e4b6ffdaaab62daee3eb73c20680894e2a0a68eee70739389509a3261e"
   license "Apache-2.0"
   head "https://github.com/grafana/alloy.git", branch: "main"
 
@@ -12,8 +12,12 @@ class GrafanaAlloy < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 cellar: :any_skip_relocation, sequoia: "28fad251057cf1152e539046115482de40b43acf894dec493d860b7ffe091f0f"
+    manifest_sha256 "e67fad2b95c7d9e93761c93535f2173b4736ea621d138e97eb6119d41398c258"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "6b8dfe092fe762aa27d4ca9580116cfa1720c8a1fdc241dff66bee3b49996fff"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "5b7d4ec2995546041d06549525806ba0225c4b255ca441d1e57105d3638082a4"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "8f2e7b9de80d810f23cad679593975f47196720e02c89134167d10993ca1cc00"
+    sha256 cellar: :any,                 arm64_linux:       "00ed791de782416fbf9a49063af53066a3295e92544ad20aa195514d086363f4"
+    sha256 cellar: :any,                 x86_64_linux:      "478f13432d866e2abec027a2798bfc28668dcb9bc1bb77affd95a3dd3cd95749"
   end
 
   depends_on "go" => :build

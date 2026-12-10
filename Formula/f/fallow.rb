@@ -1,14 +1,18 @@
 class Fallow < Formula
   desc "Codebase intelligence for TypeScript and JavaScript"
   homepage "https://docs.fallow.tools"
-  url "https://github.com/fallow-rs/fallow/archive/refs/tags/v3.55.0.tar.gz"
-  sha256 "926656716bf4aea5428c36382967036bb7e34ecf3f2f5ce7464b407c95d4e755"
+  url "https://github.com/fallow-rs/fallow/archive/refs/tags/v3.56.0.tar.gz"
+  sha256 "f9ada867581eb5556ac9ddb52dbe9f7ae024519c9da1ad9d2c710a86419d1dc5"
   license "MIT"
   head "https://github.com/fallow-rs/fallow.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any_skip_relocation, sequoia: "adc23cff7583f1c658461c1266377a9bacb5ff47b522a783da633a9ff1ad8969"
+    manifest_sha256 "11fd661f0ffd40f8c2f79c7ceff0d51eb85bffaece8aba50ca97009cb02745d0"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "21051c02d86dcc0a14c5b1818140f56730ea50aa0e18a08a9d2d6e9f71a744a4"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "3322a003a507917bbd2c2d9711953c4a476089472e4518ab5f9a5b86adaefc59"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "333fd90e43d4a14c86625c2a9b0791552e1ff69cb48ad256254fd34f88833fb1"
+    sha256 cellar: :any,                 arm64_linux:       "de8cbbbddf081f6958bbd3146eda484913bfdebc551e6b0dfb436ac52ff35ac8"
+    sha256 cellar: :any,                 x86_64_linux:      "52d57f7afda45e79d1415a8e46b710a410be08248e8023a92262f3b44c4f8a54"
   end
 
   depends_on "rust" => :build

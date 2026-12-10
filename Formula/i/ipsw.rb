@@ -1,8 +1,8 @@
 class Ipsw < Formula
   desc "Research tool for iOS & macOS devices"
   homepage "https://blacktop.github.io/ipsw"
-  url "https://github.com/blacktop/ipsw/archive/refs/tags/v3.1.760.tar.gz"
-  sha256 "06251bd1538d9554ae2faa592ede92e249e27b2e31af60ff0bc49192eaaa6091"
+  url "https://github.com/blacktop/ipsw/archive/refs/tags/v3.1.761.tar.gz"
+  sha256 "2041d01093eddd6b7f593dfed11cc14cb8bd478ca173ed00303bc3884d7a1cf2"
   license "MIT"
   head "https://github.com/blacktop/ipsw.git", branch: "master"
 
@@ -12,8 +12,12 @@ class Ipsw < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any_skip_relocation, sequoia: "e4e0a0fb86efef1ed5472af132ce2694991d0c3d0f0bc4bf42f37747df43a79a"
+    manifest_sha256 "3a48ad2da76ec109716481ec8da4d089bf906230c43b22e25baee37d4be81188"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "92cffcb46a983386147cbbd91b6fbef24de51acdb01b3d2dda9e660b99182d60"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "68850455f779c329fb14f977fd5510aecfb4084393b52419cd15fac16f74d8d9"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "9cb2db66d290afd83214b20c4ea363c448edc3648039af0dc763d0d82dab0de4"
+    sha256 cellar: :any,                 arm64_linux:       "764f6de3576e4e8a3c855cc8820555cdc976fd16c341f04c8485a97869777a95"
+    sha256 cellar: :any,                 x86_64_linux:      "c5a170667656aaf71f0f41e18f8a1efd65092f7cbcc56f467c2fa7d8c7311bbb"
   end
 
   depends_on "go" => :build

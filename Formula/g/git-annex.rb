@@ -1,8 +1,8 @@
 class GitAnnex < Formula
   desc "Manage files with git without checking in file contents"
   homepage "https://git-annex.branchable.com/"
-  url "https://hackage.haskell.org/package/git-annex-10.20261113/git-annex-10.20261113.tar.gz"
-  sha256 "af4add021bac4e9e9bc3087529837bb2291509dd1aae116b5dec754b36ebdf6b"
+  url "https://hackage.haskell.org/package/git-annex-10.20261208/git-annex-10.20261208.tar.gz"
+  sha256 "1eecba2d7acee133a674a1bb6354fb21e61d552547650f0eae21816f06fcbd7d"
   license all_of: ["AGPL-3.0-or-later", "BSD-2-Clause", "BSD-3-Clause",
                    "GPL-2.0-only", "GPL-3.0-or-later", "MIT"]
   compatibility_version 1
@@ -14,8 +14,12 @@ class GitAnnex < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 cellar: :any, sequoia: "e99f40484a32de79aca8d409a250631f8a25104798d9b0ec7c5995418dcbef6c"
+    manifest_sha256 "8f860cdd8798c8046373b2bcea3f09c8d2b0729586bb34994d59dc5a22345ddb"
+    sha256 cellar: :any, arm64_golden_gate: "bd9975486052b91ded92b713b5abbb69281f5a64531dd8db46731d4a9c41cb94"
+    sha256 cellar: :any, arm64_tahoe:       "7dae49f7921d0eb470eff7abb66725cc7db0771f37e898a236d0d61bdbf00210"
+    sha256 cellar: :any, arm64_sequoia:     "2c3b78f94ca96d1dc549d108c07c5bbc0bc84986649090d43322e983f9e29562"
+    sha256 cellar: :any, arm64_linux:       "fe5b6f737a2cf4abe438db0cf2986bcd7a1cc50393f75a0e8652689c7edc2bd9"
+    sha256 cellar: :any, x86_64_linux:      "0bf3727a19aac806f9c2836b7326651605c81aae9bcd1ffa96a8ded1fb48710f"
   end
 
   depends_on "cabal-install" => :build

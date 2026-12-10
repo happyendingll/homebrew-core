@@ -1,14 +1,18 @@
 class Render < Formula
   desc "Command-line interface for Render"
   homepage "https://render.com/docs/cli"
-  url "https://github.com/render-oss/cli/archive/refs/tags/v2.41.1.tar.gz"
-  sha256 "e9f5a4eb990a9fd3c495ed7b441c9a87add988f6af738beaedb4cdb8308b6b51"
+  url "https://github.com/render-oss/cli/archive/refs/tags/v2.43.0.tar.gz"
+  sha256 "385efe96798a56aa7d73947669103fd1cbde9f0c068510ae7e843f70be0fdda4"
   license "Apache-2.0"
   head "https://github.com/render-oss/cli.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any_skip_relocation, sequoia: "80576f4ec0ea30251157ce155979e2f55d2bba8bc3f4a1ff360a1f66a71c59cf"
+    manifest_sha256 "ca358e5fa37c6e65f39d253dd78357353fe9dcf07c570082f2383837c164d962"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "cc91b611c55c60bf253720b89af2fe7c8615bd0a7fa79e7a49d14cfbd4c8f057"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "cc91b611c55c60bf253720b89af2fe7c8615bd0a7fa79e7a49d14cfbd4c8f057"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "cc91b611c55c60bf253720b89af2fe7c8615bd0a7fa79e7a49d14cfbd4c8f057"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "f0091e270daa59330fb05b96f901d69902d5f92c147a3dcca453643017d0f390"
+    sha256 cellar: :any,                 x86_64_linux:      "fbb9cbca9b9bab2acdd07cd6df665d408890876a8322e38a1d10cf3a35b4774f"
   end
 
   depends_on "go" => :build

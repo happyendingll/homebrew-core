@@ -1,14 +1,18 @@
 class Nfpm < Formula
   desc "Simple deb and rpm packager"
   homepage "https://nfpm.goreleaser.com/"
-  url "https://github.com/goreleaser/nfpm/archive/refs/tags/v2.49.0.tar.gz"
-  sha256 "cb94db4244d324c8b1daab9d9d27d553e4b7ad9ec6e152cc58a2e80195bc410f"
+  url "https://github.com/goreleaser/nfpm/archive/refs/tags/v2.49.1.tar.gz"
+  sha256 "258a11f1ecf3f2c18d4ed2d9abdd335c698b44869cbbebe5142bf87d935851e1"
   license "MIT"
   head "https://github.com/goreleaser/nfpm.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 cellar: :any_skip_relocation, sequoia: "6cc26f2eb0b622970523a1281799c3371a56efc0a94081e369558a64861ac020"
+    manifest_sha256 "cdc77d3accc4f0866d7c1861472762c4acc4c594b885b7b109a2aac55795c201"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "53797878a0412c252a5f7e1910eeddedb7fe096736f9820c8ba7cced974e89ac"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "53797878a0412c252a5f7e1910eeddedb7fe096736f9820c8ba7cced974e89ac"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "53797878a0412c252a5f7e1910eeddedb7fe096736f9820c8ba7cced974e89ac"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "c2a9bf69b23e24ab0caf8a4f0ee4d7ece0dbf5c4ec7d05cd37a18930e5632e03"
+    sha256 cellar: :any,                 x86_64_linux:      "5d901b35e9fb9e2d704f1312b19e83cee23f702b2201b35afbe1fe61041b233c"
   end
 
   depends_on "go" => :build

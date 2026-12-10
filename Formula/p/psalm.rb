@@ -1,8 +1,8 @@
 class Psalm < Formula
   desc "PHP Static Analysis Tool"
   homepage "https://psalm.dev"
-  url "https://github.com/vimeo/psalm/releases/download/7.31.0/psalm.phar"
-  sha256 "41dfb2e47793bc75d36ed51aa831b28c9aca843beae7d0847b0cd0b5d2c27f4e"
+  url "https://github.com/vimeo/psalm/releases/download/7.34.0/psalm.phar"
+  sha256 "56e03fdb8d92df7023982d9a3a760e93279b840e724364376810801275ca49df"
   license "MIT"
 
   livecheck do
@@ -11,8 +11,8 @@ class Psalm < Formula
   end
 
   bottle do
-    manifest_sha256 "34f2be2c6d29fac7705bd1d41048e3ed54532762186ef9ac499199f23b95a9fd"
-    sha256 cellar: :any_skip_relocation, all: "cd02d2d920dc86da27432325639769cd2e64ea8955ecf3cf855ece9a4365d944"
+    manifest_sha256 "7bc2b316c9f3d6c9797f861723b51bc2c16d9faf9ec9034faaf22560cba26abc"
+    sha256 cellar: :any_skip_relocation, all: "fe15c4a47a634fdc00718256f5bdf13ab1014233f220499b7d08435077d04cbf"
   end
 
   depends_on "composer" => :test

@@ -1,8 +1,8 @@
 class Dos2unix < Formula
   desc "Convert text between DOS, UNIX, and Mac formats"
   homepage "https://waterlander.net/dos2unix/"
-  url "https://waterlander.net/dos2unix/files/dos2unix-7.5.7.tar.gz"
-  sha256 "669ee27120ae71589f638fe3a167d6ea54f8633f5ab1b282551bd7a7c9510dfa"
+  url "https://waterlander.net/dos2unix/files/dos2unix-7.5.8.tar.gz"
+  sha256 "2f45beb650f3e84c3b8ae7f284d250c270166d0e1bba5a023e1cc64e1f6c4232"
   license "BSD-2-Clause"
   compatibility_version 1
 
@@ -12,8 +12,12 @@ class Dos2unix < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-1"
-    sha256 cellar: :any_skip_relocation, sequoia: "cacff5bf59082fcbf528f5d4031d9cba6aea6bd342fd5a335ee4c861269ab928"
+    manifest_sha256 "5f5b89d5a1ddeccd376c59a7f9e837d0a5031a17858b0cb39de9ef3ec961e40a"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "0063c8b61a3b817ec6e20d92b7ab7185daa1e5a41e464662ad88a1a0bfc988cd"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "43f6fa8a16bda494bf7ddd5464d79a642ae909dde46b7e9002c4d83f4650341a"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "6f56e19e6bcaf5b1089e25d3e83270c9e74d9b18b846589689b42d706ba5bb4f"
+    sha256 cellar: :any,                 arm64_linux:       "b9499b927cd65a5ebd93c170ed294737559336f15c90c5916c6fdd2dd97fbc75"
+    sha256 cellar: :any,                 x86_64_linux:      "e52dd6fa8b6148f3b2950bd818286b8c242020af157b10ee6d8844c14292b665"
   end
 
   deny_network_access!

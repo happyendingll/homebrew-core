@@ -1,14 +1,18 @@
 class Railway < Formula
   desc "Develop and deploy code with zero configuration"
   homepage "https://railway.com/"
-  url "https://github.com/railwayapp/cli/archive/refs/tags/v5.78.0.tar.gz"
-  sha256 "f5ba3246b174d4a8f0da62660762540d67201fc80cc5f28099fc44aa6bbba063"
+  url "https://github.com/railwayapp/cli/archive/refs/tags/v5.80.0.tar.gz"
+  sha256 "efc5a6d6b173d3a87df053d16da4669781b547d5cdfae8fc5b82e26e07e22d4c"
   license "MIT"
   head "https://github.com/railwayapp/cli.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any_skip_relocation, sequoia: "3f74c122c2497bb8cbbd0ae8ba9a3ccc5cd91446e5af29ba12730c1ddca6ade1"
+    manifest_sha256 "d3b47b0dd81855d61c8b9474594297f0d18b24a2cb010337dfa759b64d96906e"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "7a023e03c8e6e276948bc42f88a9944bcd4a19001fab9b33e5a7af77b57307a1"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "69757f1638dfdab150b1dbd6408e7c0670d5084bec2c2b94a188852f8aa9d1ce"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "86bfd427b2cbe92fa845222eeef03aea7cbeda2c3a71db5a4adfe1c1b941a1fb"
+    sha256 cellar: :any,                 arm64_linux:       "90413cda1d6f219f79e5b7680eda38a4e4385a894c1a9b86460e3829a05ce837"
+    sha256 cellar: :any,                 x86_64_linux:      "74feb27aede29ebdf71de54de9112083584b55c18252f714164d7f2e05232a75"
   end
 
   depends_on "rust" => :build

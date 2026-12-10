@@ -1,14 +1,18 @@
 class Webdav < Formula
   desc "Simple and standalone WebDAV server"
   homepage "https://github.com/hacdias/webdav"
-  url "https://github.com/hacdias/webdav/archive/refs/tags/v5.18.0.tar.gz"
-  sha256 "c8f8867e4e35c28624234d53d879b0aa0f1dddca0b70a43aecfdab1f8c9b25d8"
+  url "https://github.com/hacdias/webdav/archive/refs/tags/v5.18.1.tar.gz"
+  sha256 "abbdb4e7fd41ff144fde482fd42e7584bc0160cb42f26525965dd0a2104cfbd6"
   license "MIT"
   head "https://github.com/hacdias/webdav.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "98facbd2acbf0ab865fcc0be9785bffa5f78193c465345d45f1094cd1867866f"
+    manifest_sha256 "4f2ce2760dca359c87151cd6677cc6262702f27b330fd06194fe3172a8218ea4"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "f1a3b65b04f94157b0e4a69019110818c33eceeaa2f17f5df51c1762d230d65c"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "f1a3b65b04f94157b0e4a69019110818c33eceeaa2f17f5df51c1762d230d65c"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "f1a3b65b04f94157b0e4a69019110818c33eceeaa2f17f5df51c1762d230d65c"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "b8c7a4c9669fab3ddeabd9c50f7449823d9cf4c1ab83d6d6b85f7a08a3ec264c"
+    sha256 cellar: :any,                 x86_64_linux:      "5da4b0a0425c8e4bf84dd0128c8f3dccd15ecaed600180bbd9104207469c28a9"
   end
 
   depends_on "go" => :build

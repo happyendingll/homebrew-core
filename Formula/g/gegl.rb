@@ -41,6 +41,8 @@ class Gegl < Formula
     depends_on "poppler"
   end
 
+  deny_network_access!
+
   def install
     args = %w[
       -Ddocs=false

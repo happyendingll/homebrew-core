@@ -1,14 +1,18 @@
 class Crit < Formula
   desc "Your feedback loop with the agent: review plans and code locally"
   homepage "https://crit.md/"
-  url "https://github.com/tomasz-tomczyk/crit/archive/refs/tags/v0.24.0.tar.gz"
-  sha256 "ad667b91f7ade11c0ac0a9527e7d099766f1a6f5cbcaec3344769c04afc957c1"
+  url "https://github.com/tomasz-tomczyk/crit/archive/refs/tags/v0.25.1.tar.gz"
+  sha256 "414873976f1d91f4ef6041fae9030ca652d38f77a38acc09f90e81c1481cce4f"
   license "MIT"
   head "https://github.com/tomasz-tomczyk/crit.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 cellar: :any_skip_relocation, sequoia: "e19c145d8b0914de503ce214c2e46909b160c73877d48b3252102f968be5bd0d"
+    manifest_sha256 "1c24482a24fee1c49c8e9c3f0d2ec8ae3e57c6ab6f923a03066f9fe4e7047698"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "d98fba03bc943231f5a208a8a65ec85797a00c94a8b9ab46bc3912def40492d2"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "d98fba03bc943231f5a208a8a65ec85797a00c94a8b9ab46bc3912def40492d2"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "d98fba03bc943231f5a208a8a65ec85797a00c94a8b9ab46bc3912def40492d2"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "8b44319c3084f01dfe1216d29dc49c1f9bfc6b767a948418a3eae080014d9e74"
+    sha256 cellar: :any,                 x86_64_linux:      "cc6d7f107364ac413cf9e66cf7d596aaf0b81c93054fe90d914aa6ae3aa971c0"
   end
 
   depends_on "go" => :build

@@ -16,6 +16,8 @@ class Connect < Formula
     sha256 cellar: :any_skip_relocation, sequoia: "134b23dd96a7c2809d869e34ccd269c393c975b1205c334534fe82fa1f562672"
   end
 
+  deny_network_access!
+
   def install
     system "make"
     bin.install "connect"

@@ -10,6 +10,8 @@ class Htpdate < Formula
     sha256 cellar: :any_skip_relocation, sequoia: "ea36a8b75e95273bbcb3d7000d16ab177377e9698fcfeed157e8b875831074ce"
   end
 
+  allow_network_access! :test
+
   def install
     system "make", "prefix=#{prefix}",
                    "STRIP=/usr/bin/strip",

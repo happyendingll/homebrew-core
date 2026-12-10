@@ -53,6 +53,8 @@ class Gucharmap < Formula
     end
   end
 
+  deny_network_access!
+
   def install
     ENV["DESTDIR"] = "/"
     ENV["XML_CATALOG_FILES"] = etc/"xml/catalog"

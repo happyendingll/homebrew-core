@@ -1,8 +1,8 @@
 class PythonAT315 < Formula
   desc "Interpreted, interactive, object-oriented programming language"
   homepage "https://www.python.org/"
-  url "https://www.python.org/ftp/python/3.15.2/Python-3.15.2.tgz"
-  sha256 "f74e1db0eabd651cd01e4e2a00201bd41866abe74869ab716f9bf33cbbaa0943"
+  url "https://www.python.org/ftp/python/3.15.3/Python-3.15.3.tgz"
+  sha256 "c2ff884704a084b8c9ef7b63f4ab2f1c533901fad36be52cfac6835be8e6baf6"
   license "Python-2.0"
   compatibility_version 1
 
@@ -12,8 +12,12 @@ class PythonAT315 < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-4"
-    sha256 sequoia: "d66a1bf3b878248b7ce444191b557ab667d4baee929089c7d3198275d1cad533"
+    manifest_sha256 "82e5d2f115beab3dd7a477b447e72eda831d28a667b5effb48d3c2755c58c393"
+    sha256 arm64_golden_gate: "86d6bbd17eb5adac6a7443e179832314db6da71d381e137159b98390710baa17"
+    sha256 arm64_tahoe:       "210e043617fa584a405e6f0cb6b555655291d3e903a19feef5c3428d4ccc793e"
+    sha256 arm64_sequoia:     "588b7c15cc6b5a1de1098a7b7e270bfac80bd9ffce24aba495dc283c2cb8b344"
+    sha256 arm64_linux:       "4513eb45b7d4b44c30d55068354e176d53851d6197d0d35e25517eb2e4150cb1"
+    sha256 x86_64_linux:      "77bd787c1b22d4e48bb6127bbaa923f4fd734b760f182d7d83b1ea99276c5796"
   end
 
   # https://devguide.python.org/versions/#versions
@@ -57,13 +61,13 @@ class PythonAT315 < Formula
                 extra_packages: %w[flit-core pip]
 
   resource "flit-core" do
-    url "https://files.pythonhosted.org/packages/e7/91/add211b38c357bf1b94900b4f79c34661a92be65c0243d2b0a3393c5092d/flit_core-4.1.0.tar.gz"
-    sha256 "62e12b63ead8335b37f59fabb977c7167fe476dafb5e41785dfa8c9aff843bc6"
+    url "https://files.pythonhosted.org/packages/d3/8b/0370578a456986d6995344967a479dd5c9d4e064681550c2a9594bb58b4a/flit_core-4.2.0.tar.gz"
+    sha256 "84e4e4d8fdd45ba2613800a3ebc6834de26d47ec9746efc3719f94181137b460"
   end
 
   resource "pip" do
-    url "https://files.pythonhosted.org/packages/fa/e8/0842d757e483e895e670f655084cfe8b8c72580c6769a76b30b2789a0608/pip-26.2.2.tar.gz"
-    sha256 "3a8e5c800492787f33a4114ef54444546c340df428974ebba17e0fd47e11af2f"
+    url "https://files.pythonhosted.org/packages/53/c7/f8d9e2e0e7c1ed8a22a10eeb3b5bf7860bc07d8446c7a978a882c5c8214b/pip-26.3.tar.gz"
+    sha256 "6c36ae7da8695be67e3cd9f7d87919667ced53f57ce2ede75d89b5912ed2bc4c"
   end
 
   # Modify default sysconfig to match the brew install layout.

@@ -15,6 +15,8 @@ class Fastplong < Formula
   depends_on "isa-l"
   depends_on "libdeflate"
 
+  deny_network_access!
+
   def install
     system "make"
     system "make", "install", "PREFIX=#{prefix}"

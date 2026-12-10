@@ -1,8 +1,8 @@
 class Knot < Formula
   desc "High-performance authoritative-only DNS server"
   homepage "https://www.knot-dns.cz/"
-  url "https://knot-dns.nic.cz/release/knot-3.6.2.tar.xz"
-  sha256 "2916ac117ac77d1f2341a6562e47d797493521b791b414960a382cb5bc113e21"
+  url "https://knot-dns.nic.cz/release/knot-3.6.3.tar.xz"
+  sha256 "f757bdb6fe77c9818c503b7bdd6f7e11618cd26b4bcc00dbadb314b3b5fbfcdd"
   license all_of: ["GPL-3.0-or-later", "0BSD", "BSD-3-Clause", "LGPL-2.0-or-later", "MIT"]
   compatibility_version 1
 
@@ -12,8 +12,12 @@ class Knot < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-3"
-    sha256 sequoia: "8a7ede5c1c4a5b6b14d6629774df3855fc1cc01d57e82c4c776204b622414abf"
+    manifest_sha256 "83a85f1452696b4da3607b60ad91ebfcae6e7e44287b3621819d7b41957447c7"
+    sha256 arm64_golden_gate: "45f19fa309f50d704d0a06ea591edd9d93ad62144c5abe2713faf55a8d3e831d"
+    sha256 arm64_tahoe:       "ef192584ae3eba6b6a9084d24afa4122f27f4ffe4acfe9d18ad75b3eababdcd7"
+    sha256 arm64_sequoia:     "398999dcb987cf31184cd234f37bc39bb9f6b8eb6ca979fcdfed944f7ddc3f63"
+    sha256 arm64_linux:       "0556d9302e672c12383c511f44bdd37e87da145e63035beeb15e64a573abb01b"
+    sha256 x86_64_linux:      "dca577abb9adc3d97d1bd0ffd91d7881cd0b0e0943ba1da7e25e5b420c82e567"
   end
 
   head do

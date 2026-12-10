@@ -32,6 +32,8 @@ class Gensio < Formula
     depends_on "systemd"
   end
 
+  deny_network_access!
+
   def install
     ENV["CGO_ENABLED"] = "1" if OS.linux? && Hardware::CPU.arm?
 

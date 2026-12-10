@@ -1,14 +1,18 @@
 class K0sctl < Formula
   desc "Bootstrapping and management tool for k0s clusters"
   homepage "https://github.com/k0sproject/k0sctl"
-  url "https://github.com/k0sproject/k0sctl/archive/refs/tags/v0.34.0.tar.gz"
-  sha256 "d9347c8f408714aabe1311ac1464180a02239e700cf411522c97e172fe1002c0"
+  url "https://github.com/k0sproject/k0sctl/archive/refs/tags/v0.35.0.tar.gz"
+  sha256 "3080fb4740dd54e9343535cd78753811f10d37ce31173fd965b71340f74b7dcf"
   license "Apache-2.0"
   head "https://github.com/k0sproject/k0sctl.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "8b2373d8e706e19efaa1b08ebfcc325c9c9c9a4bbe5bd203a34ff279aa32ff44"
+    manifest_sha256 "cc65ec50fd5fe905fa5ba7e4a96f3880011bd9f2a435c3dfe605f24a1402a0bc"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "e611a56db33dc8664171ab9138c1010035800cc7c8b2796df822cfbeee0e69b8"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "e611a56db33dc8664171ab9138c1010035800cc7c8b2796df822cfbeee0e69b8"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "e611a56db33dc8664171ab9138c1010035800cc7c8b2796df822cfbeee0e69b8"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "fc6715b1b2a327c27f4aa80a18cc0ed40bb946faa9933bedf3f7bb74f75fd041"
+    sha256 cellar: :any,                 x86_64_linux:      "09f26551978c6f8d02c826d0af4bd1156b687a92d15f0cc29efbcd26e2f4233d"
   end
 
   depends_on "go" => :build

@@ -1,13 +1,17 @@
 class SatelliteTracker < Formula
   desc "Terminal-based real-time satellite tracking and orbit prediction application"
   homepage "https://github.com/ShenMian/tracker"
-  url "https://github.com/ShenMian/tracker/archive/refs/tags/v0.2.2.tar.gz"
-  sha256 "f09223c10ae65d8b6e92a6ce2fac6489c6f0f110fb014514988160ef47f2cd1a"
+  url "https://github.com/ShenMian/tracker/archive/refs/tags/v0.2.3.tar.gz"
+  sha256 "d6e6e4769c8dc8836d329fcc58cffe53a9fe6112fd6890d2f9e518e7d88abf5d"
   license "Apache-2.0"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-4"
-    sha256 cellar: :any_skip_relocation, sequoia: "509a5181ec3ed025427c471b27765ea4ac196ac4f88a80bd87f13b90af4e6a38"
+    manifest_sha256 "d5eb7a40351232e3ddd9e9ac615d3b92a1f904aa721b4681786dd716e050c00c"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "62d74610fd418da5a793146fc3b3dcfcb0327dd36f44ddf9412b416c427ea9a0"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "056399b474fcf363f36480aefab44fa1c81487be2a8a9ed7941e4ff901871aea"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "587d5f3b9de256ff41d51d44ab3115ac65587055e75a94adc1699c4b34947673"
+    sha256 cellar: :any,                 arm64_linux:       "decc74941094c735fb4b1a694a1b73e536e47cbffc936d75d615dd1f62873b4a"
+    sha256 cellar: :any,                 x86_64_linux:      "0812cb24eaaffb5f38421441cc6b59e7cd42febab4b6c19907dd1f22cedf610f"
   end
 
   depends_on "pkgconf" => :build

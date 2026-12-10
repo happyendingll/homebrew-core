@@ -35,6 +35,8 @@ class Fades < Formula
     resolves "https://github.com/PyAr/fades/pull/432"
   end
 
+  allow_network_access! :build
+
   def install
     # Avoid CustomInstall installing a duplicate manpage under site-packages/<python prefix>,
     # which embeds OS-specific paths and prevents building an `:all` bottle.

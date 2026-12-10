@@ -1,15 +1,19 @@
 class Httpd < Formula
   desc "Apache HTTP server"
   homepage "https://httpd.apache.org/"
-  url "https://www.apache.org/dyn/closer.lua?path=httpd/httpd-2.4.71.tar.bz2"
-  mirror "https://downloads.apache.org/httpd/httpd-2.4.71.tar.bz2"
-  sha256 "2bc5da5a33c247341de082717d4ebcb5cb49e8b73a05b7fddf7d5d6dc2f8de62"
+  url "https://www.apache.org/dyn/closer.lua?path=httpd/httpd-2.4.72.tar.bz2"
+  mirror "https://downloads.apache.org/httpd/httpd-2.4.72.tar.bz2"
+  sha256 "da1f6afbe82a8f4425a0b1990c7faf1f8dc0432e12ed540680c6d9054ec37051"
   license "Apache-2.0"
   compatibility_version 1
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 sequoia: "bb136db3a23dcd8082c0187b17f039c4933b512a309ac7131e60f7247982161e"
+    manifest_sha256 "b710d2c61e91badb2a8ab89521f89984ad32d9263e620058efbde994bbf92e9b"
+    sha256 arm64_golden_gate: "f39204e1dfcd5123a8e93cf0a445c78d0daff760845d809b54cd3a24fcfcdbc9"
+    sha256 arm64_tahoe:       "e0e3dfe44c37913859aa283720d3ecf1e800a04c8ed385a3c25b681f1ebea851"
+    sha256 arm64_sequoia:     "f159d8f8b625e9512d1b5712f399ea72aebdbfcdc43c7c9576bf4404868fca29"
+    sha256 arm64_linux:       "a15fb73a3461b5b896dc013d69982e2df8e41a7ee43278c857d53ba118d8ca87"
+    sha256 x86_64_linux:      "99325310cbb30ed087878545f42f6e3fc853e7d1abfe364b6cfe02190f80f9a2"
   end
 
   depends_on "apr"

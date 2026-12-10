@@ -1,10 +1,10 @@
 class Dbus < Formula
   # releases: even (1.12.x) = stable, odd (1.13.x) = development
   desc "Message bus system, providing inter-application communication"
-  homepage "https://wiki.freedesktop.org/www/Software/dbus"
-  url "https://dbus.freedesktop.org/releases/dbus/dbus-1.16.4.tar.xz"
-  mirror "https://deb.debian.org/debian/pool/main/d/dbus/dbus_1.16.4.orig.tar.xz"
-  sha256 "d08b05526c2cb7966a5fb79210d6112b1aca3d135f315c1b302e14b4b0297dac"
+  homepage "https://wiki.freedesktop.org/Software/dbus/"
+  url "https://dbus.freedesktop.org/releases/dbus/dbus-1.16.6.tar.xz"
+  mirror "https://deb.debian.org/debian/pool/main/d/dbus/dbus_1.16.6.orig.tar.xz"
+  sha256 "b22886548ec21a2a8347b47f32f0b97ec911c4cac86c421dc1e9ac52ed4d354a"
   license any_of: ["AFL-2.1", "GPL-2.0-or-later"]
   compatibility_version 1
   head "https://gitlab.freedesktop.org/dbus/dbus.git", branch: "main"
@@ -15,8 +15,12 @@ class Dbus < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
-    sha256 sequoia: "330bd2bd47282ff1554582fbc99689a73473f39d3a788408e7e0d6cb38d884fc"
+    manifest_sha256 "205f11945f99407f6e46fdfcba1f6dd8e24d3528bb4e69721a6dd482cc3ebe57"
+    sha256 arm64_golden_gate: "db96de4b778d134a604d4848c9dbc990715c0d98601b30fe0af96630c7c96698"
+    sha256 arm64_tahoe:       "43921b9f5eb2d6d402dd8555cea1a1a0eb07367691c04ba4a7c35e622c681a81"
+    sha256 arm64_sequoia:     "9a0ebaaff8c5d166dd947d3763cd43284dcb767034f03a64cb3ace48414f5320"
+    sha256 arm64_linux:       "9624f11beb5f06035422fa3b0f506daa47c380e0eebfceda93040fdaa9a6ae41"
+    sha256 x86_64_linux:      "e1135c56e9f93f8e8e266d13a78f2ca456a7f04abb7c34d88422ff665752cab4"
   end
 
   depends_on "docbook" => :build
@@ -33,6 +37,8 @@ class Dbus < Formula
   # Remove deprecated keys from launchd plist.
   # PR ref: https://gitlab.freedesktop.org/dbus/dbus/-/merge_requests/179
   patch :DATA
+
+  deny_network_access!
 
   def install
     # Fix the TMPDIR to one D-Bus doesn't reject due to odd symbols
