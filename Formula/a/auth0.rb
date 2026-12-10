@@ -7,12 +7,8 @@ class Auth0 < Formula
   head "https://github.com/auth0/auth0-cli.git", branch: "main"
 
   bottle do
-    manifest_sha256 "e2908db2563af97467355c2dd0e16ac61dbc4d53f6a4ec27e2040ac8a7d7173a"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "eeb3050a8fab3d57696019456216a4c241555c804ba36afdd53a3f3c7ca96277"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "eeb3050a8fab3d57696019456216a4c241555c804ba36afdd53a3f3c7ca96277"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "eeb3050a8fab3d57696019456216a4c241555c804ba36afdd53a3f3c7ca96277"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "982da6ceb93177907d1f9019bcdc95316f0449f6fe75da2b9b27f4965c97725b"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "5162f5b63d27a0c02a26747a8291a6e6d7fc76ad9a46962fb3bc916eab7ae9e3"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "0a7f1057292c72bb69a3348f1c7930749e664fb5b7176236a38bc9cf44e27eb2"
   end
 
   depends_on "go" => :build

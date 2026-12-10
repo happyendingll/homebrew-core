@@ -14,12 +14,8 @@ class KubernetesCli < Formula
   end
 
   bottle do
-    manifest_sha256 "1fa3151db289458d77111bfe071bdc56e8a09163995080cd1f4bec7aa0d0199c"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "cc86065c7c2a9d7fed36b161eafbf3c99ad7c86ffca5ae7354fd665fbfbe43eb"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "7f5c59f20623202bc6005de7063bdf1f98e92e963f0357f5bd838a9bdc416430"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "369138211707694ac9ae7b8910b97ee887033032f2ad32110820b4880a034645"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "b3deba7c6bee07a25d92e4bc4298619abbad1d9228c2f2f76353ffee77d6e1cc"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "fd7edd3d525e90a550df3fa54c5a6234c68e5bea8fc124b0c2878c1749c15460"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "1e4db0b6307d47c9db0c41cebe4b0e99d99b441b67831d81438ee25999b0bce8"
   end
 
   # TODO: unpin go@1.26 when Go 1.27's ML-DSA ClientHello no longer gets reset by TLS middleboxes

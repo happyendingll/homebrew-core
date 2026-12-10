@@ -14,12 +14,8 @@ class Mac < Formula
   no_autobump! because: :incompatible_version_format
 
   bottle do
-    manifest_sha256 "b7bdf85e2c8aa549d0e3197ec5e8f0746c28fa98dd3f7ad389a8532cbef17cb3"
-    sha256 cellar: :any, arm64_golden_gate: "e4cc07771982ef28bd95654216b2f90ed77c0d12aab6f2fb0ac1957d3979e34d"
-    sha256 cellar: :any, arm64_tahoe:       "d0a4f14da782a7d6016d57ff8fddb26a7819664fce159604c8f73ccf8794fa12"
-    sha256 cellar: :any, arm64_sequoia:     "ef9d49a4ee058b8710a54cf563da70ab12147c2733346a8e9f53e793bc1db09a"
-    sha256 cellar: :any, arm64_linux:       "3e5effa3db361740d59d80b1417905e593573dfb52e64912f18cd95de555fe4d"
-    sha256 cellar: :any, x86_64_linux:      "2b61ee993b01f77a13b40dafd20824fddcc75e7af3f6198d057c256d933e3165"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "e741b0a1c61839a11fc0b77bd7d6d359ad947ea0423549eba248e7b6155352d1"
   end
 
   depends_on "cmake" => :build

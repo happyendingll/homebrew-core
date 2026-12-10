@@ -12,12 +12,8 @@ class Liblerc < Formula
   end
 
   bottle do
-    manifest_sha256 "7e56356b95060d4dfc53c52268c4f1211a514408caf3163bd8414fff6c3a6caa"
-    sha256 cellar: :any, arm64_golden_gate: "a9d9127b6878770e0142a713bfeebf58b7aa07f8eaabb1a98259454dedfefa4d"
-    sha256 cellar: :any, arm64_tahoe:       "2ed389212ab061acd501e8fcf6a056578c705a3a8a2b874a1c2718d5d540bcfd"
-    sha256 cellar: :any, arm64_sequoia:     "88f967270be38ffd5d04c36f76066d7cabf81fd694c94131b1886192d45b334f"
-    sha256 cellar: :any, arm64_linux:       "74fe3ee059223e3a0243e6f6e4976ed90bb7a869eddf633a11e7225b2b1ddd30"
-    sha256 cellar: :any, x86_64_linux:      "7f51fa8e9e05cbc57da83e3aae71e0a5699104afa9e43ac76b755e0d8f0bf4ca"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "f653148b5b36af7ed52a34f18b43107a87e7de72b3bd16ee2680aca1e6ce3e48"
   end
 
   depends_on "cmake" => :build

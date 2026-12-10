@@ -13,12 +13,8 @@ class PlinkNg < Formula
   end
 
   bottle do
-    manifest_sha256 "bf42eb9076bae414f59c372b7929358c89ec382a388cc2d4e0344244cbd1f6db"
-    sha256 cellar: :any, arm64_golden_gate: "a7c60ea5d3beff08e2e6019ef1a1d18e29456fb079fec33a9ac27826f4c4c8c4"
-    sha256 cellar: :any, arm64_tahoe:       "8b229c5b70095b930d7ecc8e3a56a17b6d8c6c5433ec6f064e4fa1f9f2e5110e"
-    sha256 cellar: :any, arm64_sequoia:     "0b2d7e426406e19798cd017bcc234dc6581a68083adc92d26883768050d92bb6"
-    sha256 cellar: :any, arm64_linux:       "bf333eb65921ce1dc57afcffceaf0f249d2c8e8db4f16631336625d6a5217a5f"
-    sha256 cellar: :any, x86_64_linux:      "51edf000c0752c2bc560d85c6dd99b4fb28376daf2f1b5e1ddb25c8cfcba27cd"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "4ade785981101704adeec08ecb34a1a317afa49d3d63d9786d9d9bdddfa2b917"
   end
 
   depends_on "zstd"

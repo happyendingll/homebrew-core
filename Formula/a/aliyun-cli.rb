@@ -12,12 +12,8 @@ class AliyunCli < Formula
   end
 
   bottle do
-    manifest_sha256 "bcd82b80eeac8ca02fbe0a06390013537e06523bf8998dca66e9fe72e8438f67"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "3e8bc51245a81ed66a96eca3299f485917c60577f9cab3baa02bd0e19a7f1e74"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "3e8bc51245a81ed66a96eca3299f485917c60577f9cab3baa02bd0e19a7f1e74"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "3e8bc51245a81ed66a96eca3299f485917c60577f9cab3baa02bd0e19a7f1e74"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "57aab8d591c848c6bfcec251872285a18bf35a79027097019b3e5419855c444b"
-    sha256 cellar: :any,                 x86_64_linux:      "dee4aa009bded0fa9a191d82063e6040c2ddaff31b9232e7d5617e6f23000db8"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "5d31e249b96bbed2db55e35d99e5edc099c2c1591c09b3e6d4be865c9020cd35"
   end
 
   depends_on "go" => :build

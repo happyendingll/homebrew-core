@@ -12,12 +12,8 @@ class Orbiton < Formula
   end
 
   bottle do
-    manifest_sha256 "ea9dcf8728aa75ac9914fea4838b10b941f0e2a519e4c0bfbfa05ed36192cacd"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "7515058975c0a907ae8d42e009343209b95455e915de63d83d19d809dc61a0a6"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "7515058975c0a907ae8d42e009343209b95455e915de63d83d19d809dc61a0a6"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "7515058975c0a907ae8d42e009343209b95455e915de63d83d19d809dc61a0a6"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "ea58e3952792e72c57c6632c2b9500f82a79cd6b75d67f54aea20c47e2e634a1"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "02ac695f9196b5f4021411ec0bae783e39388891306992e61dea2eeb1a2da6c0"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "d79fd48ac4afaa2f8ddec1935c670f1c4f18a9127e59f2c9205180f2344ce0c1"
   end
 
   depends_on "go" => :build

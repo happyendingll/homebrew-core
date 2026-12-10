@@ -7,12 +7,8 @@ class Doltlite < Formula
   head "https://github.com/dolthub/doltlite.git", branch: "master"
 
   bottle do
-    manifest_sha256 "5c9ac9c81808afe7a7ad6fd932ce103d99d09183369efdf0a569e5f9eb1a6901"
-    sha256 cellar: :any, arm64_golden_gate: "8bbde2f19f4ab17b7f0f7d3805c5c8f4dccfe85d94c7e2bf7a992f35233ee413"
-    sha256 cellar: :any, arm64_tahoe:       "6627c7ddad38b7436382f5260cd534fb65591d3656a6a336ddeb52525b5f5942"
-    sha256 cellar: :any, arm64_sequoia:     "6743b1984bc00c2d9d9b54112e0891c4f962fdaa6e999f016e24b6f6e6f461b0"
-    sha256 cellar: :any, arm64_linux:       "fcc0d10c0394201bd03bd5491ce0d652b26909cec6549dab7dc6e884dc5c2736"
-    sha256 cellar: :any, x86_64_linux:      "f671bec08b8179159cebcec452b9cd991cfdcdff2ab1eeea15b99836ffc75bec"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "ae7f89e9bc0774cc2e46ed86f706e1549815c54933ce0e055276161d938df8ba"
   end
 
   on_linux do

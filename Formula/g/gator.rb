@@ -7,12 +7,8 @@ class Gator < Formula
   head "https://github.com/open-policy-agent/gatekeeper.git", branch: "master"
 
   bottle do
-    manifest_sha256 "2132a801507a21273ab5211c93955edc342bc7712878a6f9cdfa3c740986638d"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "fe4a609539f45433138659bb6921404340aa29b197bcfaece5d9f895baf0faca"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "f1dc5aa82f994524a07813395b2b2b280bb9aa6816ed3c55f0c2abf5853e9d85"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "5a3d42b3be437e03d675826807eb5c0602b8dda6d431d736f792a7e819fdded1"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "21cc6bc5f40c336a935ba2a5edc12323fa2e8587f3ea60751260f8a12cb9fc33"
-    sha256 cellar: :any,                 x86_64_linux:      "3d361673ed30a9de5313cec7fdf85c3a8145f078cbdcc8420b147ef900f8cae4"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "f866cbc7422bfbe171c17fee38d58929259aaa62dacc781ce534e63d700b9940"
   end
 
   depends_on "go" => :build

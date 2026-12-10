@@ -7,12 +7,8 @@ class AzureDev < Formula
   head "https://github.com/Azure/azure-dev.git", branch: "main"
 
   bottle do
-    manifest_sha256 "a3761a8708c0b55e4a70f2b84f2576c7fe7cc0c0563e95ea82ffc0ca396b89be"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "5e42c85a4e6c1920f989d2ed2522ceb7912d13e8c58aa25b9bddfbbe7e9961e8"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "5e42c85a4e6c1920f989d2ed2522ceb7912d13e8c58aa25b9bddfbbe7e9961e8"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "5e42c85a4e6c1920f989d2ed2522ceb7912d13e8c58aa25b9bddfbbe7e9961e8"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "fb2845a4b15559302648924fe7334fafa49f9e1293df6d29294f34e4fbc282d6"
-    sha256 cellar: :any,                 x86_64_linux:      "17a22f96eb013eeb9bd0acca7bd8cf6ab25fee12db67387f6621662292622557"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "ee10e127c9f2f18696807950983e8233ada50c65d7691c04757580d2d033e3ba"
   end
 
   depends_on "go" => :build

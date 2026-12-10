@@ -7,12 +7,8 @@ class Frei0r < Formula
   compatibility_version 1
 
   bottle do
-    manifest_sha256 "89e4ee012738502853fed474a80521a56234cc523b7c29e5cd145426778a3c35"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "054ab11c7f3a00662891e80881badd82b1affe42f46d467798274b359791bfe3"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "b1caa0515d800d36eaf02bce1a51c67cfa6902e68c28036d80067559cfbf6335"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "1e23d12706fb7588235acd5c62f47f2152527484e12e0f25de01ee9d0f54ec31"
-    sha256 cellar: :any,                 arm64_linux:       "4131f53a8e83177485a9f09e00d736455d28f05a3d4283f219f9f0a2be5e3d2d"
-    sha256 cellar: :any,                 x86_64_linux:      "5178ed8a2bcc6c06a701e2db557e55f0d93d6557888a658a9a64884be04686cf"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "7a5dca013270ffe5958d50d93f432c29d5c616ac0899da10bd7dcc3e62ba8610"
   end
 
   depends_on "cmake" => :build

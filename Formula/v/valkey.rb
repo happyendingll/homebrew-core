@@ -14,12 +14,8 @@ class Valkey < Formula
   head "https://github.com/valkey-io/valkey.git", branch: "unstable"
 
   bottle do
-    manifest_sha256 "fb96d905a6bc0c954faf7f264e94915bdb6d7e01acecaefe8df7c300e9111569"
-    sha256 cellar: :any, arm64_golden_gate: "ed8839029a5f219fc54bdca5a470c6f6871590a57b7ad3a2e702beb5e69ca66d"
-    sha256 cellar: :any, arm64_tahoe:       "1abcad73204563948fbc6c208557c216f845882aabee029781fe86313b63e525"
-    sha256 cellar: :any, arm64_sequoia:     "55069981c7c8168ac9fc0ca58939fe10a33b572d618b91cf9e2fc941f0b51115"
-    sha256 cellar: :any, arm64_linux:       "2e94092a9b81a0d0be604bceb8902a6a45e9b506765fd80a0d7a304ca189d723"
-    sha256 cellar: :any, x86_64_linux:      "16cba5bf95038a389c46bad33d4561b7b1583c3f4c79af32656e7c99fe75544d"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "91a9a42927bf3c571b74fd589249c022577801868de16f3aa4dfad9c9e4132da"
   end
 
   depends_on "openssl@4"

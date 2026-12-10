@@ -15,12 +15,8 @@ class DotnetAT10 < Formula
   end
 
   bottle do
-    manifest_sha256 "5ccaa8d4aed95477d1c1a08dc38ebc03a9d1e70bf4efa2b7b6bcfaaf1018c254"
-    sha256 cellar: :any, arm64_golden_gate: "487178b3739a35ed7bc24416c19cd4a0b7c88b25e3baea75de429209fa135ef6"
-    sha256 cellar: :any, arm64_tahoe:       "cbb550c7b96ef7713c4b8d13621824b6e6a3803b3f3cc0d50701accd8a43c18d"
-    sha256 cellar: :any, arm64_sequoia:     "f01d6c9fbffdbeab851e84ca749b04fee8b0fd72228f7409489fabf1e4b8cced"
-    sha256 cellar: :any, arm64_linux:       "28f74fe7a82946c22ef811408cfc69606650a9feb5380ced596a56a292fe8819"
-    sha256 cellar: :any, x86_64_linux:      "585497089a7eb6b0348c212186f6282855000c1706467f7390648bdd8fb35bdf"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "9ae9ebf9fdfd5a5a8f5a0724cbc95d24f6b80a8813474167205ac5fa52a0a713"
   end
 
   keg_only :versioned_formula

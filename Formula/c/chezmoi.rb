@@ -14,12 +14,8 @@ class Chezmoi < Formula
   end
 
   bottle do
-    manifest_sha256 "f326d0f93f8c51e13fa96ae675caed09e221a3486e876eb1f423b152bfb42990"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "cb443a2e2524dfa7b74ba347c926117360c396439e99c5b9df3311ec6cccbc9f"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "5d94f78a4a41b7cee3b58b7445c85daa5b719436e84fc6775c7eb59c1d80c11c"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "78a28345d2f94c0bc086cb9544ebed2d861db8bb50cf0bb4f68042eac15937d3"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "2fec282fb4991a67ff71389858c4c5d56738629cd43b766ce1c9abed3fc5459d"
-    sha256 cellar: :any,                 x86_64_linux:      "042153f2f8514357528299e7aa02c193788dbcff31b9b542a8ec1a7f72fb992d"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "f060815e8582d9698c6f18d33f070800a285d48d8cdde4076cc8190e14a546df"
   end
 
   depends_on "go" => :build

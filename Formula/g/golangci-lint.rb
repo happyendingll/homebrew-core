@@ -8,12 +8,8 @@ class GolangciLint < Formula
   head "https://github.com/golangci/golangci-lint.git", branch: "main"
 
   bottle do
-    manifest_sha256 "ed1d3f9bfc27399e562840d23b7a7c7956bd55f92d1962fa54f4063db2841007"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "d2c9d9eafb8048c72c3e33dba4de9023febe2c6f2631ba775932d9b1e5f6be11"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "1373dafb14718bbdd2b1311b1c20cfa6aa7433abff9eaf0984279cbf90371336"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "9ea7d79d5b875f85be7e373ef44fbede8956602ec7c9fb7300d9d0fd8c161791"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "bd58865c9a481c3acb737d04023cbe942f4952691a73565d186002b0d79bb7aa"
-    sha256 cellar: :any,                 x86_64_linux:      "d10fab7b6d9238a5e0e884c5ef5f2b43799fcda11efe5cc899002d9ec287a17e"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "1cb60d382facebd0deae364d0c1d8865d9728ad4cad9198719113726d1a0c372"
   end
 
   depends_on "go"

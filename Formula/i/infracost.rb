@@ -12,12 +12,8 @@ class Infracost < Formula
   end
 
   bottle do
-    manifest_sha256 "fcbb95bbcc1a525eb225e80dabfb204e1f1c6ad7fca9b4df8c7d4942f9fd6ef1"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "9d2e1a43bb4748ec520ab289a699c278c415cf704aaee6c488e6ea21e55cad43"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "9d2e1a43bb4748ec520ab289a699c278c415cf704aaee6c488e6ea21e55cad43"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "9d2e1a43bb4748ec520ab289a699c278c415cf704aaee6c488e6ea21e55cad43"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "8b9a779d995d461ebe971b4ba9129c1db661c2b83670f6ff48c63819d2da4eff"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "be5876895474294171365f7c0c67eacfed909288d175209105e9dd66f8d17b54"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "d960704419fec2e0d1fe3cda7315e5e6070f06f91e480b0962ba3f55b0ef8ca2"
   end
 
   depends_on "go" => :build

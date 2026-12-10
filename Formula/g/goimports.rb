@@ -12,12 +12,8 @@ class Goimports < Formula
   end
 
   bottle do
-    manifest_sha256 "1aad7da23d86e1c322c04f770fa3420474cedc9587f301a31784799cceed4bcc"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "9a38350b0ca8aa0cce87f573f5b003f708562be3c68400930dfa154f2c5834b9"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "9a38350b0ca8aa0cce87f573f5b003f708562be3c68400930dfa154f2c5834b9"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "9a38350b0ca8aa0cce87f573f5b003f708562be3c68400930dfa154f2c5834b9"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "6c9d90a071be96b8909ea56d3711fca8e6888f5503fde503e00aa23b56ca07b1"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "394efcc15d1cc66d313b83931471717a240667148042221ea65e64e408d3208e"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "d316a4acd2a7f83a01ddbac5fc4bf0eff7d699253d0b33a22910f1df9979b167"
   end
 
   depends_on "go"

@@ -8,12 +8,8 @@ class Rclone < Formula
   head "https://github.com/rclone/rclone.git", branch: "master"
 
   bottle do
-    manifest_sha256 "4af7038db20801e8248f5d7e002b65c0da883d97d2daa2c42396ecfd0a1b4f0e"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "352366ff0186d74b6b7c8b94f2bf831ab37806cf4f7f4bfdd0e06e707e4c35e4"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "105ae61ff11fefe5f879d2f06dbdf68165b58e698150784062d8e52b0318ee23"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "21c6132356e276b12e3a1201d2d68f375b6c03bad2f72afcb1947686a2321478"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "b615f3427e103a591bcc56f45a1839dc9393286e9a6b3513de8e5b0d78066b49"
-    sha256 cellar: :any,                 x86_64_linux:      "e5c7b44993ffd0ddfeea635ad38b7223e3cf368f65e47d4d3be8d3e0a0e5cb71"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "1a9d7ea2276e673c93882478189f4bb9b499be06b37f272755da22aa399d6e61"
   end
 
   depends_on "go" => :build

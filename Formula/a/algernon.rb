@@ -13,12 +13,8 @@ class Algernon < Formula
   end
 
   bottle do
-    manifest_sha256 "0b5272911d8540a56a22f66b89c37ebf5d261e1ddb8666394e2fce420d4048c5"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "3506d1c79873b8cdf42fbb2c052693de2393322d24fbe8ae13053c1e02cc943d"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "3506d1c79873b8cdf42fbb2c052693de2393322d24fbe8ae13053c1e02cc943d"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "3506d1c79873b8cdf42fbb2c052693de2393322d24fbe8ae13053c1e02cc943d"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "25486de8a47789eb133cfd5ad9d192923e3fc8be6aa901af479539dccdb8f224"
-    sha256 cellar: :any,                 x86_64_linux:      "c4ea67398c9756ffdec136f5a9e6624a757ace58b38a1a7002ab7a485d686cb6"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "b7758c4619b6be37fed0718bf92df37ee79ae9a3c8d35c710aff16990a163094"
   end
 
   depends_on "go" => :build

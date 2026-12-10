@@ -7,12 +7,8 @@ class BoshCli < Formula
   head "https://github.com/cloudfoundry/bosh-cli.git", branch: "main"
 
   bottle do
-    manifest_sha256 "fea6925f82814265d057140419223a9544a0bad201fa8af75cf32d5a41652aaa"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "21801b0f6b0600a62365537bf971474e209399716476814d2a97481f641fc295"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "21801b0f6b0600a62365537bf971474e209399716476814d2a97481f641fc295"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "21801b0f6b0600a62365537bf971474e209399716476814d2a97481f641fc295"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "2a1918381d56cc61452a280ad9e9289c20383e57b2ab06bdd219e81c090d6f8b"
-    sha256 cellar: :any,                 x86_64_linux:      "9a5235f4de6a8c24f7eb2277031604c6b7c8eb8ada1bef356bd19a36502de63d"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "7821c7f8452dbff5e58f9c0c5a41c3518295bd53f687fe285a408c233962edb8"
   end
 
   depends_on "go" => :build

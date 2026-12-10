@@ -15,12 +15,8 @@ class Psqlodbc < Formula
   end
 
   bottle do
-    manifest_sha256 "38cbf93bade1073b3c3507dd424eaafaad74d9b701aa0502b96ea41f83f9c834"
-    sha256 cellar: :any, arm64_golden_gate: "868134c7a995baadac63170d66eb153a8b8cc7a77014a3d91af627432d22ed14"
-    sha256 cellar: :any, arm64_tahoe:       "01dd3f85e0fd04898f13b47b7eb3eb5ed0c5173f4a47a7e3b5961d2cf2a16407"
-    sha256 cellar: :any, arm64_sequoia:     "43a5748cf3f49fe054b9e201b8bfb49f7dd055b302b4ff601e048af28412e76e"
-    sha256 cellar: :any, arm64_linux:       "702ec74bf87caf91dd1219a19182099b7f6cdccdc5ee9a9310271699ba52925d"
-    sha256 cellar: :any, x86_64_linux:      "9ca50ec8bd528362f547ca959ee98520d20ff725b16f7de0a64d7ba693df5da0"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "f3109addcd0a1e536ae94d5ea60eba589ac59af1cc15b91595eab6219239c74f"
   end
 
   depends_on "autoconf" => :build

@@ -15,12 +15,8 @@ class Cups < Formula
   end
 
   bottle do
-    manifest_sha256 "11760179243ba6b53854696f364530b4e2962418ff80f0f7e62f5fbcf8fb6b37"
-    sha256 arm64_golden_gate: "b78776dca9872daac6f5bae78149d3eb5b18a2d5b390729f25bd7971ede2172b"
-    sha256 arm64_tahoe:       "8678a04062866cef2329b095c1798765e97ce620b01f573879025b1f2f445e04"
-    sha256 arm64_sequoia:     "ee80cf7f2f0615066abd60ca0858eb0130d2b71148aa9f4c1bcafc520e5269bf"
-    sha256 arm64_linux:       "81d74895adc8aed76cc02df85dbdb365aebcd39db7ba2eb0d9faeaa86fcf82cc"
-    sha256 x86_64_linux:      "6ac0647a5897b41c33c183e70a4c7847dfe2aacb68c3c10aa33ace6f6e7c4fed"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 sequoia: "fb54606ef5905e0170241064929832f8ab8d62f3e6dd1aad6e3eb714612fdbe6"
   end
 
   keg_only :provided_by_macos

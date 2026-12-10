@@ -6,12 +6,8 @@ class Minisign < Formula
   license "ISC"
 
   bottle do
-    manifest_sha256 "35d0d31af74f8592789ee79998aedf8270cb68ea132f6ee46a623a5961661f06"
-    sha256 cellar: :any, arm64_golden_gate: "b1d3ea6773e0ac137d269df8f64949474d75187df488e6e256e57c5066099c9e"
-    sha256 cellar: :any, arm64_tahoe:       "a7bc4c2241d371ed329244d7352cdbb088deca65447f5925b0cd77b9198141b7"
-    sha256 cellar: :any, arm64_sequoia:     "c137449c44b1db1b108cbd4830d7c9cc3f5470ba7e8b39f8daf8efdcf0299f65"
-    sha256 cellar: :any, arm64_linux:       "c274d4c8dd9d27ab90fa49e948227089ba58bcd261b80cb3b914789840f5cc47"
-    sha256 cellar: :any, x86_64_linux:      "e68007923eeaf0cac4a5d7054c8d26bbf99226a05020a1828f5c8a6cf6fed4d2"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "0ec60623a6e89f9917d36b09549ccf4f8154105f9c34fd5b7b217c0063c0a505"
   end
 
   depends_on "cmake" => :build

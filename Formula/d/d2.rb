@@ -7,12 +7,8 @@ class D2 < Formula
   head "https://github.com/d2lang/d2.git", branch: "master"
 
   bottle do
-    manifest_sha256 "bd38a3e974c713ef423e38ea0d5878986f4fcc962de892b419f160178f85f110"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "7df8d3a4e0488f6a67b85b53984efc0f85169f60df4ca4ff128a53a357568ae4"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "7df8d3a4e0488f6a67b85b53984efc0f85169f60df4ca4ff128a53a357568ae4"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "7df8d3a4e0488f6a67b85b53984efc0f85169f60df4ca4ff128a53a357568ae4"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "965b9e91f9210f430fa70b6295fc46d751f10d48c3976144525a80877ad2936b"
-    sha256 cellar: :any,                 x86_64_linux:      "8c0f638ea885d72a127ad8f2feabf63bde14604bc0de866d348dadea051605ae"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "e27020deb7cb77157a607c4cddff5357041d29a07013f03aea9108216ca9ebb4"
   end
 
   depends_on "go" => :build

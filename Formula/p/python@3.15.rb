@@ -12,12 +12,8 @@ class PythonAT315 < Formula
   end
 
   bottle do
-    manifest_sha256 "82e5d2f115beab3dd7a477b447e72eda831d28a667b5effb48d3c2755c58c393"
-    sha256 arm64_golden_gate: "86d6bbd17eb5adac6a7443e179832314db6da71d381e137159b98390710baa17"
-    sha256 arm64_tahoe:       "210e043617fa584a405e6f0cb6b555655291d3e903a19feef5c3428d4ccc793e"
-    sha256 arm64_sequoia:     "588b7c15cc6b5a1de1098a7b7e270bfac80bd9ffce24aba495dc283c2cb8b344"
-    sha256 arm64_linux:       "4513eb45b7d4b44c30d55068354e176d53851d6197d0d35e25517eb2e4150cb1"
-    sha256 x86_64_linux:      "77bd787c1b22d4e48bb6127bbaa923f4fd734b760f182d7d83b1ea99276c5796"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 sequoia: "359a8b967a34794033bd0aff90b7de32bc5fc48b570aee832e927b5a32ed9626"
   end
 
   # https://devguide.python.org/versions/#versions

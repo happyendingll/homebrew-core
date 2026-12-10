@@ -16,12 +16,8 @@ class LaceworkCli < Formula
   end
 
   bottle do
-    manifest_sha256 "b9b7ef112fe5caf20c18d0d3235b69590c65c38b6c68578db2fbe17eb95dc08e"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "72a82c5f712b54f55bf68f31b7a5928c080feb47bc3f94acec7276aa4b0ad40f"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "72a82c5f712b54f55bf68f31b7a5928c080feb47bc3f94acec7276aa4b0ad40f"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "72a82c5f712b54f55bf68f31b7a5928c080feb47bc3f94acec7276aa4b0ad40f"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "12323dcb312a9f196ce1ebe75c52cbb5e14e5e14fc311f2cb74dadaa2b082735"
-    sha256 cellar: :any,                 x86_64_linux:      "cd8fdfa4113cf5e87a1305ca3d4e8eebebcd1719fe75da8e8efd50ee2c0da305"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "08ce36337ef02c84f262b15582f1815cbd51b68a51df21c274d9b14d77e9bf4e"
   end
 
   depends_on "go" => :build

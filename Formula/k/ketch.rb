@@ -7,12 +7,8 @@ class Ketch < Formula
   head "https://github.com/1broseidon/ketch.git", branch: "main"
 
   bottle do
-    manifest_sha256 "0ec53922d2359d4ab69e92f0439a640117c92af7adbfd3cd47fcb1d85d1814e2"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "cb47c99b5943efc1101a4a0d964b35cbd7e2cec2e2ff9248d24ba249ecc3ba95"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "cb47c99b5943efc1101a4a0d964b35cbd7e2cec2e2ff9248d24ba249ecc3ba95"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "cb47c99b5943efc1101a4a0d964b35cbd7e2cec2e2ff9248d24ba249ecc3ba95"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "1e31d1d3c112f973e03264455428849a8cc0eaf6204817d93952442fdcff7139"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "1c69b969fce9b601a5f10c7f1c5cc85a525085488206ecb3a72e080f20acc853"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "38878b4598424d8ac576d23baceac95d715579c7388b70e2d8a60ef003f05508"
   end
 
   depends_on "go" => :build

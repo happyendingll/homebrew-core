@@ -7,12 +7,8 @@ class Crit < Formula
   head "https://github.com/tomasz-tomczyk/crit.git", branch: "main"
 
   bottle do
-    manifest_sha256 "1c24482a24fee1c49c8e9c3f0d2ec8ae3e57c6ab6f923a03066f9fe4e7047698"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "d98fba03bc943231f5a208a8a65ec85797a00c94a8b9ab46bc3912def40492d2"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "d98fba03bc943231f5a208a8a65ec85797a00c94a8b9ab46bc3912def40492d2"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "d98fba03bc943231f5a208a8a65ec85797a00c94a8b9ab46bc3912def40492d2"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "8b44319c3084f01dfe1216d29dc49c1f9bfc6b767a948418a3eae080014d9e74"
-    sha256 cellar: :any,                 x86_64_linux:      "cc6d7f107364ac413cf9e66cf7d596aaf0b81c93054fe90d914aa6ae3aa971c0"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "dfd571fa19bec8a43408e7abe778b69408eb535981b637edd5d5140fce2cd500"
   end
 
   depends_on "go" => :build

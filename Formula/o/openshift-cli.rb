@@ -13,12 +13,8 @@ class OpenshiftCli < Formula
   end
 
   bottle do
-    manifest_sha256 "7b47aa21cd232e709f38d63dfc144d81afb8c761feb6dde00a7ff91a0a6f1cb5"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "d16f57a0e08ff31179e85967f9c95ad2a7bcea3684e3f16dc78a0111a1e80f33"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "b7255c87849fe2e2937a50f6ac5df2589405a2fb362b719385f496675e56d680"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "b2cc3408eb37e865c935c65828bfd52af7a941592ea98bc05c66ac9ac14d0f52"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "d027a30b49ef1e5044c0fe41796592eb8846937acf4d54dcef0d51cc1079112a"
-    sha256 cellar: :any,                 x86_64_linux:      "2ec7c1219502c690dcae03e3d5e6360e86bfc1fca3aff2cede93f159e06c353b"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "0ddc5ff5fb97f29e13e0f99664a89d4e948c32e7081431073e39cb8e1a2ad202"
   end
 
   depends_on "go" => :build

@@ -10,12 +10,8 @@ class PythonFreethreading < Formula
   end
 
   bottle do
-    manifest_sha256 "a6c20052e542f55ab6c2a020bbcabdfcc8ff42b0309d6234d3359692f34d5f0e"
-    sha256 arm64_golden_gate: "2e3a7d5cccc075f2465871f4667339198c23a1095a7bd85f2442f646b5652857"
-    sha256 arm64_tahoe:       "7dd823e4186293057a86e5a1de318b955acdf2dd07b7ec8c5da435098ddbab46"
-    sha256 arm64_sequoia:     "1a65058adec3cee6fef2073ccb86cd1e37d3b39ebad421007d998c6f0a4d3c4c"
-    sha256 arm64_linux:       "c167df9ed806988378fd58a13a7477eb3c7a983ce2ec535e63934c39b9e2ad26"
-    sha256 x86_64_linux:      "637ddad11fc33e8c0932b6980d55b1a4ee267416fe53a7b28bd60175287bb055"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 sequoia: "370af4a0598f969d408a34c231a879383ae8d17c266fcf521c50faabadaee342"
   end
 
   depends_on "pkgconf" => :build

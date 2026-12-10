@@ -7,12 +7,8 @@ class Rqlite < Formula
   head "https://github.com/rqlite/rqlite.git", branch: "master"
 
   bottle do
-    manifest_sha256 "d451039b1eaea9dff4c2b239cd2a7ccf77f9e312a699cb9ab44d648dcae74b33"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "c712656f3c23c3235f11fc6311bf9a23b9ffb8a689934ac4235f8f7012f2d7ee"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "cecff3494f57971815b973af94e0c382a0b7efb209ded40d7787f43f87dfdceb"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "15e893883d3dd4a4ab2acfd89f4bab3b7504b42e97f659fad30550bca0a94fd7"
-    sha256 cellar: :any,                 arm64_linux:       "fb4dd9e1979d3d6bb551f9d4fa3b094665163bc58596bad7eb7a4236c04e97ec"
-    sha256 cellar: :any,                 x86_64_linux:      "47ac0ff763415de08a8b6acb21008c90df3b6dd7c933bb901579137be1942ede"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "c50f617bacbd271414e9c26e7557c0befb0ef6b56a3ea46203b8227c8889c2f2"
   end
 
   depends_on "go" => :build

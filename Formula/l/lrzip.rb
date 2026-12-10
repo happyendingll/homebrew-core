@@ -13,12 +13,8 @@ class Lrzip < Formula
   end
 
   bottle do
-    manifest_sha256 "4423f5f4b4014ca50d1cdb23785b133fc643993d1013f275db505b1f790b9a12"
-    sha256 cellar: :any, arm64_golden_gate: "9a35d79507baadb2cb8b88211b27835b08b56f5c59209102a9fd7e0bd8589fa4"
-    sha256 cellar: :any, arm64_tahoe:       "fe9c3cc332864bc28ec5c767e33e07fb1a4ca7e6a3f8b9c32afb365fe43d5dec"
-    sha256 cellar: :any, arm64_sequoia:     "969365b9d25df3f8898d4f13db4053e2dfec6641b952e3f8c5c43a781d50a62f"
-    sha256 cellar: :any, arm64_linux:       "6e66551070c7bd5103e5cc53fff0819cf65607a43858a3ad88b810af00e00c9e"
-    sha256 cellar: :any, x86_64_linux:      "58eda3f5f3067dbe37dfc2a01a145a9e55c408d534fde9d9c77b0b3225c6db47"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "918c735df5ddc2a8c3ae8a8fb0e7bac153a6f21507cf008e012f8d848306ed0c"
   end
 
   depends_on "lz4"

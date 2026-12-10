@@ -7,12 +7,8 @@ class K0sctl < Formula
   head "https://github.com/k0sproject/k0sctl.git", branch: "main"
 
   bottle do
-    manifest_sha256 "cc65ec50fd5fe905fa5ba7e4a96f3880011bd9f2a435c3dfe605f24a1402a0bc"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "e611a56db33dc8664171ab9138c1010035800cc7c8b2796df822cfbeee0e69b8"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "e611a56db33dc8664171ab9138c1010035800cc7c8b2796df822cfbeee0e69b8"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "e611a56db33dc8664171ab9138c1010035800cc7c8b2796df822cfbeee0e69b8"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "fc6715b1b2a327c27f4aa80a18cc0ed40bb946faa9933bedf3f7bb74f75fd041"
-    sha256 cellar: :any,                 x86_64_linux:      "09f26551978c6f8d02c826d0af4bd1156b687a92d15f0cc29efbcd26e2f4233d"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "5ad0238db1e11a7f07247795beebe9a69a8b2ff9f9de2deee78ad817e9a3c26b"
   end
 
   depends_on "go" => :build

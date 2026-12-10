@@ -7,12 +7,8 @@ class GeminiApiCli < Formula
   head "https://github.com/google-gemini/gemini-api-cli.git", branch: "main"
 
   bottle do
-    manifest_sha256 "42b71484a3af7108d7a5dcbe5d41d169f518de2763d1135498f91f876e60f0d5"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "5bf5ba5afe8129546dd3baa1a0b209e681d442bd22184d85235e6414f5e72f17"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "5bf5ba5afe8129546dd3baa1a0b209e681d442bd22184d85235e6414f5e72f17"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "5bf5ba5afe8129546dd3baa1a0b209e681d442bd22184d85235e6414f5e72f17"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "042372329850c28019f0ba8d88ddb1b5fd5756631b607693e3ce87f2c61e3eba"
-    sha256 cellar: :any,                 x86_64_linux:      "af63fcae16570635204321b8cbe76584ec1441762779b14f5b930ce85ba95d59"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "c8c6ccded3f84001caea92ab2ef55740088e96a184fa04a0550694874cc27855"
   end
 
   depends_on "go" => :build

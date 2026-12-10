@@ -12,12 +12,8 @@ class Bumblebee < Formula
   end
 
   bottle do
-    manifest_sha256 "a4e8a3ca18edfdc72c343fd5e9eccc1a8ba47ed3bed7fdb8d308585ce6e865a0"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "c4c77377296f0f5c8d3c0d60975e182dcb03791322de6fbf3485ee9f6f5b27ea"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "c4c77377296f0f5c8d3c0d60975e182dcb03791322de6fbf3485ee9f6f5b27ea"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "c4c77377296f0f5c8d3c0d60975e182dcb03791322de6fbf3485ee9f6f5b27ea"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "648c11aa43ed6309f47e17e340c625700974fde90f958fe6d0b41c7f2566e1b1"
-    sha256 cellar: :any,                 x86_64_linux:      "a1164b33aad241de9d237c30df47d0af779eb71b88522261f9051fe2d8feb769"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "81d3ef94d950de71eb1c339611ee17e9f95d2ca5d57be6c32058a890ad9cafa4"
   end
 
   depends_on "go" => :build
