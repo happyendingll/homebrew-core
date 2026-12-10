@@ -6,12 +6,8 @@ class Vite < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "544a52aeb26aba8e8b7fa4903d8d23388d0337934cfb7fdb217e0d0ea79e136a"
-    sha256 cellar: :any,                 arm64_golden_gate: "7a6a1923e407e8d850ab1607a8ab78ba3457fe647bb2a431cc26a7dabd032d09"
-    sha256 cellar: :any,                 arm64_tahoe:       "7a6a1923e407e8d850ab1607a8ab78ba3457fe647bb2a431cc26a7dabd032d09"
-    sha256 cellar: :any,                 arm64_sequoia:     "7a6a1923e407e8d850ab1607a8ab78ba3457fe647bb2a431cc26a7dabd032d09"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "b14a3f2a961be834379ecab07fc4852c3217cefd3120d0fc445747b7a1a05339"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "3cd7855a2105600a66936029956555d9bb04aefdcc0f9e21246f716cafd26245"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "7e629018b3635a4cb2629d21092713de219311334dbd4dca52c41d914d2d06de"
   end
 
   depends_on "node"

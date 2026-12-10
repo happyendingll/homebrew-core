@@ -7,12 +7,8 @@ class Msgvault < Formula
   head "https://github.com/kenn-io/msgvault.git", branch: "main"
 
   bottle do
-    manifest_sha256 "3dde5d315737bc34abc0d91e90d05ffddb17ddf5160a3c4c1b3c8188bef2e8e4"
-    sha256 cellar: :any, arm64_golden_gate: "09c6776c71ad557143f7c5509204cae6f86a6b484f00e5e44c2660b3bc44e3f3"
-    sha256 cellar: :any, arm64_tahoe:       "bffba2f1cf81255569c33b806865cf49bab6f89e2c3620349dc482f1bb0324be"
-    sha256 cellar: :any, arm64_sequoia:     "6ca501ea126c23514c6c92389937bcfe5e798e23ca500650ed4d6e25dcb512f2"
-    sha256 cellar: :any, arm64_linux:       "76d2ea8766897ed0d9ea5732240343e05abc415f1ca01ea1e08b0f6cfb83ab18"
-    sha256 cellar: :any, x86_64_linux:      "973fd698ea2e82399ee9c5f4e48381470c690b8e9254e305d2c019a704aab0d9"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "ce63b171a0ea0ce652acd20602e4d955b6db32e8eb7aeaf5270da65b60e8e5bb"
   end
 
   depends_on "bun" => :build

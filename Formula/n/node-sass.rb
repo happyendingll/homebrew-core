@@ -6,12 +6,8 @@ class NodeSass < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "215401a37e56a67a11a9b5bf63f70d7b72aacbddd41fdf2be3fedae9dbb36571"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "0438312eafcc10ad5ca94f7fac0deb68bcd2982f1bfaf2441150e8635b5d3e08"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "0438312eafcc10ad5ca94f7fac0deb68bcd2982f1bfaf2441150e8635b5d3e08"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "0438312eafcc10ad5ca94f7fac0deb68bcd2982f1bfaf2441150e8635b5d3e08"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "e19f11fd1d2b9032f9140f73ccaa032a501d0f3e2a998fd595cb6805c3264d7b"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "650f1aa33d3127035f50f27de86bece392ea0ac6d8d37612cb6af4042c80482f"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "efa0450407101ce648fabb1ef94273ec1a35d0f223626c0beedca96d73e3d48c"
   end
 
   depends_on "node"

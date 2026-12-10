@@ -8,12 +8,8 @@ class Zrok < Formula
   head "https://github.com/openziti/zrok.git", branch: "main"
 
   bottle do
-    manifest_sha256 "162f4984b452a1298dd3821c6a6d9e935f5443f4c0e7c9e10086f0d000f226a6"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "1c6f628b2770433b397e001435398a6d431491686d46ddc7f9e2e3b6ccd26313"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "cf34445b11e4f4777df7af075feeba1c4c2405cde639781813533e9136be7a96"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "4e2caf4057ecc8007a851846949e84e362175f74543f36be02330feb5a92fc19"
-    sha256 cellar: :any,                 arm64_linux:       "74d85d570077ceadfe4e22956410d2d5ef2b471c7ec79275f08c297525edd74f"
-    sha256 cellar: :any,                 x86_64_linux:      "afe1bb06701c661438f6a8a0abd68fbee13ce2371171585005ff6c770c761fc2"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "9baf1dcb387c241d6cbf6843e072a3768a6805464d1569a185e0a0c9aad391f9"
   end
 
   depends_on "go" => :build

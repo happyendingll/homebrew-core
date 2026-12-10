@@ -6,12 +6,8 @@ class Rulesync < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "433d554a329aee1280f975d57feef9d6ed0c460c8eb9cc65f0a2ba1658c41c26"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "2b59d7ace030f9f0aa97c67307fae9bfd5be1e66db327b8f2d5392e92882134b"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "2d12e1343745e33b284b9f8c4ac3e696af7c29843a427cabeec7eb94764922fc"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "2b59d7ace030f9f0aa97c67307fae9bfd5be1e66db327b8f2d5392e92882134b"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "8117b162cca98a742cb4e0ae7d9f3e883ce374efa3cefd9099846f26b31ccbb3"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "8117b162cca98a742cb4e0ae7d9f3e883ce374efa3cefd9099846f26b31ccbb3"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "397f6334f1df1195aa61f0d004c43f9b7f9f0d497cd4b5056281c5355439c3eb"
   end
 
   depends_on "node"
