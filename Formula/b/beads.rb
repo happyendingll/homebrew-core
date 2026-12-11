@@ -8,12 +8,8 @@ class Beads < Formula
   head "https://github.com/gastownhall/beads.git", branch: "main"
 
   bottle do
-    manifest_sha256 "3f8a3c8a32de10d64189671d87f379e90726dff8d8ce7ca6e5cad95bbbcfc95b"
-    sha256 cellar: :any, arm64_golden_gate: "32b0bcec2171b0782db699f7231b3f9cc5901acd7821a0b99de6e5fdb5b4f541"
-    sha256 cellar: :any, arm64_tahoe:       "31084d8aef7d61f53037b1954c53eba417d4948d0f5472221e6960271e1b4cf4"
-    sha256 cellar: :any, arm64_sequoia:     "62c7bd790410dc8f6a8286cc8c1bdcc25d6a86b5ea8967a5e7a595393d37e25e"
-    sha256 cellar: :any, arm64_linux:       "6a5b12bb21f5515343d3258ae9841ff2464a983605b14edb7e3f160f59e5dd4a"
-    sha256 cellar: :any, x86_64_linux:      "0abdac7bf9103dcf626903652217287ba361c050c130f243bc67987cee818ff2"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "109c149afb08daa3b42b730b90c065cf62cbc2a539a83abc24f13f2ad7aa2f94"
   end
 
   depends_on "go" => :build

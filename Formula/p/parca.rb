@@ -7,12 +7,8 @@ class Parca < Formula
   head "https://github.com/parca-dev/parca.git", branch: "main"
 
   bottle do
-    manifest_sha256 "ccbb8a570b2ae112528ad4cdfe8d6fdce2e9fb14a79fdd9d98110cf933488841"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "846eef27ff433b6fed5a260f7cdecd323774c50c376920990370807ad882f516"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "d5e672a1e26d11ce48847d7f4d52c8a9250f04d0aaa56f628195398ff65812f3"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "0cc457dda113b93e48500b1ca5f5e34e5afff9bee8cbd573f6ddbdc0d889a678"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "30b2cc2f7097c8512dca82238e87e9a98c0f128e23a5e8b8b5bc566af0b5c440"
-    sha256 cellar: :any,                 x86_64_linux:      "1d1c26d171a97145a4b5c9fae5e7ac02cb2e71d7580d1c1ab8214fa37aa4a42f"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "22910e68772a51b4f6871e926c4ecad4830664c740cc1850114439b79e9d8e9d"
   end
 
   depends_on "go" => :build
