@@ -19,12 +19,8 @@ class Gsoap < Formula
   end
 
   bottle do
-    manifest_sha256 "7988c5026f3c27b77b769525988a76fc001340ccc2501e0b46349accd26ab52e"
-    sha256 arm64_golden_gate: "643650d58d07a01386de9ba345ac42a144646e44c193e6fe509cf74db4e01d5b"
-    sha256 arm64_tahoe:       "7d0d6b42a0c3fe7b51f20eee7a28afc16129d2e1aaea5670294c77f9faad6672"
-    sha256 arm64_sequoia:     "6677c69c548cb0db590b87f859e67ef6e06001764eb7ac5717d9dac2ed3f8919"
-    sha256 arm64_linux:       "fec73ee47bb2da87acaf4647679645a9728c46a0a3182367598161152880cad8"
-    sha256 x86_64_linux:      "e8ac0533b0a1f3f5f846dd718cba6796f65ceffd176258ee481d86440d710371"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 sequoia: "fa1ad86752d4a06254b11aab1f87905d68fdeebbf4e4fb2ccdeb7ccc57bfe75b"
   end
 
   depends_on "autoconf" => :build

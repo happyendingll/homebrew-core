@@ -15,12 +15,8 @@ class Samba < Formula
   end
 
   bottle do
-    manifest_sha256 "01951e536a999bb05b26b2a95b6602e4a7d00c78710e9def566a9930e0b2b0a6"
-    sha256 arm64_golden_gate: "e7b9d46dc1dedd7d3455844397ca5059ffbd2fe58277381ea4a594fdd3769d3f"
-    sha256 arm64_tahoe:       "13b000a417a98101c116e3dedb825b7a88280eda6c7e0dcb17550fcd05628bb3"
-    sha256 arm64_sequoia:     "3d47d904e941362f9d486b8af24423fd1992f165859fa8cc5bb024195489c6eb"
-    sha256 arm64_linux:       "3d4455bbb396763746ad24a3c3b2c98f256c84962aad63d986cbec1184831ef4"
-    sha256 x86_64_linux:      "ab2378cd560f874e46e495471ec99ca1c7b140efffdbe6c493dfe41e78093c14"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 sequoia: "62df4e8f717de225bff57cf6fa86638abe88b5a99dbf3cfc305a37bd25f057b3"
   end
 
   depends_on "bison" => :build

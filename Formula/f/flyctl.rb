@@ -18,12 +18,8 @@ class Flyctl < Formula
   end
 
   bottle do
-    manifest_sha256 "3a9314ba725468fe41065c85369d5b9efa16decf4588d8cb1f3de2be7ab60abb"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "099e64b3fbcf0b9e214a20dc75c8c5c3703fe15bcec8d6370602b149345d3870"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "099e64b3fbcf0b9e214a20dc75c8c5c3703fe15bcec8d6370602b149345d3870"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "099e64b3fbcf0b9e214a20dc75c8c5c3703fe15bcec8d6370602b149345d3870"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "4869b4792c345f3380834661d89710d2b00096fd15117294cf8329a359811cd2"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "f2be908f921c63be8a4b4092de179b69ef9aa625fc86bacfb6efcf4aba42f79f"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "a83b38a11cc19a3006ada65d7de8e30aa940c16760dbc3a19af5c68f7a8a5367"
   end
 
   depends_on "go" => :build

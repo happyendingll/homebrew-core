@@ -12,12 +12,8 @@ class StripeCli < Formula
   end
 
   bottle do
-    manifest_sha256 "a0b50d2da2c7fcf31033d3b995d4aa6c1dee08c4c264aeeb7829ccdf8437c04b"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "41ed4d11181c2a41cc97da577bdfba9526ad633e6144d44400df9ae5246e44bf"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "41ed4d11181c2a41cc97da577bdfba9526ad633e6144d44400df9ae5246e44bf"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "41ed4d11181c2a41cc97da577bdfba9526ad633e6144d44400df9ae5246e44bf"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "09962099223c9b3bbf094996e0f2ce7352cc1fa470c955e4370ae59d80bbafe2"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "1db911e70d075d8cf6f297b0d61d7660d271913ab6c3883a98b1bd9f6ba40464"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "a0a7d516bfad021e1b949af489a645e948306d606e5fc02460b2e92fe421b99c"
   end
 
   depends_on "go" => :build

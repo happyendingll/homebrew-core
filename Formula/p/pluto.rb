@@ -7,12 +7,8 @@ class Pluto < Formula
   head "https://github.com/FairwindsOps/pluto.git", branch: "master"
 
   bottle do
-    manifest_sha256 "ccbf9f791431ca09a38b825c678dc43b65f6d162c99cd91e34d0b0cede933f30"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "b46ff39149dd9be98b46528c52f1e00c9ebcb5525f1ba6624c823cd573faf8c1"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "b46ff39149dd9be98b46528c52f1e00c9ebcb5525f1ba6624c823cd573faf8c1"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "b46ff39149dd9be98b46528c52f1e00c9ebcb5525f1ba6624c823cd573faf8c1"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "2142e67896c762be4095b2aa93754422b47bb2c647aba982f67fc8650c444126"
-    sha256 cellar: :any,                 x86_64_linux:      "29ed42f0dae888171fd826f21bef8d6163c76fa19cd92256f9199d085f85187b"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "c5946789daa1244143ad31c487bc926671f2047362e023f03ba460323b7ad638"
   end
 
   depends_on "go" => :build

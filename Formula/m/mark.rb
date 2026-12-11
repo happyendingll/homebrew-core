@@ -7,12 +7,8 @@ class Mark < Formula
   head "https://github.com/kovetskiy/mark.git", branch: "master"
 
   bottle do
-    manifest_sha256 "88bcef26c1e7096596a994a9fc3bc4ce83f53212ff0bbf04ea189ab815cb3777"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "25c1e5c9263c9c7128b4c4a8fa37849c030f85132646a7a272382a6a7320fad0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "25c1e5c9263c9c7128b4c4a8fa37849c030f85132646a7a272382a6a7320fad0"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "25c1e5c9263c9c7128b4c4a8fa37849c030f85132646a7a272382a6a7320fad0"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "35e989ee82a09b49d09848575ebd61e024dce4f5e8c473349d159ed9b380f0cb"
-    sha256 cellar: :any,                 x86_64_linux:      "d17e83a219070f25a0ce02e2dbd77c7f49dc3cf82de548076ccaef55f2a78bdb"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "0855acd2a1c48eb0f8d1752273084f0822e2d1ef43c08ffb18f3aa01602430bd"
   end
 
   depends_on "go" => :build

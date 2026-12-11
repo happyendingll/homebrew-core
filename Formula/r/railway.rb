@@ -7,12 +7,8 @@ class Railway < Formula
   head "https://github.com/railwayapp/cli.git", branch: "master"
 
   bottle do
-    manifest_sha256 "d62a330b056609acc73417a3e270dcce930f9a6c0d048b5acd008b375cbf0dca"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "5e66d49ebb01fd0c42613fe31192654b98858093ed7039ae1cb0c1c566266517"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "eac5196f31707c5c97d9b83bffd25321513f4b4741acbb120a510e58b9c2bd77"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "ca009477da6ea4767296637d836236d4b1d3d2c24a79f30c6dd658460ae79746"
-    sha256 cellar: :any,                 arm64_linux:       "068729257dedcca74971ee1ecd1414f89fa1de39f14a93026fe466e52e08e021"
-    sha256 cellar: :any,                 x86_64_linux:      "83d9fbbf93acad2bb1aacef007724fb0cdb24426ffaf2914009e14944bbfa0aa"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "7f2a0dac7a3f536807daf361ad7dd75270ed0d5b19eeb337add84b75d7ce9a5f"
   end
 
   depends_on "rust" => :build

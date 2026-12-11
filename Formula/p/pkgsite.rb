@@ -12,12 +12,8 @@ class Pkgsite < Formula
   end
 
   bottle do
-    manifest_sha256 "99042f193d1590bb639f1b7b18811ebfac8034769d10c9f63e028d5edea6a908"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "527871b5897f71687a88664f52e36638e7a9935e642e16f9432fcdc31ae1583d"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "527871b5897f71687a88664f52e36638e7a9935e642e16f9432fcdc31ae1583d"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "527871b5897f71687a88664f52e36638e7a9935e642e16f9432fcdc31ae1583d"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "a6bbf1e23bca1556f402fa745df6002b0b242d8e4315216156c3d5336d741069"
-    sha256 cellar: :any,                 x86_64_linux:      "f433027282b793ad80afe0652189bc76544e2ca4ba80f393780f663342e8da72"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "7ccfe0aac7f0d26da46fcd2ed015660d0c5ea277190325733507c226e958c2d8"
   end
 
   depends_on "go" => [:build, :test]

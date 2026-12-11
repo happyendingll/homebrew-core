@@ -7,12 +7,8 @@ class Pscale < Formula
   head "https://github.com/planetscale/cli.git", branch: "main"
 
   bottle do
-    manifest_sha256 "da0e8dc6ae4fe2bf936275361da0f9d6b2e8f478d24190394c575ee3ad84974f"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "1d812416e1efb3b1db5b595c2076091a0c6240fe74d04c983b5606c2fb689504"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "2264c9d4e77c8dc063682295cf9b5c0bfe3f8e62f95c697add14659b8746129b"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "5d1dae0dcb7f1fc69bc5177fccc22d8dbfa95da8d1376f3a743573bc93422c97"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "38e2e1c3032502d6adbd9e09955befbf95c25bd74ac5558cb24bbf393b1143ee"
-    sha256 cellar: :any,                 x86_64_linux:      "08ef90a91dc2148c7ab75f92aba0aeab6a40375334e44b91439cebee1ce463b7"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "2f0ee7d6b914676495ba588cf3ef46607e05125631448c7ae72931c0163df3d2"
   end
 
   depends_on "go" => :build

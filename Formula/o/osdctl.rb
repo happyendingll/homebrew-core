@@ -7,12 +7,8 @@ class Osdctl < Formula
   head "https://github.com/openshift/osdctl.git", branch: "master"
 
   bottle do
-    manifest_sha256 "359c002fce45e4a141c5b070d1e809b869d55d06f4cf780cb2daaa633abbd1ce"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "47e36417eea6548bb34bd66af067fc8c1ee07c9584e1474822b674b89882bd8c"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "47e36417eea6548bb34bd66af067fc8c1ee07c9584e1474822b674b89882bd8c"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "47e36417eea6548bb34bd66af067fc8c1ee07c9584e1474822b674b89882bd8c"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "dfbbf2b66a9d855cee239dcbf4457a5cdde122dc1e38f6b14e3b7625054ed6af"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "cc1d2073aa21639204f0fd9118aa7066093a47cff80462baf9e942466b626a37"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "e44bebf5a34f6f60b842aa78cde7e911ab96cee44ceb0ec004a95f3b92b32d93"
   end
 
   depends_on "go" => :build

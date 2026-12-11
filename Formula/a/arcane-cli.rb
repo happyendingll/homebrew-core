@@ -7,12 +7,8 @@ class ArcaneCli < Formula
   head "https://github.com/getarcaneapp/arcane.git", branch: "main"
 
   bottle do
-    manifest_sha256 "9064adc5cefbfdfb040a246e1efb20bf3f9ea2669c5bcf8ccf9f0365ce11397c"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "226f44a8fa254ddd1e128455046bdd56adfa2edd219c691c44a6f6e75c6d7eb4"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "226f44a8fa254ddd1e128455046bdd56adfa2edd219c691c44a6f6e75c6d7eb4"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "226f44a8fa254ddd1e128455046bdd56adfa2edd219c691c44a6f6e75c6d7eb4"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "5560f94b266be1ee932fd954879f9afa2dc2a212beee79aa822fce0c5ee33d83"
-    sha256 cellar: :any,                 x86_64_linux:      "ff68643aca562028de504c502be9e4ea42e0ce7c17deb432836b6fbc79822ff3"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "a4d26698d40c41631fe503b071a89a0a10fc93814c52ae7a79abf12318311552"
   end
 
   depends_on "go" => :build

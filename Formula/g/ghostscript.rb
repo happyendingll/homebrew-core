@@ -20,12 +20,8 @@ class Ghostscript < Formula
   no_autobump! because: :incompatible_version_format
 
   bottle do
-    manifest_sha256 "0d6c4a4308279e75c953f32ecadb13d45e03ac4d19712648004e4ee02087600d"
-    sha256 arm64_golden_gate: "29373baa35ee45df8ece92966fce9ec9080182e190042672cd11cae818e95eee"
-    sha256 arm64_tahoe:       "a93c9a32e0bcc96efd98a04a668cb514f935ae372cbdc965b4d5e8f1a3016674"
-    sha256 arm64_sequoia:     "64aa195ae88cb186a9a3afb5cb2c8afa56cca2115c55c6d7e2624700cca74723"
-    sha256 arm64_linux:       "65169c14d6f3fd4467dd988566cfa2fa5dc1e07b305e3f43961fa15797142b90"
-    sha256 x86_64_linux:      "0bb2ff864f28840a92fe6f37a15bee0f22182b73823a7f138ffc665b69629f80"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 sequoia: "db8e2233f3eccbc52d8444c02a0af0c583cc4a1413f44f149b08b6242502c9cc"
   end
 
   head do

@@ -13,12 +13,8 @@ class Oasdiff < Formula
   end
 
   bottle do
-    manifest_sha256 "d2cae9bbf13507019038df91950e93d895f02d70c8a366389f6bd574baed05d4"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "7cec027e9f022bcc891e8dbf63058c44116813c5d1050e8d5af867f6462d913e"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "7cec027e9f022bcc891e8dbf63058c44116813c5d1050e8d5af867f6462d913e"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "7cec027e9f022bcc891e8dbf63058c44116813c5d1050e8d5af867f6462d913e"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "13697e43c90b00f71ea0f1e70b788f6ee70172ec39b5bd6fc480038a0cb4a8a9"
-    sha256 cellar: :any,                 x86_64_linux:      "92e57526188ed732d6b8728470be1a9198487dbd385630d7ff4e77e47d628116"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "ad1b63a9397bf5b2ab934ce014381ae6fd7395c039d93c9401f07da3b1a79950"
   end
 
   depends_on "go" => :build

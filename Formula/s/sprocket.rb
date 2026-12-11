@@ -12,12 +12,8 @@ class Sprocket < Formula
   end
 
   bottle do
-    manifest_sha256 "7cad89215e286430cae7ca5cf5fc5d74e108919c34eba65da1d0aa4afe821c6b"
-    sha256 cellar: :any, arm64_golden_gate: "90da295b122ff6793d008e2d339e78a44b0e423f4f293c69f9961defa65f7082"
-    sha256 cellar: :any, arm64_tahoe:       "299842e9a9905a6a763a5b5aca189ed09fbfc6b56ceed3506005278975831852"
-    sha256 cellar: :any, arm64_sequoia:     "b16b8a753e4fad73c207efcc6e00f075f1b27f9af5176d8ffa3bf05533daf1a9"
-    sha256 cellar: :any, arm64_linux:       "e99c05846a0a63d4f1d35f0bfecee77bf72f00e867596cc7696291aa430d9454"
-    sha256 cellar: :any, x86_64_linux:      "f642f3f5c6ae0c199dd643f6f5b0308b2dc85f5d38b9b551aadf973e0c9dc4d7"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "deab26d3fff46d5521dea7774f8b575346c2bf613561e1156693ba52891819f5"
   end
 
   depends_on "pkgconf" => :build

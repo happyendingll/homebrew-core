@@ -14,12 +14,8 @@ class Docker < Formula
   end
 
   bottle do
-    manifest_sha256 "4ceabded03b3e500c04fb17769c3db64ccebd15206e41c5fa01926cc1e2b1637"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "b8c159f723a04cf57acb83d47fdbf2b729928f59f51689b0d713465bbbe4c14a"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "bb43be3349c8119b12e9fa471b8e6753f7d71143a78cb3e5d47698d34c138aca"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "29aba5ffc97fdf7d009a227760b89bd12c7cb4afbe6972b02f3212de1ed29909"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "71b7ddd6ebd11d2f80a68598e5a8100a50e132af41535a5865c794fedc8ef1bc"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "f56118e1447a58202d8846425d5f4aa00b33e242b55f2426a4bb561ed900daaf"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "6bf82024961bd5f04308868a29c778180b235d58bd14fee987630a86a4fcaaa6"
   end
 
   depends_on "go" => :build

@@ -13,12 +13,8 @@ class Goreleaser < Formula
   end
 
   bottle do
-    manifest_sha256 "458928950a93cf753ca8533b6881d3471b39d6af7bb23495976ede56febb2bc7"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "e1003945230648d828a46f489a404b48f479860f979610e0f64ab4bd571e2794"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "5c4b31776e2f69d1b714dd9a37d877e12b3b04a5fed2bd1746e821ecf393212b"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "9476751b78f9deb1e1001c44d688fdcf34672870c2f3337aaffb90b0db797084"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "8dc3f188be5aac2f37a3aec08255327a5aac1844a90433fc09bb4cb7f01fea5b"
-    sha256 cellar: :any,                 x86_64_linux:      "bb1951e42680d368ffcd5ba56f192584f995b041af92d13e6ee414ab9bf6ad1d"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "7844270bb476dbdd13d0dd50404b3226b99eda38a1a8daf4feda256858b1726e"
   end
 
   depends_on "go" => :build

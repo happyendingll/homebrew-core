@@ -15,12 +15,8 @@ class Buildkit < Formula
   end
 
   bottle do
-    manifest_sha256 "04784c328d6ae0a98e562bc3e2b9aa1e2c9391af16b31e667700149848e7c588"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "775860feefe0570ac9e63bfb7ca4997267a11db5f2d7afa39729222dc48a02be"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "775860feefe0570ac9e63bfb7ca4997267a11db5f2d7afa39729222dc48a02be"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "775860feefe0570ac9e63bfb7ca4997267a11db5f2d7afa39729222dc48a02be"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "9a8d63a3cb0e471fcecefc56fadbb121ade0bc73c76fd8e7eace9cda83fe4e4e"
-    sha256 cellar: :any,                 x86_64_linux:      "798c87e37f68914b9bcdfb1f663d88ed44f766540e24cf38933b1e8bb823fba7"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "7199829d0127a0a7b9417774db367726a5057ad6e296ce5fc46a36d775c4a987"
   end
 
   depends_on "go" => :build

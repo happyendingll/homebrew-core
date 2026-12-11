@@ -7,12 +7,8 @@ class Mpd < Formula
   head "https://github.com/MusicPlayerDaemon/MPD.git", branch: "master"
 
   bottle do
-    manifest_sha256 "d808c6877c67275d3d3e871262c4a895b3ef1c28317fd98c1d36444a87174d7b"
-    sha256 cellar: :any, arm64_golden_gate: "6632aff3f30a52aa0caed32228f22f6c3ddf47240d533c9250f695c2cb0d54dc"
-    sha256 cellar: :any, arm64_tahoe:       "ab9e795c23c51aaab4952dac2943bce0657e364fa27a5ae09e1b4248267a76dd"
-    sha256 cellar: :any, arm64_sequoia:     "85262d4eb0ee9dd14669526e70c17b43c158b257ab85d24f1369c4f4bcd9d0da"
-    sha256 cellar: :any, arm64_linux:       "bd7d3c17b6a40491e825237585646307fad0c2147532cb058b75649a095cf99b"
-    sha256 cellar: :any, x86_64_linux:      "80237e994cc499cd82cb1fc181b1506dde650196a51cef07e09c7360bbfb1e11"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "a3f304d0e2e2f62faf6824277f876f1e447f563eca529ddeecc9361b7a64db19"
   end
 
   depends_on "meson" => :build

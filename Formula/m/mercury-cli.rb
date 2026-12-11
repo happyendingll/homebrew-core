@@ -6,12 +6,8 @@ class MercuryCli < Formula
   license "Apache-2.0"
 
   bottle do
-    manifest_sha256 "44c7d71f06b2fef55e422deaa9f94a26feead04bafd3ff95eb9ee37ef3bc579e"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "2c057e6d04c04ef0a1e491a90410d3996c30e98d493deb7ef23632e5cd353c46"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "2c057e6d04c04ef0a1e491a90410d3996c30e98d493deb7ef23632e5cd353c46"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "2c057e6d04c04ef0a1e491a90410d3996c30e98d493deb7ef23632e5cd353c46"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "f56bac2a5684ddab4fe7c9c1ae1f710a65c92cde438cf8ffea586b444a820ef1"
-    sha256 cellar: :any,                 x86_64_linux:      "5d12b46330816ebd6cf5f8b3dc6f7b327963cf5f9a94ad4b771fc32056f8ddaa"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "ee50def112ecb7aea26cbd1b44e8ea4c0f29acc220b803773ec9e371c33459bb"
   end
 
   depends_on "go" => :build

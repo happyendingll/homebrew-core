@@ -7,12 +7,8 @@ class Okteto < Formula
   head "https://github.com/okteto/okteto.git", branch: "master"
 
   bottle do
-    manifest_sha256 "a28468e60fe180835f624316c8ba456a49e3f972b8de2fdc3a413ef77bd3972b"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "27e51284aed64995c8f4f0a78b3c4a8737c0d915d412a2fbc083636a930e5170"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "9e3f6bd7aa19220fc361cd7fe96f7355e36a38fd6389f8686ad75b2cf3564e64"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "33884722249fec8662fc49f3bd27be7d848e358156bedebff1a2061a8aeca1e1"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "ece6776138908d3a895f0e170309cb90a379f22992cee6115a69482c7ef7d1a1"
-    sha256 cellar: :any,                 x86_64_linux:      "e5e2dbbb7b4cfe40d4fff76ea8f94c09f28a5ed2159f484661f7fa53304559a4"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "73b72002f5e08579964bb6796385095773c021c91de88314c84f1970a24a9f7d"
   end
 
   depends_on "go" => :build

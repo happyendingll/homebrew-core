@@ -8,12 +8,8 @@ class CBlosc2 < Formula
   head "https://github.com/Blosc/c-blosc2.git", branch: "main"
 
   bottle do
-    manifest_sha256 "13378e805eb64083189fb8bf14e4dc26b768731a20c16a34c5b0cd4443232862"
-    sha256 cellar: :any, arm64_golden_gate: "245e9326f087b1943090efa0c31c00e655d0be14aaebbb68699befffd2d8b728"
-    sha256 cellar: :any, arm64_tahoe:       "c84049f5072dbe13ba3036c5bfad491e533e8f9955356db5f71ea2e2821534e1"
-    sha256 cellar: :any, arm64_sequoia:     "b17da35154b4166441ad621fa94bace9b1e31897f16cf3b5461b1c24e9e3ce90"
-    sha256 cellar: :any, arm64_linux:       "7ca0e6d44dc097caafd6392d758cef0af3f46371449730862121223669db47c0"
-    sha256 cellar: :any, x86_64_linux:      "cc3b9e2eaa7ea7d834ba32f896a2d6bddf630084a2842c9708419443213835eb"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "b32d91798cddf1ef1d8b64a2e69e7f68c88655756148e4982c883c5f7639384f"
   end
 
   depends_on "cmake" => :build

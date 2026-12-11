@@ -9,12 +9,8 @@ class Pipx < Formula
   head "https://github.com/pypa/pipx.git", branch: "main"
 
   bottle do
-    manifest_sha256 "d4dfb092489d30654f1e1d0c6e03acd7c4fc52cf30791aa9964682558185647c"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "7aeb10f94de5ffa1c2f46daf578db33aac934a55d8ebaf44affd7d02f4b31af0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "7aeb10f94de5ffa1c2f46daf578db33aac934a55d8ebaf44affd7d02f4b31af0"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "7aeb10f94de5ffa1c2f46daf578db33aac934a55d8ebaf44affd7d02f4b31af0"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "f9edcb2d4342c3e83a8ef80f9442968d13b7fe8ee85c983de00426110402fd12"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "f9edcb2d4342c3e83a8ef80f9442968d13b7fe8ee85c983de00426110402fd12"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "d2e4dbe3fd1aa74df842c8a7f34d4623b66ce6b9e8bb6985bd9f40aeb6a432a6"
   end
 
   depends_on "python@3.15"

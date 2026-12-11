@@ -15,12 +15,8 @@ class Meilisearch < Formula
   end
 
   bottle do
-    manifest_sha256 "87817082d6928e6bf0dc04e88fb1d1bdede24e5ee62f24725f13f48ace85eb31"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "d5eacbef4a9c716d3b55ed265797947f867875e380a203a834d32c4109cec7aa"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "1804504e45c7b4c5361e526bc9ebbbe1377cce13defee3a96e2d36fcc33524f4"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "8f0b412bff00ecd30d4dcf36416d596dda9933a2bb5ed4f6f9a34e988ea93380"
-    sha256 cellar: :any,                 arm64_linux:       "12b8705e5e0cc20419012f70b69dc8b485e9a6937146a7fd7784adf994b450ac"
-    sha256 cellar: :any,                 x86_64_linux:      "43646e360ca18cb509a1bd340a295ce5ed51cecd75bf82a631e25f487fa368cd"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "2c2584b4760d229cb2b17de77edbdbabf05157ecf4e7d3348baeeac3cc38c435"
   end
 
   depends_on "rust" => :build

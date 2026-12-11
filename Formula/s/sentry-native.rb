@@ -6,12 +6,8 @@ class SentryNative < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "c05c251db69a18a638918b80070bac817c423d16a1d57328d2453e35ba475dac"
-    sha256 cellar: :any, arm64_golden_gate: "b4075cfb57501125de39e34c84432c797dd876c2638f69e316403003465bab98"
-    sha256 cellar: :any, arm64_tahoe:       "aace1c668dac3cc79ba2cd4a7b2b1a5ad62f38f14fcea7e2ba6d885efa715e85"
-    sha256 cellar: :any, arm64_sequoia:     "781e1916366df4ff17015122c2d465a9b543d0d2c5d825924ed88085483df42d"
-    sha256 cellar: :any, arm64_linux:       "74d70f11d23e6bfef48b31f8cff4c7e2749cbeaa9a6171a5322f3267330731a1"
-    sha256 cellar: :any, x86_64_linux:      "a98528648d369455d7236183b723a5fad304d25ecd315e57c51f282e243e12b2"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "5e7b5a32b4db00e64e0f34bec3dd22d0ad055520eab980b7595712dfe9e2dbad"
   end
 
   depends_on "cmake" => :build

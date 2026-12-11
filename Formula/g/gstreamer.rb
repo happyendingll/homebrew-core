@@ -25,12 +25,8 @@ class Gstreamer < Formula
   end
 
   bottle do
-    manifest_sha256 "ab99cae1156fc5145ea22c63ccf7ee65bbae4cc3898a5720c414d1d95408691d"
-    sha256 arm64_golden_gate: "a576d054372d693317edfbb741b87aaeee815461a274c7e824f463dc195a9478"
-    sha256 arm64_tahoe:       "9f4a32493b4762844cb637db6a8ff2a01a06cc5caab775dad6f175efa2c5894b"
-    sha256 arm64_sequoia:     "5f26d272aa06a9eb1e9189f0a7723d09fd5a65c8c1fc0f94d3026a7ff6a5022a"
-    sha256 arm64_linux:       "dbd91488bde318f34928d84d8dee11dd95cb6e451cef507e7328ec05c0615ca5"
-    sha256 x86_64_linux:      "9456de633be5d9b37f9a5152d3bfe4787feab0b70a7c345774957ae56c2f4b13"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 sequoia: "80f3faee6350d2dae770c0672e29f4f739a08bf7b1819b25c623af0c93ab63c5"
   end
 
   head do

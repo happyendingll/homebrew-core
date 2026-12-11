@@ -6,12 +6,8 @@ class Libgr < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "a50b043500e3477618ac95a169f4606972667de3f3bff2fe3d7b9578bd39627b"
-    sha256 arm64_golden_gate: "f00c843a0141c4a4b248c8acf32dba5056076271efd5e2684eefcf336d6fa2cc"
-    sha256 arm64_tahoe:       "6d63a8e1dfd50a40d1ced85591d16fb48b4d0b938b559c11d5b70cd56bd16c30"
-    sha256 arm64_sequoia:     "8c942f3565584df5f512ec2876f44049bf67b820cbab4505635342714d7cc5fd"
-    sha256 arm64_linux:       "752ae6fd40b366b5d40b833c5392e85bd56922abcf89e6b360a748d0d35346fe"
-    sha256 x86_64_linux:      "196a8c1fc1eb4a7e05024dc58b600ac50a338c431a24de9e6980044fe2ecc27a"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 sequoia: "59e8c7a23998421ba725d0fa30b089f6b49fc30d58a6cc7475ab79b9249086ef"
   end
 
   depends_on "cmake" => :build

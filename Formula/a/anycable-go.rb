@@ -12,12 +12,8 @@ class AnycableGo < Formula
   end
 
   bottle do
-    manifest_sha256 "a3b116e09cd181c1a05460974473f98098cb8abf47d6fc1c6e8b853f11385e79"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "7266915c9463675bd95964caab6c341054cc9cf9864e896e8590c523094c6028"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "7266915c9463675bd95964caab6c341054cc9cf9864e896e8590c523094c6028"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "7266915c9463675bd95964caab6c341054cc9cf9864e896e8590c523094c6028"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "29c0e9507767f4fb12869ea31e9c4de344b70647296c3bbcc47830e4c8d22acf"
-    sha256 cellar: :any,                 x86_64_linux:      "87ab1a0a2ca26ca2121c9c9640492fa10b77164b9f907c9e47b6a6dd37598dfe"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "388f1220a08874498b9dae0b52de21d0a221118452d849fa38c11733eed3e1c0"
   end
 
   depends_on "go" => :build

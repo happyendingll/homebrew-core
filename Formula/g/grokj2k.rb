@@ -12,12 +12,8 @@ class Grokj2k < Formula
   end
 
   bottle do
-    manifest_sha256 "a91b7b17946174ba53b94ff6b0abec27d8adff627707934565dded230f534afb"
-    sha256 cellar: :any, arm64_golden_gate: "c8c9118f5c0d0c023c64978762de9234097e7326f0c1693baffe0b9a8267e986"
-    sha256 cellar: :any, arm64_tahoe:       "8aa66c3cffbf91d1f5712ebb1ef138435fa050524913b1a7252054d836beff2d"
-    sha256 cellar: :any, arm64_sequoia:     "57295406edf4fa6f2f3544b29fe234a4954eefedba83618541d0112d316e3a17"
-    sha256 cellar: :any, arm64_linux:       "fc9a2ca9a5ba147fe514058403f0cb485bf46afbbf108fcf26d1167814e4161a"
-    sha256 cellar: :any, x86_64_linux:      "c5268f3f9738186df2d57dd3dd5710fcbe5a555ee56df128174e88f0c8c55e36"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "1b7c11e233eb6f1d6d833d5ccf47e74dfecccaee1b2e3e3714905d391cb13240"
   end
 
   depends_on "cmake" => :build

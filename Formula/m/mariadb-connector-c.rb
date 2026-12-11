@@ -25,12 +25,8 @@ class MariadbConnectorC < Formula
   end
 
   bottle do
-    manifest_sha256 "f5a1eb8d100e49cd49153f26904b7f2b69d0cc42145df463cc89bd23b99f06c9"
-    sha256 arm64_golden_gate: "efa7bf000a17303f9f17ee149c3cb8a1d6b3b3a08c48fb10323d23a7a482a273"
-    sha256 arm64_tahoe:       "6c4b28976c4e4abc3185a98263814e4fbd433453302f3b66ec64dd8d2b48a4f0"
-    sha256 arm64_sequoia:     "911bde343f369d228bd30831e9639acb34dd728f7dfa277146492aad35464a57"
-    sha256 arm64_linux:       "3225f586eddf6fcc08e5bbc4d7922d161e84505f249de02bc20c3f0e916ddba9"
-    sha256 x86_64_linux:      "cf1d1b9000558848ae8335147061a4ff8087990dcddb1898f8470f915114961c"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 sequoia: "15d0022bc890d52eb7e3e5ef5025362d90286f87ddad06dc9cdbfb44c4e15b3e"
   end
 
   keg_only "it conflicts with mariadb"

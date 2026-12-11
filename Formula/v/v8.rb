@@ -24,12 +24,8 @@ class V8 < Formula
   end
 
   bottle do
-    manifest_sha256 "dcc9919aee33b1bf6af81c9561bf8780125f4a4e1fb00c323332ccafec2125e6"
-    sha256 cellar: :any, arm64_golden_gate: "ff0ff6d8dbf159baeac27a216d2a4cb88e2648586e44cdcbf37ce5373d7ae88f"
-    sha256 cellar: :any, arm64_tahoe:       "cc7da0f09ecdf71e607d204b3417168ddffd73e5e0de04bf2a884a6a6ac974c2"
-    sha256 cellar: :any, arm64_sequoia:     "ec221ddea5894749d25faa29a4812111d600d2508537c27dabb63841bcfb42d4"
-    sha256 cellar: :any, arm64_linux:       "98acc27be60d94ec174d1352e8f36ce2c0286f8827558099c262f5adfcb30617"
-    sha256 cellar: :any, x86_64_linux:      "df5e7af36028cc0ffb97fcb892e48cc317bb755c320f7fa9e2f0929a924ec22a"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "511e072b029c8674042f5aa4d98b5391be41f0f977dd826878867bc6f37b07ce"
   end
 
   depends_on "llvm" => :build

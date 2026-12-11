@@ -6,12 +6,8 @@ class TodoistCli < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "8210986b5013f30eb11c140a65ffa7296f1d874e7630d91411ebed2fd67da5fb"
-    sha256 cellar: :any,                 arm64_golden_gate: "7ac21899bd3b145aa0c24dc5f5d149b24fe70eef7d7c2c69d174de5bed102710"
-    sha256 cellar: :any,                 arm64_tahoe:       "df3dcaa3a74bd4d8ac26870971df385dd117fa024a14db7d56766250348aa861"
-    sha256 cellar: :any,                 arm64_sequoia:     "d6232e1285f6b2003dc85a8268f1f8c2ce4d4290d0a8e3629936fe60b7c65415"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "2ef55448c959bb68442192ee1cffb0305f93896a4cabda1f1b86ead6ba94d38f"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "ba87179f87ffddd0d0bf28f6334f59077c464bbe4e5980433c64332ca342cf56"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "aa61ace63dd17ca5d35f0f739cfd89add777c71ffe22a25b23052c78f76f1c30"
   end
 
   depends_on "rust" => :build

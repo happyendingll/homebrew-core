@@ -6,12 +6,8 @@ class McpToolbox < Formula
   license "Apache-2.0"
 
   bottle do
-    manifest_sha256 "c97e35292036ee60bc1b5341189d09ed0670643f0c65796ab13fc226fbbde938"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "3e2bdebf97b99e2ee5b75bc4b341089907d816695c949ab974fbc20e85db0e46"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "c86def3848ca5e1d1f209abf901905e72bc2c9870f22fc0822bac8e22b871e37"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "cb8bd1d4646afae576defe7b71d45e87b5a9dc2211a1aee8aff1bfaca2400bb0"
-    sha256 cellar: :any,                 arm64_linux:       "3d55dbe8a55e11733a25a6f4830e629f348c78b1979ca4d3afb930671d69b4e7"
-    sha256 cellar: :any,                 x86_64_linux:      "1674970e5d5a85320cc7cde906db5441f58c6f45e4774a7e149ccbb2cc765072"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "74ed7c5c689576ca4ccdd86f7f9658bf10b47800efd47b39f477ad5a39a71bca"
   end
 
   depends_on "go" => :build

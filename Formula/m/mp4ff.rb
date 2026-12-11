@@ -6,12 +6,8 @@ class Mp4ff < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "e40c45645c5c1fd923b3a1605440a121c1496846086cbe0b101b2cfbc405f6e2"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "f12a969f8898e65e9b75d8d28cf705b1e7776822ad2a30793684215514a7a586"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "f12a969f8898e65e9b75d8d28cf705b1e7776822ad2a30793684215514a7a586"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "f12a969f8898e65e9b75d8d28cf705b1e7776822ad2a30793684215514a7a586"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "93dfa633959723fe920664ef99aba4cfb2319a680c0751a314a34a5216099f04"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "876eeb7cd1e7c609e2d6e2ac468c698c9e51c816d900d0e9ecf1fe15ad40f470"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "769b2c36d57ec1f89729541998c4a09ced26fcba812549b42efeec39217bb30d"
   end
 
   depends_on "go" => :build

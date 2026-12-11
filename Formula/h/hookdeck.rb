@@ -12,12 +12,8 @@ class Hookdeck < Formula
   end
 
   bottle do
-    manifest_sha256 "822f7b4bf82a79d7d0ff43d62cadfe50c96b44970a1f8981a5da64a523360160"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "f4eba9b52a7c96113fbd2ab915a92aa9f47a6df4b1bc820e5c9d340acd347007"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "f4eba9b52a7c96113fbd2ab915a92aa9f47a6df4b1bc820e5c9d340acd347007"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "f4eba9b52a7c96113fbd2ab915a92aa9f47a6df4b1bc820e5c9d340acd347007"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "eb4f4259d280f0434690bc12a995a879211c61c9e9aa9bb0154a335e061e15f2"
-    sha256 cellar: :any,                 x86_64_linux:      "b9fdce82d2ca3cf5574e683e249a5b8cd883749ea3733f5db8008a38f245a516"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "c419935eb3c49116b2fc94761d258d91d09c3aebdca6c44f64b88352633b280a"
   end
 
   depends_on "go" => :build

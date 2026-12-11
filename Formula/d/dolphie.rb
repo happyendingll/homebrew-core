@@ -9,12 +9,8 @@ class Dolphie < Formula
   revision 2
 
   bottle do
-    manifest_sha256 "8b399439b3630bb7f412489a80af9d7377f292fd6ffcafbc816f3a266f6efeff"
-    sha256 cellar: :any, arm64_golden_gate: "08774101c59788bbb76749f341ec6efb335c0c1913ce17e6cfb138dba322ac84"
-    sha256 cellar: :any, arm64_tahoe:       "a7d24ad9f199bb08aa584779a12ce338f6d93ccc5b6785641614003e2aa9974b"
-    sha256 cellar: :any, arm64_sequoia:     "a99f303952f1a886b3b877a412d79af493a41b76631c8e6a32e5299612be31e2"
-    sha256 cellar: :any, arm64_linux:       "e91f5b570a2519fb9a4f3211210f27602e3801894dc8b1a901a7701d9f087050"
-    sha256 cellar: :any, x86_64_linux:      "31d7b386c5fd601d430e9707e90dc404ffa7ed7add57f8d2fd73a7bb316d25cd"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "3b26959e1809fd4db8db1c907ed14df1398ce75360a884afc84bc9164a782001"
   end
 
   depends_on "rust" => :build # for meteorjson

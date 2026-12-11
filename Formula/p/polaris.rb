@@ -7,12 +7,8 @@ class Polaris < Formula
   head "https://github.com/FairwindsOps/polaris.git", branch: "master"
 
   bottle do
-    manifest_sha256 "3ec6de218f4e6dc19d8c214aaf080c2d08af7ab7c9112e1c9ba9b1bb9c6dc800"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "7b2bdc23aa7a864af0066ba57fbc09ae8f552e0b57d11a65ce21951d7e17a969"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "4de59bfbcbb3851bc204fe6fdf0c84109be6abe52ac61e1c9dde68fed0608fc0"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "cc9fd150f8532073aaf4cc2d23ba8aed4c55db63c35dbd29e0e7381417d8c2af"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "02dbb1f1788c6566427e0eac613700fda4e21c939a45c4aa4d277b77d59de61b"
-    sha256 cellar: :any,                 x86_64_linux:      "77b678d2cf7a90d59d93082c486adcb1ea837dcee04f3f620fa753c6c381e2fc"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "99fd5151c5add799c62ab398d6da8259280878f8a5c71702cd5b1e6da9b8ee30"
   end
 
   depends_on "go" => :build

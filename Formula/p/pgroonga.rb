@@ -11,12 +11,8 @@ class Pgroonga < Formula
   end
 
   bottle do
-    manifest_sha256 "33ec5f929d6962397f8c4d6c484d0f7a8416b516f1c20a4f05406b60d1e5dcf4"
-    sha256 cellar: :any, arm64_golden_gate: "44ff8ec9f75573f0a8534be98307fa96ea67e56b3e9743979db1f562bc764ae4"
-    sha256 cellar: :any, arm64_tahoe:       "fb7c6daa04cc4bdf2e06c4be91031b0fdfe319ab65c18149c6469a09ec78e8eb"
-    sha256 cellar: :any, arm64_sequoia:     "e2ea5045755ed8cdbfb94823a56ea68f7d461e58549c21eff61708f4ee024c09"
-    sha256 cellar: :any, arm64_linux:       "aa4d61da2c3173921a6d970ff7393d66fb02eff4e5771460ef716d3dc8204b11"
-    sha256 cellar: :any, x86_64_linux:      "4d35cb182484c23691f0a3fcd65caf58fa72a4dd0680de7403cf7be042c0b071"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "0b5b7eabfb14847b9726b35eb559ce88237782472107fd7acf5359a20645eb9b"
   end
 
   depends_on "meson" => :build

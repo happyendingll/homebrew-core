@@ -6,12 +6,8 @@ class Sofka < Formula
   license "Apache-2.0"
 
   bottle do
-    manifest_sha256 "3c8060bc98bab59e97a889ca3d6ce23740eaf61fc9de0bf113a613be9b39e721"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "63cd332cc9d86be70ebf9d0fcaec879479d23fa12db97dda31ff88bba2677d61"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "245ff6b7449868c5daf84707f01aa35e9ad862d0a48409a92f71da635f07c684"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "d7c1df883ebc13cff6cdfd99e62b5872e0f8f7429d94c2c804d58ad1594bae4a"
-    sha256 cellar: :any,                 arm64_linux:       "da7c7638bbe4e47c09afbd60990eab170d8f6057f70ac596403ffb20d7053be5"
-    sha256 cellar: :any,                 x86_64_linux:      "0db34b9a360b335f73ca6d278f18487ba84505dd816e075b7e8638515804b38c"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "dfa0cf5400ba2c351e59a68ca6ceff962c08e1980e3e753998e75d7297d60503"
   end
 
   depends_on "rust" => :build

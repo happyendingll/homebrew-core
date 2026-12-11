@@ -14,12 +14,8 @@ class Kcov < Formula
   end
 
   bottle do
-    manifest_sha256 "ea9532104087f984140ed47ee663d2a8f4661d1cd51d052ae353ab40120d4ea7"
-    sha256 cellar: :any, arm64_golden_gate: "71383dfd0434d36c4853a7c4f19408fddf716d8883504008e49ba96bd8550ec9"
-    sha256 cellar: :any, arm64_tahoe:       "d4ce161d3247776588e98d58aa9940ad56a121ed777a78dba46beaa4715ae1f6"
-    sha256 cellar: :any, arm64_sequoia:     "e3342e132efe9c5b167bc94453c2802e91e7669b912986bd0fa62330df9aaa78"
-    sha256               arm64_linux:       "0421b561e04657771aabaf23bc8d431ea375399ca2ad0f4db033860799418389"
-    sha256               x86_64_linux:      "150d457378f041e533994fdbf2e7a8bedce17ef1ec2a6e92585dad27b918ec57"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "0fc1df2f7ec73091a67b4e52cdd852cd62877c8e151f6cbc8357436422ee69cc"
   end
 
   depends_on "cmake" => :build

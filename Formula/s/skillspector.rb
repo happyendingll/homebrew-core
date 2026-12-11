@@ -10,12 +10,8 @@ class Skillspector < Formula
   head "https://github.com/NVIDIA/SkillSpector.git", branch: "main"
 
   bottle do
-    manifest_sha256 "a84d120d450c3fb386e3b22ef78f8d11e71d25a2a83a91fecc42676718826740"
-    sha256 cellar: :any, arm64_golden_gate: "33ac067d8758c26fbed293838e84b83eade32848898be21405802c6502b7f8d7"
-    sha256 cellar: :any, arm64_tahoe:       "a406aa02a75f526ef5acb9dd0ed0b87b6af424aaf6891e7fd58409304a9b536f"
-    sha256 cellar: :any, arm64_sequoia:     "8638fa061bc76cee6afeb393be97f5cf7d2eaaf1101db96bb9f953e7c5f7e783"
-    sha256 cellar: :any, arm64_linux:       "1a4fc631209305f222e329383b46da565c6b767ef659e878d1ce61611f3b6d5e"
-    sha256 cellar: :any, x86_64_linux:      "09d22bb7491469178301bf32743dddcc4b355bf2a59dcbd77e826dfd483594cf"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "32c4c321c21d5edaa095820f6d1f16d896c79e98c27b30d08b86afcc72d40ef5"
   end
 
   depends_on "pkgconf" => :build

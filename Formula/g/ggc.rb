@@ -7,12 +7,8 @@ class Ggc < Formula
   head "https://github.com/bmf-san/ggc.git", branch: "main"
 
   bottle do
-    manifest_sha256 "a61c6749d76c896ebc52cce49d7029c7ab643cc02ffeb40a1cfe1b07770e9a34"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "6f2242d4f29e17e75dc0169b9439689282080279e0336a7a8506342a8ae23b31"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "6f2242d4f29e17e75dc0169b9439689282080279e0336a7a8506342a8ae23b31"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "6f2242d4f29e17e75dc0169b9439689282080279e0336a7a8506342a8ae23b31"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "ba7f27c4ea627878143b73571781fc1640c5a42968120c17a5ac43ab77a39989"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "b4c6ef7ac8d6c0fed86440d3b37189eda837101f69e40dcc5174b5c0b24ab0c2"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "88bcf584f40b19dda0706133cf3f200848f11b5fb4f048477fe205795e6ad369"
   end
 
   depends_on "go" => :build

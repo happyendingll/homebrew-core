@@ -6,12 +6,8 @@ class Obscura < Formula
   license "Apache-2.0"
 
   bottle do
-    manifest_sha256 "5d199518b7d0a8b3abea514821e767fa081d0319910a56d6ec3b8d5939d8eaad"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "2fe468036b84fc1a3e60db6f7e7e4231a35a12a94dd0486a22dfca55000fa562"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "f21946ae980a71850622fe7af8e708c2d8eae2e32dcd9d32c5c3dd6f48e19432"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "00d94ff1f092ccd503b91567cf880d03fe7f802699a56c2e2220d643425a9383"
-    sha256 cellar: :any,                 arm64_linux:       "8244d61148b69162b0c3d54fd42f0af543bbbfbc4308dc0b1a50d8170ff16648"
-    sha256 cellar: :any,                 x86_64_linux:      "20284a39207d8242034bc0e3b1c020662fac0f00ef810e8a1d98b66dac56e839"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "50edfea3208a3b82efca741b27e3ffd318f8b2affae907047f043a647d70d451"
   end
 
   depends_on "rust" => :build

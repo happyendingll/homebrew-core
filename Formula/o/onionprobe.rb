@@ -9,12 +9,8 @@ class Onionprobe < Formula
   head "https://gitlab.torproject.org/tpo/onion-services/onionprobe.git", branch: "main"
 
   bottle do
-    manifest_sha256 "bb73eb907c17cab1f594e7b31d581b6e7f3aef4c7eb68bb590fe2bc410c762ed"
-    sha256 cellar: :any, arm64_golden_gate: "d306c9a208103d8b0f62838ec8d4711824e8debd4dc19ccb7fb04db4ccd3ee16"
-    sha256 cellar: :any, arm64_tahoe:       "190b0b158ed500648ebfae5bffc3eb7acf9b60e027809d9ea14a9c5e81da4100"
-    sha256 cellar: :any, arm64_sequoia:     "b3b1a3e84d9c62739d3bcab59376fdeec550d497817882c20953fceefaa92dc3"
-    sha256 cellar: :any, arm64_linux:       "bc52431cb1d7096cea6edea5a324a186e2ef5e6bea1bd9ba82ef934bbe3299ef"
-    sha256 cellar: :any, x86_64_linux:      "b25f12306f0de110e0961be62f5cff4154aff67d5f3705cc77d38b0bd3d56263"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "87748a23bee0a5918fd1c892f686b5378ff7b77c82d370f10fcb0242e29c3c12"
   end
 
   depends_on "certifi" => :no_linkage

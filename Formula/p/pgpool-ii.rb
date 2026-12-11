@@ -11,12 +11,8 @@ class PgpoolIi < Formula
   end
 
   bottle do
-    manifest_sha256 "f2ec02924029135a6c108aecafc8459a1a98f465486df80ea621e8677bb2208c"
-    sha256 arm64_golden_gate: "41697c9880a4fdd55ae088febbe927d983a93740989ad332dcaba4f94cccc18e"
-    sha256 arm64_tahoe:       "7c8537709e86937ce5678e2916a1db4fa089bc2347e5b4a487e608866592c5d0"
-    sha256 arm64_sequoia:     "0b15fa4a956f4b5e74507da81bdb868feff7d06dc03b45b0147717f3c50397f8"
-    sha256 arm64_linux:       "c07ee95f159fa8b5e9f8cc65a16b37ea60b9fdbff7fc5933991db3e6aa9e72e3"
-    sha256 x86_64_linux:      "cd208736bdd8cb8f846d2db4a4e54e002bac1b02b47810503eb0dc30d20d57de"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "09920f002c9a80c137a0a0829cc671a986a0db908c48c41627dc0976863ce120"
   end
 
   depends_on "libmemcached"

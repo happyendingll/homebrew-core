@@ -9,12 +9,8 @@ class Shub < Formula
   head "https://github.com/scrapinghub/shub.git", branch: "master"
 
   bottle do
-    manifest_sha256 "a2a306cf41a0845c9be35acfe3e0582ec6d6723c1498886230670d452fa89e78"
-    sha256 cellar: :any, arm64_golden_gate: "2ca90c61b4fb5fe16001e81cdf1f9c9ff18dcf9e5bfb3e2711d6fe135c8b1d2e"
-    sha256 cellar: :any, arm64_tahoe:       "272d3d948d6f2d2b27fc09caa59aa5e38046f8c56d7c5fb0fe204616ceca4f26"
-    sha256 cellar: :any, arm64_sequoia:     "e8da77644a3550847c5a48adc567a72d27728a2adeb23146d6cd58663b61cc03"
-    sha256 cellar: :any, arm64_linux:       "d476d3af7b339b6d2cc2c84dba565bbc480c5a0de94c1c6cc978c3c6551d4ae3"
-    sha256 cellar: :any, x86_64_linux:      "158c4e82ddba642bdc9ee1e38fe53865631941713d8efb76fabfc623c966927a"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "ca3a1f2402c76fbd4f0f874e4ac36d6d996dab893cbc4251aa35c27281df31c0"
   end
 
   depends_on "certifi" => :no_linkage

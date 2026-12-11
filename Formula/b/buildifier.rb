@@ -7,12 +7,8 @@ class Buildifier < Formula
   head "https://github.com/bazelbuild/buildtools.git", branch: "main"
 
   bottle do
-    manifest_sha256 "9eeab05339917aabc4838c37b15db46f4a26657d8df4061f2e2312a9136d9e36"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "4b2446ff56c3e7293dbb6d163845377f555122af5f0881a1c407ca157ac8c792"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "4b2446ff56c3e7293dbb6d163845377f555122af5f0881a1c407ca157ac8c792"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "4b2446ff56c3e7293dbb6d163845377f555122af5f0881a1c407ca157ac8c792"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "941e50b5ce0c25ab355b6d4f22cf823f7ccdf01f759876b89dc5f97843c6595a"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "0e63ad40e922219fa142797bd6c0b8bebf64de031f4d853e9189dffefc69d30b"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "0c907d2239e79e0285c232e86a520519835df14e6cf59f51d0ea5cfcebf35b4b"
   end
 
   depends_on "go" => :build

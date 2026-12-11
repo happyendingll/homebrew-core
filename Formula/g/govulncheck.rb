@@ -10,12 +10,8 @@ class Govulncheck < Formula
   head "https://github.com/golang/vuln.git", branch: "master"
 
   bottle do
-    manifest_sha256 "a730a49495b6986fa343e7c913dceb9dddacbe735464b0904c8711858593f734"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "efca65d9aaa508dadae946680453dd60529436b3fab97043038c8f01ffeadb66"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "efca65d9aaa508dadae946680453dd60529436b3fab97043038c8f01ffeadb66"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "efca65d9aaa508dadae946680453dd60529436b3fab97043038c8f01ffeadb66"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "728861c42ab25d43ce60cefee99c856fd0dada3fae8b8d73d806b4ace6c70a32"
-    sha256 cellar: :any,                 x86_64_linux:      "bdde14baf1843b45a02d48d885e58c6c20340d688e66d9952275add63222cba9"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "efb6a247606fd198190edc99cddb9c48382040ac84710ba4836db0d5e8ca911d"
   end
 
   depends_on "go" => [:build, :test]

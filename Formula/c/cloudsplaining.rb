@@ -10,12 +10,8 @@ class Cloudsplaining < Formula
   head "https://github.com/salesforce/cloudsplaining.git", branch: "master"
 
   bottle do
-    manifest_sha256 "727c6f1353d9c708179f4c775f32a2ccdd90a24a8df4b31f0e5fbb816c20fc3e"
-    sha256 cellar: :any, arm64_golden_gate: "c8901dfc42c5d3feaaada73b20d416b95eb743d25d3b45114438b819f68aae3f"
-    sha256 cellar: :any, arm64_tahoe:       "d0f4c6d4ce79659424187d6c738256b0f0700f7e641940db2d6fdf3e0781720e"
-    sha256 cellar: :any, arm64_sequoia:     "2b0770969c9057e24812e3559f06661e26584bff33db352432c9673f537d2a88"
-    sha256 cellar: :any, arm64_linux:       "7cc314b3217745c7b20b575d0628e05a5951480e0d1f41800ddd643682c33cb1"
-    sha256 cellar: :any, x86_64_linux:      "6a180cd100feaa2469ec726b90d50fba4b1a78ce6310cdfc16062780bdd38c16"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "654f79527a9e258549fba647ff2a554fa4ead6884cf877ee4b04306e90a927d8"
   end
 
   depends_on "rust" => :build # for meteorjson

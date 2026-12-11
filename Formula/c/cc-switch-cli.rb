@@ -7,12 +7,8 @@ class CcSwitchCli < Formula
   head "https://github.com/SaladDay/cc-switch-cli.git", branch: "main"
 
   bottle do
-    manifest_sha256 "744b7665b629cd0ce2e326a8e844f920b7dce5bd41bb3383a5311eff3c567b1b"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a3d4c468f46f6cf42e6c7a00939e82f4e571d176d3d4fed1da14a60f341c0580"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "255a1976c8fa02bca637afd889d99a8678c7971928b5f0a87799099d8f68cee6"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "d0a95d413151605c3e1bed6bed2a251a2569e948c3c37780763bcb31bd5c679f"
-    sha256 cellar: :any,                 arm64_linux:       "2b0e64e565ca35731c99eb216c85614ca003f5318d54bcc99c76ea84c70aa9b6"
-    sha256 cellar: :any,                 x86_64_linux:      "0acbff183a71463cefb1894ccb2a0f800ae5b7e06869bac760e7db0eaeeb433f"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "a4d582e11334271ba675f06d0ec2b53d0700f487b8818cfeb94679a3b3e773f3"
   end
 
   depends_on "rust" => :build

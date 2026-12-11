@@ -7,12 +7,8 @@ class Fence < Formula
   head "https://github.com/fencesandbox/fence.git", branch: "main"
 
   bottle do
-    manifest_sha256 "4bec3deadd8331d09f45d223ddb9e5916dd8cdb2fef489a60fd78f69d648c723"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "59eef04215c418b5cf80188d98bad8050db8d5db574f4442cf95fe846970222d"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "59eef04215c418b5cf80188d98bad8050db8d5db574f4442cf95fe846970222d"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "59eef04215c418b5cf80188d98bad8050db8d5db574f4442cf95fe846970222d"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "77c6f2474519dbee9d0b8d2ca3e684b3d8c0cdfc49cf71acb300668e45eb29cd"
-    sha256 cellar: :any,                 x86_64_linux:      "dec03e6cab3c58b1c24afc7f4a05c731e402e6b6778e9efb55f1c279c0ecd803"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "44f1e3403131483b38713301ed0b8204b451654e64d452f347210d119895f4ac"
   end
 
   depends_on "go" => :build

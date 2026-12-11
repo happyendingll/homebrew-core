@@ -10,12 +10,8 @@ class FernApi < Formula
   end
 
   bottle do
-    manifest_sha256 "c1766faba2c7a85996af6a342b29c08f6d018061048df611c1106db811583871"
-    sha256 cellar: :any,                 arm64_golden_gate: "90417262f0e7f02d3a007505eddd5c99721fc0ae517ce95ed89cd456559481ce"
-    sha256 cellar: :any,                 arm64_tahoe:       "90417262f0e7f02d3a007505eddd5c99721fc0ae517ce95ed89cd456559481ce"
-    sha256 cellar: :any,                 arm64_sequoia:     "90417262f0e7f02d3a007505eddd5c99721fc0ae517ce95ed89cd456559481ce"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "94667fa4fc292a4676970104b3760a68b70fca6472c560e9fd92a13c4c00c776"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "7e9014d500204dccfd608a158fd2828edfd29627aaf465ec5a1a2e2cd203ebdd"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "5ecfd68b4f533cc80b58cc7cb84baf49e6d022a79d4bcb5b951b146074f5ee1c"
   end
 
   depends_on "node"

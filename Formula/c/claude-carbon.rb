@@ -7,12 +7,8 @@ class ClaudeCarbon < Formula
   head "https://github.com/gwittebolle/claude-carbon.git", branch: "main"
 
   bottle do
-    manifest_sha256 "74e98ef1a2a8284af37633d6a70a95e3fed356419b910dd6cc4d148d5d70e2c6"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "4c5c53fa748de7b14ecae24c96d4b89df40d9c4881618cb634594c5b91f3f9e9"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "4c5c53fa748de7b14ecae24c96d4b89df40d9c4881618cb634594c5b91f3f9e9"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "4c5c53fa748de7b14ecae24c96d4b89df40d9c4881618cb634594c5b91f3f9e9"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "2073580915e45e608a3a91bbd24cf6bb73f48545655b8f32519d2815f8458835"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "2073580915e45e608a3a91bbd24cf6bb73f48545655b8f32519d2815f8458835"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "87d0581db4896a82cd42096f2519e25abe02a6b67314d2e858eb77a4720ad687"
   end
 
   uses_from_macos "jq", since: :sequoia

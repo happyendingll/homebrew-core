@@ -7,12 +7,8 @@ class Imgproxy < Formula
   head "https://github.com/imgproxy/imgproxy.git", branch: "master"
 
   bottle do
-    manifest_sha256 "d5aded637b5673decd800ac0648b5bcc90076e267628b57075c656aca1ea5c3b"
-    sha256 cellar: :any, arm64_golden_gate: "c7fe9d0852429847b76e43ae2fd38e2c80a1ce325f4e9e7da2003f0e29e50330"
-    sha256 cellar: :any, arm64_tahoe:       "b79450330804321c63a725e2129b6149198edbba7938b1cc5032013d9bf2f73f"
-    sha256 cellar: :any, arm64_sequoia:     "0cdeaf4bc194eda7141f397f8f7183646fd7a1218c5ec8462506770052e4e9ff"
-    sha256 cellar: :any, arm64_linux:       "96c748dcd741c734ecc84fc9a6f942297fd6385425d3d7e23896bcf91073cd08"
-    sha256 cellar: :any, x86_64_linux:      "3a667f333a8ed4f6d7f96bb51535bd1b6fd8fef616c8812669fca7714705d3fc"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "e2d0b058a4a1917f9cbe3d5070b2bfbc8a154b1adc9f42093e9a9c975333e64a"
   end
 
   depends_on "go" => :build

@@ -7,12 +7,8 @@ class Neo4jMcp < Formula
   head "https://github.com/neo4j/mcp.git", branch: "main"
 
   bottle do
-    manifest_sha256 "8d8b64eaf30977bdf2d2f1a743be35c279e69cb921bb46495dfada9a839df54b"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "28c0cb3c77dac12326dae438f3bc61f880198e758c70f1c98c97fc7fcd3bce5c"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "28c0cb3c77dac12326dae438f3bc61f880198e758c70f1c98c97fc7fcd3bce5c"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "28c0cb3c77dac12326dae438f3bc61f880198e758c70f1c98c97fc7fcd3bce5c"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "de330f0587ca3671564e9a62cf07cfc12622f87d50d309e3effc2682edc37e51"
-    sha256 cellar: :any,                 x86_64_linux:      "8653162ea27edb5a78fd0872886246ba3e30c17026f20d1a715d0596040f7450"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "a5b3b7f7c8d97c30728b458406ae5cdafb06747c247da0df9d335d9574e734ed"
   end
 
   depends_on "go" => :build

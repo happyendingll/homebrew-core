@@ -10,12 +10,8 @@ class PolicySentry < Formula
   head "https://github.com/salesforce/policy_sentry.git", branch: "master"
 
   bottle do
-    manifest_sha256 "f284d45f6fa315104d2986de311e4048e511f8eec159182e0dfadb78863bd23c"
-    sha256 cellar: :any, arm64_golden_gate: "76acad12031039fb7aebd061051f35376629888210ccf0f7ca36463754e8c338"
-    sha256 cellar: :any, arm64_tahoe:       "52120ffdbd7b296218b2f782709cf12e3a17d9cefb012bdc77e48428b2acd5da"
-    sha256 cellar: :any, arm64_sequoia:     "683e41c95c7f723f99bbb3d62a1d77dbf3413d2fd7431bb528eddf6c31b3edb1"
-    sha256 cellar: :any, arm64_linux:       "70b253b88426a2eda5eed77897b3a201e3317d785de9575b2b111ec5c942aa4c"
-    sha256 cellar: :any, x86_64_linux:      "55dd9ae0fb51e971d37f1609d59489c0035687a28b7013a4db5b1a0323aee43b"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "bde45e676d33dd4763f9402fe0fe1ae0f268747715c76bf63f2f457476b0a399"
   end
 
   depends_on "rust" => :build # for meteorjson

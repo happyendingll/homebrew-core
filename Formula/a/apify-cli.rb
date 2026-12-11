@@ -8,12 +8,8 @@ class ApifyCli < Formula
   no_autobump! because: :bumped_by_upstream
 
   bottle do
-    manifest_sha256 "20ce6d24f1c75b96e1f9305bbc0020100dd6fb98ffb9f93646fb1e6de1991dbe"
-    sha256 cellar: :any, arm64_golden_gate: "b93028f906fc44162033e64757f571952337746acd7a6635b28861e6d59c7e3c"
-    sha256 cellar: :any, arm64_tahoe:       "b93028f906fc44162033e64757f571952337746acd7a6635b28861e6d59c7e3c"
-    sha256 cellar: :any, arm64_sequoia:     "b93028f906fc44162033e64757f571952337746acd7a6635b28861e6d59c7e3c"
-    sha256 cellar: :any, arm64_linux:       "e4802cb5bfdec5f4557af467bb6ed54e98d99b665cbf6a5b419819160aea72d2"
-    sha256 cellar: :any, x86_64_linux:      "44ce46113006587d1cf03a9cc56539f8ffb5b9277df4d88d2a3f12915ee5aff9"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "33c364b4b8fb19ee87193a429cc97e622bc9459164ff721a9dbd784aa2e9f564"
   end
 
   depends_on "node"

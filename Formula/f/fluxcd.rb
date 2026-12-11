@@ -7,12 +7,8 @@ class Fluxcd < Formula
   head "https://github.com/fluxcd/flux2.git", branch: "main"
 
   bottle do
-    manifest_sha256 "56d261da779fe1e1e80ae11c514bc9fa8b4c1418054038d8b020243280a9cc1a"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "e40ff3c591f8a1a114b801fd81548d7e3654649ae107a74b655d122bc39b5397"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "d44811237f4807526d8811a2ffbbdd8fc5d47feca82f6a73e68e2942320a57fd"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "7afc7fbb2cdf4bd32bdfe8788dfe42383facb98c7cb64d347ef5859384f51949"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "f30bb04ce216982cf0a293d0c092b8a432938d1e1ae97ce5209160d45eb9b7ac"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "ed89de6ac720daa64392c565f0201546078ad7849a9386d831ee88228671cc9c"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "9a5fe52c3b1e83471fcb463bf1860f6006b18818a8cfab9d5674980dc1d185b5"
   end
 
   depends_on "go" => :build

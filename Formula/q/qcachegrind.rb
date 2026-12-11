@@ -14,12 +14,8 @@ class Qcachegrind < Formula
   end
 
   bottle do
-    manifest_sha256 "6191bb4161749774e793c69efdc867ad3ac97ea5b70d4f232b3825e59068ed79"
-    sha256 cellar: :any, arm64_golden_gate: "835947d8d84292c12543064d79e7a2f46ecb0382fe41cfdd971cdb92c397ec86"
-    sha256 cellar: :any, arm64_tahoe:       "835947d8d84292c12543064d79e7a2f46ecb0382fe41cfdd971cdb92c397ec86"
-    sha256 cellar: :any, arm64_sequoia:     "1e41f4191b9556ceea03711561c38ffb1db3d0ac0747c85674a31bbc0e3adf48"
-    sha256 cellar: :any, arm64_linux:       "b7fda4edc525443cb31bfd5cf56691d91ee35e258a37354e4828b85198ca3be8"
-    sha256 cellar: :any, x86_64_linux:      "c6e5e24b7acb9aa97f3b6a2936c9e6ececae50c17c3af24fcbac81367a41c8cd"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "e60848b2423e6316cbaf56c9a4bd693b5b79c68af15ee406b209842cb4aaeda6"
   end
 
   depends_on "graphviz"

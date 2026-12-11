@@ -8,12 +8,8 @@ class Dxpy < Formula
   license "Apache-2.0"
 
   bottle do
-    manifest_sha256 "c19f3b544db84d5da3a4883131cc584520972d2af9dcbc21ee00e1a1d24acdd6"
-    sha256 cellar: :any, arm64_golden_gate: "641edea5bd7eba0b422b50153f7420c410f8b00451668444db552ac08b74c32e"
-    sha256 cellar: :any, arm64_tahoe:       "c5a66e1c96b719f5ab2ce2696c6c53ab883824b85f18084fc9674c92ca25ebeb"
-    sha256 cellar: :any, arm64_sequoia:     "2d435d595316ef75b7d75f1e0e4fff900a3c80a58c6d5437f6a8cdbe3d7f535e"
-    sha256 cellar: :any, arm64_linux:       "8043411ec87dd0129deaf6b781b1c081de863a7b6fbb699c2d9e85548ca79e0b"
-    sha256 cellar: :any, x86_64_linux:      "7129a8a2a149bf36abfdef37348b9f3ecd7f63a9e5c2c62bd541050f58a6f446"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "fcde2e1a297682103b74d2c69d2dab4dd38d2f7fb79c367a682bf50af1d0ff04"
   end
 
   depends_on "aws-c-auth"
