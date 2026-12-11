@@ -2,11 +2,10 @@ class MariadbConnectorC < Formula
   desc "MariaDB database connector for C applications"
   homepage "https://mariadb.org/download/?tab=connector&prod=connector-c"
   # TODO: Remove backward compatibility library symlinks on breaking version bump
-  url "https://archive.mariadb.org/connector-c-3.4.11/mariadb-connector-c-3.4.11-src.tar.gz"
-  mirror "https://fossies.org/linux/misc/mariadb-connector-c-3.4.11-src.tar.gz/"
-  sha256 "521c0712e9291fa96558df9e2ff431376a3a79329f13751896b694cae12765b4"
+  url "https://archive.mariadb.org/connector-c-3.4.12/mariadb-connector-c-3.4.12-src.tar.gz"
+  mirror "https://fossies.org/linux/misc/mariadb-connector-c-3.4.12-src.tar.gz/"
+  sha256 "212f15c99175e4b167c765576bec69f893809099957f78fca29b4f1b921c09d7"
   license "LGPL-2.1-or-later"
-  revision 1
   compatibility_version 1
   head "https://github.com/mariadb-corporation/mariadb-connector-c.git", branch: "3.4"
 
@@ -26,8 +25,12 @@ class MariadbConnectorC < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-2"
-    sha256 sequoia: "eb8b734247e397b6e79a60e1c38fb934b2b4576c7d25f1d20f86f17a120cd118"
+    manifest_sha256 "f5a1eb8d100e49cd49153f26904b7f2b69d0cc42145df463cc89bd23b99f06c9"
+    sha256 arm64_golden_gate: "efa7bf000a17303f9f17ee149c3cb8a1d6b3b3a08c48fb10323d23a7a482a273"
+    sha256 arm64_tahoe:       "6c4b28976c4e4abc3185a98263814e4fbd433453302f3b66ec64dd8d2b48a4f0"
+    sha256 arm64_sequoia:     "911bde343f369d228bd30831e9639acb34dd728f7dfa277146492aad35464a57"
+    sha256 arm64_linux:       "3225f586eddf6fcc08e5bbc4d7922d161e84505f249de02bc20c3f0e916ddba9"
+    sha256 x86_64_linux:      "cf1d1b9000558848ae8335147061a4ff8087990dcddb1898f8470f915114961c"
   end
 
   keg_only "it conflicts with mariadb"
@@ -42,6 +45,8 @@ class MariadbConnectorC < Formula
   on_linux do
     depends_on "zlib-ng-compat"
   end
+
+  deny_network_access!
 
   def install
     rm_r "external"

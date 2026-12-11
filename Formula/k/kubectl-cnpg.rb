@@ -2,14 +2,18 @@ class KubectlCnpg < Formula
   desc "CloudNativePG plugin for kubectl"
   homepage "https://cloudnative-pg.io/"
   url "https://github.com/cloudnative-pg/cloudnative-pg.git",
-      tag:      "v1.30.2",
-      revision: "30cca36d32328a78dc96c51db966ce629d5b72db"
+      tag:      "v1.31.0",
+      revision: "54fbfc4b2140883a972342df6242966cdf62049e"
   license "Apache-2.0"
   head "https://github.com/cloudnative-pg/cloudnative-pg.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 cellar: :any_skip_relocation, sequoia: "a5cae27c802dc6e09b7078f923d9a8ee98125b5c756b699d0ffc125724672b05"
+    manifest_sha256 "15104b2b5dce50ec3b98ffac6be6203f8e09d0cee09a7d301d9b5bb32c7c74ba"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "42c5c94a32889ab391147b05795fb9fbbb6a8d94c1bdc65508b9cf717a656d27"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "222588a20d852f5fecb856356f2dc43c8ad0d57d967271e3fb58113482056dea"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "1dca49409c30c9a06c16103fb26eafd8e66100e807b14ff4713f2ad66d6a10f7"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "685f9c3a57086660649d0c0578f153d6dfed904de3f141eae8270fc82d59082b"
+    sha256 cellar: :any,                 x86_64_linux:      "5b93613b3fb59f34f806afaa6ffa60b9a5580a3382889e9b6a5886050c6cebc5"
   end
 
   depends_on "go" => :build

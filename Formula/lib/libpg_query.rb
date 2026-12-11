@@ -11,6 +11,8 @@ class LibpgQuery < Formula
     sha256 cellar: :any, sequoia: "fe03161138d80fe650b717ab368309ff2c12146faf972a38e8bea5dbafa38b70"
   end
 
+  deny_network_access!
+
   def install
     # Turn off strlcpy(), it is working only if glibc 2.38+ on Linux.
     if OS.linux?

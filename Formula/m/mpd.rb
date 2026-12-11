@@ -1,14 +1,18 @@
 class Mpd < Formula
   desc "Music Player Daemon"
   homepage "https://www.musicpd.org/"
-  url "https://github.com/MusicPlayerDaemon/MPD/archive/refs/tags/v0.25.1.tar.gz"
-  sha256 "09d6c39590f5661018a9a9355b1cd2c229655e793bfdf9bb64356f306ce77fcb"
+  url "https://github.com/MusicPlayerDaemon/MPD/archive/refs/tags/v0.25.2.tar.gz"
+  sha256 "54c5f1187e1ad76f759832149db00f048aea58c00b9f0add16b43dd9da254259"
   license "GPL-2.0-or-later"
   head "https://github.com/MusicPlayerDaemon/MPD.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any, sequoia: "dc5a37cff5ec39b7df988860bac5d05ce045ce8d5c172af9b8c0e04f9dbf3286"
+    manifest_sha256 "d808c6877c67275d3d3e871262c4a895b3ef1c28317fd98c1d36444a87174d7b"
+    sha256 cellar: :any, arm64_golden_gate: "6632aff3f30a52aa0caed32228f22f6c3ddf47240d533c9250f695c2cb0d54dc"
+    sha256 cellar: :any, arm64_tahoe:       "ab9e795c23c51aaab4952dac2943bce0657e364fa27a5ae09e1b4248267a76dd"
+    sha256 cellar: :any, arm64_sequoia:     "85262d4eb0ee9dd14669526e70c17b43c158b257ab85d24f1369c4f4bcd9d0da"
+    sha256 cellar: :any, arm64_linux:       "bd7d3c17b6a40491e825237585646307fad0c2147532cb058b75649a095cf99b"
+    sha256 cellar: :any, x86_64_linux:      "80237e994cc499cd82cb1fc181b1506dde650196a51cef07e09c7360bbfb1e11"
   end
 
   depends_on "meson" => :build
@@ -65,6 +69,8 @@ class Mpd < Formula
     depends_on "systemd"
     depends_on "zlib-ng-compat"
   end
+
+  allow_network_access! :test
 
   def install
     if OS.mac? && MacOS.version <= :ventura

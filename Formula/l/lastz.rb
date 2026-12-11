@@ -11,6 +11,8 @@ class Lastz < Formula
     sha256 cellar: :any_skip_relocation, sequoia: "e7dedc493a6f77e6842563909aed7f051cd383afde9c1b98c958d9ab62003a1c"
   end
 
+  deny_network_access!
+
   def install
     system "make", "install", "definedForAll=-Wall", "LASTZ_INSTALL=#{bin}"
     doc.install "README.lastz.html"

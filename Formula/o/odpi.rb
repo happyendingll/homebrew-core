@@ -10,6 +10,8 @@ class Odpi < Formula
     sha256 cellar: :any, sequoia: "fa23118a7e87f0943eba382684077330f47593f3b332d82c024f1ad4a9bb8711"
   end
 
+  deny_network_access!
+
   def install
     system "make"
     system "make", "install", "PREFIX=#{prefix}"

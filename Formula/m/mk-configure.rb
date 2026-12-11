@@ -19,6 +19,8 @@ class MkConfigure < Formula
   depends_on "bmake"
   depends_on "makedepend"
 
+  deny_network_access!
+
   def install
     ENV["PREFIX"] = prefix
     ENV["MANDIR"] = man

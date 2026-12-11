@@ -1,8 +1,8 @@
 class Livekit < Formula
   desc "Scalable, high-performance WebRTC server"
   homepage "https://livekit.io"
-  url "https://github.com/livekit/livekit/archive/refs/tags/v1.13.11.tar.gz"
-  sha256 "c8d9b7ba9d66c8b5f314a438c0c2493815e7e70085e37706b888cab3c4ab8f8d"
+  url "https://github.com/livekit/livekit/archive/refs/tags/v1.14.0.tar.gz"
+  sha256 "be703c4c2c70b644039ffe4eec44e88fdb72eb6556c8dc5dc48120987873532d"
   license "Apache-2.0"
   head "https://github.com/livekit/livekit.git", branch: "master"
 
@@ -15,8 +15,12 @@ class Livekit < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-4"
-    sha256 cellar: :any_skip_relocation, sequoia: "4dc92b878d601db17ef311bcb9c8d512f33d8aa1e2868edd39f91a8c57cfab5f"
+    manifest_sha256 "a3d51b80cc730f97bf3d71e9b069d1ea9b9b176fc647a011d69de32aa9766590"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "97ea33a64108380e1db41db036c2dc7b6d06683418a84348d2844cd16f4848cc"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "a1fc2842ea39d6999ad14bb7ff6f46d0d925d3ee2cc82c486761ae66a7ce3c8d"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "44ab7be959889f4d3ea1f273ac0b4c981be7d69eb1de9f558d348f9291e45216"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "1806ee110b05c56fca3bd75c5c530f613c8a9f196a31ef3cec5f02e2fb1e5ac9"
+    sha256 cellar: :any,                 x86_64_linux:      "2a0335b8e676c14ffa87db24054e28ba8d3b2144f194f1eb3089f57cb3997098"
   end
 
   depends_on "go" => :build

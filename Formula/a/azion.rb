@@ -1,14 +1,18 @@
 class Azion < Formula
   desc "CLI for the Azion service"
   homepage "https://github.com/aziontech/azion"
-  url "https://github.com/aziontech/azion/archive/refs/tags/4.28.0.tar.gz"
-  sha256 "b9b8a8b85e09a6ae91642fc3f243c1b7556e695bedc47ca09393edab87fbf503"
+  url "https://github.com/aziontech/azion/archive/refs/tags/4.29.0.tar.gz"
+  sha256 "a61e123fb3a9d700de134dd7fdab5792d70006f4d3f4814b51f299face6a9463"
   license "MIT"
   head "https://github.com/aziontech/azion.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "fe3cfc61f672010de116ad5e7c1ff8539f083d2781fca25c366f602fa3148d06"
+    manifest_sha256 "5901e2a39952bd5688b4a72abac18ecc3e27f10f22259773edf4b18769a157ae"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "997d202c489e3e381bf1f6243415a022a3f3108abfde410d825d00cf1ad98599"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "997d202c489e3e381bf1f6243415a022a3f3108abfde410d825d00cf1ad98599"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "997d202c489e3e381bf1f6243415a022a3f3108abfde410d825d00cf1ad98599"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "56216b06aa26cef7f35e07e3dfe6a692939fef493c78e5da5e8f852438c3255c"
+    sha256 cellar: :any,                 x86_64_linux:      "f42aab3243b4fc148f4f90083c1b50485dab8a950c5fcd464bdbbd7e8525dd2b"
   end
 
   depends_on "go" => :build

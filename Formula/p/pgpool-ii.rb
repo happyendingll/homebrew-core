@@ -1,8 +1,8 @@
 class PgpoolIi < Formula
   desc "PostgreSQL connection pool server"
   homepage "https://www.pgpool.net/mediawiki/index.php/Main_Page"
-  url "https://www.pgpool.net/source/pgpool-II-4.7.3.tar.gz"
-  sha256 "4bf9df3e13feb8e64bee486b4ea54c9076296c2d9406165b0b68d32086fce250"
+  url "https://www.pgpool.net/source/pgpool-II-4.7.4.tar.gz"
+  sha256 "72de1c034332c70de29a10c43100031798864c418f5a33160919cb65e2695d9e"
   license all_of: ["HPND", "ISC"] # ISC is only for src/utils/strlcpy.c
 
   livecheck do
@@ -11,8 +11,12 @@ class PgpoolIi < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-2"
-    sha256 cellar: :any, sequoia: "92957b2e0f6df68ce23f95df0c6348d4dd5507f90baf7d142e4dc8f27b049449"
+    manifest_sha256 "f2ec02924029135a6c108aecafc8459a1a98f465486df80ea621e8677bb2208c"
+    sha256 arm64_golden_gate: "41697c9880a4fdd55ae088febbe927d983a93740989ad332dcaba4f94cccc18e"
+    sha256 arm64_tahoe:       "7c8537709e86937ce5678e2916a1db4fa089bc2347e5b4a487e608866592c5d0"
+    sha256 arm64_sequoia:     "0b15fa4a956f4b5e74507da81bdb868feff7d06dc03b45b0147717f3c50397f8"
+    sha256 arm64_linux:       "c07ee95f159fa8b5e9f8cc65a16b37ea60b9fdbff7fc5933991db3e6aa9e72e3"
+    sha256 x86_64_linux:      "cd208736bdd8cb8f846d2db4a4e54e002bac1b02b47810503eb0dc30d20d57de"
   end
 
   depends_on "libmemcached"

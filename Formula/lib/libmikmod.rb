@@ -16,6 +16,8 @@ class Libmikmod < Formula
     sha256 cellar: :any, sequoia: "898d05d25ad9c42374eb85608681b5c438491467b7a1aa0809ce478c8cdfea99"
   end
 
+  deny_network_access!
+
   def install
     mkdir "macbuild" do
       # macOS has CoreAudio, but ALSA, SAM9407 and ULTRA are not supported

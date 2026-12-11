@@ -1,14 +1,18 @@
 class Fence < Formula
   desc "Lightweight sandbox for commands with network and filesystem restrictions"
   homepage "https://github.com/fencesandbox/fence"
-  url "https://github.com/fencesandbox/fence/archive/refs/tags/v0.1.68.tar.gz"
-  sha256 "e8a6dc03cf8e01f1ec18baa237c39c23971c51776e1c352cc16b2481f23b42b8"
+  url "https://github.com/fencesandbox/fence/archive/refs/tags/v0.1.69.tar.gz"
+  sha256 "d7f0e7f3482168c73ed89755e038946c33de82ccab19dd556d1ae3d8a1b754ba"
   license "Apache-2.0"
   head "https://github.com/fencesandbox/fence.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any_skip_relocation, sequoia: "76cb341d01a99005b82d374e0b9a77866f91512eeaf5c60c0ccfa7b87112ac54"
+    manifest_sha256 "4bec3deadd8331d09f45d223ddb9e5916dd8cdb2fef489a60fd78f69d648c723"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "59eef04215c418b5cf80188d98bad8050db8d5db574f4442cf95fe846970222d"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "59eef04215c418b5cf80188d98bad8050db8d5db574f4442cf95fe846970222d"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "59eef04215c418b5cf80188d98bad8050db8d5db574f4442cf95fe846970222d"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "77c6f2474519dbee9d0b8d2ca3e684b3d8c0cdfc49cf71acb300668e45eb29cd"
+    sha256 cellar: :any,                 x86_64_linux:      "dec03e6cab3c58b1c24afc7f4a05c731e402e6b6778e9efb55f1c279c0ecd803"
   end
 
   depends_on "go" => :build

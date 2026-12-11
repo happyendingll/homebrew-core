@@ -1,8 +1,8 @@
 class C3c < Formula
   desc "Compiler for the C3 language"
   homepage "https://c3-lang.org"
-  url "https://github.com/c3lang/c3c/archive/refs/tags/v0.8.6.tar.gz"
-  sha256 "ce2bd6e7658b480278e3a3af7c999b7a55d8a042c26446e9ea317f9357a8416b"
+  url "https://github.com/c3lang/c3c/archive/refs/tags/v0.8.7.tar.gz"
+  sha256 "c64184b324f956ebe9f5d0dc0bd508cf18f2053dec41fd4f0fb822efa872b4a3"
   license "LGPL-3.0-only"
   head "https://github.com/c3lang/c3c.git", branch: "master"
 
@@ -15,8 +15,12 @@ class C3c < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 cellar: :any, sequoia: "10a7430df252c816208ed3a900c6cc2fc69752408ee708f7d2187e9e53011b10"
+    manifest_sha256 "6583f4274533fd2636c03f3527c87fd19d7c0a2a99a1821016c664d9f2824a5d"
+    sha256 cellar: :any, arm64_golden_gate: "3ae3a74f098eb31f0cf9187136d16a2132378de220e8b92881bd914f0dc75391"
+    sha256 cellar: :any, arm64_tahoe:       "63cece109b800dad71aa29571434cdea1ebc9ff5cc1bb12b0fd4ff278a36b37f"
+    sha256 cellar: :any, arm64_sequoia:     "ab6fef246133ad176ffd042bb32cb8a78fb8004caefbce350232ff426edd2f16"
+    sha256 cellar: :any, arm64_linux:       "633e277fd9e40efdc38253633caa8fcff670b2799821ea99d031038eeb607316"
+    sha256 cellar: :any, x86_64_linux:      "714c938bca984ad24734276d374a447d3414d5bb7cd78b2415f003196d45450c"
   end
 
   depends_on "cmake" => :build

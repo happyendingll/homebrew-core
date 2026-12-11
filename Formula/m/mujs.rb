@@ -31,6 +31,8 @@ class Mujs < Formula
     resolves "https://github.com/ccxvii/mujs/pull/203"
   end
 
+  deny_network_access!
+
   def install
     system "make", "prefix=#{prefix}", "release"
     system "make", "prefix=#{prefix}", "install"

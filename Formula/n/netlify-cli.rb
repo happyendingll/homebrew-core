@@ -1,13 +1,17 @@
 class NetlifyCli < Formula
   desc "Netlify command-line tool"
   homepage "https://www.netlify.com/docs/cli"
-  url "https://registry.npmjs.org/netlify-cli/-/netlify-cli-27.23.1.tgz"
-  sha256 "4db540ca076538bf59ea46fb3ffcf24c505983c29d41ee9ee3715e1df3393ba2"
+  url "https://registry.npmjs.org/netlify-cli/-/netlify-cli-27.25.0.tgz"
+  sha256 "2f3aa8d435c23bb8f9f51b68f95cf9b127f294e0a50cab47d3a1a439a02415fe"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any, sequoia: "315698e6bcba80aa485008d0470ab83801025b3295815450209689c1fe8e1250"
+    manifest_sha256 "bae37b366516572fbd8c0a9fc94f90488e96e187a92d050c62cc547e92a84b01"
+    sha256 cellar: :any, arm64_golden_gate: "375b23bcde54741cf70a210470cf0aab27e640393f06f75402d039f976678e34"
+    sha256 cellar: :any, arm64_tahoe:       "9e15792b5cf850a908fa4583e57ab0979b336a5c35dabffa8b9fb63341b15b62"
+    sha256 cellar: :any, arm64_sequoia:     "ff239b1a1b9ea3c3122743cb606e9d749a8b256b53ed0f27d24f02241b3d9198"
+    sha256 cellar: :any, arm64_linux:       "3d8f273d9c77e3403b59449e360e1b60a434d6aec5e72282163aa6d9fb8c09a0"
+    sha256 cellar: :any, x86_64_linux:      "7e93fb309aabcd3015effb1a5bbb6a061a7111aee662bc4746cf9f8cefb57b63"
   end
 
   depends_on "pkgconf" => :build
@@ -32,9 +36,11 @@ class NetlifyCli < Formula
   end
 
   resource "node-gyp" do
-    url "https://registry.npmjs.org/node-gyp/-/node-gyp-13.1.0.tgz"
-    sha256 "15663ca4944844139023390f057e86f1897d855959ea7e96f151d4873be8c71f"
+    url "https://registry.npmjs.org/node-gyp/-/node-gyp-13.2.0.tgz"
+    sha256 "737c31b6a9f3ec5e422af22790e159d80ea5be91f2b199ed632c3dafc8b9885b"
   end
+
+  allow_network_access! :build
 
   def install
     ENV["SHARP_FORCE_GLOBAL_LIBVIPS"] = "1"

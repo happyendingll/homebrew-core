@@ -1,15 +1,19 @@
 class Gopass < Formula
   desc "Slightly more awesome Standard Unix Password Manager for Teams"
   homepage "https://www.gopass.pw/"
-  url "https://github.com/gopasspw/gopass/releases/download/v1.17.7/gopass-1.17.7.tar.gz"
-  sha256 "26212e0ec1fe05c7b62bd01a7cce4a5e7ab130b19eef16645cc1f4144cb39d27"
+  url "https://github.com/gopasspw/gopass/releases/download/v1.17.8/gopass-1.17.8.tar.gz"
+  sha256 "55ec40b422c4c1babdc3330e061c47e2ba92ab6a79315ed9b0b5ecb375b63b11"
   license "MIT"
   compatibility_version 1
   head "https://github.com/gopasspw/gopass.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any_skip_relocation, sequoia: "ae9cd274a67e65f6ba2882dad5f5f2e6d25932f8e76f7ad814bec14b0979ddaa"
+    manifest_sha256 "2f2ca61a70f857ed96aeaaaa6ca4501f20d58a1b40d11924adbf095feccfdb25"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "ca8bb2b3f0bc79b5e70c8da521cca780fe3831e1d1da2c0440f220222626d20c"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "5f63c488e28819593c0df2bc99ce8f3dedaeaa5303698be02292cfb9ff17e3e0"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "e0e4d578aabdc4cb26f702cc71b4a262a4aeecc3522f0f1737c74eb2dfe8d405"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "e7f6711c84da69fac9e74a4a610ba412ac82261b4db4f51718c916774f8f4ed1"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "29380150c37eadf3654f372b95679c1a9743e14148020cf2a004647eefe500b2"
   end
 
   depends_on "go" => :build

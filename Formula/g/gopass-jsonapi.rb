@@ -1,14 +1,18 @@
 class GopassJsonapi < Formula
   desc "Gopass Browser Bindings"
   homepage "https://github.com/gopasspw/gopass-jsonapi"
-  url "https://github.com/gopasspw/gopass-jsonapi/archive/refs/tags/v1.17.7.tar.gz"
-  sha256 "8e11f00d90ef1b08227a5fc519b1cdc005051b74f3c66d9631c11e03235eb616"
+  url "https://github.com/gopasspw/gopass-jsonapi/archive/refs/tags/v1.17.8.tar.gz"
+  sha256 "07804549524d0fc19cd9bb705733494048d6af85514bfba83bdf456ad49daacb"
   license "MIT"
   head "https://github.com/gopasspw/gopass-jsonapi.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any_skip_relocation, sequoia: "5d654c541585a7a50f11fcf04876a7a69cd4a66dca8c656c306df2af8616aa79"
+    manifest_sha256 "e202dc44db72183e233eebeb828723c1562ade5c7b38ee7827dc77acbc0dbc71"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "9b478f76d71b6835126808fb3004d0f413edd21b60c523b3f717b632f9487081"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "0267b7e2814223935dc7e51b3040ac2aad096c2db29db69b3a170bcb7439937f"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "65e4bf8bc8f678fce75f14ff7c34b679e8cad61c68bd5f4ecae92899f77f2345"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "f3e1eb65effb8655f01ef194ddd958f8f2a8bbc86dc2cf2e01d0abc0d664e968"
+    sha256 cellar: :any,                 x86_64_linux:      "b63f8b4ad417c8986b80b09850f531247b383a7d41fd268f6006e39a0be0fd75"
   end
 
   depends_on "go" => :build

@@ -1,14 +1,18 @@
 class Mruby < Formula
   desc "Lightweight implementation of the Ruby language"
   homepage "https://mruby.org/"
-  url "https://github.com/mruby/mruby/archive/refs/tags/4.1.0.tar.gz"
-  sha256 "4785adffb6d77ef14d3a4ae443e91304e751c1d4bb02d84ee5ff134635fac6e2"
+  url "https://github.com/mruby/mruby/archive/refs/tags/4.1.1.tar.gz"
+  sha256 "05e20d99966fc91852accbd1fd285152ca33cc64d5f3274e608cff96c329c377"
   license "MIT"
   head "https://github.com/mruby/mruby.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any_skip_relocation, sequoia: "1ae384ca8ac8cdbdebd4b4fd53c28aed9e7934ed2a942bc41522f1286da58557"
+    manifest_sha256 "1b2f63ddb37193f28aa51a97c2ca075153aad19b248636684164f6c48ce0ce66"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "cc6b302861bdea8f2ec73b85ed7e83e2a3ec05baaa48cb963dbe14946a161dee"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "97f199d5f777518b62c9b842e897fc657ac4edb6befc9f1f18066e8878db81e0"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "adaa68b214b918984b3ea2edcc6ead925b14955437a8408863f8d8aebc87877c"
+    sha256 cellar: :any,                 arm64_linux:       "cff3108fb6201000d19042e83418cf66b2c92a160ca7a5d08068364547eb41f2"
+    sha256 cellar: :any,                 x86_64_linux:      "0adf081df93f82b26d9d669c327c38cc03d97bfa9860083598c92338df8c3c54"
   end
 
   depends_on "bison" => :build
@@ -32,6 +36,8 @@ class Mruby < Formula
       end
     end
   end
+
+  deny_network_access!
 
   def install
     (buildpath/"mrbgems/mruby-compiler/lib/prism").install resource("prism")

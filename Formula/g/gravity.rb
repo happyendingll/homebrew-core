@@ -11,6 +11,8 @@ class Gravity < Formula
     sha256 cellar: :any_skip_relocation, sequoia: "e38126f46620e77ac340a6b41a24a1083cc0b65b3287fc34588935049579d894"
   end
 
+  deny_network_access!
+
   def install
     system "make"
     bin.install "gravity"

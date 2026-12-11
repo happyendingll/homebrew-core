@@ -1,8 +1,8 @@
 class Jags < Formula
   desc "Just Another Gibbs Sampler for Bayesian MCMC simulation"
   homepage "https://mcmc-jags.sourceforge.io"
-  url "https://downloads.sourceforge.net/project/mcmc-jags/JAGS/5.x/Source/JAGS-5.0.2.tar.gz"
-  sha256 "80143e23fc6feca01d4cce440fd8f6aa865a03333ed36baf9e0ce30a8f9e3aea"
+  url "https://downloads.sourceforge.net/project/mcmc-jags/JAGS/5.x/Source/JAGS-5.0.3.tar.gz"
+  sha256 "008af6ef47bc0e4407fc038f25f77dcb8c2fc561f93cd566f0a7411eab5f00a2"
   license "GPL-2.0-only"
 
   livecheck do
@@ -11,8 +11,12 @@ class Jags < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 cellar: :any, sequoia: "cfe83920d2c7ba4b79a15d3359e45e821801fb9cd09744a1b6570a84a6734413"
+    manifest_sha256 "10b6c5e61cf74bc55513291f810f661bc3d5892d111a8f95de0e0cfd002189e2"
+    sha256 cellar: :any, arm64_golden_gate: "9092c6714700f6238a7badd8749cf4761711a5eb3afb5fad60b3208215d4c539"
+    sha256 cellar: :any, arm64_tahoe:       "7bca1d966617b3cab8837b65668b20fda1d2f78eadaf6ec488ac40f8b9810db2"
+    sha256 cellar: :any, arm64_sequoia:     "7915d60842612b5ce718c1431f64fb881bcb289f4ef9336fdff8fa9e3e2f67ec"
+    sha256 cellar: :any, arm64_linux:       "4dea572fee8026df9f7b1849408f637054b94e1352b6fd71ef096009eefcbf8a"
+    sha256 cellar: :any, x86_64_linux:      "795742bf1ef162043f20fdd79531788acba0cbf0109fa339e5be4915e4303770"
   end
 
   depends_on "pkgconf" => :build

@@ -47,6 +47,8 @@ class Libvirt < Formula
     depends_on "util-linux"
   end
 
+  deny_network_access!
+
   def install
     args = %W[
       --localstatedir=#{var}

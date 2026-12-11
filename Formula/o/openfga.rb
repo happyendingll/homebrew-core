@@ -1,14 +1,18 @@
 class Openfga < Formula
   desc "High performance and flexible authorization/permission engine"
   homepage "https://openfga.dev/"
-  url "https://github.com/openfga/openfga/archive/refs/tags/v1.23.0.tar.gz"
-  sha256 "1b7e22145ade674dd2cc93a56f9d2e9ba055b6a939566a57190c3508f7087ff2"
+  url "https://github.com/openfga/openfga/archive/refs/tags/v1.23.1.tar.gz"
+  sha256 "269340955d60fc18a8d6f0fb0cc5bc49d0d72b35ee3ea65044dee1301eed3719"
   license "Apache-2.0"
   head "https://github.com/openfga/openfga.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "74c6585eb92a278761615aa3045b75fee9c14d0e46fdb3bfe78db8388cd8d2c6"
+    manifest_sha256 "9f913c191be88bcd088cb6f3b1940666066e80fb6f3e1b4491b69ee2d95bcb66"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "8f258da7fdcc691c3d18453b99e1616bb036fec616b21415f377cf0fa9248ca4"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "6b6dd2a97d478e6121e9a81cfc350e472618cd2559e3c31e1f0c6514bac3cd25"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "ac1ffcea2a4fa7b9bc3aa034edaf3afc0d13d4203dc31d26ced947946fe5681e"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "4a9030acd82d0f355130b0884ec250a1c33c63b01f70a288ab91b81a4f2a5998"
+    sha256 cellar: :any,                 x86_64_linux:      "45cd18d1c7c32d69a075033501222e114fa1bd34378f21a9af5484b125268926"
   end
 
   depends_on "go" => :build

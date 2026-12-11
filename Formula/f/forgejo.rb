@@ -1,14 +1,18 @@
 class Forgejo < Formula
   desc "Self-hosted lightweight software forge"
   homepage "https://forgejo.org/"
-  url "https://codeberg.org/forgejo/forgejo/releases/download/v17.0.2/forgejo-src-17.0.2.tar.gz"
-  sha256 "5b08f6c24819aeb62b80f2f50f989cfcdfde0a8887f66438cbf32b556b1b6efb"
+  url "https://codeberg.org/forgejo/forgejo/releases/download/v17.0.3/forgejo-src-17.0.3.tar.gz"
+  sha256 "0d280c62a81afe013526093d5189e343453b983493374f9f6f10d820115ebdda"
   license "GPL-3.0-or-later"
   head "https://codeberg.org/forgejo/forgejo.git", branch: "forgejo"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 cellar: :any_skip_relocation, sequoia: "8daa27d3310fd08c433401b8bf7684ac447c63fb21bd3e534604926f73611922"
+    manifest_sha256 "be52786a609e8efaa386ea305ce4fb9e94b5cf4d83a0ea6bc774d1591247f948"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "7e4699ba2314204f9bb61413e6fc56f787e3fad3d4efabf33ca33603d4c06aa0"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "afb4e121d81b54f451f9aea079d9abe0bda527dd007a31dcdb7305f29592597c"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "59640a3d7492496293e369be38667dea0c42c4b8712838a70c6649ca9a729d41"
+    sha256 cellar: :any,                 arm64_linux:       "8a5d42b294eb0d863fa2026601dfb9cf8dc8c155e5c0f2fa74d7df7da49a8120"
+    sha256 cellar: :any,                 x86_64_linux:      "0a11b2d6c467e8a3a5379a0f84a4d04a689de563031fb83d1c2d3c1149768f48"
   end
 
   depends_on "go" => :build

@@ -1,14 +1,18 @@
 class Skillshare < Formula
   desc "Sync skills across AI CLI tools"
   homepage "https://skillshare.runkids.cc"
-  url "https://github.com/runkids/skillshare/archive/refs/tags/v0.38.3.tar.gz"
-  sha256 "bacd8bb10beacb3a2eb207b2323379d47ffcdf26a3fd60d9ee9e7966f06bbd94"
+  url "https://github.com/runkids/skillshare/archive/refs/tags/v0.38.5.tar.gz"
+  sha256 "e53d597a784b0295994a992ac54d6bb5fd7d3cb7a9b9efb958eadb0929d4ddff"
   license "MIT"
   head "https://github.com/runkids/skillshare.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any_skip_relocation, sequoia: "44dfe56f3cc6644ef36f13cc0c3a5fc90170cc7abf0a4b53d6e2e00d08b45272"
+    manifest_sha256 "213f7ebdde6da06af94f0cde092a29d4466a24846513680d7efa98f1c969f421"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "990e933fa9c71169017b291e6a9852c8d4f1d032602890ccddbdc3b4f453cf94"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "990e933fa9c71169017b291e6a9852c8d4f1d032602890ccddbdc3b4f453cf94"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "990e933fa9c71169017b291e6a9852c8d4f1d032602890ccddbdc3b4f453cf94"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "3baf87d3892713b075d7b9fc290d7f8a2007c32f2202b18f4eb369232aa2e427"
+    sha256 cellar: :any,                 x86_64_linux:      "40397235ebfbeab2dd08f243ca7e810dc2260d5fdd702d3aba27a343ac33c336"
   end
 
   depends_on "go" => :build

@@ -4,8 +4,8 @@ class Samba < Formula
   # option. The shared folder appears in the guest as "\\10.0.2.4\qemu".
   desc "SMB/CIFS file, print, and login server for UNIX"
   homepage "https://www.samba.org/"
-  url "https://download.samba.org/pub/samba/stable/samba-4.25.2.tar.gz"
-  sha256 "d9b01dace5cadbc39f103eec4def471edce9af6c84f5ade95ecf47ddf0509f26"
+  url "https://download.samba.org/pub/samba/stable/samba-4.25.3.tar.gz"
+  sha256 "c16093f019b82c36b18e261d7719e6ccb3a9cbe4c86da3c94f2474f7629f0f34"
   license "GPL-3.0-or-later"
   compatibility_version 2
 
@@ -15,8 +15,12 @@ class Samba < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 sequoia: "e24cea9f90be0335113f020ad7480116de94e33b4b8a296b390994d11cbe640c"
+    manifest_sha256 "01951e536a999bb05b26b2a95b6602e4a7d00c78710e9def566a9930e0b2b0a6"
+    sha256 arm64_golden_gate: "e7b9d46dc1dedd7d3455844397ca5059ffbd2fe58277381ea4a594fdd3769d3f"
+    sha256 arm64_tahoe:       "13b000a417a98101c116e3dedb825b7a88280eda6c7e0dcb17550fcd05628bb3"
+    sha256 arm64_sequoia:     "3d47d904e941362f9d486b8af24423fd1992f165859fa8cc5bb024195489c6eb"
+    sha256 arm64_linux:       "3d4455bbb396763746ad24a3c3b2c98f256c84962aad63d986cbec1184831ef4"
+    sha256 x86_64_linux:      "ab2378cd560f874e46e495471ec99ca1c7b140efffdbe6c493dfe41e78093c14"
   end
 
   depends_on "bison" => :build

@@ -12,6 +12,8 @@ class Neatvi < Formula
     sha256 cellar: :any_skip_relocation, sequoia: "1f749c124028b42256800b0d82b2259de3b5e7b20212f6fb997f644c2c98022c"
   end
 
+  deny_network_access!
+
   def install
     system "make"
     bin.install "vi" => "neatvi"

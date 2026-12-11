@@ -10,6 +10,8 @@ class Lout < Formula
     sha256 sequoia: "e318e86eb70f91a6c2ec896a91b329fcaf752a9e8a99fbb3d93a6031b629f59e"
   end
 
+  deny_network_access!
+
   def install
     bin.mkpath
     man1.mkpath

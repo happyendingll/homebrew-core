@@ -3,15 +3,19 @@ class Govulncheck < Formula
   homepage "https://github.com/golang/vuln"
   # git checkout needed for buildInfo support
   url "https://github.com/golang/vuln.git",
-      tag:      "v1.10.0",
-      revision: "ef4cb2f7cae47fe3e21fc596455f694951867b29"
+      tag:      "v1.11.0",
+      revision: "039e9e7ff8de846d324f0c5d818718b35cb10194"
   license "BSD-3-Clause"
   compatibility_version 1
   head "https://github.com/golang/vuln.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 cellar: :any_skip_relocation, sequoia: "3460e4927b230b024859badf849740c58cd70b2099c4b49d4efa982739d2c53c"
+    manifest_sha256 "a730a49495b6986fa343e7c913dceb9dddacbe735464b0904c8711858593f734"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "efca65d9aaa508dadae946680453dd60529436b3fab97043038c8f01ffeadb66"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "efca65d9aaa508dadae946680453dd60529436b3fab97043038c8f01ffeadb66"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "efca65d9aaa508dadae946680453dd60529436b3fab97043038c8f01ffeadb66"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "728861c42ab25d43ce60cefee99c856fd0dada3fae8b8d73d806b4ace6c70a32"
+    sha256 cellar: :any,                 x86_64_linux:      "bdde14baf1843b45a02d48d885e58c6c20340d688e66d9952275add63222cba9"
   end
 
   depends_on "go" => [:build, :test]

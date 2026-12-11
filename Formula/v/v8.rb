@@ -3,8 +3,8 @@ class V8 < Formula
   homepage "https://v8.dev/docs"
   # Track V8 version from Chrome stable: https://chromiumdash.appspot.com/releases?platform=Mac
   # Check `brew livecheck --resources v8` for any resource updates
-  url "https://github.com/v8/v8/archive/refs/tags/15.9.128.52.tar.gz"
-  sha256 "17183c0a0c9a013bdd4218441a870864d14a2b609468d91c82e0a8be5d13e65f"
+  url "https://github.com/v8/v8/archive/refs/tags/16.0.141.13.tar.gz"
+  sha256 "d8ff721bdb1cdcbadc06f9e728c722273dd5839eebae3dedd9861f6c4d52fafc"
   license "BSD-3-Clause"
 
   livecheck do
@@ -24,8 +24,12 @@ class V8 < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any, sequoia: "b0766d6f21daed5c24692a3c429dc1a89204511865e459b190aec68dc13c22b3"
+    manifest_sha256 "dcc9919aee33b1bf6af81c9561bf8780125f4a4e1fb00c323332ccafec2125e6"
+    sha256 cellar: :any, arm64_golden_gate: "ff0ff6d8dbf159baeac27a216d2a4cb88e2648586e44cdcbf37ce5373d7ae88f"
+    sha256 cellar: :any, arm64_tahoe:       "cc7da0f09ecdf71e607d204b3417168ddffd73e5e0de04bf2a884a6a6ac974c2"
+    sha256 cellar: :any, arm64_sequoia:     "ec221ddea5894749d25faa29a4812111d600d2508537c27dabb63841bcfb42d4"
+    sha256 cellar: :any, arm64_linux:       "98acc27be60d94ec174d1352e8f36ce2c0286f8827558099c262f5adfcb30617"
+    sha256 cellar: :any, x86_64_linux:      "df5e7af36028cc0ffb97fcb892e48cc317bb755c320f7fa9e2f0929a924ec22a"
   end
 
   depends_on "llvm" => :build
@@ -55,8 +59,8 @@ class V8 < Formula
   # e.g. for CIPD dependency gn: https://chromium.googlesource.com/v8/v8.git/+/refs/tags/<version>/DEPS#99
   resource "gn" do
     url "https://gn.googlesource.com/gn.git",
-        revision: "4df39f484f1f49f5c7f6264adc88d27811cb7b00"
-    version "4df39f484f1f49f5c7f6264adc88d27811cb7b00"
+        revision: "5471d5170db5af2d4254ee982a969a06a460aedb"
+    version "5471d5170db5af2d4254ee982a969a06a460aedb"
 
     livecheck do
       url "https://raw.githubusercontent.com/v8/v8/refs/tags/#{LATEST_VERSION}/DEPS"
@@ -66,8 +70,8 @@ class V8 < Formula
 
   resource "build" do
     url "https://chromium.googlesource.com/chromium/src/build.git",
-        revision: "af992619fc48cb7f698662654d15080a774b5bf1"
-    version "af992619fc48cb7f698662654d15080a774b5bf1"
+        revision: "0e7665318ab25500acb6694530da656387a5b9e8"
+    version "0e7665318ab25500acb6694530da656387a5b9e8"
 
     livecheck do
       url "https://raw.githubusercontent.com/v8/v8/refs/tags/#{LATEST_VERSION}/DEPS"
@@ -77,8 +81,8 @@ class V8 < Formula
 
   resource "buildtools" do
     url "https://chromium.googlesource.com/chromium/src/buildtools.git",
-        revision: "a9c58ac990557a29176bbaeef7577b196c38a950"
-    version "a9c58ac990557a29176bbaeef7577b196c38a950"
+        revision: "828c029ac3a096297bb43eab03549e904a5fe488"
+    version "828c029ac3a096297bb43eab03549e904a5fe488"
 
     livecheck do
       url "https://raw.githubusercontent.com/v8/v8/refs/tags/#{LATEST_VERSION}/DEPS"
@@ -88,8 +92,8 @@ class V8 < Formula
 
   resource "third_party/abseil-cpp" do
     url "https://chromium.googlesource.com/chromium/src/third_party/abseil-cpp.git",
-        revision: "d8ad4495323e7b20443e7129fcbfd7ee78282818"
-    version "d8ad4495323e7b20443e7129fcbfd7ee78282818"
+        revision: "0ae72b8d8f558a4e711d087951c107033ddfcc45"
+    version "0ae72b8d8f558a4e711d087951c107033ddfcc45"
 
     livecheck do
       url "https://raw.githubusercontent.com/v8/v8/refs/tags/#{LATEST_VERSION}/DEPS"
@@ -99,8 +103,8 @@ class V8 < Formula
 
   resource "third_party/boringssl/src" do
     url "https://boringssl.googlesource.com/boringssl.git",
-        revision: "5e1bfb45c353b2bb36bdf26b006ea8f5566c82d5"
-    version "5e1bfb45c353b2bb36bdf26b006ea8f5566c82d5"
+        revision: "a003590712db258f80de823b660ee788589c98cf"
+    version "a003590712db258f80de823b660ee788589c98cf"
 
     livecheck do
       url "https://raw.githubusercontent.com/v8/v8/refs/tags/#{LATEST_VERSION}/DEPS"
@@ -121,8 +125,8 @@ class V8 < Formula
 
   resource "third_party/fast_float/src" do
     url "https://chromium.googlesource.com/external/github.com/fastfloat/fast_float.git",
-        revision: "dbeabeeb3e6791cb96994c2a7a084c36e62ccfb2"
-    version "dbeabeeb3e6791cb96994c2a7a084c36e62ccfb2"
+        revision: "517e6b8e008341fc4ebf80cc709d8b51610a888e"
+    version "517e6b8e008341fc4ebf80cc709d8b51610a888e"
 
     livecheck do
       url "https://raw.githubusercontent.com/v8/v8/refs/tags/#{LATEST_VERSION}/DEPS"
@@ -143,8 +147,8 @@ class V8 < Formula
 
   resource "third_party/googletest/src" do
     url "https://chromium.googlesource.com/external/github.com/google/googletest.git",
-        revision: "6450691fd7d07ef932582206fbafb1a513927e08"
-    version "6450691fd7d07ef932582206fbafb1a513927e08"
+        revision: "29c6d63146d587e062217a5dfbbbaaedfab04f9e"
+    version "29c6d63146d587e062217a5dfbbbaaedfab04f9e"
 
     livecheck do
       url "https://raw.githubusercontent.com/v8/v8/refs/tags/#{LATEST_VERSION}/DEPS"
@@ -165,8 +169,8 @@ class V8 < Formula
 
   resource "third_party/icu" do
     url "https://chromium.googlesource.com/chromium/deps/icu.git",
-        revision: "b09986242cfb165b9111ade98be6b042ef973b86"
-    version "b09986242cfb165b9111ade98be6b042ef973b86"
+        revision: "d3c612f4414600bd06a68db89944df130b5bc248"
+    version "d3c612f4414600bd06a68db89944df130b5bc248"
 
     livecheck do
       url "https://raw.githubusercontent.com/v8/v8/refs/tags/#{LATEST_VERSION}/DEPS"
@@ -187,8 +191,8 @@ class V8 < Formula
 
   resource "third_party/llvm-libc/src" do
     url "https://chromium.googlesource.com/external/github.com/llvm/llvm-project/libc.git",
-        revision: "885e2a900ba002ef0ba7b4757da90b0f3aa309e8"
-    version "885e2a900ba002ef0ba7b4757da90b0f3aa309e8"
+        revision: "e729ea8b8892a6ad7274c685b5a20ac94a213d2f"
+    version "e729ea8b8892a6ad7274c685b5a20ac94a213d2f"
 
     livecheck do
       url "https://raw.githubusercontent.com/v8/v8/refs/tags/#{LATEST_VERSION}/DEPS"
@@ -209,8 +213,8 @@ class V8 < Formula
 
   resource "third_party/partition_alloc" do
     url "https://chromium.googlesource.com/chromium/src/base/allocator/partition_allocator.git",
-        revision: "cf4e6581d2404fdd11b903ca1e7c3e04e679751b"
-    version "cf4e6581d2404fdd11b903ca1e7c3e04e679751b"
+        revision: "808d505d06473f797f233cfbb3158939a3c52a3d"
+    version "808d505d06473f797f233cfbb3158939a3c52a3d"
 
     livecheck do
       url "https://raw.githubusercontent.com/v8/v8/refs/tags/#{LATEST_VERSION}/DEPS"
@@ -231,8 +235,8 @@ class V8 < Formula
 
   resource "third_party/zlib" do
     url "https://chromium.googlesource.com/chromium/src/third_party/zlib.git",
-        revision: "ec453dc9abac1ddf39ced752e72a7a80dcda1d91"
-    version "ec453dc9abac1ddf39ced752e72a7a80dcda1d91"
+        revision: "02826dbec8efeccfcd8960142c75fd704f0ddd03"
+    version "02826dbec8efeccfcd8960142c75fd704f0ddd03"
 
     livecheck do
       url "https://raw.githubusercontent.com/v8/v8/refs/tags/#{LATEST_VERSION}/DEPS"
@@ -249,6 +253,10 @@ class V8 < Formula
     # Remove when partition_alloc includes it.
     inreplace "third_party/partition_alloc/src/partition_alloc/internal_allocator_forward.h",
               "#include <new>\n", "#include <cstddef>\n#include <new>\n"
+
+    # `-fno-module-local-hints` is newer than the latest `llvm` release
+    # Remove when `llvm` includes https://github.com/llvm/llvm-project/pull/228074
+    inreplace "build/config/compiler/BUILD.gn", "cflags += [ \"-fno-module-local-hints\" ]", ""
 
     # Build gn from source and add it to the PATH
     cd "gn" do

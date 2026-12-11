@@ -18,6 +18,8 @@ class Ldid < Formula
 
   conflicts_with "ldid-procursus", because: "ldid-proucursus installs a conflicting ldid binary"
 
+  deny_network_access!
+
   def install
     ENV.append_to_cflags "-I."
     ENV.append "CXXFLAGS", "-std=c++11"

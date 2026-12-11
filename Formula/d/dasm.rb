@@ -11,6 +11,8 @@ class Dasm < Formula
     sha256 cellar: :any_skip_relocation, sequoia: "d1bf2f3275a646d220bf931c205168bb3b345832ebc5c7ad78cd57017b6c3586"
   end
 
+  deny_network_access!
+
   def install
     system "make"
     prefix.install "bin", "docs", "machines"

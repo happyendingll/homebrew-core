@@ -14,6 +14,8 @@ class IosDeploy < Formula
   depends_on xcode: :build
   depends_on :macos
 
+  deny_network_access!
+
   def install
     xcodebuild "-configuration", "Release",
                "SYMROOT=build",

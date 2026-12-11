@@ -1,8 +1,8 @@
 class Meilisearch < Formula
   desc "Ultra relevant, instant and typo-tolerant full-text search API"
   homepage "https://docs.meilisearch.com/"
-  url "https://github.com/meilisearch/meilisearch/archive/refs/tags/v1.60.0.tar.gz"
-  sha256 "52b76a01559f6fb518c6c7f8b37699e2958559cb8fbfd029c7dfb4f8d10e13b7"
+  url "https://github.com/meilisearch/meilisearch/archive/refs/tags/v1.60.1.tar.gz"
+  sha256 "fa241ec8da9530a0e76173ef7b7f69f721d9025d82ee091422f65997a47e25ce"
   license "MIT"
   head "https://github.com/meilisearch/meilisearch.git", branch: "main"
 
@@ -15,8 +15,12 @@ class Meilisearch < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any_skip_relocation, sequoia: "901934621eeb99122a637f20467cc198ca6764914225b2d0fccc070138872697"
+    manifest_sha256 "87817082d6928e6bf0dc04e88fb1d1bdede24e5ee62f24725f13f48ace85eb31"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "d5eacbef4a9c716d3b55ed265797947f867875e380a203a834d32c4109cec7aa"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "1804504e45c7b4c5361e526bc9ebbbe1377cce13defee3a96e2d36fcc33524f4"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "8f0b412bff00ecd30d4dcf36416d596dda9933a2bb5ed4f6f9a34e988ea93380"
+    sha256 cellar: :any,                 arm64_linux:       "12b8705e5e0cc20419012f70b69dc8b485e9a6937146a7fd7784adf994b450ac"
+    sha256 cellar: :any,                 x86_64_linux:      "43646e360ca18cb509a1bd340a295ce5ed51cecd75bf82a631e25f487fa368cd"
   end
 
   depends_on "rust" => :build

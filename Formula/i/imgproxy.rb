@@ -1,14 +1,18 @@
 class Imgproxy < Formula
   desc "Fast and secure server for resizing and converting remote images"
   homepage "https://imgproxy.net"
-  url "https://github.com/imgproxy/imgproxy/archive/refs/tags/v4.0.26.tar.gz"
-  sha256 "3775fdd5ecf41bd69b2acea6ce9eeecfca41ccb85318f091ee475a71be8310cd"
+  url "https://github.com/imgproxy/imgproxy/archive/refs/tags/v4.0.27.tar.gz"
+  sha256 "005f89f1dabec112c9ab4e9789fc51dc8f2d3e77525b695f6462cdc16ae64c72"
   license "Apache-2.0"
   head "https://github.com/imgproxy/imgproxy.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any, sequoia: "3bebac92c95049f3df427a173d80fc1c0a792e37f8133fc8d570b3c0903b20fb"
+    manifest_sha256 "d5aded637b5673decd800ac0648b5bcc90076e267628b57075c656aca1ea5c3b"
+    sha256 cellar: :any, arm64_golden_gate: "c7fe9d0852429847b76e43ae2fd38e2c80a1ce325f4e9e7da2003f0e29e50330"
+    sha256 cellar: :any, arm64_tahoe:       "b79450330804321c63a725e2129b6149198edbba7938b1cc5032013d9bf2f73f"
+    sha256 cellar: :any, arm64_sequoia:     "0cdeaf4bc194eda7141f397f8f7183646fd7a1218c5ec8462506770052e4e9ff"
+    sha256 cellar: :any, arm64_linux:       "96c748dcd741c734ecc84fc9a6f942297fd6385425d3d7e23896bcf91073cd08"
+    sha256 cellar: :any, x86_64_linux:      "3a667f333a8ed4f6d7f96bb51535bd1b6fd8fef616c8812669fca7714705d3fc"
   end
 
   depends_on "go" => :build
@@ -18,6 +22,14 @@ class Imgproxy < Formula
 
   on_macos do
     depends_on "gettext"
+  end
+
+  # Remove vips 7 compatible code
+  patch do
+    url "https://github.com/imgproxy/imgproxy/commit/1a48f4f6cc6e5667f7963a12431a990b1e16b9e8.patch?full_index=1"
+    sha256 "29b4e36d6e18c5105fcd5474cabf38967100bea3c47af327f5271406773dccab"
+    type :unofficial
+    resolves "https://github.com/imgproxy/imgproxy/pull/1755"
   end
 
   allow_network_access! :test

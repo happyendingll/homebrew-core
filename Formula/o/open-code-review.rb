@@ -1,14 +1,18 @@
 class OpenCodeReview < Formula
   desc "AI-powered code review tool with deterministic pipelines and an LLM agent"
   homepage "https://open-codereview.ai"
-  url "https://github.com/alibaba/open-code-review/archive/refs/tags/v1.14.10.tar.gz"
-  sha256 "b4e34c086d0212edf3c9f9f9e00fc7e2552ab3cbdd23d4760b30d0ea752d2482"
+  url "https://github.com/alibaba/open-code-review/archive/refs/tags/v1.14.11.tar.gz"
+  sha256 "005f0e772db3460d53c0c05148db9b4b7657457173d291432386bdc2ff428bc5"
   license "Apache-2.0"
   head "https://github.com/alibaba/open-code-review.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any_skip_relocation, sequoia: "6e5b83d4de8f3fae5a2eade5154b4417ef86ea706f21c16d14e216e8912bc412"
+    manifest_sha256 "330d2d09c7f6d90fd330596c6a784002d4b2038b1ee6b1c9ecd5be6bce47f0db"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "8234ae4bc0b8d0098ad7214e8266b2dcf2d984ed1806cc53712b91a556fb1ecd"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "8234ae4bc0b8d0098ad7214e8266b2dcf2d984ed1806cc53712b91a556fb1ecd"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "8234ae4bc0b8d0098ad7214e8266b2dcf2d984ed1806cc53712b91a556fb1ecd"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "a480122e6533ec08b9dd16f709015fa478f02d28b94dcf69b87661fb6ad498ca"
+    sha256 cellar: :any,                 x86_64_linux:      "c1215c0779894559ae598ef03eb73805d57566f660c122bc71ef57831aa023ce"
   end
 
   depends_on "go" => :build

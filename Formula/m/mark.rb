@@ -1,14 +1,18 @@
 class Mark < Formula
   desc "Sync your markdown files with Confluence pages"
   homepage "https://samizdat.dev"
-  url "https://github.com/kovetskiy/mark/archive/refs/tags/v17.4.0.tar.gz"
-  sha256 "5499f7950c2ff5523d7b492abd73a24714502178cb6e94352371e7d8a119c909"
+  url "https://github.com/kovetskiy/mark/archive/refs/tags/v17.5.0.tar.gz"
+  sha256 "15c782cd4f08a06a8c6eb1597caaebad17e59e83db428667f5053cb799596649"
   license "Apache-2.0"
   head "https://github.com/kovetskiy/mark.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "c32e801c37b8fd070e9c6f804b30adbc2a3fedd5cafb0ded8584375bbaa86f3a"
+    manifest_sha256 "88bcef26c1e7096596a994a9fc3bc4ce83f53212ff0bbf04ea189ab815cb3777"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "25c1e5c9263c9c7128b4c4a8fa37849c030f85132646a7a272382a6a7320fad0"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "25c1e5c9263c9c7128b4c4a8fa37849c030f85132646a7a272382a6a7320fad0"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "25c1e5c9263c9c7128b4c4a8fa37849c030f85132646a7a272382a6a7320fad0"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "35e989ee82a09b49d09848575ebd61e024dce4f5e8c473349d159ed9b380f0cb"
+    sha256 cellar: :any,                 x86_64_linux:      "d17e83a219070f25a0ce02e2dbd77c7f49dc3cf82de548076ccaef55f2a78bdb"
   end
 
   depends_on "go" => :build

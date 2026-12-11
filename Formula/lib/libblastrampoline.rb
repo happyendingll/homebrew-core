@@ -17,6 +17,8 @@ class Libblastrampoline < Formula
 
   depends_on "openblas64" => :test
 
+  deny_network_access!
+
   def install
     system "make", "-C", "src", "install", "prefix=#{prefix}"
     (pkgshare/"test").install "test/dgemm_test/dgemm_test.c"
