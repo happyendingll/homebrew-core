@@ -12,12 +12,8 @@ class Gascity < Formula
   end
 
   bottle do
-    manifest_sha256 "806f8d4bb21c356cc401930b91f652b99a388ee7ff93fed45602f45fef1bde5b"
-    sha256                               arm64_golden_gate: "5d78ac656f6778d6046b2ca38edee1bace5280a26dae50e3b746874763784510"
-    sha256                               arm64_tahoe:       "7b13f6cdb82fa4e571baec0a63d442ffbfb935dfed7fc773c0f24377e215299f"
-    sha256                               arm64_sequoia:     "71f5014c17d12989433a543bc6e3152dce1bcc6a8f12e16a564bd761b859b596"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "dc115a81a967230586227a20b0221ff066f1337f32872c8d45681acba9d5652c"
-    sha256 cellar: :any,                 x86_64_linux:      "c7850eb3fd5f93f9da37c19fecc6df22382e1292465d283ee0435178f9effed0"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "7b3ea43bdab3e97d93f6f58666c4485f2fc0355750a057723e29172f009bd02b"
   end
 
   depends_on "go" => :build
