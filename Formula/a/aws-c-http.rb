@@ -7,12 +7,8 @@ class AwsCHttp < Formula
   compatibility_version 5
 
   bottle do
-    manifest_sha256 "2237f38542d9b150ee7648ef09fd4cf00e2b979c1c33e1c90f5a4268067095ef"
-    sha256 cellar: :any, arm64_golden_gate: "3de34aaeee37b60e1badc303656ba44ff02911b2242a3137363da763aa20a8a1"
-    sha256 cellar: :any, arm64_tahoe:       "befd715f01d9a2f136dbc4505803ec7aec3803d1f00124b0e7f39b2af13163da"
-    sha256 cellar: :any, arm64_sequoia:     "9c515e3b8b034458b79ab70806024e6c61f9f231c3970a9f3f700c1a65602e25"
-    sha256 cellar: :any, arm64_linux:       "91d502d3e07a748dde08b0df19fd0de6d8bd540d619dcc8e8a0c4c5e28579c69"
-    sha256 cellar: :any, x86_64_linux:      "212bdaccb5fa0b566e3c2ba546f2e7f93aa398c4494137f65a26b2cc515c95bb"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "3825bb4f2ee50bdfc064f1635e0a7944db7876b47f961d7edcb99a5820ddeb76"
   end
 
   depends_on "cmake" => :build
