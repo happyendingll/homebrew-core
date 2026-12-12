@@ -6,12 +6,8 @@ class Watch < Formula
   license all_of: ["GPL-2.0-or-later", "LGPL-2.1-or-later"]
 
   bottle do
-    manifest_sha256 "5b0b3e9970d9508df19c0ab0f62ccc5f1655061b16fbeeb1702524c444a2cb0d"
-    sha256 cellar: :any, arm64_golden_gate: "f2715650fc1cfd0edb19061f1965c7a4c389dd1f1fd948601423c8cf34c99663"
-    sha256 cellar: :any, arm64_tahoe:       "18fef2a916c9cf7d57e586856dae528e06e2d7db61a577efc244dc17cad05345"
-    sha256 cellar: :any, arm64_sequoia:     "96154dc77c6854dcfe2c9c038252c0960455c1d0d0bbbb0ae93879a7d5033dec"
-    sha256 cellar: :any, arm64_linux:       "2e4eefd34409d902d7a7e48afa82b5356a905d16f79319df66c639a967ca12f1"
-    sha256 cellar: :any, x86_64_linux:      "0a3eb21fdb7a0aca5c04519cde19a4a4975806ea57919d6f15a45ad63a8cd1da"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any, sequoia: "52ec674ae1c8552dd45f47a90e61894a6a5d94a0d0df6ff2d7480ba51fa6ed59"
   end
 
   head do

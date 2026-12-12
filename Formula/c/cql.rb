@@ -7,12 +7,8 @@ class Cql < Formula
   head "https://github.com/CovenantSQL/CovenantSQL.git", branch: "develop"
 
   bottle do
-    manifest_sha256 "348ef8e2647df8a9b24d337ba1f7dd9ddf81effc7300156cb08018c86c993089"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "e9b1b7c614dfda0c4a5285ec6ce6656cf17e88595cc438b39ebd3c94dce5cb4a"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "73fc3fc21962bd1970ae09e6479e2da757660a592fc484c3ddca59d29d4b0415"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "2a40b9012c834f1009b4a44d556873fdb8890889c8a94c913e21c8856ca78c61"
-    sha256 cellar: :any,                 arm64_linux:       "74f2952d70ae81c526722ce33eac9c19cb803cfb82ba8c2455a0619163c13275"
-    sha256 cellar: :any,                 x86_64_linux:      "475d278a60e18805276d4d20b4a597fcd24c30fc050cc5e3a8c8e5feffeba0ae"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any_skip_relocation, sequoia: "06902f75c9788c73636ac69dc7bf23beb1d0f489addfe41cbc9c8e62ff38f309"
   end
 
   depends_on "go" => :build

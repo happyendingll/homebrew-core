@@ -7,12 +7,8 @@ class Mmark < Formula
   head "https://github.com/mmarkdown/mmark.git", branch: "master"
 
   bottle do
-    manifest_sha256 "8f4e807a3da6c91505bd3fcbd28286866f35c963a352483d16d7a2a226be1e78"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "b72eefdad11215e2e8f7f8c79cf58add42386a6d4a34ca73d93d306bf4826e7d"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "b72eefdad11215e2e8f7f8c79cf58add42386a6d4a34ca73d93d306bf4826e7d"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "b72eefdad11215e2e8f7f8c79cf58add42386a6d4a34ca73d93d306bf4826e7d"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "283b99d946a7b46e0a984bd998df54421fc8fb43eb7d552209e2dae233ef127c"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "8d5459ddfa85ee7222df962148cb6707ba3dd07947ec617c7d0da83aa918f442"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any_skip_relocation, sequoia: "27d3cb549ee4481de1269e7405a0d8a6d9601510b29745d73ec3418cb181ce67"
   end
 
   depends_on "go" => :build

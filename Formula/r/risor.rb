@@ -12,12 +12,8 @@ class Risor < Formula
   end
 
   bottle do
-    manifest_sha256 "52b6755bd9d0ad67dab39cfb912475bfef0254e7608f1e37c590309314069d78"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "9ac9a7f61b0cc2953d6e756938dd47f8b402b662306a766e4e970123a5d47715"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "9ac9a7f61b0cc2953d6e756938dd47f8b402b662306a766e4e970123a5d47715"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "9ac9a7f61b0cc2953d6e756938dd47f8b402b662306a766e4e970123a5d47715"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "8516f6a6ea5fd9ff3535cabb43cbe1731a39d5f669a13997c6beab50ba5d4ce6"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "0c55038219de0ab8511b079cc6096679572f5ce35f8d65924e4fd9730a182f3e"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any_skip_relocation, sequoia: "1e45919e1b619305584cb9f6e96a8c62520136ec5155ed984a099de55f554921"
   end
 
   depends_on "go" => :build

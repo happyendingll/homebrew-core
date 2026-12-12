@@ -12,12 +12,8 @@ class Crossplane < Formula
   end
 
   bottle do
-    manifest_sha256 "28ca6d6b48c42bde95f38fd0c044dc1ea5a0f5a3221e09f8cc8b440d5708d5ee"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "60d16367267af233987cda679d07fa83d94cea41ed8a2055a24d567c1b1a888b"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "ce0ce2709f2da31da26fa7ba11f15721fe95992d442c7b49a1781c99298c23e4"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "010f70ed4b91d6e79477e838369fa1aacde5cb05fd85a46bf98bc93a74c6e33a"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "54e438be74ae1c31c8821697a817d0801c6eaec92ec73ec0b5c1f43d5111d332"
-    sha256 cellar: :any,                 x86_64_linux:      "3fd8119280f7026170491a476cae4637bc002298c3d849df94455a1a49a96219"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any_skip_relocation, sequoia: "b3b563eb46e246a3af1fe938c81fb36990089f29fc617f69213b36efd565b4e8"
   end
 
   depends_on "go" => :build
