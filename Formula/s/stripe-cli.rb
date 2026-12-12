@@ -1,8 +1,8 @@
 class StripeCli < Formula
   desc "Command-line tool for Stripe"
   homepage "https://docs.stripe.com/stripe-cli"
-  url "https://github.com/stripe/stripe-cli/archive/refs/tags/v1.56.2.tar.gz"
-  sha256 "baf3a6b3e6d12ed3092aaa6c80b14c885c897e977bb9c48f6a552e0d886f2496"
+  url "https://github.com/stripe/stripe-cli/archive/refs/tags/v1.56.3.tar.gz"
+  sha256 "4409bd2099d19d976482c2d2c457bbf27c6d7408919e1cf32d186525fa4c78aa"
   license "Apache-2.0"
 
   # Upstream creates releases as pre-releases before promoting them
@@ -12,8 +12,12 @@ class StripeCli < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any_skip_relocation, sequoia: "a0a7d516bfad021e1b949af489a645e948306d606e5fc02460b2e92fe421b99c"
+    manifest_sha256 "50b6c143a20b269ef5a4db324e43fc7a4970c81ea84f9891ea5d2e8491094e1e"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "d3e767bf29b9193ed8532d3ee652f91fde9589c33c6eb659f6fa0846db526f4a"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "d3e767bf29b9193ed8532d3ee652f91fde9589c33c6eb659f6fa0846db526f4a"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "d3e767bf29b9193ed8532d3ee652f91fde9589c33c6eb659f6fa0846db526f4a"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "736910eadbee4c1b74dfcdac2eb4c9c951dda7bb3d36c8bb260de1f5b68db11b"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "298e85919358e7178c43e73f2241bac5f05d31bd27a8c415c8e7f3327dd7f66f"
   end
 
   depends_on "go" => :build

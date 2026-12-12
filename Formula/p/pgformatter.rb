@@ -10,6 +10,8 @@ class Pgformatter < Formula
     sha256 cellar: :any_skip_relocation, sequoia: "65343bb013f2d7a00e9dab542e082fadb1792c8d310af91f4b8abfe4799bb48f"
   end
 
+  deny_network_access!
+
   def install
     system "perl", "Makefile.PL", "DESTDIR=.", "MAN1EXT=1"
     system "make", "install"

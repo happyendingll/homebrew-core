@@ -1,8 +1,8 @@
 class Jcode < Formula
   desc "AI coding agent harness for the terminal"
   homepage "https://jcode.sh"
-  url "https://github.com/1jehuang/jcode/archive/refs/tags/v1.5.0.tar.gz"
-  sha256 "909a76ba068a4f19795e9b509efa3eff0d61a0b8d37b50192a5b0f616179a8ba"
+  url "https://github.com/1jehuang/jcode/archive/refs/tags/v1.6.1.tar.gz"
+  sha256 "594329081e75dc42a91dd7f8185243f0151aecde9728e0dd05126e019b837782"
   license "MIT"
 
   # There can be a notable gap between when a version is tagged and a
@@ -14,8 +14,12 @@ class Jcode < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any_skip_relocation, sequoia: "3660992a19ebfc7f9912acc0fbf19639d779a404acf1f497ac420d2182927b70"
+    manifest_sha256 "804d2c1497dfaec3caf55f037699c4755ff0d9c970576aecaadfca52efe36af6"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "e0bf2c30998348596116756bc2550c2ffc3d6a2215d580a048a450cc54a4ceca"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "f1bf6e1a75ea4d63e1a937fce81a6713572824d277bcd8421f4a12d762590429"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "40e0d637dc7811c59e7ee233e9fdeb06f2709256912b4a7715f5eadc41cb1501"
+    sha256 cellar: :any,                 arm64_linux:       "169121941aa46a71a9966421b4a5bf8bf512d024935ae2e933c3fd2be83b45c2"
+    sha256 cellar: :any,                 x86_64_linux:      "8a50843f3061ceac5c9d8f42fd7a1901411e00b1dff65ef0c8dab8f5fbc6287f"
   end
 
   depends_on "cmake" => :build

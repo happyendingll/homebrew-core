@@ -1,13 +1,17 @@
 class Pgstream < Formula
   desc "PostgreSQL replication with DDL changes"
   homepage "https://github.com/xataio/pgstream"
-  url "https://github.com/xataio/pgstream/archive/refs/tags/v1.6.0.tar.gz"
-  sha256 "4b9cf2c14d4f448b265bddf259da1ae79da58099e8257670bd47f7d225a821dd"
+  url "https://github.com/xataio/pgstream/archive/refs/tags/v1.7.0.tar.gz"
+  sha256 "56a294ecc508d0eb708b99ac984580575871a504785d777b3f04c4c044dd0bea"
   license "Apache-2.0"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-5"
-    sha256 cellar: :any_skip_relocation, sequoia: "3172a81a31fde0928c2bb7d2f8fe6a39d9c7dc9aecf695c4f50cc66bdafc43df"
+    manifest_sha256 "13d967eee64d8ffb39e867b1b8e2a3b62ff54586bf9615b84e9db3023e611d3b"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "31eb970c2f7fdfb70ae915ced40a8129412d0900b4c47a3ffd4775fcf411ca40"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "d9cb075b6a4d13864561d7e34a749a070493dec75eaa94a0865bcfe820e485eb"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "9439ffc9f47cf71e38034c8cb8b9e620ab1d84cfe38a2a8f37f215b00f05317a"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "d3096a0a3db819949ece2735f3176e5c237f0d80482793b9a7a79d354c082eba"
+    sha256 cellar: :any,                 x86_64_linux:      "ade245c2ad8d7a8ff64cc743997a18da16a2ab94c4cf9e401ccbb228ddf8ec8c"
   end
 
   depends_on "go" => :build

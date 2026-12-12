@@ -1,8 +1,8 @@
 class Azurehound < Formula
   desc "Azure Data Exporter for BloodHound"
   homepage "https://github.com/SpecterOps/AzureHound"
-  url "https://github.com/SpecterOps/AzureHound/archive/refs/tags/v3.1.5.tar.gz"
-  sha256 "aa6edfd93acc78a2ec3ea0b26b425af457a24f7bcc6650ed00753fbbdbfeac6d"
+  url "https://github.com/SpecterOps/AzureHound/archive/refs/tags/v3.1.6.tar.gz"
+  sha256 "a0636f2d29d972c8c0558dfcbea3f0175d28cf58909a6c49c42e1be7ca8ee035"
   license "GPL-3.0-or-later"
   head "https://github.com/SpecterOps/AzureHound.git", branch: "main"
 
@@ -12,8 +12,12 @@ class Azurehound < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any_skip_relocation, sequoia: "819840c41768c84be776e461a240d9b1005fe55b0b4a7d12f85e63374758a7a3"
+    manifest_sha256 "f5f9473979387b35c6b3ba308595196f4484237d626806a682a094896adbf553"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "c2da6c499765bc0d83eb4fcfd16d66071bc4681a7234f6b727e4714e4c3de3c7"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "c2da6c499765bc0d83eb4fcfd16d66071bc4681a7234f6b727e4714e4c3de3c7"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "c2da6c499765bc0d83eb4fcfd16d66071bc4681a7234f6b727e4714e4c3de3c7"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "4144e04e44517a56c9f3aa0a7568acafd1836bbae4d9ad809d57133b5353a381"
+    sha256 cellar: :any,                 x86_64_linux:      "df7d6aa0a464d14493afa0381a2dfc2b8525b0cf61ed8d1520fcbacfecf39041"
   end
 
   depends_on "go" => :build

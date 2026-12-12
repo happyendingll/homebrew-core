@@ -1,8 +1,8 @@
 class Ncmpc < Formula
   desc "Curses Music Player Daemon (MPD) client"
   homepage "https://www.musicpd.org/clients/ncmpc/"
-  url "https://www.musicpd.org/download/ncmpc/0/ncmpc-0.55.tar.xz"
-  sha256 "9b332932306e210f28b27f65b368a1ebf9270410c2ea9ac0d620d46f2a5379a8"
+  url "https://www.musicpd.org/download/ncmpc/0/ncmpc-0.56.tar.xz"
+  sha256 "89e5b4171bf7538bbbc9de1a610b6f418786d0be5673730fc00da4d86ace5719"
   license "GPL-2.0-or-later"
 
   livecheck do
@@ -11,8 +11,12 @@ class Ncmpc < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
-    sha256 sequoia: "1408d0385a44d4cc5f473e830935dca7aa25f9c52fedbf0af877538125c71569"
+    manifest_sha256 "223abf8630f08f940a354c1efda3f3521d6648abc9bc28294986567ee70919c1"
+    sha256 arm64_golden_gate: "efe4a472f0f51e795ac2ff1f86ba62b62e590c3d47e56d42c4895f968ee04cfa"
+    sha256 arm64_tahoe:       "50b9f4b0b12089c7dc3748ee851f11838b820b58739df8a7d701ea1511e93b9b"
+    sha256 arm64_sequoia:     "4a1ae0878220803b30bff6fd84299894aea62b57c518c23fc67c17d13aefca7f"
+    sha256 arm64_linux:       "fde26a9338adc56255f6871ebab1dd32b4d1dc8d9940e90d769eca858fdd7a94"
+    sha256 x86_64_linux:      "57fa60e4b0c0aa6057b69bac23edf45baaa1f296df86850ca174a803db35ebfd"
   end
 
   depends_on "boost" => :build

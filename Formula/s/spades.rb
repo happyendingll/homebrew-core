@@ -25,6 +25,8 @@ class Spades < Formula
     depends_on "libomp"
   end
 
+  deny_network_access!
+
   def install
     system "cmake", "-S", "src", "-B", "build", *std_cmake_args
     # Build bundled zlib-ng with runtime detection

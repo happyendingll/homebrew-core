@@ -2,8 +2,8 @@ class Flyctl < Formula
   desc "Command-line tools for fly.io services"
   homepage "https://fly.io"
   url "https://github.com/superfly/flyctl.git",
-      tag:      "v0.5.31",
-      revision: "8b9ce3f0574b86f966db9c26d8dcc279baf45734"
+      tag:      "v0.5.32",
+      revision: "a7aa7739e5f691e5b5d5021c05a340e072b5f53a"
   license "Apache-2.0"
   head "https://github.com/superfly/flyctl.git", branch: "master"
 
@@ -18,8 +18,12 @@ class Flyctl < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any_skip_relocation, sequoia: "a83b38a11cc19a3006ada65d7de8e30aa940c16760dbc3a19af5c68f7a8a5367"
+    manifest_sha256 "1f04ed221a6ef958a56228f9110b76639cf4cbcde991633ae027665356e7885e"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "e95e9cbecd34ae58fcda37873953a801a262101f6305df3d8696e2eb87d4a7e8"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "e95e9cbecd34ae58fcda37873953a801a262101f6305df3d8696e2eb87d4a7e8"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "e95e9cbecd34ae58fcda37873953a801a262101f6305df3d8696e2eb87d4a7e8"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "6f6c314ff75fde2b89737bff05119ae081b461da33ce651f9528a0409cf9e914"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "395eb02ab1bd46e531754d41d952cc4809fcf046f98638302c6e859857652677"
   end
 
   depends_on "go" => :build

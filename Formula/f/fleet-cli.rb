@@ -1,8 +1,8 @@
 class FleetCli < Formula
   desc "Manage large fleets of Kubernetes clusters"
   homepage "https://fleet.rancher.io/"
-  url "https://github.com/rancher/fleet/archive/refs/tags/v0.17.0.tar.gz"
-  sha256 "584631ac15d92f89f4791bbd47306a16812e89ae6901b069a6a0a1151812931a"
+  url "https://github.com/rancher/fleet/archive/refs/tags/v0.17.1.tar.gz"
+  sha256 "e748cef4fb71628978923e538ee5ab93095521c3fb1c5ada80bbb1850a94cbab"
   license "Apache-2.0"
   head "https://github.com/rancher/fleet.git", branch: "main"
 
@@ -12,8 +12,12 @@ class FleetCli < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 cellar: :any_skip_relocation, sequoia: "2b3e0409f7976012f7bcb955922350be94444bddbf1b25914b4edfe7425a1d4f"
+    manifest_sha256 "ca475fa1a4b5d4367afd9053c62f4b332f64abf0f5446697470ecd9b00668aac"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "18f123652d7fcf4ea69f1dfb590a1e325421b2077bf9a030436febb931ed6b4a"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "9f97a92c2faa06f7936eb3b11f63cae1515478e3715741a65ab7dbc5685d3733"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "64a4693581272ca90a7328029559c8182bfc9b914a8a354086cb3d4ca68fb108"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "dbd636a29c6b7e45ad33b7b130ffc16e727afe165b68e94c61ab634d1920d7fe"
+    sha256 cellar: :any,                 x86_64_linux:      "ac31ac6d44005d38f8409550bf1badd25a111a993810bb4fdfa01ec0997fb158"
   end
 
   depends_on "go" => :build

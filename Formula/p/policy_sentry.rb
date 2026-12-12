@@ -87,6 +87,8 @@ class PolicySentry < Formula
              "CVE-2026-120505", "CVE-2026-120506"
   end
 
+  allow_network_access! :build
+
   def install
     virtualenv_install_with_resources
 

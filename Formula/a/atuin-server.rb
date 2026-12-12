@@ -1,14 +1,18 @@
 class AtuinServer < Formula
   desc "Sync server for atuin - Improved shell history for zsh, bash, fish and nushell"
   homepage "https://atuin.sh"
-  url "https://github.com/atuinsh/atuin/releases/download/v18.27.0/source.tar.gz"
-  sha256 "651c85e071d5cb0c49ec30b2b52b79b166a7d3e7d1693662fadd16ad9ada913a"
+  url "https://github.com/atuinsh/atuin/releases/download/v18.28.0/source.tar.gz"
+  sha256 "9201f05bc30f50f63600d45eb745809b078a04d1b162bcc5145391d40b01d00e"
   license "MIT"
   head "https://github.com/atuinsh/atuin.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any_skip_relocation, sequoia: "37932daed305f6f028a4121866f1fdc8e26b21c767ad44f196455eddefa60e77"
+    manifest_sha256 "4f45f3160ecc1e3b6fd1ab6e146333779d073fb7fadc105c802412b0c35bbf0f"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "929c6f913ec1b7d35598878de787f1154ccd3e4bd2efbcb37b3a3c2aac70bc06"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "9d8cf746bd5ccd3ba325b0e64db8305fe5441cf6171d87084994f829eeffc5d9"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "6376fe0858847d31cb604818b811658f2af8b0f04b752981fcff434dada97af2"
+    sha256 cellar: :any,                 arm64_linux:       "98efed3e2337c4ea188260b4c5987f0099d178953eb237c14475b7ec863c211e"
+    sha256 cellar: :any,                 x86_64_linux:      "a7defb6c65bdad050a2ceb0571ec2613730ffb530846187e626d3bfb7a796cc1"
   end
 
   depends_on "pkgconf" => :build

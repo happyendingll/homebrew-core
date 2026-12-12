@@ -1,14 +1,18 @@
 class Dasel < Formula
   desc "JSON, YAML, TOML, XML, and CSV query and modification tool"
   homepage "https://daseldocs.tomwright.me"
-  url "https://github.com/TomWright/dasel/archive/refs/tags/v3.12.0.tar.gz"
-  sha256 "1564a6a5b7c8c83a25ba9b54a6f2785de9f082f8e3e56beb581dfbb1573fc63a"
+  url "https://github.com/TomWright/dasel/archive/refs/tags/v3.12.1.tar.gz"
+  sha256 "3f0357137f49afa6239a153082491042f8b196023b6c726bd496f7f45ce62402"
   license "MIT"
   head "https://github.com/TomWright/dasel.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
-    sha256 cellar: :any_skip_relocation, sequoia: "06c4edad7166343e35087a74236c0f9d3e9aac29e3d9e23c2485e2ba60f4812f"
+    manifest_sha256 "9579ca1b8488d0481b8d5a188d6c1a248880b5b01c043d265f40ca47b79710a1"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "36d38d28c6b8877c02aa405a9012896708cb60f54a3f9cba998d34b76a39dcb3"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "36d38d28c6b8877c02aa405a9012896708cb60f54a3f9cba998d34b76a39dcb3"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "36d38d28c6b8877c02aa405a9012896708cb60f54a3f9cba998d34b76a39dcb3"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "f74b902d846714cb496e42976e4c00834be2f0b4994c77ca262ec07f6ed679e9"
+    sha256 cellar: :any,                 x86_64_linux:      "6fafd359ac8a1410c9c33d55bbc156c4b07a7220df3e15e2a0be5471f8e9a728"
   end
 
   depends_on "go" => :build

@@ -1,8 +1,8 @@
 class Scrcpy < Formula
   desc "Display and control your Android device"
   homepage "https://github.com/Genymobile/scrcpy"
-  url "https://github.com/Genymobile/scrcpy/archive/refs/tags/v5.0.1.tar.gz"
-  sha256 "a24b996ac23d0f674d3237c00b39a97829d8acbe9e1657a6c216fd51ea488ee5"
+  url "https://github.com/Genymobile/scrcpy/archive/refs/tags/v5.1.tar.gz"
+  sha256 "af919613f5676cd5310e5b0a4a9bbf58f8f34dd35ff34f00d3ba5f2d93958763"
   license "Apache-2.0"
 
   livecheck do
@@ -12,8 +12,12 @@ class Scrcpy < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-2"
-    sha256 sequoia: "fbb685f273f1f78e33fffb83c99fc6a46eef89cdee61f43b69f511f81ad3ef22"
+    manifest_sha256 "ca3db2f53fbcab183c0c00f216b83ded75693c2f34570a9c260e5d454c5793eb"
+    sha256 arm64_golden_gate: "11fde7cc674228370d6ef881a5d6aedb49ed788c0b4cb0b924cdca98382788d9"
+    sha256 arm64_tahoe:       "a149d1d97d12a769f3ba9c6c0a65dfdd8db3b389592f2a6da3476666784aca07"
+    sha256 arm64_sequoia:     "356074472e268e6296952c1029910e06ec90f43870315ace56f2fefe48bd4ffa"
+    sha256 arm64_linux:       "90d6d1ae7198b1c88a73079ba352442fa9e795ff079028554a1ec4e840e678e7"
+    sha256 x86_64_linux:      "2fbd95f8d74635d9e723c37b3183a92b461e09e0091247ae6139b27391156c75"
   end
 
   depends_on "meson" => :build
@@ -28,8 +32,8 @@ class Scrcpy < Formula
   end
 
   resource "prebuilt-server" do
-    url "https://github.com/Genymobile/scrcpy/releases/download/v5.0.1/scrcpy-server-v5.0.1", using: :nounzip
-    sha256 "764eb6f79811d5211fe9df341120882ba9994c7a61b897d7bf3fb662e53bc536"
+    url "https://github.com/Genymobile/scrcpy/releases/download/v5.1/scrcpy-server-v5.1", using: :nounzip
+    sha256 "7adb82c9634e015df3b34d7eef44a2a0fde4cd2a5d302a886e438e47f15c1739"
 
     livecheck do
       formula :parent

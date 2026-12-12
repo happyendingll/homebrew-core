@@ -11,6 +11,8 @@ class Pgbadger < Formula
     sha256 cellar: :any_skip_relocation, sequoia: "bdc8def8000ce6cd017fe46325a4160b08fc57b31a295ac10de92ad33d06bcd5"
   end
 
+  deny_network_access!
+
   def install
     system "perl", "Makefile.PL", "DESTDIR=#{buildpath}"
     system "make"

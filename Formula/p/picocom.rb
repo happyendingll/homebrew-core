@@ -12,6 +12,8 @@ class Picocom < Formula
 
   depends_on "go-md2man" => :build
 
+  deny_network_access!
+
   def install
     system "make", "all", "doc"
     bin.install "picocom"

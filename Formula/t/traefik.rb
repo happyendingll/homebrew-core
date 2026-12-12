@@ -1,8 +1,8 @@
 class Traefik < Formula
   desc "Modern reverse proxy"
   homepage "https://traefik.io/"
-  url "https://github.com/traefik/traefik/releases/download/v3.8.1/traefik-v3.8.1.src.tar.gz"
-  sha256 "1643f6e1443c72b920b2e1860d7d07d811a80cddd3a2c9b5789e40753fe98478"
+  url "https://github.com/traefik/traefik/releases/download/v3.8.2/traefik-v3.8.2.src.tar.gz"
+  sha256 "279b51c2a98afc5eb2abf25809e23b061d879ee93b74c606ea5f9bb262d9f4ad"
   license "MIT"
   head "https://github.com/traefik/traefik.git", branch: "master"
 
@@ -12,8 +12,12 @@ class Traefik < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any_skip_relocation, sequoia: "94699845bdaefa72f6d84624ad8b5a93fa3e91fa70549ee8a0aaa5593799e7d5"
+    manifest_sha256 "ab5cfca9fb89ac8013417053a51ac4b98662f4955e3a3b41f69da728d10a943c"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "d774b46475085610e502f127f51e63f60518ef4af69f2d6f6f65cf64daf552b6"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "f008d903f417ce5350a03b1a7bcf53a17ec16e4bf8239e266dc8e723c6596991"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "08fbd2cb803b199d89e7b72f1765095a294cce6b7240d71dfa849242e986829b"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "af624917dfd967cffa9b602e0c30855391a4cf6e316c8ba37daa50ab2359fc7c"
+    sha256 cellar: :any,                 x86_64_linux:      "de3402ecf44572abed4cbc97b4f517022d6e439b6cc3e327baf55fa570f2de0a"
   end
 
   depends_on "corepack" => :build

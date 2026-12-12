@@ -21,6 +21,8 @@ class QtPostgresql < Formula
   depends_on "libpq"
   depends_on "qtbase"
 
+  deny_network_access!
+
   def install
     args = %W[
       -DCMAKE_STAGING_PREFIX=#{prefix}

@@ -1,8 +1,8 @@
 class C2patool < Formula
   desc "CLI for working with C2PA manifests and media assets"
   homepage "https://contentauthenticity.org"
-  url "https://github.com/contentauth/c2patool/archive/refs/tags/v0.29.0.tar.gz"
-  sha256 "e63fd122be91ea8c8cc99caa1471e86f06efa59d0e0e3e0ebb6f19483a1e977d"
+  url "https://github.com/contentauth/c2patool/archive/refs/tags/v0.29.1.tar.gz"
+  sha256 "8e84ba35f3c51bc76afcdaab136b5c5bddea08fc950cd1d0eb7af8e05e0dfc41"
   license any_of: ["Apache-2.0", "MIT"]
   head "https://github.com/contentauth/c2patool.git", branch: "main"
 
@@ -12,8 +12,12 @@ class C2patool < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 cellar: :any, sequoia: "6d1d419333131945c36ffd0bf112eabb4e30852c033b7116749f2e3c99b26f39"
+    manifest_sha256 "8727ee96a1e074497ee9580e8205765e217fc873f1ed02ac1d6c91dbca96e3ad"
+    sha256 cellar: :any, arm64_golden_gate: "77e32b5a740b0e3d1c96539ed85c566729f72e649496029c8718cfab1a1a42c5"
+    sha256 cellar: :any, arm64_tahoe:       "cb1c0a0737386513a0b897939940d04859211d4a9f2da2effeabd0edd55c33de"
+    sha256 cellar: :any, arm64_sequoia:     "7f5437196eedaf1fadcf95d3c779efebdf7bfa11095885b05dba39426b09ca0e"
+    sha256 cellar: :any, arm64_linux:       "fcb0c7268265f5a7aeb95f1b7a2cb96d31fdf07afff1a175b71f91b44ce469e5"
+    sha256 cellar: :any, x86_64_linux:      "36d3faeb0c2d1c543e31340878bd22691001bb5ed5e13b746fba4077fe94ba11"
   end
 
   depends_on "pkgconf" => :build

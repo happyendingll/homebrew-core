@@ -1,8 +1,8 @@
 class Hugo < Formula
   desc "Configurable static site generator"
   homepage "https://gohugo.io/"
-  url "https://github.com/gohugoio/hugo/archive/refs/tags/v0.172.0.tar.gz"
-  sha256 "5d9652e77caa7701f7dbe0595949d389f8c49e1a71680f83240f554f45fa0606"
+  url "https://github.com/gohugoio/hugo/archive/refs/tags/v0.172.1.tar.gz"
+  sha256 "40a7df2aa70cd57037ef6f4fefd38f6a7b57e116beba8eba23583e1800f1b8ce"
   license "Apache-2.0"
   head "https://github.com/gohugoio/hugo.git", branch: "master"
 
@@ -12,8 +12,12 @@ class Hugo < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any_skip_relocation, sequoia: "0b93e0a85b74308daa467b51c1be48fa10d74053d125a02a6ccf75006c1cc9f8"
+    manifest_sha256 "a1120bdbe5d0c2de215a250d7481176c497cfdf9a229457744f9ae37edb2947e"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "6cbd72c8bc8cc5da9fdd8c0f272004535cec535b06fcb6f581048e5dcc23c16a"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "6cbd72c8bc8cc5da9fdd8c0f272004535cec535b06fcb6f581048e5dcc23c16a"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "6cbd72c8bc8cc5da9fdd8c0f272004535cec535b06fcb6f581048e5dcc23c16a"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "e148941f2dac586dbd97bac8378ed2b3e402e1ef2bb1672268a39941874a99bc"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "dbe855038decefe3a939e7217401f1869258820ef5b0390618df5228f451acc6"
   end
 
   depends_on "go" => :build

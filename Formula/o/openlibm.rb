@@ -11,6 +11,8 @@ class Openlibm < Formula
     sha256 cellar: :any, sequoia: "99485f2781e5c5c40b80416d31b54194f8ddc35d51f985b538b2d17b4fddbd40"
   end
 
+  deny_network_access!
+
   def install
     lib.mkpath
     (lib/"pkgconfig").mkpath

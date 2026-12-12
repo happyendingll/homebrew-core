@@ -1,13 +1,17 @@
 class Tele < Formula
   desc "Telegram client for the terminal: a keyboard-first TUI and a CLI"
   homepage "https://github.com/sorokin-vladimir/tele"
-  url "https://github.com/sorokin-vladimir/tele/archive/refs/tags/v2.1.6.tar.gz"
-  sha256 "17046f33991b2226ecad8e55713996cb9d5ab08585cc502868b48282b7d29a29"
+  url "https://github.com/sorokin-vladimir/tele/archive/refs/tags/v2.1.7.tar.gz"
+  sha256 "0822c5728bebbad962fff211ecc0b4c33f491a8cf83636fa18b5005df18f2068"
   license "GPL-3.0-only"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "0d6420d321587ea72bbebb08bed0671e0d7038a7a8e4e0df8fa1ce8d67fb8580"
+    manifest_sha256 "2d04da9801e3111688c4b09454bac2791a78e11003950914bedc9cef12feb963"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "3df866707e029537dbd695169e19ca06e04dff9a6de083d1641e2c10fc25d10a"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "d51b35318eca0f1b46c072368239d14a194140f712c3545af503076c47dc68e4"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "0c413902fea281ac0de147ac2a7b06bcfe7feb2c0d1c36f74d82b922331ccf5e"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "85298ef9639a34278a5b4147cf49f6c9a1a8eb8af2f0ab57b5ca4500e70f2bad"
+    sha256 cellar: :any,                 x86_64_linux:      "a881c5ef6be13d1f663e1a211a5e12f8df81e10f7aa22354288133feab973cf9"
   end
 
   depends_on "go" => :build

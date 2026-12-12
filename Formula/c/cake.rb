@@ -1,13 +1,17 @@
 class Cake < Formula
   desc "Cross platform build automation system with a C# DSL"
   homepage "https://cakebuild.net/"
-  url "https://github.com/cake-build/cake/archive/refs/tags/v7.0.0.tar.gz"
-  sha256 "91aecc5affe86993927d859f2d8c442fc0268ee229bdcf20c72829bea778e157"
+  url "https://github.com/cake-build/cake/archive/refs/tags/v7.1.0.tar.gz"
+  sha256 "24159455c6377911bdb5d1749dd24aa43ab35b614f8c394215dfbcfd027a5aea"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 cellar: :any_skip_relocation, sequoia: "a5830367c0e3c1309dc0583c3c390984be9587696ca62b2d395f1b61b6b05957"
+    manifest_sha256 "5d2db5ff3d08b9782b913b16e55e7d41af28a856e46cb42bd037b2406554a594"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "12341b10d2504fdfe7d38de4cddebe82e4767f7a2168cbe9cc201b13bf73d4fb"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "277084d2a57133203e5cd8dbb635a1b3b383743536dc9e2d7468e2364a0beaa6"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "23c77073c7ceb099e36b313d64eb7f13e33cdd3b4f97463e4cf12c17119199ca"
+    sha256 cellar: :any,                 arm64_linux:       "6460c5ab267c8c61f98792ad164e3e2d6d59fb8833d31523dcbf065ffb21647a"
+    sha256 cellar: :any,                 x86_64_linux:      "2477f945124d0a4922cabaa147953704a7378d6bcb1d27b37dfb235f29e6302d"
   end
 
   depends_on "dotnet"

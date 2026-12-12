@@ -11,6 +11,9 @@ class Tea < Formula
     sha256 cellar: :any_skip_relocation, sequoia: "aabc46459dbb8665779da5727885cc31d676dceadd13fb7d6a9ec19d3105ed46"
   end
 
+  deprecate! date: "2026-12-12", because: :repo_archived, replacement_formula: "gitea-cli"
+  disable! date: "2027-12-12", because: :repo_archived, replacement_formula: "gitea-cli"
+
   depends_on "go" => :build
 
   deny_network_access!

@@ -1,8 +1,8 @@
 class Roadrunner < Formula
   desc "High-performance PHP application server, load-balancer and process manager"
   homepage "https://docs.roadrunner.dev/docs"
-  url "https://github.com/roadrunner-server/roadrunner/archive/refs/tags/v3.3.2.tar.gz"
-  sha256 "f60534c2d804cdcdc169fc592d950d41da8a4bc1455f21f63f089176626eac90"
+  url "https://github.com/roadrunner-server/roadrunner/archive/refs/tags/v3.4.0.tar.gz"
+  sha256 "c504689355c37ce78668989394ad9892d27c5f6b83a7b72fbf21b6911dca0211"
   license "MIT"
   version_scheme 1
   head "https://github.com/roadrunner-server/roadrunner.git", branch: "master"
@@ -13,8 +13,12 @@ class Roadrunner < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any_skip_relocation, sequoia: "2a8513cdce2bb59e64e597911473a2c8ab7c8ae39db69818d6fc5f96e17b0f7e"
+    manifest_sha256 "0f383ed793d1042f5b9b54b128c0f252dcb47d1fabbfdc30da98a2bf228ff2b4"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "f469513307288cf97979dce9953669982a9741870af6d1e948cbb4d70fab8445"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "0b7b86b61bd6bd0b1aae6dddfae3eb0aad808bf94ed9bbec2ad973b259214918"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "773c655f908d9a1f37377d8ee46229dfcbc9052f34bc1e5e336da96ba36a03d4"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "264403db00e47de43e192d6709e879fd36d4ba7c011ce7faf885d2a5e57650f4"
+    sha256 cellar: :any,                 x86_64_linux:      "5ff2659e74d1b76a9eb31a3317444f687ef8cf19bda47f918520f64cf19dbe5d"
   end
 
   depends_on "go" => :build

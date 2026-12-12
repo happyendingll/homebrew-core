@@ -1,13 +1,17 @@
 class Breseq < Formula
   desc "Computational pipeline for finding mutations in short-read DNA resequencing data"
   homepage "https://barricklab.org/breseq"
-  url "https://github.com/barricklab/breseq/releases/download/v0.40.3/breseq-0.40.3-Source.tar.gz"
-  sha256 "547769032d69af08a155985844ce314081368792cd48d7747631b332a37d291d"
+  url "https://github.com/barricklab/breseq/releases/download/v0.40.4/breseq-0.40.4-Source.tar.gz"
+  sha256 "d2ad8b49da0695ae8f1e018f5c7096ca87767c861a31f6884a9f3467cbfef5b8"
   license all_of: ["GPL-2.0-or-later", "MIT", "BSD-3-Clause"]
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-2"
-    sha256 cellar: :any_skip_relocation, sequoia: "eac46ec7ef3675f137708d2d127ab1c964a897c2551e2acd2d21ff8ca7c04841"
+    manifest_sha256 "360dd66ad142838230c0804c0791a2dacfd8363b0ccff74993c7f8c0ef507951"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "27f7d75905bb4058d4893b8855358352fc8b560aca25030f15af55f6742b25b8"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "628a9d0251758ecf0cf1e87b665800a863e7a29b6a7124e5cef314c8231f992e"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "7cb4ae72dba49bacbd58324b4ba00a5ccaf80434d5919efb46f4bb63290bfb37"
+    sha256 cellar: :any,                 arm64_linux:       "f4f90c2f5630b558594d33c42f2a76bfb823cc52e361041eb0e84d6a694b47c8"
+    sha256 cellar: :any,                 x86_64_linux:      "7a0cff41b39ebd6d24bc9abca74c492b4e9a62b11699ebba3bec82f6d18888be"
   end
 
   head do

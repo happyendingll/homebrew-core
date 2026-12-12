@@ -22,6 +22,8 @@ class Rtmpdump < Formula
 
   conflicts_with "flvstreamer", because: "both install 'rtmpsrv', 'rtmpsuck' and 'streams' binary"
 
+  deny_network_access!
+
   def install
     ENV.deparallelize
 

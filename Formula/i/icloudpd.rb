@@ -5,14 +5,18 @@ class Icloudpd < Formula
   homepage "https://github.com/icloud-photos-downloader/icloud_photos_downloader"
   # We use a git checkout as scripts/patch_version runs git commands to update SHA
   url "https://github.com/icloud-photos-downloader/icloud_photos_downloader.git",
-      tag:      "v1.36.0",
-      revision: "07d0796eb4a8ab4ecd1c78099fd9bae0d4d5f089"
+      tag:      "v1.36.1",
+      revision: "477cff6db50af58f858a05fba50d602422c09022"
   license "MIT"
   head "https://github.com/icloud-photos-downloader/icloud_photos_downloader.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any_skip_relocation, sequoia: "fceef0a744693eb7ff69e7b3519395103380bbbc5272c6bf47e4c6977e64eac8"
+    manifest_sha256 "aa006c6ac01ee661b53f5c2cf6d205a1c4a43c0bf151f99976c1113e3d9e1378"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "4d4c4bfb19292c3070cd1e4b79c567ebf33597fd8f99cd08ccaae01401d3b3be"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "4b6431120b02054d492e37e41f655e227f74cf321972dcf8ce24ac4003b68ad5"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "0d1ea530d298276cda0104616c44b9ad7f6c5079e10cf9321ef73ef4485e0aa3"
+    sha256 cellar: :any,                 arm64_linux:       "7a5b372729f3ee2c6a13bb7fbbb46836eead7bdd6b1e0452b820acb96ff1f249"
+    sha256 cellar: :any,                 x86_64_linux:      "34182f342818a0f10c3965d3e6094ae38713f0877aca9a3aa6fb47878f7787ec"
   end
 
   depends_on "certifi" => :no_linkage
@@ -55,8 +59,8 @@ class Icloudpd < Formula
   end
 
   resource "idna" do
-    url "https://files.pythonhosted.org/packages/7b/f2/49de8a3ad60ecb57466235a74f9446cf644604ae187b9d8bde736ba95a62/idna-3.21.tar.gz"
-    sha256 "13c8b14853c5c336eaab526f3390817e9c8fcd8fa175abdd1a7480a5c94f99cb"
+    url "https://files.pythonhosted.org/packages/f4/93/83426e4c44739bb1a111a50d9bbb4a6153da9626b0a662a5abf646d95a02/idna-3.22.tar.gz"
+    sha256 "136575f565152762663bf6bd8c7f11b78fc2e31c9b7bc2305c5a7bc61b7788ed"
   end
 
   resource "itsdangerous" do

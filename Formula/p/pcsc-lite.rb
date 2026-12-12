@@ -29,6 +29,8 @@ class PcscLite < Formula
 
   uses_from_macos "flex" => :build
 
+  deny_network_access!
+
   def install
     args = %W[
       -Dlibsystemd=false

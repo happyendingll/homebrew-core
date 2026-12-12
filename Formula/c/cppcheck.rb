@@ -1,8 +1,8 @@
 class Cppcheck < Formula
   desc "Static analysis of C and C++ code"
   homepage "https://sourceforge.net/projects/cppcheck/"
-  url "https://github.com/cppcheck-opensource/cppcheck/archive/refs/tags/2.22.0.tar.gz"
-  sha256 "d74945deb2d50393430e07596b766f8a779512c7f60dac2a30ea64e059ece57b"
+  url "https://github.com/cppcheck-opensource/cppcheck/archive/refs/tags/2.23.0.tar.gz"
+  sha256 "ea25fe22db2b8570f8a08b38ffd1d669ef08428a84e64a22089e5a9c5a1d17b6"
   license "GPL-3.0-or-later"
   head "https://github.com/cppcheck-opensource/cppcheck.git", branch: "main"
 
@@ -15,8 +15,12 @@ class Cppcheck < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-2"
-    sha256 sequoia: "2e59df2a288fbe71dd8d9c471c404a1c211afa21debd3774ab8e81e45faea9c7"
+    manifest_sha256 "8e4a164ce2ea986e141e661b07340b15cdf9f3f594d8b45094ee208e253f4590"
+    sha256 arm64_golden_gate: "29570d00f466b57cbc408b70626d007d4992bdd27c0abf597a54d4d784760c26"
+    sha256 arm64_tahoe:       "ef4415b55f7c1bb3f1a432f8133961a36281b9aaa4a8ad336187d38800b54a84"
+    sha256 arm64_sequoia:     "ccc500410f1723277dd634ea924df740a4463858f6d626807a1a27dc247bd310"
+    sha256 arm64_linux:       "94c6c0aacdc59ceb17ad070bc2fdd2342c1bc4935b9eadefb5aac2a5fa64e08c"
+    sha256 x86_64_linux:      "05edd95ed28d52a1e390ae277f0295eaa6925d67554bf5f924baf0b7fb9638f1"
   end
 
   depends_on "cmake" => :build

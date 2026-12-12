@@ -1,14 +1,18 @@
 class Nmail < Formula
   desc "Terminal-based email client for Linux and macOS"
   homepage "https://github.com/d99kris/nmail"
-  url "https://github.com/d99kris/nmail/archive/refs/tags/v5.17.26.tar.gz"
-  sha256 "a002b62edc41369785754170d1a8b67d377caa5cf5fb8484668400e97eed274e"
+  url "https://github.com/d99kris/nmail/archive/refs/tags/v5.18.25.tar.gz"
+  sha256 "178b9fbc134778fb233871d79a2e4891437a8cb9ba902b309b534e5e57d16b9b"
   license "MIT"
   head "https://github.com/d99kris/nmail.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any, sequoia: "56a32caf167d50dbf2412ca6190457c7cc811a1306a930282574e7704e8e3c32"
+    manifest_sha256 "220b44ff491dccbbaf0b479fdb3b0b5f2a8fe2f1883e97695be233c7293c2b32"
+    sha256 cellar: :any, arm64_golden_gate: "ce978cdc424db1ac1f1e3a6cf80c247b8b39b96d8987c676bda83767229dbdba"
+    sha256 cellar: :any, arm64_tahoe:       "e3467b918386a7ef759fe6674a315399f8a2314da4c2c4699021a97f6fef608b"
+    sha256 cellar: :any, arm64_sequoia:     "d545e262cf1ac2b04a5aa1733e98db666157d59ca97bbd5f0edb82ae162f4979"
+    sha256 cellar: :any, arm64_linux:       "ac7641af00f8ca42d8d024b2b96c7fce61c32dfa17e04e5d8f45ae30fc701f39"
+    sha256 cellar: :any, x86_64_linux:      "eff3aa22aaf50253237d9684a7d34c15a3becd4fd26bab04aaaf565eb43512bb"
   end
 
   depends_on "cmake" => :build
