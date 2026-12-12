@@ -15,12 +15,8 @@ class Logtalk < Formula
   no_autobump! because: :bumped_by_upstream
 
   bottle do
-    manifest_sha256 "05730e43b34b4fdf992df62e57faca131e49b85a39667ca402d5a6d884298078"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "5c71daa4f6ded5c861a71c126977651868f45d6f94a76d7ed43ffacb4f7dff80"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "f24b5fadf4fe760f00136fb0fe5f571ffb412c47fed66c64824c2b5f5cf2ae38"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "7a00ef27758025455dd7976fe76d4173c89a768750c5510deba2dd45934442c5"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "f65d50cdcbb53400a9c849917703a626b3e54d2f77f8f1182fdc211f0becbd8e"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "d5a26406a77152cc9f6f0a56ead9b7c9d44df577eaa0910bb15bdc8662361df0"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "dd37776e878274f107f17eeb8555ebc3fe08e329435c3610099ad1aba6fb07ea"
   end
 
   depends_on "gnu-prolog"

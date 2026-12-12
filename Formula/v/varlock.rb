@@ -6,12 +6,8 @@ class Varlock < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "4b852300701ff3cbf595a0d09ff6d81e97ea55f64831ccdcdc950cdb174bcf39"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "e8891f5be389ecb07a0bfcc1823166ee6cfc7c1dcd3cf847bccb68b61411743a"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "e8891f5be389ecb07a0bfcc1823166ee6cfc7c1dcd3cf847bccb68b61411743a"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "e8891f5be389ecb07a0bfcc1823166ee6cfc7c1dcd3cf847bccb68b61411743a"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "d205174363ae5c8745ba0f4374d1385875960caebff62203fe144fce7629b339"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "329b332e2fdbcc09dbf5d1626bd57e56508a88bf7b2c2a7351c9bf833ec98e94"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "fb92220e4b16dc99d0da71cd966c9d1da70253de7ba453b1ad0f4d9cc99410b3"
   end
 
   depends_on "node"

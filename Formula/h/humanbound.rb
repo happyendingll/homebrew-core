@@ -8,12 +8,8 @@ class Humanbound < Formula
   license "Apache-2.0"
 
   bottle do
-    manifest_sha256 "6690efac94899af0bc2ee5b26fa8b48693bffb55501461cb351c44050543047e"
-    sha256 cellar: :any, arm64_golden_gate: "b84131e240bd6ebaa22b4ed7119a99173ca3717f03967f2eaa7f161840619168"
-    sha256 cellar: :any, arm64_tahoe:       "843c522a8ab3862d3eb392bb5b5255d5e95aeb66eb63a38668a95dfad7bafce9"
-    sha256 cellar: :any, arm64_sequoia:     "b9634d58d615b775374299fe5e57ca7e649146c2562560913b3ee5123755f62a"
-    sha256 cellar: :any, arm64_linux:       "83afd35e6cd44d74499ee86780d319299ef70e62600034fd769c18667470b7f5"
-    sha256 cellar: :any, x86_64_linux:      "ae52cb1b1cd1866ce82a9ac0e75bd8186c85d4806c5aac94c3f601bd9c457af7"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "463e8d25036916505db6a715b26d5877ffb59d58e874ffc5c4c5e99e173ed12f"
   end
 
   depends_on "certifi" => :no_linkage

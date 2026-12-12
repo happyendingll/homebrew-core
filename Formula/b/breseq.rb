@@ -6,12 +6,8 @@ class Breseq < Formula
   license all_of: ["GPL-2.0-or-later", "MIT", "BSD-3-Clause"]
 
   bottle do
-    manifest_sha256 "360dd66ad142838230c0804c0791a2dacfd8363b0ccff74993c7f8c0ef507951"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "27f7d75905bb4058d4893b8855358352fc8b560aca25030f15af55f6742b25b8"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "628a9d0251758ecf0cf1e87b665800a863e7a29b6a7124e5cef314c8231f992e"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "7cb4ae72dba49bacbd58324b4ba00a5ccaf80434d5919efb46f4bb63290bfb37"
-    sha256 cellar: :any,                 arm64_linux:       "f4f90c2f5630b558594d33c42f2a76bfb823cc52e361041eb0e84d6a694b47c8"
-    sha256 cellar: :any,                 x86_64_linux:      "7a0cff41b39ebd6d24bc9abca74c492b4e9a62b11699ebba3bec82f6d18888be"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "67b7f31e15f6d6074fa1af5665d600de14dec4e0fb277539bcf8df358941a664"
   end
 
   head do

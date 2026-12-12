@@ -7,12 +7,8 @@ class Flex < Formula
   compatibility_version 2
 
   bottle do
-    manifest_sha256 "f8ede1fb186b6f9973826829c8e642aa3c31843150df84ba6e29fc1da7d5fa56"
-    sha256 cellar: :any, arm64_golden_gate: "976d57008b3753c354f84d35e6047ac6be9eb7f8b13dcd732ed3e1ae6167242c"
-    sha256 cellar: :any, arm64_tahoe:       "39080c5fdedc5fb3cb583e3f344f49c8fcc8a4a982c139543f07e15c147464f1"
-    sha256 cellar: :any, arm64_sequoia:     "73e901c89b2ef2a0a66475c401896f0a5e02ea91692718eea4d82a0df2e14e9c"
-    sha256               arm64_linux:       "39e7b4337a1777a920951d6cc2dac0763207599957be1780e7400f3ecd9e26ab"
-    sha256               x86_64_linux:      "6f245f0286453e8b159d0d735d43f863c0c2f6fd7208076043528c8fca7eb113"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "d3779e04723c650505714bb0afcdd8907378e3e3ab0edb38ccfc5e302f8c21d7"
   end
 
   head do

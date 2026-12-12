@@ -11,12 +11,8 @@ class Micronaut < Formula
   end
 
   bottle do
-    manifest_sha256 "d95a405d6df0c819d2ca72a31897a553e33a29d4d3c2d46afff3371772527ff1"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "4d21f9e465d6668626c192b3bfb0386a25accf4f268fc5fcbeaf03bf1578a628"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "4d21f9e465d6668626c192b3bfb0386a25accf4f268fc5fcbeaf03bf1578a628"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "4d21f9e465d6668626c192b3bfb0386a25accf4f268fc5fcbeaf03bf1578a628"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "7e5819453ec68c8a0ffc706fb2ab3d794e6a139de96be763cd1e46f40712af63"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "7e5819453ec68c8a0ffc706fb2ab3d794e6a139de96be763cd1e46f40712af63"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "75a9c0f02d8670e2b7f451e705aedefc432b5e2824e54218c82407a873fed726"
   end
 
   depends_on "gradle" => :build

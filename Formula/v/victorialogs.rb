@@ -14,12 +14,8 @@ class Victorialogs < Formula
   end
 
   bottle do
-    manifest_sha256 "b0d65e5beee40c28caea01a6b35cd754b4dbc01f8e13cd57b0ba68befd839c6b"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "4a32ac32871c3e054172712cf6f12cbdb6ad81fe48189d108869e22fd14344ed"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "20ff84cf1684ff422dc53533ed85371e78ad7c3a274de87d7712802fd42d2914"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "aa476f0b95cc3fbb40c937f641464d4ec5d81be3080fdf6bb1152664bb5e0442"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "2559f5078e1f2b5cf7ee014bfeb4f02fc1ab299cb935e0f3de629bb46d2e8338"
-    sha256 cellar: :any,                 x86_64_linux:      "73c80c484dfe481069f33550c8ae5e4b77b5c093ece47677f68835d9a93d1f21"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "2a8f22402fe27a740a5d83c69059ae1051be19cbd7e21a6a3755bf27439d6bb1"
   end
 
   depends_on "go" => :build

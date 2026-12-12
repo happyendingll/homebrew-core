@@ -14,12 +14,8 @@ class Prometheus < Formula
   end
 
   bottle do
-    manifest_sha256 "191c29f036dbe778a9f5980b121dd277933e9e70bdd3808880135e2859ba7011"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "8777b5fd03afafc1d7b3acb2d34b01dbae4e91be8197c35f669ea706b04614e4"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "3e6176204d7625af7713005f236d2cb9147c159b2ee3946caef80daa309febc4"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "c0e2f2e6f0b884a647a708a3f42db5767e53432455f9642cb0cd5d4ff5346ade"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "50075fafba02e381f0d78870c908261ff28ce4451a92f44c101cb801c8a7e9ce"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "55170e1a837ef8d5ee082e1f49f161e56ee8365fd465e2d5b6cab8f56005d7ac"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "e4f9421810df2516ac9d52faaf0ee6d59ea08bcdb6b492bcd25bfb04498fc9fe"
   end
 
   depends_on "gnu-tar" => :build

@@ -12,12 +12,8 @@ class Solana < Formula
   end
 
   bottle do
-    manifest_sha256 "321c2c2999b1710e02ca9eed7690ea9580de72728c5deef48eb241a5f1c53be4"
-    sha256 cellar: :any, arm64_golden_gate: "06a3c129812849b0c1f40fe7936a36e1ce7bca642357b905d2602ec5325749f4"
-    sha256 cellar: :any, arm64_tahoe:       "8c98c316fd9d0b843895dd891282eabb366e52d65b162510ed7e9357d9a4c72f"
-    sha256 cellar: :any, arm64_sequoia:     "220821e67ce757f62669c623d7cab634ba70af0f2507e61351cc77e2e2d2e56e"
-    sha256 cellar: :any, arm64_linux:       "ef78785cd17abbf263375c6b83d0a8d726d1fe4f167948a9665647cee326813f"
-    sha256 cellar: :any, x86_64_linux:      "7f8bb94e40a467a0218d929162cbbceffbe67757a006765be840d24b3da5bf0e"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "6b842420285b7a6d1036553fe8ad28f79720539e202a76e83aca0abb39277fbf"
   end
 
   depends_on "llvm" => :build # for libclang

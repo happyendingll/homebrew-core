@@ -9,12 +9,8 @@ class CfnLint < Formula
   head "https://github.com/aws-cloudformation/cfn-lint.git", branch: "main"
 
   bottle do
-    manifest_sha256 "4f7ef8ff51c9acaccd788a29502bed0305a482fb3d3e5c4cd56af2c095d58cc8"
-    sha256 cellar: :any, arm64_golden_gate: "546c9143b99b6e86a45191d168afd729781ec3626fa5beb1b294160cabdcbc2f"
-    sha256 cellar: :any, arm64_tahoe:       "087d552a33ddae0f683f997843838241b2a97944424cc0dd4a79c4418a4945c6"
-    sha256 cellar: :any, arm64_sequoia:     "2a39faea6964f4f8ee3ff2e771de09fa8364c84811a4d8a390f774c595d80dd0"
-    sha256 cellar: :any, arm64_linux:       "f7e1d5cecc0765b59fe238826ada8157afb45435c6df6b3a102074355408091d"
-    sha256 cellar: :any, x86_64_linux:      "458f9b6d2d3d425f341f2f1245a7a3775fa1e1d1f734778c4a03135b39faae36"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "5d67c5567893c876c7b512108cbeed8bc67aec1c4ddcb91396c35ef6a13078ef"
   end
 
   depends_on "libyaml"

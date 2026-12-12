@@ -7,12 +7,8 @@ class Agrum < Formula
   head "https://gitlab.com/agrumery/aGrUM.git", branch: "master"
 
   bottle do
-    manifest_sha256 "acf881232d38410b4a31769fddb3701b070eb907e217cbed78b2977a51ea62ea"
-    sha256 cellar: :any, arm64_golden_gate: "a9aed34e7683996335b72111324b5c94cd138e5cbf37e054f6e8094783d11d67"
-    sha256 cellar: :any, arm64_tahoe:       "540e71ea0d045334e24c2eed3fce538d2d00ea5043e56b4c99172cc7a240709b"
-    sha256 cellar: :any, arm64_sequoia:     "95b8bcd576fa27b9378928a33d906c0071824570a42552200cb54320430d457f"
-    sha256 cellar: :any, arm64_linux:       "5cd8ca76a452d46a1f9215087432a4ca886abcf4399c7b7673cb16034b181667"
-    sha256 cellar: :any, x86_64_linux:      "28c7230cc00d23f8cd9b61879909b23f923556488a092e3a3fa7fd7cea7066b5"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "9fe919e1eedac64a3911bbf48841ae688a0a272f1b2ee9d83c9c5292cafb8c55"
   end
 
   depends_on "cmake" => :build

@@ -15,12 +15,8 @@ class Mmark < Formula
   end
 
   bottle do
-    manifest_sha256 "a15b0190a734880a79e0ab97c01b28e2049529124ca5d7d7f2d7ef60bbbadb0d"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "9cfac01743d1e07e39fb6f28b9d8d553760a9678be5135ce83828c7855d06724"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "9cfac01743d1e07e39fb6f28b9d8d553760a9678be5135ce83828c7855d06724"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "9cfac01743d1e07e39fb6f28b9d8d553760a9678be5135ce83828c7855d06724"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "616c6f6611a259a5c3a0d89666a23debd3b396382d524e3512138e6699d67579"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "787d43cc9a6350f7fdeeb15eecde6077065f81456da3d7b8f465616017b5fe19"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "1d6240fb72718d1c6f7a9e9528b16b9b5596d1b9c9553a9d8df91f89a96a057a"
   end
 
   depends_on "go" => :build

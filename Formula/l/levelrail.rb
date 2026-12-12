@@ -7,12 +7,8 @@ class Levelrail < Formula
   head "https://github.com/glincker/levelrail.git", branch: "main"
 
   bottle do
-    manifest_sha256 "0e6bdecf0611f513e297db32d0eb5d10e6a6fec8ebcf4434b9c338bfad1495f8"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "3e6cea711a06c277962f72cb45683452c39ba186f9af62fd1052d496f9550d18"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "3e6cea711a06c277962f72cb45683452c39ba186f9af62fd1052d496f9550d18"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "3e6cea711a06c277962f72cb45683452c39ba186f9af62fd1052d496f9550d18"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "246780029a4c7c14a40f388a8d1e3654947bcab28589e0d0017854a24d59ea8e"
-    sha256 cellar: :any,                 x86_64_linux:      "38bd01fed4cba322139268584d11726cced57308880837332a24033ad9525394"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "95179cfc9d7cbb2632e117cec350f63edd2afa4b1ff70884d621b45125bbd94a"
   end
 
   depends_on "go" => :build

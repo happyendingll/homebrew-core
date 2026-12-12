@@ -8,12 +8,8 @@ class Flexget < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "3d0453d9954a4c746d7f614c4e514dc10d2fe7692c3dec0226ff5ae9cfb06b26"
-    sha256 cellar: :any, arm64_golden_gate: "e68b5edf44d8a6e80cb424ec04fe9d6674d891939a51b40793b1df41c789bf11"
-    sha256 cellar: :any, arm64_tahoe:       "35a101e0b853291665c3aaa049045c65b00b1c44879bdf69ec1e78be5772f8c5"
-    sha256 cellar: :any, arm64_sequoia:     "885aa7f8cabd0939dbe2b51e0e385b5aa38f74855414944cf6221e555260372f"
-    sha256 cellar: :any, arm64_linux:       "9ff564568fbe610682d88e66761093bc0e5cd2b4475ce690f4b75950873d985b"
-    sha256 cellar: :any, x86_64_linux:      "e8d3b563bfce3c5b80c6fa44c4a166c74d351c4299dc09f39bc2805b04cf6d55"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "76f7c6c5bcf6ab8e52042b69d06f636f45abd3dec6149078e7ae4243744419ae"
   end
 
   depends_on "rust" => :build

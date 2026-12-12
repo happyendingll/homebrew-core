@@ -9,12 +9,8 @@ class Apm < Formula
   head "https://github.com/microsoft/apm.git", branch: "main"
 
   bottle do
-    manifest_sha256 "69517d69a4165984cddb3ccef222ee1fe7f15291389a4c0a600d0ecbe5f9d47e"
-    sha256 cellar: :any, arm64_golden_gate: "2848ad402bd2655b8b96005e81c307956f826b0c0d67d8ea528037c9374d3e27"
-    sha256 cellar: :any, arm64_tahoe:       "93dd062dff4f3c95acbd810d7ad177c18540daffa452b0363a806184517909d1"
-    sha256 cellar: :any, arm64_sequoia:     "d65cc38e7ef44b7480627f172ef89be2023ce1557d5b36f37374a21dfd78732c"
-    sha256 cellar: :any, arm64_linux:       "170d0b040b89f8b2f801cd403dc6db9ac820a5418a63d6fc5a5646ab57d7dda5"
-    sha256 cellar: :any, x86_64_linux:      "402315fcb2b78b30d434f5aa5b96dd7cb9e418589197fe9f15d79ddc77bffaf5"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "eea9106da7a543fb368193db3386cfe03a07dbae3227ef1e9129dd7b7b4bc781"
   end
 
   depends_on "rust" => :build # for jiter

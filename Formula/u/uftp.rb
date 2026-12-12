@@ -11,12 +11,8 @@ class Uftp < Formula
   end
 
   bottle do
-    manifest_sha256 "d26f97eff763faf2fce2f1b44f24bd062e501d0f401a0a7bb5471064b8bd047b"
-    sha256 cellar: :any, arm64_golden_gate: "871c9b59fd69d0e485abebfea0ec9e57dc74d504afa183866363a4bf8e72e52f"
-    sha256 cellar: :any, arm64_tahoe:       "b4ac188c7f871efbb210537e9ba44323887da2175c263844d423035b5c9b0813"
-    sha256 cellar: :any, arm64_sequoia:     "bc710e4173cf1d02b404a2992b1d1c2a52c657b01a845df911bc60e567bb4438"
-    sha256 cellar: :any, arm64_linux:       "02057660a47dc136fa8b3d263eb7cdab71a887a6aed95b5e47884a66b654607d"
-    sha256 cellar: :any, x86_64_linux:      "24569b2fb18a34b3d92334b80a9bfd76fc07edebee1713d36a12a0f5fdec4ac4"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "581d46de47dc0ecf4eb00b49ee8e276a20ba74032b4e57ded73507134df24e96"
   end
 
   depends_on "openssl@4"

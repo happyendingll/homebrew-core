@@ -9,12 +9,8 @@ class Azqr < Formula
   head "https://github.com/Azure/azqr.git", branch: "main"
 
   bottle do
-    manifest_sha256 "c97ebe35520cc4fc56a73997076b3fe269a7028070069be657acf5f1d935d1ba"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "7774cb666fd8bef8b6b45e6f539cd491ad5b149ce4b61f650e1bf56df7e29603"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "7774cb666fd8bef8b6b45e6f539cd491ad5b149ce4b61f650e1bf56df7e29603"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "7774cb666fd8bef8b6b45e6f539cd491ad5b149ce4b61f650e1bf56df7e29603"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "193d92ee1c28b2e0cf5a1669581af2b8d8a2e4a3519b6ac85d01d74b79cf25df"
-    sha256 cellar: :any,                 x86_64_linux:      "2906cc60c6a1a9b8c4c324b48f9ba330368904ffb30399c66d8746ee2cf3ab03"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "349720311bd41f5367c69b8e2282c7523265d39df71e75b8ab84613d2458b89a"
   end
 
   depends_on "go" => :build

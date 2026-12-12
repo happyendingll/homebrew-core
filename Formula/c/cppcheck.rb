@@ -15,12 +15,8 @@ class Cppcheck < Formula
   end
 
   bottle do
-    manifest_sha256 "8e4a164ce2ea986e141e661b07340b15cdf9f3f594d8b45094ee208e253f4590"
-    sha256 arm64_golden_gate: "29570d00f466b57cbc408b70626d007d4992bdd27c0abf597a54d4d784760c26"
-    sha256 arm64_tahoe:       "ef4415b55f7c1bb3f1a432f8133961a36281b9aaa4a8ad336187d38800b54a84"
-    sha256 arm64_sequoia:     "ccc500410f1723277dd634ea924df740a4463858f6d626807a1a27dc247bd310"
-    sha256 arm64_linux:       "94c6c0aacdc59ceb17ad070bc2fdd2342c1bc4935b9eadefb5aac2a5fa64e08c"
-    sha256 x86_64_linux:      "05edd95ed28d52a1e390ae277f0295eaa6925d67554bf5f924baf0b7fb9638f1"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 sequoia: "81d9d84ad2a92c9969d58da99dc13ae3188119ea5544fd09969a9df15d0d8759"
   end
 
   depends_on "cmake" => :build

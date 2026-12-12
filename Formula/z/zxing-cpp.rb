@@ -12,12 +12,8 @@ class ZxingCpp < Formula
   end
 
   bottle do
-    manifest_sha256 "95086ff058a962eae528454f77870ec7a5b36e82784ad0e7d398f2cf08f00a17"
-    sha256 cellar: :any, arm64_golden_gate: "994dd63f1a21eb218419c135ed834308ab58b11b5071005d1b1c415bbdc72aba"
-    sha256 cellar: :any, arm64_tahoe:       "b68ffe168ec58ebc90f94608f07391cddfc1c044b1c32255fe935924e42b2579"
-    sha256 cellar: :any, arm64_sequoia:     "7c132f182780ff4d5324c8b22b3b5e5b0ecf228cddf2d1419f41f93ace2582e5"
-    sha256 cellar: :any, arm64_linux:       "1156b208f34dcd12f3d0b1415258db062eb6affb115e66ff0e427c077b33db42"
-    sha256 cellar: :any, x86_64_linux:      "33738570ded7ac4090e792ab174252aea99bab4d0e7356e31e241f4ea3a84afa"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "c341f79dc853a408c121dfe504b76f4f5916d087492d6e34e973a8adb171a268"
   end
 
   depends_on "cmake" => :build

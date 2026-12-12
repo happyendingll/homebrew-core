@@ -7,12 +7,8 @@ class Nfpm < Formula
   head "https://github.com/goreleaser/nfpm.git", branch: "main"
 
   bottle do
-    manifest_sha256 "b9280f037b1fecd650174d1e968f55a0aaac0c63f6e1b5c02048d953241de992"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "89fce9c50a8f4cbbc26cf0e4cdfc47220f21f8e718b15e27ea02af5901c37a6c"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "89fce9c50a8f4cbbc26cf0e4cdfc47220f21f8e718b15e27ea02af5901c37a6c"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "89fce9c50a8f4cbbc26cf0e4cdfc47220f21f8e718b15e27ea02af5901c37a6c"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "e6e03f511fe03e3c644a5db2afe59915eac1ea7277406487139310cce57926a0"
-    sha256 cellar: :any,                 x86_64_linux:      "6067429f7e9cddc2397a7368cd9577603cc1fab41a5c693eed403ce17d9c3285"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "3bde6d9fc8ae3e07c71fb86b7931ebdeaf9bd7d6ea26b657ee6db19b021aaa64"
   end
 
   depends_on "go" => :build

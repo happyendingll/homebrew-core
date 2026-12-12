@@ -12,12 +12,8 @@ class Librevenge < Formula
   end
 
   bottle do
-    manifest_sha256 "c0076c018a3e26bfa6389eef3dc0c556b6901696ec7475ddf59754cd9a4531cb"
-    sha256 cellar: :any, arm64_golden_gate: "942aeaaacf235fc44289ab679714af36ed8c19568ee4f4be928324e554759ed9"
-    sha256 cellar: :any, arm64_tahoe:       "dab486186ab2968f7b930e308e7d12925d6dc9dbf492368be2c6498dd83a7374"
-    sha256 cellar: :any, arm64_sequoia:     "417eafb7d6500b9473b0af3f54743440fe834ec6a1a93a30c508db3e483810e1"
-    sha256 cellar: :any, arm64_linux:       "f95dbcf3925bfd3830a09c22a4f7a6bc2d17f9e86c4e4114a71827a44e736953"
-    sha256 cellar: :any, x86_64_linux:      "8b87b365db0d43e8043204cd561e23f5f0af1f235c5878d2edbf44ef8ab44753"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "2f0c29ffda1069d5420e58aed098343cac3c6e69da3456d821fb88195369be85"
   end
 
   depends_on "boost" => :build

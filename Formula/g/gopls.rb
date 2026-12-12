@@ -13,12 +13,8 @@ class Gopls < Formula
   end
 
   bottle do
-    manifest_sha256 "0a936a922d1fd393e1c4b539d72b4b9217154ea9b49002704c0462b213032dd4"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "6da1d5986e80d9922ac514f92d2c81d5999358a00c9d825bd03491c87fddf33f"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "6da1d5986e80d9922ac514f92d2c81d5999358a00c9d825bd03491c87fddf33f"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "6da1d5986e80d9922ac514f92d2c81d5999358a00c9d825bd03491c87fddf33f"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "55380c5692206a2980a233c4c5b1ece30b5a1d33c473f7d17167b310f39583c2"
-    sha256 cellar: :any,                 x86_64_linux:      "cdbf4b40c1a09aa63ff2fb9863347347fa68c66eb07dc1f448509ccd1fb69bc3"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "c1f86d5aeaaca7052e41a5d21e04f53b8019f73f6747649e71f39395a09d2f53"
   end
 
   depends_on "go" => :build

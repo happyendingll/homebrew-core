@@ -6,12 +6,8 @@ class Pgstream < Formula
   license "Apache-2.0"
 
   bottle do
-    manifest_sha256 "13d967eee64d8ffb39e867b1b8e2a3b62ff54586bf9615b84e9db3023e611d3b"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "31eb970c2f7fdfb70ae915ced40a8129412d0900b4c47a3ffd4775fcf411ca40"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "d9cb075b6a4d13864561d7e34a749a070493dec75eaa94a0865bcfe820e485eb"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "9439ffc9f47cf71e38034c8cb8b9e620ab1d84cfe38a2a8f37f215b00f05317a"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "d3096a0a3db819949ece2735f3176e5c237f0d80482793b9a7a79d354c082eba"
-    sha256 cellar: :any,                 x86_64_linux:      "ade245c2ad8d7a8ff64cc743997a18da16a2ab94c4cf9e401ccbb228ddf8ec8c"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "e6463a54c30d5d05d8e73bfe792682d535e99482aaaf0c5d60a76845d834148d"
   end
 
   depends_on "go" => :build

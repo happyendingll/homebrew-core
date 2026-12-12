@@ -7,12 +7,8 @@ class Nmail < Formula
   head "https://github.com/d99kris/nmail.git", branch: "master"
 
   bottle do
-    manifest_sha256 "220b44ff491dccbbaf0b479fdb3b0b5f2a8fe2f1883e97695be233c7293c2b32"
-    sha256 cellar: :any, arm64_golden_gate: "ce978cdc424db1ac1f1e3a6cf80c247b8b39b96d8987c676bda83767229dbdba"
-    sha256 cellar: :any, arm64_tahoe:       "e3467b918386a7ef759fe6674a315399f8a2314da4c2c4699021a97f6fef608b"
-    sha256 cellar: :any, arm64_sequoia:     "d545e262cf1ac2b04a5aa1733e98db666157d59ca97bbd5f0edb82ae162f4979"
-    sha256 cellar: :any, arm64_linux:       "ac7641af00f8ca42d8d024b2b96c7fce61c32dfa17e04e5d8f45ae30fc701f39"
-    sha256 cellar: :any, x86_64_linux:      "eff3aa22aaf50253237d9684a7d34c15a3becd4fd26bab04aaaf565eb43512bb"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "6971764e680e9b6fbabfd41a9bf63c1383615df684e2ce94bebf1639e858b770"
   end
 
   depends_on "cmake" => :build

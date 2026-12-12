@@ -7,12 +7,8 @@ class Buildkite < Formula
   head "https://github.com/buildkite/cli.git", branch: "main"
 
   bottle do
-    manifest_sha256 "bbeba51fee2f59dcd1f8dd7184733769076c9d157179cfda8f947fed9a5a32b1"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "e9bb8839c982fbca3dbe416b2a5a0552d8c4e47743b591a6782af348afeed57a"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "e9bb8839c982fbca3dbe416b2a5a0552d8c4e47743b591a6782af348afeed57a"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "e9bb8839c982fbca3dbe416b2a5a0552d8c4e47743b591a6782af348afeed57a"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "cbd46af29f509a92ff3bd61fb51b52d2dc68e71010ac03e84eab95566a9f3a30"
-    sha256 cellar: :any,                 x86_64_linux:      "0f32ea439e0705148c296d805ec2a04f32ea47e62cf2cfcdab12732f8cf3f71e"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "33687e1104d8fa14549abbf7e8f24624b0330a1f608fa373e33c9cd3980d7dad"
   end
 
   depends_on "go" => :build

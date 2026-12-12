@@ -11,12 +11,8 @@ class Nextflow < Formula
   end
 
   bottle do
-    manifest_sha256 "b76909d50b7db0024e43c5bb25b4ed74cf72f9f51735d19fa40a7257109f8168"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "6eb02e59799773d27e3057f345f704116807ecb88f4ca6d11e84230cd82aa5a0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "37c4e4ac489a98025be6e7dc5b54858fda14646ccec3d6d36f53cd6737da8a70"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "0f6ecf950c4d15d9f90ec7bc51c6952af3eca871469432619406764cb08cdc18"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "eb0a9e239c97775c1a483f562b279dd2ddf4907e7923eb7b32ecbe7f188d4ae6"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "0e53725cebd5ea5b07b88466560416515bb014f9c42a9cefd64dbf393ebf8337"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "ed79fe82959dbfc48a1d1f9bda35786c1f7ff7c99c4672624ea4e3c1337f655f"
   end
 
   depends_on "gradle" => :build

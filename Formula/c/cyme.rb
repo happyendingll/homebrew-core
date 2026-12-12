@@ -7,12 +7,8 @@ class Cyme < Formula
   head "https://github.com/tuna-f1sh/cyme.git", branch: "main"
 
   bottle do
-    manifest_sha256 "df02df890995b0617497d70f573d71e8780ed0388316e98a814adb65ff13c761"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "272107146a8596827dce64c8f99cbd24af317a3d7b61e57741b3e55c24fec429"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "da8c143865d24bbc0be2496d16551f6557c809798ec1742d1825f28644d24cb8"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "97baadd96c4e7464c536b594c12ae7fc724a2d6c70374a906ae4c997eec92bb1"
-    sha256 cellar: :any,                 arm64_linux:       "8dfa6518fbd68736907009620fb5278284369015542ab7f310e338cd5a7435c2"
-    sha256 cellar: :any,                 x86_64_linux:      "8f24b6d7d10a6b56230a58501e8148cc4edaceb77451c7878f8aff25f252f672"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "cc1e89f1387008ad9bfe0a0368da703b897835c170429f70fcfdc6f5efffcb08"
   end
 
   depends_on "rust" => :build

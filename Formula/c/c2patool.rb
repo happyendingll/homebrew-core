@@ -12,12 +12,8 @@ class C2patool < Formula
   end
 
   bottle do
-    manifest_sha256 "8727ee96a1e074497ee9580e8205765e217fc873f1ed02ac1d6c91dbca96e3ad"
-    sha256 cellar: :any, arm64_golden_gate: "77e32b5a740b0e3d1c96539ed85c566729f72e649496029c8718cfab1a1a42c5"
-    sha256 cellar: :any, arm64_tahoe:       "cb1c0a0737386513a0b897939940d04859211d4a9f2da2effeabd0edd55c33de"
-    sha256 cellar: :any, arm64_sequoia:     "7f5437196eedaf1fadcf95d3c779efebdf7bfa11095885b05dba39426b09ca0e"
-    sha256 cellar: :any, arm64_linux:       "fcb0c7268265f5a7aeb95f1b7a2cb96d31fdf07afff1a175b71f91b44ce469e5"
-    sha256 cellar: :any, x86_64_linux:      "36d3faeb0c2d1c543e31340878bd22691001bb5ed5e13b746fba4077fe94ba11"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "0cb1f95d29806fb51f6f2bcc3882088755a67b84578092ed6e8de24c98783602"
   end
 
   depends_on "pkgconf" => :build

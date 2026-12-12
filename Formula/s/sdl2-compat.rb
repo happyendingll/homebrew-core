@@ -8,12 +8,8 @@ class Sdl2Compat < Formula
   head "https://github.com/libsdl-org/sdl2-compat.git", branch: "main"
 
   bottle do
-    manifest_sha256 "0546251740a26101a5e43314f3a9ef9e7c6fbbf7d9d7da125a28c7306f8199cb"
-    sha256 cellar: :any, arm64_golden_gate: "c65812fbc867c82a42dabb76fd8cf554b765790ed7b866a93e8cb419b4eb7b28"
-    sha256 cellar: :any, arm64_tahoe:       "a21dc9f50e007ec2a632bf307cf311ef36b8a31f84d3f883827c9f0deb706af3"
-    sha256 cellar: :any, arm64_sequoia:     "ee8bc75ce84d5185e1ae78202048738106c03d93536b367d72c9d2c82cac86f8"
-    sha256 cellar: :any, arm64_linux:       "93d50b8ecc936af1053fb3de217a354f26385bbd1e530f34a399439bf3ec9419"
-    sha256 cellar: :any, x86_64_linux:      "252e6fa2eb31dd46f5b4373d9cbe4da10adc57cf0647553b68e0d33760ec7bb4"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "5f647b4629fecbf75076144475414651444925d92134d6c275028a69fcc480b6"
   end
 
   depends_on "cmake" => :build

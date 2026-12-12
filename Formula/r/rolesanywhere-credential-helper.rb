@@ -7,12 +7,8 @@ class RolesanywhereCredentialHelper < Formula
   head "https://github.com/aws/rolesanywhere-credential-helper.git", branch: "main"
 
   bottle do
-    manifest_sha256 "5d68059725b9b7ec9d4ca286f177b4c18883f8d5eec4ee3aca98f63397f066a9"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "1328a76a488708db2b5df2f1590f7fa3e51ea1d72d50898e1db4f517f56a552d"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "50893790da51f51b6328e0e337bd1ca1fcbe962673682f88c6ecbd28719253f7"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "d26958d6d9ec083905c2b93c0ee7777b9b3631529a78ff1f53025f7411957947"
-    sha256 cellar: :any,                 arm64_linux:       "f0919a17d0464ad23586f700aaa37febf7cf9000654caa10d6348e4efda1f5d3"
-    sha256 cellar: :any,                 x86_64_linux:      "d630272a6d5bae584e313d0ae7de731619a3ee632fd6c6cfbbdc3decf37a3c32"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "367c12e55e11bae13e87bc4938d6f5475a7662ea41074a56eee57e31ed03deb2"
   end
 
   depends_on "go" => :build

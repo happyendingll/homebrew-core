@@ -12,12 +12,8 @@ class R < Formula
   end
 
   bottle do
-    manifest_sha256 "2ee47c3f2a06fcd74844ebe16d08afb813d54d181c8bec8450edc350ff988258"
-    sha256 arm64_golden_gate: "cf990e2739ad2d52c02563a3016b70423489733c35eddd6432c333393c947b2e"
-    sha256 arm64_tahoe:       "cf6f4ae138301d670a64a1d73e663cb6efeab416c2590878d0c74f7a4be0368b"
-    sha256 arm64_sequoia:     "693465d972470df591d0badb722aa2d647519dc38000973a1bec8ce20cfa3ab9"
-    sha256 arm64_linux:       "b8c4dc4642336ac31c6ae35847f2ff20c71e6cc4e88d808144f26c965d2a3f25"
-    sha256 x86_64_linux:      "aac2321bae195fb93c24e4395f3d79b99940948d82a3e6363359b06a8ce6e714"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 sequoia: "31668b27e50d93c34b5797fbe0cd6614a77c2637d952f9cb05c74a59f2302766"
   end
 
   depends_on "pkgconf" => :build

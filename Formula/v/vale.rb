@@ -6,12 +6,8 @@ class Vale < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "2e65ffa3833678ec285650d4314bb088a42a933cd906a6711a37711e26c18760"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "caf60b90f3b2615a2975a24fec8b9800ac6ab87366a08695d4576359d09e3372"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "caf60b90f3b2615a2975a24fec8b9800ac6ab87366a08695d4576359d09e3372"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "caf60b90f3b2615a2975a24fec8b9800ac6ab87366a08695d4576359d09e3372"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "5e1905f0d0e582d3b2df7afcfd0ad419f81ed5b0e4cc38b6cef9645421c808c4"
-    sha256 cellar: :any,                 x86_64_linux:      "44f2c2238e3b5569edf1cd7404617536912138ec62b7ae8567fce585cc2daedb"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "87ef101b9dde9be835be66271775d08460d85859d14b9fb7fafffed660a62631"
   end
 
   depends_on "go" => :build

@@ -7,12 +7,8 @@ class Dasel < Formula
   head "https://github.com/TomWright/dasel.git", branch: "master"
 
   bottle do
-    manifest_sha256 "9579ca1b8488d0481b8d5a188d6c1a248880b5b01c043d265f40ca47b79710a1"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "36d38d28c6b8877c02aa405a9012896708cb60f54a3f9cba998d34b76a39dcb3"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "36d38d28c6b8877c02aa405a9012896708cb60f54a3f9cba998d34b76a39dcb3"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "36d38d28c6b8877c02aa405a9012896708cb60f54a3f9cba998d34b76a39dcb3"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "f74b902d846714cb496e42976e4c00834be2f0b4994c77ca262ec07f6ed679e9"
-    sha256 cellar: :any,                 x86_64_linux:      "6fafd359ac8a1410c9c33d55bbc156c4b07a7220df3e15e2a0be5471f8e9a728"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "e7bd4d66d95204d2907c3c9af7113e9ed6ab2a1b717b97067958533a3b5ac037"
   end
 
   depends_on "go" => :build

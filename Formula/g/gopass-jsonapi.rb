@@ -7,12 +7,8 @@ class GopassJsonapi < Formula
   head "https://github.com/gopasspw/gopass-jsonapi.git", branch: "master"
 
   bottle do
-    manifest_sha256 "e202dc44db72183e233eebeb828723c1562ade5c7b38ee7827dc77acbc0dbc71"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "9b478f76d71b6835126808fb3004d0f413edd21b60c523b3f717b632f9487081"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "0267b7e2814223935dc7e51b3040ac2aad096c2db29db69b3a170bcb7439937f"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "65e4bf8bc8f678fce75f14ff7c34b679e8cad61c68bd5f4ecae92899f77f2345"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "f3e1eb65effb8655f01ef194ddd958f8f2a8bbc86dc2cf2e01d0abc0d664e968"
-    sha256 cellar: :any,                 x86_64_linux:      "b63f8b4ad417c8986b80b09850f531247b383a7d41fd268f6006e39a0be0fd75"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "889b855c7569092142d8dd078b95810eeaecc41c5a09610fc157da322ec82e7f"
   end
 
   depends_on "go" => :build

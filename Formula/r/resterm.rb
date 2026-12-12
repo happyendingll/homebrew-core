@@ -7,12 +7,8 @@ class Resterm < Formula
   head "https://github.com/unkn0wn-root/resterm.git", branch: "main"
 
   bottle do
-    manifest_sha256 "2fa97226c219aadba758cf3ed782ae7a197521ef392e3a2553c81a7349916d23"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "956ccd04c8ea1be0fdddc46306c4cc5f7c2791771530e57866b4663675087bdc"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "956ccd04c8ea1be0fdddc46306c4cc5f7c2791771530e57866b4663675087bdc"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "956ccd04c8ea1be0fdddc46306c4cc5f7c2791771530e57866b4663675087bdc"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "e3f89956fc117cf4a9fda0779927b7ff95fdead23005ab2bc7b3eadf274c61c7"
-    sha256 cellar: :any,                 x86_64_linux:      "593ee88e91024f4b52009a5eb4a3703a4eda2945cbdfecedce358f86b9cea98d"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "71cc9007494e071c4edd0609aff1a3fd72916ee96fd86bb8a38c4de20c8f8aff"
   end
 
   depends_on "go" => :build

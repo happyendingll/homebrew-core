@@ -11,12 +11,8 @@ class Openkermit < Formula
   end
 
   bottle do
-    manifest_sha256 "9b3ec8764ef5e1366feb73f297e696358b3f61bdca8f5de00444d795b5406357"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "fb2a8db9a0799a014ce7a8e4206e91ff8234a64a53955acd3dfa18cc1f9958c5"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "9d59230bc870091fb584c25b62fe8bf19271dd7a885bf240791f0cf08b523a99"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "90a227bb3ee1ce8c9de51eee7fcbe8a5219a22dd1285c89505955c0b4900d7ad"
-    sha256 cellar: :any,                 arm64_linux:       "da775d0841826f4b548089230285ade02c2c93a4460620d17712d71663cf590a"
-    sha256 cellar: :any,                 x86_64_linux:      "4a9e7388e6b8228ffa0cdd604f0cea027433dde2cd5bf5d6f4ece88620dbd4da"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "8fcbece34749660b04119f01b4ff722f8d18f7de19564aa346bde5479a61f0cd"
   end
 
   uses_from_macos "libxcrypt"

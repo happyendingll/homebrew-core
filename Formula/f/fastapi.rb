@@ -8,12 +8,8 @@ class Fastapi < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "d46928be565c03ffb3a683d3c66db8e5cafa15243dd9feb02515ed3dd8444779"
-    sha256 cellar: :any, arm64_golden_gate: "1a6c70914b7d0f669a0862c5e5c7d01f025c37aef46bc6b17a4b756b3cf57189"
-    sha256 cellar: :any, arm64_tahoe:       "848f9b09047ab969fe4f30663be0459d2a8dc1145f8fec19ab52dcb3bf43357c"
-    sha256 cellar: :any, arm64_sequoia:     "45c94a890e37f7211ca91ff6c1e45515cdb19a3ee4131f6bb37282b568bb2fee"
-    sha256 cellar: :any, arm64_linux:       "a3b1bb454bec4a613adb1b31eb09ad63b4a764a5729ff521a59276ca7abb9713"
-    sha256 cellar: :any, x86_64_linux:      "dd6f29420546ac4bb3c6b72dd47c0a0ad296b8e63d8ec1579616312aa42c8939"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "9033c2537af14007f919093474d75a64db8f5ead7b68c71f3cbbedf8c479fbf3"
   end
 
   depends_on "rust" => :build # for annotated-doc

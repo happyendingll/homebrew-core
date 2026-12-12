@@ -7,12 +7,8 @@ class Mongosh < Formula
   compatibility_version 1
 
   bottle do
-    manifest_sha256 "653f02354341861edcbf7332f4bcdabe8002fa044dc00f00ac90d6d778f8ff10"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "af92d8968a86b772839e1c42a1bb176719d8e49fdd3a0226ceb93889f23222ef"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "af92d8968a86b772839e1c42a1bb176719d8e49fdd3a0226ceb93889f23222ef"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "af92d8968a86b772839e1c42a1bb176719d8e49fdd3a0226ceb93889f23222ef"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "3b9d8e1ca981caf6eb888a9a5832274e6f86e1f16b695495678750690321cf0f"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "3b9d8e1ca981caf6eb888a9a5832274e6f86e1f16b695495678750690321cf0f"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "e85b77875fb8dab0fea21e80c57743316bd26711cd2f953f7df2d3166ecccc4d"
   end
 
   depends_on "node"

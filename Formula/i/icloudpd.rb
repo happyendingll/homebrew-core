@@ -11,12 +11,8 @@ class Icloudpd < Formula
   head "https://github.com/icloud-photos-downloader/icloud_photos_downloader.git", branch: "master"
 
   bottle do
-    manifest_sha256 "aa006c6ac01ee661b53f5c2cf6d205a1c4a43c0bf151f99976c1113e3d9e1378"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "4d4c4bfb19292c3070cd1e4b79c567ebf33597fd8f99cd08ccaae01401d3b3be"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "4b6431120b02054d492e37e41f655e227f74cf321972dcf8ce24ac4003b68ad5"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "0d1ea530d298276cda0104616c44b9ad7f6c5079e10cf9321ef73ef4485e0aa3"
-    sha256 cellar: :any,                 arm64_linux:       "7a5b372729f3ee2c6a13bb7fbbb46836eead7bdd6b1e0452b820acb96ff1f249"
-    sha256 cellar: :any,                 x86_64_linux:      "34182f342818a0f10c3965d3e6094ae38713f0877aca9a3aa6fb47878f7787ec"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "baa69ba18efda54dacff8b89321d53ea9324678abade5281d4684527d7657066"
   end
 
   depends_on "certifi" => :no_linkage

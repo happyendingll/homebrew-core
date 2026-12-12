@@ -13,12 +13,8 @@ class Luau < Formula
   end
 
   bottle do
-    manifest_sha256 "8cf2d844df31def03f81143a74ad171d91b1988844e075a99099b8b92a20e596"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "8639cad14375db2c406a2559c7e5b2d13128120aadca78bc87d7267780b8523f"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "0cd6b9ed690e58a1a8efdc3f3107e7ba92762fb8fd73589e87c4394ec90cdcf7"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "d7e19a87d2acbe5f2b0f67db3f18f6786fe4b93597299fd48b7de1f04bffe232"
-    sha256 cellar: :any,                 arm64_linux:       "2abe20f8de27bc9714fe7a1ad16caef7dfedc04db6f25eac049765cb4e3f8110"
-    sha256 cellar: :any,                 x86_64_linux:      "379b6aa6813799423a87e15724038a403b5a8f42711a9adcb724b07d8431a1f0"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "378584a388d156d327c3da9f0bc405309e3d75060b6c8ae943ffb6d04615f7ec"
   end
 
   depends_on "cmake" => :build

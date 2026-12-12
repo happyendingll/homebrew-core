@@ -7,12 +7,8 @@ class Lakekeeper < Formula
   head "https://github.com/lakekeeper/lakekeeper.git", branch: "main"
 
   bottle do
-    manifest_sha256 "d8ec2de872fd4f02bd1f1c101e9d1f8b04bd414c9b5b629107dd026f70ebacf1"
-    sha256 cellar: :any, arm64_golden_gate: "cf898c81d6b49daa2bb204e91e9a07176f9acec06004fe89c3833ca63a422457"
-    sha256 cellar: :any, arm64_tahoe:       "67f9fd66b1db14d143faac6418b5939e628291e4b1dbe1eb3b1b6431c753d0f8"
-    sha256 cellar: :any, arm64_sequoia:     "155a3746ac48209d3a94816696bc97130f8dbb82ef4cb4393065432615badf0a"
-    sha256 cellar: :any, arm64_linux:       "cf2c48ca9d4ea97de821fb12562c6f8e8a83b1cbe1bd8776e8605f156ec52dcb"
-    sha256 cellar: :any, x86_64_linux:      "6cefcfaaba848006237782e17c5caf0761d5431722f754551fe9e82b22e6fb07"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "68ca8686b41a7cc5be5e2eab61bf4915154f4fbed241d7cb153a1f16a45f74d5"
   end
 
   depends_on "cmake" => :build

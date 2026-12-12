@@ -6,12 +6,8 @@ class Ovsx < Formula
   license "EPL-2.0"
 
   bottle do
-    manifest_sha256 "5aec048e3dcc0b12067d5777e5340ca9901e086cf28a6617bdb1fbcbd73391a9"
-    sha256 cellar: :any, arm64_golden_gate: "4dd6eab1efb1d6d06d191afa8c6184c280d8fdbaed55401119d7b3ae630c9098"
-    sha256 cellar: :any, arm64_tahoe:       "4dd6eab1efb1d6d06d191afa8c6184c280d8fdbaed55401119d7b3ae630c9098"
-    sha256 cellar: :any, arm64_sequoia:     "4dd6eab1efb1d6d06d191afa8c6184c280d8fdbaed55401119d7b3ae630c9098"
-    sha256 cellar: :any, arm64_linux:       "e4771e895cf8280cc67917b7f7ef5caf98f1b42705378fc35e86609b7aa2640c"
-    sha256 cellar: :any, x86_64_linux:      "e77eea430eb429de73f2147deef0140bc9b4776e6c01342335815239183ebea1"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "94154b0ad82b2b54ed00960126454273521e4e572f2de05e92a93b4cc561d9b5"
   end
 
   depends_on "node"

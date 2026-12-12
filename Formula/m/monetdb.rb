@@ -14,12 +14,8 @@ class Monetdb < Formula
   no_autobump! because: :bumped_by_upstream
 
   bottle do
-    manifest_sha256 "a9ed0ca8151074ee8aa2b3a91625f6128eb7fd87471e5b0894223906006f4fbb"
-    sha256 arm64_golden_gate: "3bef0c1c734fffb6f68acf4fc73afe788b144a25bbc05d03de4d702cea75860f"
-    sha256 arm64_tahoe:       "cc898f4352542e272fc41dec4bb3d7a7be389c12f481b9b7c3a1ba73da53cc62"
-    sha256 arm64_sequoia:     "70772f46082d2a508f5775820d0dfb077e5d586dd09595397341a1693af79fdd"
-    sha256 arm64_linux:       "4bf26c2996edde8b7f52472a0d3435081fa732466b6f75877e5b0e2d6d7b2427"
-    sha256 x86_64_linux:      "013ff824dbd354cb6a3a69f5391c0d6bb2fbf32b457b1105df6e122097c3aebf"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 sequoia: "fe2e31578e5c84c76a705a3c229291432125542ffeb17427ffc65a40d9516302"
   end
 
   depends_on "bison" => :build # macOS bison is too old
