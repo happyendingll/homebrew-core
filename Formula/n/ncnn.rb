@@ -4,11 +4,16 @@ class Ncnn < Formula
   url "https://github.com/Tencent/ncnn/archive/refs/tags/20261020.tar.gz"
   sha256 "968d8d8e65ccadc803322f8238736176e0f9c929fcf484895f58a63e6b227127"
   license "BSD-3-Clause"
+  revision 1
   head "https://github.com/Tencent/ncnn.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-3"
-    sha256 cellar: :any, sequoia: "79baed028c4bb384c59e66cb50ddc52d0515f856143d6fd54cf1549a84cbf1ca"
+    manifest_sha256 "9a589a9d212a3fcfb17fbdb4db0cd1c817c5e049face1bd8c4a81aa91703834f"
+    sha256 cellar: :any, arm64_golden_gate: "4340fa41e3aa5e50effe215df7d8dbc4e3464f492545dc928c5c9ad8e9f1898b"
+    sha256 cellar: :any, arm64_tahoe:       "dde55697e63eb31083760a5733e5883895c9ba3709d77ae0127226df24f33c0a"
+    sha256 cellar: :any, arm64_sequoia:     "a195c8a2a0392b4617d0bb77704873ff5bd2c2032d55c80dc3a764ac6a21a860"
+    sha256               arm64_linux:       "4f80ac73b1fe1ac22e4b22feace976f161f827aebcda8cc3609916c39b28305c"
+    sha256               x86_64_linux:      "b577d2c5f31d3d82d0b19e2621f3df6a4b4eb99a89d809c24cb342a624da320e"
   end
 
   depends_on "cmake" => :build

@@ -1,13 +1,17 @@
 class ContentfulCli < Formula
   desc "Contentful command-line tools"
   homepage "https://github.com/contentful/contentful-cli"
-  url "https://registry.npmjs.org/contentful-cli/-/contentful-cli-4.0.14.tgz"
-  sha256 "6e3e5576ffc6e8c782778d1f79e6d27a08386213f631d295b51491f93cdc7a5b"
+  url "https://registry.npmjs.org/contentful-cli/-/contentful-cli-4.0.18.tgz"
+  sha256 "8fb06e228a53b5370bd325cb31ab91e08e7cbacdc938cc607d539c530d1999e7"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-5"
-    sha256 cellar: :any_skip_relocation, sequoia: "af99905e07bb7805350b1ea2c6d8d5a333a74c49fe25ca624362a121a9497729"
+    manifest_sha256 "af821d65cd8d8835749a86ff43f0bd590ae223bab12cd5e750962a10e84a304f"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "9596a45eb9a4d429e6a304459d30daa4a9fe8cc0f7c8fa1a58208515d745cae1"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "9596a45eb9a4d429e6a304459d30daa4a9fe8cc0f7c8fa1a58208515d745cae1"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "9596a45eb9a4d429e6a304459d30daa4a9fe8cc0f7c8fa1a58208515d745cae1"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "9596a45eb9a4d429e6a304459d30daa4a9fe8cc0f7c8fa1a58208515d745cae1"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "6dabd122a7980ebfd3290ec6ff10d32875d9b974307bc1c8f3c5bab5ff1b09f3"
   end
 
   depends_on "node"

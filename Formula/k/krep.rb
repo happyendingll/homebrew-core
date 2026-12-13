@@ -1,13 +1,17 @@
 class Krep < Formula
   desc "High-Performance String Search Utility"
   homepage "https://github.com/davidesantangelo/krep"
-  url "https://github.com/davidesantangelo/krep/archive/refs/tags/v3.1.0.tar.gz"
-  sha256 "536342ce821bfaa4afc37c19d96cc54a37755a866b6564dc825be7a0a242a068"
+  url "https://github.com/davidesantangelo/krep/archive/refs/tags/v4.0.0.tar.gz"
+  sha256 "475b6e831c3288544e2fc116011c9d951bf97559a41d3caf7eb9d014488d305d"
   license "BSD-2-Clause"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles"
-    sha256 cellar: :any_skip_relocation, sequoia: "0d578edb90918ad8dafbf36814de3ef1a9994744ea504c5143b0b30e5e6f2c3b"
+    manifest_sha256 "d7aed33a5621e646e52eedd1ca2c9dc028178298ca0c7b389bd3fe6e2a0e463b"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "68c8f71fdc17242bcff590b5098682170e35e73583f5fad7a98384b569ff17c3"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "649369f6cf7d613a655f558126e92b1177a991c7c5ffa36184d11279f25ba9f8"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "921e17795a2244ee68321df38bae8c05fb750fa3b02356ec89e292142f4b92ae"
+    sha256 cellar: :any,                 arm64_linux:       "985cb4442f3264afe2f9179c15c6464d4e6d42a8e12e18613cc5808ac612e1a8"
+    sha256 cellar: :any,                 x86_64_linux:      "ccbd41de40c9127eefecfb0e59901668c1fd1b7ece97b9ac85f60a973af11d05"
   end
 
   deny_network_access!

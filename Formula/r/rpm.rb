@@ -2,13 +2,12 @@ class Rpm < Formula
   desc "Standard unix software packaging tool"
   homepage "https://rpm.org/"
   # Using GitHub tarball rather than ftp.osuosl.org to support autobump
-  url "https://github.com/rpm-software-management/rpm/releases/download/rpm-6.1.0-release/rpm-6.1.0.tar.bz2"
-  sha256 "f520810d27c74bf1c5d8b8885845c61e0c845f62d33e68b02e020633a8b62fe3"
+  url "https://github.com/rpm-software-management/rpm/releases/download/rpm-6.1.1-release/rpm-6.1.1.tar.bz2"
+  sha256 "9ae1074c9a2888d616b40ddbaa1477683914b76d05a02e9671f59b3e09b844ad"
   license all_of: [
     "GPL-2.0-or-later",
     "LGPL-2.0-or-later", # rpm-sequoia
   ]
-  revision 1
   version_scheme 1
   compatibility_version 1
   head "https://github.com/rpm-software-management/rpm.git", branch: "master"
@@ -19,8 +18,12 @@ class Rpm < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-2"
-    sha256 sequoia: "a02bad66608a76bb301e9e0004a6b9d7c142d76194cc0c65a6499448f9f5fc84"
+    manifest_sha256 "a7d99c6c18ca64d67fca43e929479e1280335f2c8c7b1eda86324848ee99a7c8"
+    sha256 arm64_golden_gate: "b8875b03a3d4c187efe3ab7be10e6c155965286442c230ffe784bb7d75b9aafd"
+    sha256 arm64_tahoe:       "af0241cb8261363be996ca5a651c709943a5b298186c04e66df88c44cb46d6b7"
+    sha256 arm64_sequoia:     "b8e7af9b0895eb4a2ed6440fe953dcde3f0cc7e16ac111eee907afc797593ee3"
+    sha256 arm64_linux:       "b04fb032f76930f05e753a44f1807cc6d04f7ef4fbe23471b1915b0d5c7023af"
+    sha256 x86_64_linux:      "a630cb7fe4b5f58b4c97033bb23d1b8a9ea0316cf2e18eee24f804128c6acdbd"
   end
 
   depends_on "cmake" => :build
@@ -40,6 +43,7 @@ class Rpm < Formula
   depends_on "xz"
   depends_on "zstd"
 
+  uses_from_macos "llvm" => :build # for libclang
   uses_from_macos "bzip2"
 
   on_macos do
@@ -57,8 +61,8 @@ class Rpm < Formula
   conflicts_with "rpm2cpio", because: "both install `rpm2cpio` binaries"
 
   resource "rpm-sequoia" do
-    url "https://github.com/rpm-software-management/rpm-sequoia/archive/refs/tags/v1.10.2.tar.gz"
-    sha256 "ba740c16657498bb1a5a2b04472728089992e93a83d3584f00854b112dfd45df"
+    url "https://github.com/rpm-software-management/rpm-sequoia/archive/refs/tags/v1.10.3.tar.gz"
+    sha256 "64de2578534e2d46079050ba79d4c1a462d7aa2cde01e619ecf99b7084e58044"
 
     livecheck do
       url :url

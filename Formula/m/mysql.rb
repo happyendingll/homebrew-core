@@ -5,6 +5,7 @@ class Mysql < Formula
   mirror "https://repo.mysql.com/apt/ubuntu/pool/mysql-innovation/m/mysql-community/mysql-community_26.10.0.1.orig.tar.gz"
   sha256 "3d91f6b127ffd2fbd04794c1a11a364a4c73f89c8c44d1e2a07f5661a1b7a46a"
   license "GPL-2.0-only" => { with: "Universal-FOSS-exception-1.0" }
+  revision 1
   compatibility_version 1
 
   livecheck do
@@ -14,8 +15,12 @@ class Mysql < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 sequoia: "b75c624e55b0273e82b03edd8ca5717f99e86bb199a8ce17270817320e52ab5f"
+    manifest_sha256 "c2104de4b1e9e37319408d8a2f6b45b718b5b7ba6196e7d1d4e9f7586b34aa05"
+    sha256 arm64_golden_gate: "84bceaca04e5ff563211305221126abd783b8e65e23974b7214988b3e90eeb38"
+    sha256 arm64_tahoe:       "b2f07b109614d0a226f268b9386d6f013a3e8190ede9d00f36fd9e45dabcfe99"
+    sha256 arm64_sequoia:     "3774da77620359bafd53b16109888965950a09cc32e81e955cc3cfb723fdb614"
+    sha256 arm64_linux:       "0e5962106e55c743ccbe68becc6164cae815956af306b51f5d310c79be69009c"
+    sha256 x86_64_linux:      "b968269e38eb6e65c23f655d55e7094dc3b073bb5ead89d37b90ab719b6730b3"
   end
 
   depends_on "bison" => :build

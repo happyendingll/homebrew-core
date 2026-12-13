@@ -5,11 +5,15 @@ class Libpulsar < Formula
   mirror "https://archive.apache.org/dist/pulsar/pulsar-client-cpp-4.2.0/apache-pulsar-client-cpp-4.2.0.tar.gz"
   sha256 "cc48a168dc44dc2f89122edd692c2919736c794564c8a71c6a7acff86ca2d315"
   license "Apache-2.0"
-  revision 6
+  revision 7
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-2"
-    sha256 cellar: :any, sequoia: "670391d1eb39bf73fd72287e5b64b93b49f7099794cba3400d59ce92673ad0b3"
+    manifest_sha256 "93c895b4c93d37dc5da533c27a8d7418d941e476a2c77d18f4f1d3a508adfcd5"
+    sha256 cellar: :any, arm64_golden_gate: "4b8d18d34d5c78bcf2ff83cd97e2a56e4c346389a9b60dae6183eb7301e8e27b"
+    sha256 cellar: :any, arm64_tahoe:       "15e7f6c6a4edad461271e5fb325bcf81514554362fddab15cfdb5bdc479564d6"
+    sha256 cellar: :any, arm64_sequoia:     "6926c8d71b1e072399698c361560d11315f6120481d914852a38d8d6d613a6ea"
+    sha256 cellar: :any, arm64_linux:       "ea65117c3d852c34865c793d895f0314cf5d06f5dec9dd7ad2a00ffd59b085f2"
+    sha256 cellar: :any, x86_64_linux:      "21b88d99aaa8882af9f85701a00113c98526b183458c549b639af5c8c347e392"
   end
 
   depends_on "boost" => :build

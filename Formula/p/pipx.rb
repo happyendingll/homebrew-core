@@ -3,14 +3,18 @@ class Pipx < Formula
 
   desc "Execute binaries from Python packages in isolated environments"
   homepage "https://pipx.pypa.io"
-  url "https://files.pythonhosted.org/packages/35/99/ed9235e524eb849eefc13280eeb3449ef934292f06ed962c9599e8b19c27/pipx-1.20.0.tar.gz"
-  sha256 "ead6fbd89d685648631ac86c1126a192da058cacafe79e0611118f68dd60133c"
+  url "https://files.pythonhosted.org/packages/37/4d/7ba1ff893abbe968d44504336a65210dccf05c8946bd7c9812d78c5f9727/pipx-1.21.1.tar.gz"
+  sha256 "f66cbf312a784fdfbe42d9a83f5ffc1388d671fe021e2febe3e15cc8174ba044"
   license "MIT"
   head "https://github.com/pypa/pipx.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any_skip_relocation, sequoia: "dba42e442969cff01837760402c22a0be88a4173773dcfa567a24b3fb66e454a"
+    manifest_sha256 "bf14a65845776eccc86ad369d870e062553469da31d6c1f4e48cfc531771d2fe"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "e031c769c3a5afbe1cf0307173aa5a4f6881ab50a106341ad4b243944b46cf1b"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "e031c769c3a5afbe1cf0307173aa5a4f6881ab50a106341ad4b243944b46cf1b"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "e031c769c3a5afbe1cf0307173aa5a4f6881ab50a106341ad4b243944b46cf1b"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "0c983451a7bc8e9fc06b2594cefcefe954b05eca7ebdb125ca017fda07e10a0b"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "0c983451a7bc8e9fc06b2594cefcefe954b05eca7ebdb125ca017fda07e10a0b"
   end
 
   depends_on "python@3.15"
@@ -26,8 +30,8 @@ class Pipx < Formula
   end
 
   resource "filelock" do
-    url "https://files.pythonhosted.org/packages/7c/39/51b235d04c19e43a3ab4c5ea5176449aecdb42d67ecbc0ea6cd212b4941b/filelock-4.4.2.tar.gz"
-    sha256 "e7b6e583ddc6ed5c6989122d4d01ce7b3f7a7fbcf1399397cb6a35b0bec849ce"
+    url "https://files.pythonhosted.org/packages/62/2b/b397e0df0d9245c76d36a1cf494542bf4740cdfef8ffa9740cf7021e296d/filelock-4.5.1.tar.gz"
+    sha256 "12898bdcbcf55f9e8aaca891edb9d8005cec14e6526e5f8e76d35046e168d405"
   end
 
   resource "packaging" do

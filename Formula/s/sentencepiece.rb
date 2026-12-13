@@ -4,6 +4,7 @@ class Sentencepiece < Formula
   url "https://github.com/google/sentencepiece/archive/refs/tags/v0.2.3.tar.gz"
   sha256 "aeabf9b2ae1a77cda6e721ab1fb9f6e44b8ba4ddb8d7343dc5b02aec70fab324"
   license "Apache-2.0"
+  revision 1
   compatibility_version 1
   head "https://github.com/google/sentencepiece.git", branch: "master"
 
@@ -13,8 +14,12 @@ class Sentencepiece < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-5"
-    sha256 sequoia: "6b526fc44f64bbb6889a21b84e0baf4f00c526f841b99fd495ca9a883eb3fd8b"
+    manifest_sha256 "6ae5a7261c139f094839760b655605b54e5625c95dc92012fc61051fbb5d2197"
+    sha256               arm64_golden_gate: "11f1b4f35d057c68d163fb379780d84688022aeeffdfbcbf5d358f30f8486ea1"
+    sha256               arm64_tahoe:       "3ba89ecf1dc2e334aa1a64e3e0051c4a76b061de9c29e936a7bbb04bef2c55d7"
+    sha256               arm64_sequoia:     "50174383e823625e074ca455f382af5de8c27b942935e8098684b2750869552f"
+    sha256               arm64_linux:       "d1e6fd4249bd86e8c8bb5350e46a870810b3fd1b15c3fef619bf71f0b57ea295"
+    sha256 cellar: :any, x86_64_linux:      "6f0dfb2f2c0b20074170048154ef130e3bd00f2a5544894841e9e142b4ca6bad"
   end
 
   depends_on "cmake" => :build

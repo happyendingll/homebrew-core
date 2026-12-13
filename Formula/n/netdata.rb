@@ -4,6 +4,7 @@ class Netdata < Formula
   url "https://github.com/netdata/netdata/releases/download/v2.13.0/netdata-v2.13.0.tar.gz"
   sha256 "510db7699c76c44f3d4bcebec854d5a29ecdc3cf3bfadfe78e27ee7ea87f8491"
   license "GPL-3.0-or-later"
+  revision 1
 
   livecheck do
     url :stable
@@ -12,8 +13,12 @@ class Netdata < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 sequoia: "601636ab27fd9d852e50606a819e12df11460ff93c480d626f16196c89bccc29"
+    manifest_sha256 "46139c06edaf8f0b8e76a13e40b9306229b5dd4f66f09cffc7f4b1d12aab080a"
+    sha256 arm64_golden_gate: "e714510275e304d4575d76003a76bb577149c7fd11588815858c99d750b27909"
+    sha256 arm64_tahoe:       "d3ac511abc56df7ddff182465d2e226f65f688c36162dc4bda05133f797e271c"
+    sha256 arm64_sequoia:     "77acc61c9fb94d288431c92925566c6597ee424d479e8ceea70765a465223cb5"
+    sha256 arm64_linux:       "070b6f30496e1c5a12c393675d895eaf0abd2961b21f09bed3dd9328fca28f9b"
+    sha256 x86_64_linux:      "4443dde35a361540686edf9909bbea98a171cb8fe703234435a7d7586a12a8af"
   end
 
   depends_on "cmake" => :build
@@ -22,6 +27,7 @@ class Netdata < Formula
   depends_on "pkgconf" => :build
   depends_on "rust" => :build
   depends_on "abseil"
+  depends_on "brotli"
   depends_on "dlib"
   depends_on "json-c"
   depends_on "libuv"
@@ -38,7 +44,6 @@ class Netdata < Formula
   on_linux do
     depends_on "bison" => :build
     depends_on "flex" => :build
-    depends_on "brotli"
     depends_on "elfutils"
     depends_on "freeipmi"
     depends_on "libcap"

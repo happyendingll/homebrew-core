@@ -4,12 +4,16 @@ class Onnx < Formula
   url "https://github.com/onnx/onnx/archive/refs/tags/v1.23.2.tar.gz"
   sha256 "2f23784e27d210a23b059a847c305e305034fb4a842fface3ff37283f85a2b40"
   license "Apache-2.0"
-  revision 1
+  revision 2
   compatibility_version 1
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any, sequoia: "8167ce2acae0bbd3802ee7f7d6505894ae98cf52c8395b1fbd9f1517eab5e28e"
+    manifest_sha256 "55b70d42572a0092b4b68cc51ca55bb1100e62bfb038d27087da3012e86233c7"
+    sha256 cellar: :any, arm64_golden_gate: "a456abe952bc5641d52b48fdce0255e9c955004aa6c2072269b76dfba61e3f4a"
+    sha256 cellar: :any, arm64_tahoe:       "facd53d5cc609af06f88946e016834418e4b9a372aa311d13b188688780dcd8c"
+    sha256 cellar: :any, arm64_sequoia:     "92649b67341a398dc622d59da0d31d89e1032aae2656dffdc7362b00048ffeaf"
+    sha256 cellar: :any, arm64_linux:       "8319db4d2e0884c61e79cdad5a89dd52bc9c8893afb35076e13ba50cd56d981e"
+    sha256 cellar: :any, x86_64_linux:      "e1460c408166b083232b29a6243d5e37c42323c94a21ec5dd05025613d166bdd"
   end
 
   depends_on "cmake" => [:build, :test]

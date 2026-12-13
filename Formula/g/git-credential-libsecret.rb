@@ -24,6 +24,8 @@ class GitCredentialLibsecret < Formula
     depends_on "gettext"
   end
 
+  deny_network_access!
+
   def install
     cd "contrib/credential/libsecret" do
       system "make"

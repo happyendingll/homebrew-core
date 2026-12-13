@@ -6,12 +6,16 @@ class Awscurl < Formula
   url "https://files.pythonhosted.org/packages/cd/56/1be7bde543d3e167e5d0cb16298e3722c056f6abd25483b6bedbb9ed8530/awscurl-0.45.tar.gz"
   sha256 "d1e0ce56373b980685c685d4309adeb7f5628294afbce817bf391fe9454d5533"
   license "MIT"
-  revision 3
+  revision 4
   head "https://github.com/okigan/awscurl.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 cellar: :any, sequoia: "799680ffe68793ce7491dff130bcc961885f56dd03df6488ba0f10eeba54692f"
+    manifest_sha256 "2d75f8ed04e03d12ec2cccba02848ba33aa92688abebdb7fc871a18a1b13ab7a"
+    sha256 cellar: :any, arm64_golden_gate: "5c0b07201040c5e703aa32a2a010e194335d72ff3c86b6c572127b11c99b71ca"
+    sha256 cellar: :any, arm64_tahoe:       "9ba30afe86be355180797185875ca0b608540e6e2f725bb093afdd1b5181a9fc"
+    sha256 cellar: :any, arm64_sequoia:     "5a9064d757e1259e3e157b5e25c87fd343b85c2277376ed2af8566b37e426fa6"
+    sha256 cellar: :any, arm64_linux:       "5131db9d9a36e090aee92d8bdb7654a755ed5145687acbf43adb4b275a87266a"
+    sha256 cellar: :any, x86_64_linux:      "0b4d18ee95fa7becb7c5b6dbb2a7a3aaea315f292ae42d155ae931d621d9fed7"
   end
 
   depends_on "aws-c-auth"

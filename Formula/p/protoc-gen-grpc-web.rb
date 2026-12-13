@@ -4,7 +4,7 @@ class ProtocGenGrpcWeb < Formula
   url "https://github.com/grpc/grpc-web/archive/refs/tags/2.1.1.tar.gz"
   sha256 "7766763275c6bf99115c9b535aaa3c507566847d47ea72a1f70da7fe427a98d3"
   license "Apache-2.0"
-  revision 2
+  revision 3
 
   livecheck do
     url :stable
@@ -12,8 +12,12 @@ class ProtocGenGrpcWeb < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles"
-    sha256 cellar: :any, sequoia: "456cf6c9379077176f48e4fdc077e56922be26e66f82a16f81633f4a56c31bbb"
+    manifest_sha256 "5701a545263a1e69d94e546377a84a0ec178fa5c2386a6159422932ccc392bcd"
+    sha256 cellar: :any, arm64_golden_gate: "e34daeba9626a5e67c7594b41439606e43cce479faed540aa8453fe3e342de34"
+    sha256 cellar: :any, arm64_tahoe:       "235b9f5af00cd7a47f855d2a14795ef5d7f32b3b27a6e605317a24b3b26d1a17"
+    sha256 cellar: :any, arm64_sequoia:     "36eaab718758eb1811fd7ff9619edbb19a3519b829dcfe4908ecdfed3b57e3a8"
+    sha256 cellar: :any, arm64_linux:       "3d609158b2b4a15910070f6adc02569a0dcf9c43b7ab46268e580855f3d9c4f2"
+    sha256 cellar: :any, x86_64_linux:      "6bb20c7eee29c428192384171899b643e1c7bd86dd155e3dd70003cdd864b8fa"
   end
 
   depends_on "cmake" => :build

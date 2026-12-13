@@ -4,7 +4,7 @@ class OrTools < Formula
   url "https://github.com/google/or-tools/archive/refs/tags/v9.15.tar.gz"
   sha256 "6395a00a97ff30af878ee8d7fd5ad0ab1c7844f7219182c6d71acbee1b5f3026"
   license "Apache-2.0"
-  revision 18
+  revision 19
   head "https://github.com/google/or-tools.git", branch: "main"
 
   livecheck do
@@ -13,8 +13,12 @@ class OrTools < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any, sequoia: "b040a633d533ebee16bcbfafa9221c730ea3ead6f15ba7904a41700f7f92c6fc"
+    manifest_sha256 "b684772d3c67fab97282a872dbcfeab9edb8d10f3c0d4248e965c3a3d9a160f2"
+    sha256 cellar: :any, arm64_golden_gate: "625f8e17b16274e0753ad570908961c8b363796885f09f17897bf5504f7434f8"
+    sha256 cellar: :any, arm64_tahoe:       "2071736c279cd0c05089497771a11a41372e340e24698f355e8ab6ebf5411292"
+    sha256 cellar: :any, arm64_sequoia:     "de42b75028d97228cbbb579fdb4c30a87a19c8f7ebcfc96c8057c8a029099a2a"
+    sha256               arm64_linux:       "9410f47b7cb1d3478bdcf111ef03f36b4c444df336dcb5d329c480e620f0603d"
+    sha256               x86_64_linux:      "1de2e054a48fea7b2a9bd80868aafa57f8ca3bba0264754109453d49416ec18e"
   end
 
   depends_on "cmake" => [:build, :test]

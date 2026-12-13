@@ -1,8 +1,8 @@
 class Solidity < Formula
   desc "Contract-oriented programming language"
   homepage "https://soliditylang.org"
-  url "https://github.com/argotorg/solidity/releases/download/v0.8.39/solidity_0.8.39.tar.gz"
-  sha256 "2a5122f712c53fc58e9c243cdd4e0be6fe811c3111f03bdd6784bce066c48624"
+  url "https://github.com/argotorg/solidity/releases/download/v0.9.0/solidity_0.9.0.tar.gz"
+  sha256 "88afe9f87369a8c2608bbe558e3193363eb79efa24a66a3283de8501e816aea3"
   license all_of: ["GPL-3.0-or-later", "MIT", "BSD-3-Clause", "Apache-2.0", "CC0-1.0"]
   compatibility_version 1
 
@@ -12,8 +12,12 @@ class Solidity < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 cellar: :any, sequoia: "f708d4bb5de6afa9bbb59f6380417e5da1a3458913dc9ba28fd6df441a138a0b"
+    manifest_sha256 "e8c44a4f5208af73338ce6041bbafd2c7041185565b8e710d9f286baa017740f"
+    sha256 cellar: :any, arm64_golden_gate: "61d6261ea0af44d11f7131f3d789f4630c94f076ac46140c271ff1bdda93bc37"
+    sha256 cellar: :any, arm64_tahoe:       "044ca4604fa2fd1ebd534ad2ff6a67ca74210b470db996e6f85ced4bca65756c"
+    sha256 cellar: :any, arm64_sequoia:     "d1a0b03e07cbf993f4204d972ddd37e06631cb0ebbf411aa54fab594147887ff"
+    sha256 cellar: :any, arm64_linux:       "b218819349e2fd7c121ccd3f652f9a35191f88167e1f15c1b17d28546432224a"
+    sha256 cellar: :any, x86_64_linux:      "3642c3f14132f9993178efa74ac898cc7c9d3121090435b5983924f5b1c4b9dd"
   end
 
   depends_on "cmake" => :build
@@ -48,7 +52,7 @@ class Solidity < Formula
   test do
     (testpath/"hello.sol").write <<~SOLIDITY
       // SPDX-License-Identifier: GPL-3.0
-      pragma solidity ^0.8.0;
+      pragma solidity >=0.8.0;
       contract HelloWorld {
         function helloWorld() external pure returns (string memory) {
           return "Hello, World!";

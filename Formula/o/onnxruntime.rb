@@ -6,6 +6,7 @@ class Onnxruntime < Formula
   mirror "https://pkg.freebsd.org/ports-distfiles/onnxruntime/microsoft-onnxruntime-v1.32.0_GH0.tar.gz"
   sha256 "8bb6dde72d89509b8c014a440bf113505d86af99e8f143da3de1a3feb8132561"
   license "MIT"
+  revision 1
   compatibility_version 12
 
   livecheck do
@@ -14,8 +15,12 @@ class Onnxruntime < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 cellar: :any, sequoia: "b8eddf002b90dd7047d0a9ed2fbfbf35f9835c4776cd87cb344028c6a44896b9"
+    manifest_sha256 "ec2b98d901a60b1c0e4f4ceb0a222906892d7fdc0207477ffe75f1d4c2d83c55"
+    sha256 cellar: :any, arm64_golden_gate: "deb7476a24565d80fde14b6314ec31840c961907bf3318082f577573c77250da"
+    sha256 cellar: :any, arm64_tahoe:       "b4bdc5dcd6f010eaf692abc3bd7d64e47c92f01dddf634605d9e3cdcfc96c9f9"
+    sha256 cellar: :any, arm64_sequoia:     "4b81a082b492948f7be6c4b816972cd5d9bd952325eed1fbf1210e4d2d09a0a1"
+    sha256 cellar: :any, arm64_linux:       "ca58a69bcb5d936da1cf66c7c462910836f6081e38899945c7507428d75a3c5e"
+    sha256 cellar: :any, x86_64_linux:      "d89bda6158ef8e9b48f2e7b913fd80a1cc87ca53af70da561fa3d89d35122df2"
   end
 
   depends_on "boost" => :build

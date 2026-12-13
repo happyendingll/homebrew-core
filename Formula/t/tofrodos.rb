@@ -15,6 +15,8 @@ class Tofrodos < Formula
     sha256 cellar: :any_skip_relocation, sequoia: "557e09fffbc4a376b9aeedaa0a962f0bceef4646e487badfb934b36075a750e9"
   end
 
+  deny_network_access!
+
   def install
     mkdir_p [bin, man1]
 

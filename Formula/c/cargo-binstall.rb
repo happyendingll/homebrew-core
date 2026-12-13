@@ -1,8 +1,8 @@
 class CargoBinstall < Formula
   desc "Binary installation for rust projects"
   homepage "https://github.com/cargo-bins/cargo-binstall"
-  url "https://github.com/cargo-bins/cargo-binstall/archive/refs/tags/v1.29.0.tar.gz"
-  sha256 "de3fb6e79eb58bbfca7c0b7d7ad02d6cd647d94f7c817df742b5e14ffe88c3ea"
+  url "https://github.com/cargo-bins/cargo-binstall/archive/refs/tags/v1.30.0.tar.gz"
+  sha256 "91b375158e32b421e11c463dc028c24a0ec5b69e6598f86c527c2897535f23f1"
   license "GPL-3.0-only"
   head "https://github.com/cargo-bins/cargo-binstall.git", branch: "main"
 
@@ -15,8 +15,12 @@ class CargoBinstall < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "a4bde1548ffa411fdbefa43c14f798aface6f4070a5d896c5d2a3d82e1aa8616"
+    manifest_sha256 "948b689184e31e4593936dddee9979475a6cc47153b96d0e90a47c54b73dfad3"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a3a87984214deb9dfa4971a74dfd196bbd4a3d553a65d7e2bd74cb4d83649a57"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "6acdbba647a5ef1a4c7dadfabd968f7836b9c833134e822890d18e037d468ce6"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "5cb903c2a388a3cdb215f936919271872ee8ffc42e7bdf5a18923028a60a22ab"
+    sha256 cellar: :any,                 arm64_linux:       "79b24fdb90c67cf4e4f727b9a460c79599b2a6e9224350c35feadf84f9b9ca00"
+    sha256 cellar: :any,                 x86_64_linux:      "10c974472ac24433728cf07aa3625bf63b87f418c2622f1d2880e92d41bdde31"
   end
 
   depends_on "rust" => :build

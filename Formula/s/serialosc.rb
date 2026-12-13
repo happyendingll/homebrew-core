@@ -25,6 +25,8 @@ class Serialosc < Formula
     depends_on "systemd" # for libudev
   end
 
+  deny_network_access!
+
   def install
     system "python3", "./waf", "configure", "--prefix=#{prefix}"
     system "python3", "./waf", "build"

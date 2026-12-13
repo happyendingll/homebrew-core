@@ -1,13 +1,17 @@
 class PiCodingAgent < Formula
   desc "AI agent toolkit"
   homepage "https://pi.dev/"
-  url "https://registry.npmjs.org/@earendil-works/pi-coding-agent/-/pi-coding-agent-1.9.1.tgz"
-  sha256 "35f8dcc9b9b33cdde3411fa2ce8068a9914217a3445a5fbb33d825e68e4f3aa4"
+  url "https://registry.npmjs.org/@earendil-works/pi-coding-agent/-/pi-coding-agent-1.10.0.tgz"
+  sha256 "a8b6f0e05aa30d86a01151faea1a5571b894783fb4c2aefc181005a119f2a7f4"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any_skip_relocation, sequoia: "33210107f3796bc63f700da6dcba62b658798c2aa9882ad8a917aac040fe5262"
+    manifest_sha256 "d70f46154fd13231b9c86b41ce1f2a3d38d5ccf941a3e8ecfdae45e1594b4e2b"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "b44d7d59c4f8eef04e51a67b5c35d231c5f71835af1d99b06819960570298635"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "b44d7d59c4f8eef04e51a67b5c35d231c5f71835af1d99b06819960570298635"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "b44d7d59c4f8eef04e51a67b5c35d231c5f71835af1d99b06819960570298635"
+    sha256 cellar: :any,                 arm64_linux:       "3b81e0126c19f75de810a7cd9204a49898b93e174e7863c2348d5c3417987af7"
+    sha256 cellar: :any,                 x86_64_linux:      "2dce2c082aa4d9d98b281e5247329f9edfc16b29135e59aa12e8786262725d56"
   end
 
   depends_on "node"

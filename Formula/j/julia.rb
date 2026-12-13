@@ -2,8 +2,8 @@ class Julia < Formula
   desc "Fast, Dynamic Programming Language"
   homepage "https://julialang.org/"
   # Use the `-full` tarball to avoid having to download during the build.
-  url "https://github.com/JuliaLang/julia/releases/download/v1.13.4/julia-1.13.4-full.tar.gz"
-  sha256 "55bb4442c887a3e99f287b53c467fdd5e78e376344ea2a84865742d13a27d71c"
+  url "https://github.com/JuliaLang/julia/releases/download/v1.13.5/julia-1.13.5-full.tar.gz"
+  sha256 "bb3b574b1641c2889600863ee0182c31d2888eec27901471725090f08b1fd98e"
   license all_of: ["MIT", "BSD-3-Clause", "Apache-2.0", "BSL-1.0"]
   head "https://github.com/JuliaLang/julia.git", branch: "master"
 
@@ -17,8 +17,12 @@ class Julia < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 cellar: :any, sequoia: "40c0884b0e30fcaccaf26ee0bc1cbb7934ff0edb07b73947394bad3f4fc02659"
+    manifest_sha256 "3f6996683ef22f18707366fce18c09eb8198f49a78edf58d359013cf2ec6b0e5"
+    sha256 cellar: :any, arm64_golden_gate: "79dde015efe16885a00f9c37b6f9f9437eb0d222397879bc4dd3963b9172ac92"
+    sha256 cellar: :any, arm64_tahoe:       "e26b814477bc9669c5b3e45c2f5cba660478971a39765a7ea2a44785f34004bc"
+    sha256 cellar: :any, arm64_sequoia:     "7d7ae5204206dc1e95ccb7ab1b1bfc24e4b940f4318213e98c81aa26809abf3a"
+    sha256 cellar: :any, arm64_linux:       "0a61af8278a7dac9de988bfea6a138e7dcd89b4bfb7a20b73c86ceb6ddcf76a8"
+    sha256 cellar: :any, x86_64_linux:      "93a29af05764e7fb3c136878a87e985c49efd7aee426ecc9b0ca432462872622"
   end
 
   depends_on "cmake" => :build # Needed to build LLVM

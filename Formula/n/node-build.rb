@@ -1,8 +1,8 @@
 class NodeBuild < Formula
   desc "Install NodeJS versions"
   homepage "https://github.com/nodenv/node-build"
-  url "https://github.com/nodenv/node-build/archive/refs/tags/v5.7.0.tar.gz"
-  sha256 "68047399448286a3b387c136910d82ab9bb2b025fe94f7e4d9ac36684214e42c"
+  url "https://github.com/nodenv/node-build/archive/refs/tags/v6.0.1.tar.gz"
+  sha256 "124cad62178f79f2cba3dc84df57d3dae6836d715e1c68212c0cf6d9c57f0a6c"
   license "MIT"
   compatibility_version 1
   head "https://github.com/nodenv/node-build.git", branch: "main"
@@ -13,8 +13,8 @@ class NodeBuild < Formula
   end
 
   bottle do
-    manifest_sha256 "e4b1b8187b9a4905a9ccedd711466305e584446f9dc647ca53567e415814174e"
-    sha256 cellar: :any_skip_relocation, all: "9fdd1f4c05623a18cd4e739bd3a56859cf78b40fc4ddf7dce880b1e867c9d1fb"
+    manifest_sha256 "d3bbff93546654ed5dc377a363cebd528c35d7a782eaa4c2f7fc659ecf372b07"
+    sha256 cellar: :any_skip_relocation, all: "b0ba53a8dd581b9e071991349c4f7a87b95177cda1fb6adfe3b390041136e570"
   end
 
   depends_on "autoconf"

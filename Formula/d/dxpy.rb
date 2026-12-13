@@ -6,10 +6,15 @@ class Dxpy < Formula
   url "https://files.pythonhosted.org/packages/fb/7d/8527a62f74f2603954726ccb5c3c753a30e1fcdbe058e8bdb5801b28758e/dxpy-0.422.0.tar.gz"
   sha256 "e1b2eb9cde134733fb9d3be84da3d92bc1a6b8214a8443f0cdd1c1aaa7c9e4e7"
   license "Apache-2.0"
+  revision 1
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any, sequoia: "fcde2e1a297682103b74d2c69d2dab4dd38d2f7fb79c367a682bf50af1d0ff04"
+    manifest_sha256 "a6f34bb2556ac77f9930b471da3ca5131439db46ddea9a285e17b48ddbf9b518"
+    sha256 cellar: :any, arm64_golden_gate: "07e2b2c612a01a21351bac3aab41e72ec7322ab0344c199949da369ea64bcf45"
+    sha256 cellar: :any, arm64_tahoe:       "f0f8e7833002e43ad7b790defe14e7f229cbcbfcd6368bed09952add715beb3a"
+    sha256 cellar: :any, arm64_sequoia:     "af6d1aa8ee1bf87159e0c93cf4e6e50cd11389b1d03ff758be179030ba79a35a"
+    sha256 cellar: :any, arm64_linux:       "5b09eddac3c31c6acd99dfe800a67df37245ac409a96f5a9962d7d3af0e98d62"
+    sha256 cellar: :any, x86_64_linux:      "8f35ebe617662d40be456018d4b394d644041064cb032b9caa8607a2673b22a5"
   end
 
   depends_on "aws-c-auth"

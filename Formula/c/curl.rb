@@ -2,11 +2,11 @@ class Curl < Formula
   desc "Get a file from an HTTP, HTTPS or FTP server"
   homepage "https://curl.se"
   # Don't forget to update both instances of the version in the GitHub mirror URL.
-  url "https://curl.se/download/curl-8.23.0.tar.bz2"
-  mirror "https://github.com/curl/curl/releases/download/curl-8_23_0/curl-8.23.0.tar.bz2"
-  mirror "http://fresh-center.net/linux/www/curl-8.23.0.tar.bz2"
-  mirror "http://fresh-center.net/linux/www/legacy/curl-8.23.0.tar.bz2"
-  sha256 "95b22eb32bf6d1fa6e3e9463bdb61cece3efc56d86576a9b3cbd428246a6d854"
+  url "https://curl.se/download/curl-8.24.0.tar.bz2"
+  mirror "https://github.com/curl/curl/releases/download/curl-8_24_0/curl-8.24.0.tar.bz2"
+  mirror "http://fresh-center.net/linux/www/curl-8.24.0.tar.bz2"
+  mirror "http://fresh-center.net/linux/www/legacy/curl-8.24.0.tar.bz2"
+  sha256 "ceb3210eb2fb7b7fe7f461fb128da4eb7e71214717d7418ecfd01149041e7822"
   license "curl"
   compatibility_version 1
 
@@ -16,8 +16,12 @@ class Curl < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-3"
-    sha256 cellar: :any, sequoia: "d061baeac9a801bdeafdb0f6839dacc239a9c47bc06eb65a5483fa3382e437f9"
+    manifest_sha256 "c184bc1b00d896c3e667d5a01ef74f47edc718cdb65b528d22e633dffd266f12"
+    sha256 cellar: :any, arm64_golden_gate: "41db9dedba9ef5a861967fec67c80e82d6fcc6b38c6a68c85d9957491b829e85"
+    sha256 cellar: :any, arm64_tahoe:       "3a70383ebdb6e616d75167c96694c1ed497ce7eba11b811cfeee62360f12f5ab"
+    sha256 cellar: :any, arm64_sequoia:     "2a71236b6923700c42a788452b6d585c628f434b182b73b1f6a0f71c39615025"
+    sha256 cellar: :any, arm64_linux:       "1f3ad6651c7c28c727d344ba4003aa62bb6eb9e26c15098205e00264e685b6fd"
+    sha256 cellar: :any, x86_64_linux:      "2bf23f476ccc79b37ee749cf2f2c17aa8eb693e40e42137bed49fcd7cfcbb537"
   end
 
   head do

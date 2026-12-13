@@ -5,6 +5,11 @@ class Breseq < Formula
   sha256 "d2ad8b49da0695ae8f1e018f5c7096ca87767c861a31f6884a9f3467cbfef5b8"
   license all_of: ["GPL-2.0-or-later", "MIT", "BSD-3-Clause"]
 
+  livecheck do
+    url :stable
+    strategy :github_latest
+  end
+
   bottle do
     root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
     sha256 cellar: :any_skip_relocation, sequoia: "67b7f31e15f6d6074fa1af5665d600de14dec4e0fb277539bcf8df358941a664"

@@ -12,12 +12,17 @@ class AutoconfArchive < Formula
     sha256 cellar: :any_skip_relocation, sequoia: "015ba43a16a1a514068a3dbbebdf478a6cd7de3dd2ab56c94bf962e5908ec86f"
   end
 
+  depends_on "texinfo" => :build
   # autoconf-archive is useless without autoconf
   depends_on "autoconf"
 
   deny_network_access!
 
   def install
+    # Build `:all` bottle
+    contain_homebrew_prefix = %w[ChangeLog doc/ax_boost_base.texi doc/autoconf-archive.info-1 m4/ax_boost_base.m4]
+    inreplace contain_homebrew_prefix, "/opt/homebrew", HOMEBREW_PREFIX
+
     system "./configure", *std_configure_args
     system "make", "install"
   end

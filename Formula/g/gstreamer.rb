@@ -2,6 +2,7 @@ class Gstreamer < Formula
   desc "Development framework for multimedia applications"
   homepage "https://gstreamer.freedesktop.org/"
   license all_of: ["LGPL-2.0-or-later", "LGPL-2.1-or-later", "MIT"]
+  revision 1
   compatibility_version 1
 
   stable do
@@ -25,8 +26,12 @@ class Gstreamer < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 sequoia: "80f3faee6350d2dae770c0672e29f4f739a08bf7b1819b25c623af0c93ab63c5"
+    manifest_sha256 "89e26e1fae16e5c3cf09bbd56dcc7049296e33cefc00cd64da6904b92866ebcf"
+    sha256 arm64_golden_gate: "bfce0d88ed2e300b6e2092dd21fbfce5ae5920e6355b0387c599fa1c4be2a74c"
+    sha256 arm64_tahoe:       "24aa13704197e593c63cde97759193694af2faa8a6e6e9cd2f926ca359a9cb69"
+    sha256 arm64_sequoia:     "a8d5e8cc69cbac3a9f9d5d4acc8042735ae9d9a670e30754a27aedde55841b35"
+    sha256 arm64_linux:       "fdc9e4e039accffa1b46497ce786b784dd0c6622c5a03609a31014b41014879e"
+    sha256 x86_64_linux:      "8368b82990f4c61e0004b937461199bb43acbc5a22c94907c58e9df5dda53221"
   end
 
   head do

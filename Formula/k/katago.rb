@@ -9,7 +9,7 @@ class Katago < Formula
     "MIT",
     "CC0-1.0", # g170 resources
   ]
-  revision 2
+  revision 3
   compatibility_version 1
 
   livecheck do
@@ -18,8 +18,12 @@ class Katago < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles"
-    sha256 cellar: :any, sequoia: "0e900afe03b857a2845820755b0d097479454a668be6b77bad4b1ff4f242630d"
+    manifest_sha256 "aa5bf2e803116508f55a43a86731b13938d590676f69c5bae85261bfe1658731"
+    sha256 cellar: :any, arm64_golden_gate: "7c6b5f9a17855744230de199af34b4afaf2fbbf4e7410fba61cb47ac536ceae6"
+    sha256 cellar: :any, arm64_tahoe:       "f97319911eaeb00592aaa67337c808a7d87dcdee9c60ecdf79fedb4efb2660bb"
+    sha256 cellar: :any, arm64_sequoia:     "c23dd9b67432f8a7cc5cb26bc034d5d65e958939bd60355e6770626247e6ac7d"
+    sha256 cellar: :any, arm64_linux:       "19deba9e4391a27705ffc4ed1cf8a97c6c54a675dfdf4c0485d74031024798a1"
+    sha256 cellar: :any, x86_64_linux:      "33eb5d3b908a6e85ca3d46a9c26601adfec3caa2bdf6c02b1f99d5399efac98f"
   end
 
   depends_on "cmake" => :build

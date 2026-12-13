@@ -1,8 +1,8 @@
 class Worktrunk < Formula
   desc "CLI for Git worktree management, designed for parallel AI agent workflows"
   homepage "https://worktrunk.dev"
-  url "https://github.com/max-sixty/worktrunk/archive/refs/tags/v0.84.0.tar.gz"
-  sha256 "3fa4051e393b5c23d7f518db51435251ff7d9c9627aab1a499f322d582a143d4"
+  url "https://github.com/max-sixty/worktrunk/archive/refs/tags/v0.85.0.tar.gz"
+  sha256 "fd775156bd8b44ba09b810b3525c5917540316d7ecfba9564f0dbd6f345c07d2"
   license any_of: ["Apache-2.0", "MIT"]
   head "https://github.com/max-sixty/worktrunk.git", branch: "main"
 
@@ -12,8 +12,12 @@ class Worktrunk < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any_skip_relocation, sequoia: "9beeba3efe9a1514fbbefac8b8cd6f49a1c09a9a9f3194506145d6b4eda02191"
+    manifest_sha256 "fe82a869544c65d956bb52da9b61fe7a35b735e619ba9544d19a5ff651c2f6c0"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "3bb8f0706723fc007449a3514cc07eae918d05eb94df60f7357287254b60e0c0"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "865533c4a33c3857ef7c8e224f1b9ba700c3335d0f81b482716023d887e55715"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "5dbd137dbdfe2f187020cc53a1849c63a9fa4ec7f2b9dd0ad3ad071b76b3a01c"
+    sha256 cellar: :any,                 arm64_linux:       "5330b7099d9558422a19f9770b4f2cb311af765bd6a7e4cbb8379fd4d8b3b16d"
+    sha256 cellar: :any,                 x86_64_linux:      "04703b06a8917cf60e18b0612244d00ac73e67fe9b40a13d714368e1bdcb66ba"
   end
 
   depends_on "rust" => :build

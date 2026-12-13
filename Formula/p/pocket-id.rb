@@ -24,7 +24,9 @@ class PocketId < Formula
 
   def install
     system "pnpm", "with", "current", "--dir", "frontend", "run", "build"
-    system "go", "build", "-C", "backend/cmd", *std_go_args(output: bin/"pocket-id")
+
+    ldflags = "-X github.com/pocket-id/pocket-id/backend/internal/version.Current=#{version}"
+    system "go", "build", "-C", "backend/cmd", *std_go_args(ldflags:)
   end
 
   service do
@@ -36,6 +38,8 @@ class PocketId < Formula
   end
 
   test do
+    assert_match version.to_s, shell_output("#{bin}/pocket-id version")
+
     port = free_port
     (testpath/"pocket-id.db").write ""
     (testpath/".env").write <<~ENV

@@ -3,14 +3,18 @@ class MistralVibe < Formula
 
   desc "Minimal CLI coding agent"
   homepage "https://github.com/mistralai/mistral-vibe"
-  url "https://files.pythonhosted.org/packages/d3/79/de62519b435f6747c2e9c6ae0965a9c663998e1cd5066046cbb0ecf0478b/mistral_vibe-3.2.2.tar.gz"
-  sha256 "d3cb2a7e468691d810c09f137310a883fb089dc98034e27bd532d15c0c438014"
+  url "https://files.pythonhosted.org/packages/09/43/26eae83631a6e23eabc5de4b61ddb98ec80529ee37b5d07bd60a8020806a/mistral_vibe-3.2.3.tar.gz"
+  sha256 "4382c3d8315ccc96871d24b075d78030b8694063d77cbe457f52b6b79577bb6a"
   license "Apache-2.0"
   head "https://github.com/mistralai/mistral-vibe.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any, sequoia: "960e709edd5a0ebd49786272c1ea7dae551003a58970da2a3c643cfe9efb9973"
+    manifest_sha256 "e5a9ed780a75129cd1f4f917f6516c44386df1395faafd499dd1926a13272bb8"
+    sha256 cellar: :any, arm64_golden_gate: "67e36876252730d5b652084b32f8e6d2e2b6d200339298f9e0293705a3efe15a"
+    sha256 cellar: :any, arm64_tahoe:       "cb5f3fe239009cb8a81425db4f7351ec652c87c8f4ce5a537e48d17cf261058e"
+    sha256 cellar: :any, arm64_sequoia:     "701aa389e3c140001874f739d238e0dec3075e518bcd47e1452bf889982258ac"
+    sha256 cellar: :any, arm64_linux:       "94e8cea6f1ea6ca3243764d3b870076c2226097375ff4ac4e33adabb20475abe"
+    sha256 cellar: :any, x86_64_linux:      "d90c6fc1560453d7fe230f8692cde44e528504f88cd75d35e7f371ec9ce137f0"
   end
 
   depends_on "pkgconf" => :build
@@ -234,8 +238,8 @@ class MistralVibe < Formula
   end
 
   resource "mistralai-vibe-harness" do
-    url "https://files.pythonhosted.org/packages/d6/42/9c8dd53aba4dacb7e11b0d2b5f8fd0c44509f9556dcacd8c4cb4a75c917d/mistralai_vibe_harness-0.1.37.tar.gz"
-    sha256 "e04d085d17ea2eca414ec9e841ef289ea79e06d4e6585a11a36fe56078c38309"
+    url "https://files.pythonhosted.org/packages/a0/28/55c2567f6a3c405d8a80314734fb271febac7cb75f41e4b1c2294f674493/mistralai_vibe_harness-0.1.40.tar.gz"
+    sha256 "fcd0c684f66f7524a3276099b8ee4b35c8d17f8f3d8817109f04fdccd8502c19"
   end
 
   resource "more-itertools" do

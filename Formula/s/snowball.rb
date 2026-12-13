@@ -11,6 +11,8 @@ class Snowball < Formula
     sha256 cellar: :any_skip_relocation, sequoia: "c80ccc7d1410f679eb222b02d57673427ffc1e8cf233a84f3d716cb31f0e041e"
   end
 
+  deny_network_access!
+
   def install
     system "make"
 
