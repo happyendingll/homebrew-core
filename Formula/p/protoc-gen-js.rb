@@ -9,12 +9,8 @@ class ProtocGenJs < Formula
   head "https://github.com/protocolbuffers/protobuf-javascript.git", branch: "main"
 
   bottle do
-    manifest_sha256 "467584622d9a283e4e3eef3b7a6eb48469f3969d12dceab61fa030e2f778e511"
-    sha256 cellar: :any, arm64_golden_gate: "7454f1280907547048f974f6a71b3c497f9480f564012f48128e7af7416692b8"
-    sha256 cellar: :any, arm64_tahoe:       "68fac4ec7da920e898f98c874924011406c3fef1e6d0cae6157b79dc1a93d7de"
-    sha256 cellar: :any, arm64_sequoia:     "d34eac1b788b1e2e33625bdb9ec6ee5b21d222bc132c17eb20b2b38df73882e8"
-    sha256 cellar: :any, arm64_linux:       "575a61b88d402d656e017ae2acd6dbb315f2fbd2d98ed379b3b01d8df3885246"
-    sha256 cellar: :any, x86_64_linux:      "82c083050e4d2a0cf88564124884a8d4419607c5946d2b974c9578e9c3454003"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "8d340e7afa6ddb44e936ba2d774bff19a219d3dd3fd32a19ef8e49365e40040e"
   end
 
   depends_on "pkgconf" => :build

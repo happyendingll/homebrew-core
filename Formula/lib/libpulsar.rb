@@ -8,12 +8,8 @@ class Libpulsar < Formula
   revision 7
 
   bottle do
-    manifest_sha256 "93c895b4c93d37dc5da533c27a8d7418d941e476a2c77d18f4f1d3a508adfcd5"
-    sha256 cellar: :any, arm64_golden_gate: "4b8d18d34d5c78bcf2ff83cd97e2a56e4c346389a9b60dae6183eb7301e8e27b"
-    sha256 cellar: :any, arm64_tahoe:       "15e7f6c6a4edad461271e5fb325bcf81514554362fddab15cfdb5bdc479564d6"
-    sha256 cellar: :any, arm64_sequoia:     "6926c8d71b1e072399698c361560d11315f6120481d914852a38d8d6d613a6ea"
-    sha256 cellar: :any, arm64_linux:       "ea65117c3d852c34865c793d895f0314cf5d06f5dec9dd7ad2a00ffd59b085f2"
-    sha256 cellar: :any, x86_64_linux:      "21b88d99aaa8882af9f85701a00113c98526b183458c549b639af5c8c347e392"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "d833e6e335b02ef7be7d7fcac303d3e1210b241ab042ec46a14711b6c691aa74"
   end
 
   depends_on "boost" => :build

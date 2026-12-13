@@ -7,12 +7,8 @@ class OsmPbf < Formula
   revision 3
 
   bottle do
-    manifest_sha256 "e443feb021994d165c966ce1620d04e5bd50fd49553e7a87d913b6796a16c8e2"
-    sha256 cellar: :any, arm64_golden_gate: "37c03d265f58dcaab8998b3bbe1a2694d4b8183e8f1febb40b6260cedf96932d"
-    sha256 cellar: :any, arm64_tahoe:       "8ad92b04811d898994cd6e4c9dc4df4a1d3a7693bbd25fe25fe355b5382be7eb"
-    sha256 cellar: :any, arm64_sequoia:     "d14c5b884bb08eb4979a26f82e928692dc53ad8e6b0b3ef29249749cbc9211f4"
-    sha256               arm64_linux:       "7f59fdb7910aba99a6ca59a856f9408a936dca5344aacf5a4eb45f625c96f375"
-    sha256               x86_64_linux:      "a25d416fb6016cb6a49daac939611855158dbb51e3db016d3a1b77213fc2a9b4"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "22bcab9193b32210bae4e5e187a583563b69d0352403574e4116cbd8d6443e51"
   end
 
   depends_on "cmake" => :build

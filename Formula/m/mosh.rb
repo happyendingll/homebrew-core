@@ -7,12 +7,8 @@ class Mosh < Formula
   revision 44
 
   bottle do
-    manifest_sha256 "56b72c72bd781bf64bec819948cd916a34518cd94fb1d65052dcae9cf477ebf7"
-    sha256 cellar: :any, arm64_golden_gate: "d0fcc07b055e8df3a795ddec6d61f1251f0ac49c1cc9f35e43194ec542a24f63"
-    sha256 cellar: :any, arm64_tahoe:       "3c53da8a929d02dcd9d01d9c775cd011cef39390eed9d50da8caf6002fff484e"
-    sha256 cellar: :any, arm64_sequoia:     "b7e7edb017b24a3eca9accd0bec23b904a6032b704b8d5e16f921f72f106d762"
-    sha256 cellar: :any, arm64_linux:       "a6e6b0e74b35598e7b3bfff612f4926ce6d489e38af8f849612751eb152be8c6"
-    sha256 cellar: :any, x86_64_linux:      "8a80d06d147e5b5015f99a40f65c04398b6b65bd69701ed02ed781df405c4a08"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "c9d5dd7d2d3357509413cb4d6f0077e2dfe919ab3c869411faf21d7c054a95f4"
   end
 
   head do

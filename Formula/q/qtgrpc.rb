@@ -19,12 +19,8 @@ class Qtgrpc < Formula
   end
 
   bottle do
-    manifest_sha256 "6d81414158e9d602e4177374cc6da5c418d6a6cea66c0bb0c330e6c789366fc2"
-    sha256 cellar: :any, arm64_golden_gate: "6578419c63f697ca765bddb9acd47b393713fd60057a7dc430bfc321508429dc"
-    sha256 cellar: :any, arm64_tahoe:       "908ef78a1c172aa03f8ee863e29a900b9e9dacdb300398b99c4dbd92796a7274"
-    sha256 cellar: :any, arm64_sequoia:     "3e32026c8f4bc9a48f5f13d2ec3bc2c4d0c9e71dd5c08fa9da078fa81ed1075a"
-    sha256 cellar: :any, arm64_linux:       "7684c7221447a417afc1f8f352fbaa59e8252215fb7de50f5ee8700831417f75"
-    sha256 cellar: :any, x86_64_linux:      "26dcb8a894225ba2a929bf76187ba5f0fe783c72699e2ca05f7552698da92ef0"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "f6e3b7659603e193601dfed20d266474d4c5667de198878309d79ef39c29dd35"
   end
 
   depends_on "cmake" => [:build, :test]

@@ -7,12 +7,8 @@ class Et < Formula
   revision 1
 
   bottle do
-    manifest_sha256 "bf493d0cc4c4db5adadf615a7714025b87a1b605d3922186e7edfe1b87d729e5"
-    sha256 cellar: :any, arm64_golden_gate: "51cc94fdfd8ce8419fb1634f69593ecc9a16ee11771b908379efe1625fc6526d"
-    sha256 cellar: :any, arm64_tahoe:       "081e02a611a4357146c3069a70a5bd176772314554672620ed03a214bce3a95c"
-    sha256 cellar: :any, arm64_sequoia:     "49f856634d49d2bb5e328f8adb9f6abb46f08140c16e10b385b6187702396a81"
-    sha256 cellar: :any, arm64_linux:       "e8eb62d4f20aecc9e60424f7aa21fa879c4690533115d714ad357f686aca3b1a"
-    sha256 cellar: :any, x86_64_linux:      "aa04a43a25f11f048ecc127fea5323a2549ff591f91ea064af62a9e6a5b32355"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "06efdb12fa740b55edb0a876d5780f564c80d700d3a96e9148e93e4e662c1cbd"
   end
 
   depends_on "cmake" => :build

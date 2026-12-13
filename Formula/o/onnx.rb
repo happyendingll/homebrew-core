@@ -8,12 +8,8 @@ class Onnx < Formula
   compatibility_version 1
 
   bottle do
-    manifest_sha256 "55b70d42572a0092b4b68cc51ca55bb1100e62bfb038d27087da3012e86233c7"
-    sha256 cellar: :any, arm64_golden_gate: "a456abe952bc5641d52b48fdce0255e9c955004aa6c2072269b76dfba61e3f4a"
-    sha256 cellar: :any, arm64_tahoe:       "facd53d5cc609af06f88946e016834418e4b9a372aa311d13b188688780dcd8c"
-    sha256 cellar: :any, arm64_sequoia:     "92649b67341a398dc622d59da0d31d89e1032aae2656dffdc7362b00048ffeaf"
-    sha256 cellar: :any, arm64_linux:       "8319db4d2e0884c61e79cdad5a89dd52bc9c8893afb35076e13ba50cd56d981e"
-    sha256 cellar: :any, x86_64_linux:      "e1460c408166b083232b29a6243d5e37c42323c94a21ec5dd05025613d166bdd"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "fe56ece72715ed89c8f61c2e307472ec52b3f7d29d33017a3b60648a1cfcb3a7"
   end
 
   depends_on "cmake" => [:build, :test]

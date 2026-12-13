@@ -8,12 +8,8 @@ class Groestlcoin < Formula
   head "https://github.com/groestlcoin/groestlcoin.git", branch: "master"
 
   bottle do
-    manifest_sha256 "549f205d46808bd34d34061968909c145505141177eb7b42ed223a9c3305291e"
-    sha256 cellar: :any, arm64_golden_gate: "918dcf311c197f586146c7bcba5f26825bbf6adba592090dc38adecbf36aa7cf"
-    sha256 cellar: :any, arm64_tahoe:       "703dc610a5314074f99fdbdb757163f38d06ffc4d6187527fc9d82eac3a49ad1"
-    sha256 cellar: :any, arm64_sequoia:     "9c86aed76362809b2844bb6e9f9878c7f66e437e13f2642e67f0243d08583463"
-    sha256 cellar: :any, arm64_linux:       "7b80e8c2fb0cf8ba122d0807d852d4ea15111ccce40073f5fd6025b6d74fcdfa"
-    sha256 cellar: :any, x86_64_linux:      "3cdd25165d16dcd6546325a8f594049d5293e802f387739dc37f5a5cd711608e"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "102ae1eda2f9d81c45f1bfe386c08320f9da864eef1df0a2dd633fbba108a386"
   end
 
   depends_on "boost" => :build

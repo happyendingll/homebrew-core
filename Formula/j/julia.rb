@@ -17,12 +17,8 @@ class Julia < Formula
   end
 
   bottle do
-    manifest_sha256 "3f6996683ef22f18707366fce18c09eb8198f49a78edf58d359013cf2ec6b0e5"
-    sha256 cellar: :any, arm64_golden_gate: "79dde015efe16885a00f9c37b6f9f9437eb0d222397879bc4dd3963b9172ac92"
-    sha256 cellar: :any, arm64_tahoe:       "e26b814477bc9669c5b3e45c2f5cba660478971a39765a7ea2a44785f34004bc"
-    sha256 cellar: :any, arm64_sequoia:     "7d7ae5204206dc1e95ccb7ab1b1bfc24e4b940f4318213e98c81aa26809abf3a"
-    sha256 cellar: :any, arm64_linux:       "0a61af8278a7dac9de988bfea6a138e7dcd89b4bfb7a20b73c86ceb6ddcf76a8"
-    sha256 cellar: :any, x86_64_linux:      "93a29af05764e7fb3c136878a87e985c49efd7aee426ecc9b0ca432462872622"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "bf3eb50230103422c748b5fcf41bc702d106570184213036a362abcfe58f470e"
   end
 
   depends_on "cmake" => :build # Needed to build LLVM
