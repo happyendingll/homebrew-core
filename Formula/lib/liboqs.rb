@@ -11,12 +11,8 @@ class Liboqs < Formula
   end
 
   bottle do
-    manifest_sha256 "f137cc5360367029d862143ce63ccf17e5228430ea338e85731ba12b53d8fddc"
-    sha256 cellar: :any, arm64_golden_gate: "b8904ece58374fb950c491f9b4c9c6263411dd32e66cc2d7df939935bbdbf094"
-    sha256 cellar: :any, arm64_tahoe:       "6ae630cb7da471cd1a95159ac7025daf09c898d998aa71b37e41c8727ee6b069"
-    sha256 cellar: :any, arm64_sequoia:     "6ca8fa575694887da9bc91e8e9f8a681eba20721330b8b3d2ec8dceafeb7ca2b"
-    sha256 cellar: :any, arm64_linux:       "15cf3da6ada7b3908afb21f7fd99e5927d74cbc1c2742295002097fdac4f9a59"
-    sha256 cellar: :any, x86_64_linux:      "d58df22c38a6f27b5380e2b2e6705ad6ea26c03e223caad67a206bfd469b0e3b"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "a1a31f9a70f32a7e15215b4a062bb1d9b75f200092d1ea01933ff29c6a8aa2b2"
   end
 
   depends_on "cmake" => :build

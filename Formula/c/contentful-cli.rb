@@ -6,12 +6,8 @@ class ContentfulCli < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "af821d65cd8d8835749a86ff43f0bd590ae223bab12cd5e750962a10e84a304f"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "9596a45eb9a4d429e6a304459d30daa4a9fe8cc0f7c8fa1a58208515d745cae1"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "9596a45eb9a4d429e6a304459d30daa4a9fe8cc0f7c8fa1a58208515d745cae1"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "9596a45eb9a4d429e6a304459d30daa4a9fe8cc0f7c8fa1a58208515d745cae1"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "9596a45eb9a4d429e6a304459d30daa4a9fe8cc0f7c8fa1a58208515d745cae1"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "6dabd122a7980ebfd3290ec6ff10d32875d9b974307bc1c8f3c5bab5ff1b09f3"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "e5a7f0ecba01e80021aa0ee6dee64d6d9b4bd3b00b0e80922b3b8a8bc03d4197"
   end
 
   depends_on "node"

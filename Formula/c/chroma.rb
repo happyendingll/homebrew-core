@@ -7,12 +7,8 @@ class Chroma < Formula
   head "https://github.com/alecthomas/chroma.git", branch: "master"
 
   bottle do
-    manifest_sha256 "a76d35878e97f21763c6bd304437e134bf80e74ba96980acf99de545de092889"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "3d22245b06f7c0945b32f5b20f41b229bac15629bab28803e3e7b3ee8cafd0b6"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "3d22245b06f7c0945b32f5b20f41b229bac15629bab28803e3e7b3ee8cafd0b6"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "3d22245b06f7c0945b32f5b20f41b229bac15629bab28803e3e7b3ee8cafd0b6"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "e11879e199032ab99f77d7e6ee2cb4c524bd7d62066a3e50abd002990e3589c5"
-    sha256 cellar: :any,                 x86_64_linux:      "f42dbfa5980fe663f04974836d42711f5f98e74a86eb044732e1aeac52a96141"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "a50a9ea8bc776f246f6008663cb274d83623a3d0473bca4f1619338d092793e6"
   end
 
   depends_on "go" => :build

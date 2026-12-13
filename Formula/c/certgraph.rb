@@ -13,12 +13,8 @@ class Certgraph < Formula
   end
 
   bottle do
-    manifest_sha256 "226f3e9e4e69f86be9ecf3d048ea6460be4552fb72c5db2bd2144049df674262"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "401dcc52d922f874603c0090589207508fcd53c13bed1cabcf4599b904f526d6"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "401dcc52d922f874603c0090589207508fcd53c13bed1cabcf4599b904f526d6"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "401dcc52d922f874603c0090589207508fcd53c13bed1cabcf4599b904f526d6"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "9ae58bde5efa5202147c55b7972cb0d3be92c45287a15acfcbf5c85bfdd79d25"
-    sha256 cellar: :any,                 x86_64_linux:      "6e8ae27a98e5b5ed5ca86518c401b25a01ba47524485a5be3e493b2ecd50f6cc"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "9122709a248ba183a4db542d27a7033e5846dfbdb30375d99d4276e18a15c4a2"
   end
 
   depends_on "go" => :build

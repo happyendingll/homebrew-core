@@ -7,12 +7,8 @@ class TronbytServer < Formula
   head "https://github.com/tronbyt/server.git", branch: "main"
 
   bottle do
-    manifest_sha256 "1ee7eb91c567729a06e5740c3966a955934b5c035575c04538d6fdb0d90cf864"
-    sha256 cellar: :any, arm64_golden_gate: "1a460d0c0536b0c260e9eb6cb5145aeecc1e065be43ae18b27c25da2f5281930"
-    sha256 cellar: :any, arm64_tahoe:       "448302c65b4b8a39a27da0a5efd1726a88f30fec10a9a2f67e1b126797365e69"
-    sha256 cellar: :any, arm64_sequoia:     "7bc976bd0ecf43e42d35a7f1ad127b1a0523dfb7f5c7515d9d7aa1dcfdf15de8"
-    sha256 cellar: :any, arm64_linux:       "9ac9e149c4f6f130d60115daeb49a3afbc5f8bc4171c612c19bd971494b901be"
-    sha256 cellar: :any, x86_64_linux:      "f54e01aeda35b13d330936a6a635ba3769ce07e1dd63efb2714e6657d1417464"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "b1dfb244015ae95b6b935b05ec311e3339eec4932d204558c8b13a869ee61c23"
   end
 
   depends_on "go" => :build

@@ -9,12 +9,8 @@ class Prowler < Formula
   head "https://github.com/prowler-cloud/prowler.git", branch: "master"
 
   bottle do
-    manifest_sha256 "c9d4fe238dce227ca82d8aa217bd0be0f82ea00eb10926b46dcfd0eda7e8c754"
-    sha256 cellar: :any, arm64_golden_gate: "4270df16577c399f9e1742450e9de863906271f19a58e67b01a1cd61380dbcb0"
-    sha256 cellar: :any, arm64_tahoe:       "e66283b875aded779a814ffc470fd2c9108db6c4dea8749147d5fcecc226b6d8"
-    sha256 cellar: :any, arm64_sequoia:     "3efb07e7acedf9fd200e4389a08a2859bf3eed2b626f416ebc4012bd8344f8ab"
-    sha256 cellar: :any, arm64_linux:       "fcea1852f892eb797016fe50320121da17fbb9cf28e5d63029d17fd3f0c47b1e"
-    sha256 cellar: :any, x86_64_linux:      "c85fa20c77b320e50d5fd4d246a5ec2f3ba18d0ed14ce4e5d8991583a705eae9"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "ee12e2f6fa495c5e6071b48e4a85853cef8622a7763a2fb2e59891e4b50e275a"
   end
 
   depends_on "cmake" => :build

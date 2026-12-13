@@ -7,12 +7,8 @@ class Godns < Formula
   head "https://github.com/TimothyYe/godns.git", branch: "master"
 
   bottle do
-    manifest_sha256 "de001e6f00da36e04fde83df3a5fdb23b5e9b8aa98fe256721cfb23335135614"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "fe03868f2cf5b42f55a442346631e1c5adf5bdc05448121c293b7cd6d967d0de"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "fe03868f2cf5b42f55a442346631e1c5adf5bdc05448121c293b7cd6d967d0de"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "fe03868f2cf5b42f55a442346631e1c5adf5bdc05448121c293b7cd6d967d0de"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "488f2caf7f7492ef1d529ca4a4a07e865dc69d6ef0ced65dff84c2fc9d06633c"
-    sha256 cellar: :any,                 x86_64_linux:      "380c79046c5a2ba62448eaa016dcefd50ea748718372d91a73c6ec7ab5324421"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "9eb12aaffa2fddbdd33484949824356cd8610cb66cea5f76f8b82e599abeda9f"
   end
 
   depends_on "go" => :build

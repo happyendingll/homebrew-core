@@ -12,12 +12,8 @@ class Proto < Formula
   end
 
   bottle do
-    manifest_sha256 "a074fbb5fae61d77ef523cd782658eb0ea4b4749082b1ed41b14eece98a97032"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "03042f2fbbb3f0c38a06d3e4136dc9132e7ff0e4bcfeadbca326e1113cc2dd4a"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "b4c1682064e1662200dbf2e5c1743499495ac05b48dcee56b36e6499185242ec"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "505cc61076d3dd4acf4c79a7ae3aa311669d02424161c69b4e99645d0f204624"
-    sha256 cellar: :any,                 arm64_linux:       "b9fdd0109bf20ae2873c7bef2d92eb1af1611219bf66de46ed4ab849d90c8321"
-    sha256 cellar: :any,                 x86_64_linux:      "6db515174b24716eea8a95d9112ef610cbd6fe4a601aa6ad176434916d89ae43"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "6212020fb6f7a9d4d1dedcc8ef4088bc852dad33b25f486e9d260190ef46aafa"
   end
 
   depends_on "pkgconf" => :build

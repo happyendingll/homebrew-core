@@ -9,12 +9,8 @@ class Vunnel < Formula
   head "https://github.com/anchore/vunnel.git", branch: "main"
 
   bottle do
-    manifest_sha256 "c479e8f2e1dea0f9bf6cd41d949754c555ea20521d06b12554711bf6728bf979"
-    sha256 cellar: :any, arm64_golden_gate: "d25a7c7066b381fe30f5e22e240863d3a7abd614c5384e02ad143d140c0b71b5"
-    sha256 cellar: :any, arm64_tahoe:       "6bd212fc8d2863d00a9b752a0dc7043d42ee02cf92828780e614efed37b8b4c3"
-    sha256 cellar: :any, arm64_sequoia:     "a9543904d32f3db53829afc64842124c91718c283cf15857f0b1c28b7d31d1f9"
-    sha256 cellar: :any, arm64_linux:       "c5e907d8ed9a61aa38b98e1bc6a40596fbc4c5d84be88814f9323261bc46de6a"
-    sha256 cellar: :any, x86_64_linux:      "13a326bc5682cec405b2564fa249825113063abac5c5603b6bb6d0871e7fd171"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "e242c6c6fdb391dee02044ca9c65318e894d45c63659b127dcbae790d6a31912"
   end
 
   depends_on "rust" => :build

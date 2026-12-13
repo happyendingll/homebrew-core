@@ -18,12 +18,8 @@ class GnustepBase < Formula
   end
 
   bottle do
-    manifest_sha256 "4a53e5fc6664f514cda6f84c92a469ac7a3f459329fec7953b0c222ac0c5a6c3"
-    sha256 cellar: :any, arm64_golden_gate: "1bbd3d9ddf6733232c20752897253fd47e9b7ba2f461ce3946fb6c386bb0a4ba"
-    sha256 cellar: :any, arm64_tahoe:       "854e39d4ef85d43c02c2b72bf331e7de2b22664ede56a53aafc22ae684e51e4c"
-    sha256 cellar: :any, arm64_sequoia:     "1137130fbcf9589d7441c3d9787cd5267981cf02cc005671f864bfb1ddb62194"
-    sha256 cellar: :any, arm64_linux:       "a0aa336879bf33fe2970b9ee0d4e387e12a0b1e531e7ba8de33ca7039bd83b33"
-    sha256 cellar: :any, x86_64_linux:      "6f5a6e64175147cc84c3c191cfbb7f738f68c5fadd088bbaa10ed52262ddcc71"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "208fa836dad01c34096b5c769e661d6a2c113e0356ca3c563a8277b7c23d863b"
   end
 
   depends_on "gnustep-make" => :build

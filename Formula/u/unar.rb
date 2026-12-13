@@ -9,12 +9,8 @@ class Unar < Formula
   head "https://github.com/MacPaw/XADMaster.git", branch: "master"
 
   bottle do
-    manifest_sha256 "170111ac997d674cf25c8987c501c4b94325694acc6e201c08b3e3accb5cb43e"
-    sha256 cellar: :any, arm64_golden_gate: "d554026d4d7255c9924ba19120d5d3a41257cafee4fa833e54fdf90ef49203b3"
-    sha256 cellar: :any, arm64_tahoe:       "2b70e97081c5521c83cc570c539ed897a9422924070f98ed6d1fe864d774e548"
-    sha256 cellar: :any, arm64_sequoia:     "ff2239bf2f868bda2a8bea309550ac493d041879823661c550b44116945c6ed3"
-    sha256 cellar: :any, arm64_linux:       "e0b6de5ec7983c46c67f2a821560f61387f4bdacbb4f427bad1ee86b86df70a7"
-    sha256 cellar: :any, x86_64_linux:      "61f7ec03c25906dc8df250f556bc2da3e27374273ac254ca475213065d76edc5"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "c53a4762f94b3743177280b128b6fefd763575fef633c4dbcf41f9d578827a79"
   end
 
   uses_from_macos "llvm" => :build

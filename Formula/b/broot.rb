@@ -7,12 +7,8 @@ class Broot < Formula
   head "https://github.com/Canop/broot.git", branch: "main"
 
   bottle do
-    manifest_sha256 "160cb4abe20ab94ec4208ab060401c8ee15df1bf0eede10880e8fba4a77d7820"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a1b873f65c37f99d98352d37fb37dc6b1b064ff1885718437bb8eaf80c6603fc"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "5458f3bf86249c7d2b4c46b6904a97b11101ade789eff756d5b70ae1a7936d78"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "336b65d8d0b57b262158e75d15f7549063cfd89b9d6047e80d75d7a5a0a8d0f9"
-    sha256 cellar: :any,                 arm64_linux:       "10b3d34583b907880b373d1522a55f85261e05f66bc6a222e15e0043a2d209f5"
-    sha256 cellar: :any,                 x86_64_linux:      "668bf5560ab70f5bc6dc7ed862d3f0016dd140cb6c35b204c6ee01914e611cea"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "b544c8002728b72861107510dd98f42d53585f8b595daacba05b34ab4540e674"
   end
 
   depends_on "rust" => :build

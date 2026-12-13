@@ -12,12 +12,8 @@ class VespaCli < Formula
   end
 
   bottle do
-    manifest_sha256 "425f8d77203c861c107a353fa1e467f1fd917c4878f70a264a47afaa42376424"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "5dd1864b0312ac1261a060ce4caa068373ebd33dab6141fd27853ddc04509ea9"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "6d17f1560557f428762fb3d5707e0d67861ab205eb7eddeccd292b6a017116aa"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "055643f3d0c93cb58a43ee3f3e8f7ae281f82a1df2beb47598ef94797e9158de"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "b0f8b450ba42040f1760a181ef3682a647c76c4af528ce6ea488616a3625d850"
-    sha256 cellar: :any,                 x86_64_linux:      "3cc2df1d2a99bd15e688827490b93d23f1cf55726a88e7c18d7edacdc50f8f74"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "dd51ec2cea58b5cc9a8a9aed5fd5d25b37899a66d50d9f56c4316b4b793d594b"
   end
 
   depends_on "go" => :build

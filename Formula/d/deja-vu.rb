@@ -7,12 +7,8 @@ class DejaVu < Formula
   head "https://github.com/vshulcz/deja-vu.git", branch: "main"
 
   bottle do
-    manifest_sha256 "4bcee160712bb8285d02979e39f16c8de96f9b132044fe514fb95744d7397bf1"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "82b63ec7e61163323e6d20a10d650a98594108dcd580200fb0caee6c0a93c65c"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "82b63ec7e61163323e6d20a10d650a98594108dcd580200fb0caee6c0a93c65c"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "82b63ec7e61163323e6d20a10d650a98594108dcd580200fb0caee6c0a93c65c"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "1362d72e44d5602123212e20727aff69607bd4adf399905cfdcc283aa3b756fd"
-    sha256 cellar: :any,                 x86_64_linux:      "e245f6ef03b5192472651477441605eedeb1199cf68985106c06612f082362cc"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "b4e7b7f64eaa7a1501af6e010636862ccfba862b49676b684cc4979f3a7b83bc"
   end
 
   depends_on "go" => :build

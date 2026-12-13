@@ -11,12 +11,8 @@ class Varnish < Formula
   end
 
   bottle do
-    manifest_sha256 "b035cb6e6bf51c7ec4f341a5a013c126d9c147d4b1e09d9fd972cbd67a5226f6"
-    sha256 arm64_golden_gate: "89ad3cba79468d2e39ddc418fcd1e888046d8ffe9fe3ae5ffa76a942daeb8de9"
-    sha256 arm64_tahoe:       "dd70752032846231db58048cafbcfca0a203fd1eec78ab011fdcbf61477ceb66"
-    sha256 arm64_sequoia:     "e6c65789c41ed7fbf0f6e68c3ea324e19961e463eb2cc2aac33e69aa8ffc7c58"
-    sha256 arm64_linux:       "711e20f42bd9e96435fb8a5e3653e0bc689eae65983c255bb7d8043614d07295"
-    sha256 x86_64_linux:      "aaf33664e68721b866836e2b2f26b3c30df5b4e873043ce52f8c2207ee41a0ed"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 sequoia: "de6216bcbd14d24c1e075f7c4687eec584aef3955226b4ec2bd1ae8311b90be4"
   end
 
   depends_on "docutils" => :build

@@ -7,12 +7,8 @@ class Evtx < Formula
   head "https://github.com/omerbenamram/evtx.git", branch: "master"
 
   bottle do
-    manifest_sha256 "693acc9da8080e01123814b53ab89ef408f952fba5c8884fa8000eca1c358733"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "bfeec07ad68f081dfb72b6a09e693e60b16aa0f7181061063643b7050b8fbd3f"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "4c9ddfc247fc1f6161af3dff89e1ee20e16e8aa36a34bf1fcb64f4d4c51bfefb"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "03970d801e306b74e6c42d095b89a58986c417ddc2ec96ae71e5a31af7c7f26c"
-    sha256 cellar: :any,                 arm64_linux:       "e8a9221ded9b163d28108f363c4cdf082be6ba81fb572116557113f843be7a51"
-    sha256 cellar: :any,                 x86_64_linux:      "de37af8d6602def809ab669b9e57253864eb5ef02ddc654333196370121853f0"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "3c4ba9e1dbd590b54048c94af5fe590b703867d18982d8a5a5d464f6c0c3fbe3"
   end
 
   depends_on "rust" => :build

@@ -6,12 +6,8 @@ class NetworkDoctor < Formula
   license "Apache-2.0"
 
   bottle do
-    manifest_sha256 "fa9b9959108b7e8ca355bb5f9c7ee14c1a745bea2a910e413f8d2ead2ac709aa"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "f843974176505eb11a1d040ed4846f3fe2ec671a75b87e19d0ee15a3fec31264"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "f843974176505eb11a1d040ed4846f3fe2ec671a75b87e19d0ee15a3fec31264"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "f843974176505eb11a1d040ed4846f3fe2ec671a75b87e19d0ee15a3fec31264"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "f619ce2ed0e18bca261d5a0ab6c12001a7ee47ea69fb813c8835d51cfbe20af0"
-    sha256 cellar: :any,                 x86_64_linux:      "42ad2a01238abce474a64b8217efa981f60d227e1fb8959df9a35fa63173e69b"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "0cdbd857114725d5285df9baf682dbf5480244349cdaf2e8471dfe71847ef9f2"
   end
 
   depends_on "go" => :build

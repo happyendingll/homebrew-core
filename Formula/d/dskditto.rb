@@ -6,12 +6,8 @@ class Dskditto < Formula
   license "Apache-2.0"
 
   bottle do
-    manifest_sha256 "29f684bbbe9b4350f1b05e258a870238197436209bdcaff8284b2d17ab8479f4"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "e97fa584bf9fadfb00bb0dfde89635437308331dbeaa8f8b588809227d488fac"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "b41ea6eb83a775f0d68e961fe4885ed5a004731e24b4d304a1c3c875030e754d"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "8b277e36291fd13fa74672b6ac61e8b034f53facfb4a069b4b98c40b961b154c"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "3f26e271fff6d80424a532d033bf7f27d81cd8ec92cd0e659384ef539c54da53"
-    sha256 cellar: :any,                 x86_64_linux:      "fbaf3fcd027e312aa338d82330b244140db8b93ae1981ebdb1599a34f0987072"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "5820e7956abcb6f71fee21636858b5007c1fc0f2ef233c189157e236ee672d2d"
   end
 
   depends_on "go" => :build

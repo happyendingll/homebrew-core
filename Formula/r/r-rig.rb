@@ -11,12 +11,8 @@ class RRig < Formula
   end
 
   bottle do
-    manifest_sha256 "1ee6d8b4712d02305946f871de9791045d7e4dc473412a313387e523aecc7834"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "9cf0ae162f7ad21613999d50fe53c2332ae6a0cdccb1317bc5282c75ec27348c"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "463a8fba4134e12dfc91e171fa3b1f18903f7991684ba4e25f165653163042b1"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "5d01cb4549b75147b4c8c441ea27cb63c1eb481e81faf23f3c5ecd0d2aa40bea"
-    sha256 cellar: :any,                 arm64_linux:       "2a326abab4e7e3948edcb753a0864be8229bb3ca226805ea0bf0dc2c8a1357ef"
-    sha256 cellar: :any,                 x86_64_linux:      "5621f0fdf63cdddb7ae82868b0642df2da4bbf0908b5d7413488f9c115b5c818"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "819af75cdcad697757704d3e14455a79fdd08f2aa1c1eeb7f4b32adee0950c5f"
   end
 
   depends_on "rust" => :build

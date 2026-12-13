@@ -6,12 +6,8 @@ class Droast < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "b16ee6da56fff33e38baf0ae4c3ecf3cda4bea0630028f67443fd3f1ff8ba49c"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "d54214d2810afddf5f6d9e3548181d01b6eb1a43aed010a51e5c205e5a37ac23"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "a934d28d14311f7ddbf8934647d78fe7a93dc03e66cfb82e332216e664ab74bc"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "93dfdf100db7defc7ec806ef130ab367d733d7c43f309cbe1e4d03e55895852d"
-    sha256 cellar: :any,                 arm64_linux:       "c1c254feda374cbd31b60b760b3de8df386249abbae839ece00164f9b97af14d"
-    sha256 cellar: :any,                 x86_64_linux:      "b92587b017aa74652da785f69923fb1512736656713f2164eacbd7ec4b266fb3"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "9f39d5d2753cd791ba520c1c78e7d0cf3f101ec15eca05ae4999ea7b7f289358"
   end
 
   depends_on "rust" => :build

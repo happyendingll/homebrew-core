@@ -7,12 +7,8 @@ class Treemd < Formula
   head "https://github.com/epistates/treemd.git", branch: "main"
 
   bottle do
-    manifest_sha256 "5d77f69907b2d8306e636c569190dec4d2d1cbf1ae82328b05e6233d5a4268ce"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "2fdc844c238c5da6dd7f6e09ad60959ff14e260fe002a04cdc90b4da5d7866e8"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "242370e9589a8d81e7a277933a15bc3e459585cbaf87af2627e6619d760b8276"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "1bd6459b49821b4a2e19fd8d34bbcf95e4a57f9f11e16f6d9a06e5300406dc95"
-    sha256 cellar: :any,                 arm64_linux:       "a972757beb4853825ad3af5234bea47dcd558c2e97557104ba4a23d058a0b9ac"
-    sha256 cellar: :any,                 x86_64_linux:      "6cc5b260c6a6d5cd976b8dc6e128796b2364ed1aabf84d7dc398fd57ce4ccd9e"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "c3603202064715ce99fc0074fc308ef46e48e08a359863938c00e4f989718640"
   end
 
   depends_on "rust" => :build

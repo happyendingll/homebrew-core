@@ -8,12 +8,8 @@ class Uv < Formula
   head "https://github.com/astral-sh/uv.git", branch: "main"
 
   bottle do
-    manifest_sha256 "8cc12f9a392a75d44747364a115928c567b1d5bdd27db9d1a55cd1b3464d15ea"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "9122fe55e5087378e2631b291272cffe285092cf58a3f82f937986c5bc92ec35"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "8a56ce762cfb37e985eaef3ef59072f735040f539f18bf1b8ad736d7a9897108"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "c0b5141fd6dfebe58c143a42209de21d916d4c0abdd6a77585842a7ecfe3ee62"
-    sha256 cellar: :any,                 arm64_linux:       "b14e99771a295061dd8f9bf36d1d26d3b761b19c59661c3bc3cc2731e90467a0"
-    sha256 cellar: :any,                 x86_64_linux:      "607e3b2e75fbeda3c3af3c0eb077af49a07cc6b4549580a34d2ea22ccdd2ee38"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "a64fb1aa732a754c91f76f5c608062a46185169ec3cc63a123869eaf7f208855"
   end
 
   depends_on "pkgconf" => :build

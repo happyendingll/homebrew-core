@@ -6,12 +6,8 @@ class Labctl < Formula
   license "Apache-2.0"
 
   bottle do
-    manifest_sha256 "3c4bdb67de4f824c2a098f3291e66c042bd6adf9329197bcd8589a46c7553670"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "6da7cf651eabcc867cc850969ab6da5e02c9ee0320de4c7a629340d97574b29f"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "6da7cf651eabcc867cc850969ab6da5e02c9ee0320de4c7a629340d97574b29f"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "6da7cf651eabcc867cc850969ab6da5e02c9ee0320de4c7a629340d97574b29f"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "cd030cb7d95328ccc4be2e5f403019932a3700db8114a4f05f439a9f2fb1248b"
-    sha256 cellar: :any,                 x86_64_linux:      "d47a0e74b6b7f98ec16778b1d699e1b3fcda592a6018e93697311ba2aa63bd21"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "55fefb2da2ecf2e5b61423a495b6dee8ac3764314439be8e7a5ec8e43c3d770d"
   end
 
   depends_on "go" => :build

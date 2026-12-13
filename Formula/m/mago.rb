@@ -6,12 +6,8 @@ class Mago < Formula
   license any_of: ["Apache-2.0", "MIT"]
 
   bottle do
-    manifest_sha256 "dc130801dafc2ae49d68e314597edd5c728542384c9b920e7b2f14288ad1640a"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "2ba7a6303a2b5ac0f13da548b1d5e15526d8a35e9a9128fe40911bb493027ae0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "33c260d27bffbca1e8596b834262c1650d1a1e9ac2a886971578e8c2edcd705a"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "489f4ec524835d93440eefe138f9dabd7ec39d0e1cc992d4442eb9b19b6b3391"
-    sha256 cellar: :any,                 arm64_linux:       "08b116bf830e45ed17d8bcbf9d4c3e66a220b3023ece80a223df020d16e1116b"
-    sha256 cellar: :any,                 x86_64_linux:      "65cd03e106a2acbba51e26a408f9386ac1d9ed1f78f253b6c3809d478446fbfe"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "9d6cae95256fcd50a7c8a4d50c899fb6ba426ccf738ed86a2736e4a0dc0f9260"
   end
 
   depends_on "pkgconf" => :build

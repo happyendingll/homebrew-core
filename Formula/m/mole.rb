@@ -15,10 +15,8 @@ class Mole < Formula
   no_autobump! because: :bumped_by_upstream
 
   bottle do
-    manifest_sha256 "db49beef1fd66e41aa4c78f47ddb3063f5aa5c9b194324b426a76d5542b17780"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "283d58910587862ded62549cd9c0e5d1068d7cebbab8d06ee2be4531b61a948b"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "b5d731443604d961da76ed304d45cfe47f7d4da0999962e53f77f28b9f4e3748"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "01c7055bbd7d5bef24c73ba5d844aa8377dafbec3acc49ec8486f4909ae9e1f0"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "5735ba02cff257aae665cf7acdc57937e8c52cb5602209a40b5f78cfaeb61b0e"
   end
 
   depends_on "go" => :build

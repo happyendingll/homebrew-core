@@ -18,12 +18,8 @@ class Rpm < Formula
   end
 
   bottle do
-    manifest_sha256 "a7d99c6c18ca64d67fca43e929479e1280335f2c8c7b1eda86324848ee99a7c8"
-    sha256 arm64_golden_gate: "b8875b03a3d4c187efe3ab7be10e6c155965286442c230ffe784bb7d75b9aafd"
-    sha256 arm64_tahoe:       "af0241cb8261363be996ca5a651c709943a5b298186c04e66df88c44cb46d6b7"
-    sha256 arm64_sequoia:     "b8e7af9b0895eb4a2ed6440fe953dcde3f0cc7e16ac111eee907afc797593ee3"
-    sha256 arm64_linux:       "b04fb032f76930f05e753a44f1807cc6d04f7ef4fbe23471b1915b0d5c7023af"
-    sha256 x86_64_linux:      "a630cb7fe4b5f58b4c97033bb23d1b8a9ea0316cf2e18eee24f804128c6acdbd"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 sequoia: "2a7fb3c27ec15194ab71c93c7ac484c0a9d43c64a3e51388dfd895753628d571"
   end
 
   depends_on "cmake" => :build

@@ -9,12 +9,8 @@ class Sickchill < Formula
   head "https://github.com/SickChill/SickChill.git", branch: "master"
 
   bottle do
-    manifest_sha256 "6047a8e6e46662ed330c417aea8dfb106ec20f99327fe24c4ea1e1dd7a078ca1"
-    sha256 cellar: :any, arm64_golden_gate: "d6b61c1241c8d078ccf0adea196fc4fcfb619bc080415263c601e85d45e358fc"
-    sha256 cellar: :any, arm64_tahoe:       "6667bfc7f6213ea5050a573ab3a65ec1a9d7906f1d641d2a0c875c4a5520d6db"
-    sha256 cellar: :any, arm64_sequoia:     "48b2630317ae49800e4d919890331e2d931c69bf3c0f7987214d7f6741d8644c"
-    sha256 cellar: :any, arm64_linux:       "f416df6e9e85377c3324e3aaaedeaa711b96ca387d5c9210dba6a52281fa0ec7"
-    sha256 cellar: :any, x86_64_linux:      "13b8e662db61bdbe8b402be78886e25bfb2f73aef11b3db9b989d4e6fb4f8aff"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "8302e76c3f349c3872f3a7adfbf8d7d0ea37f04cced6017ba54e01d1b552ce3f"
   end
 
   depends_on "rust" => :build # for cachecontrol

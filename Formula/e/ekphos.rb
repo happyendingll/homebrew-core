@@ -7,12 +7,8 @@ class Ekphos < Formula
   head "https://github.com/nostacks/ekphos.git", branch: "main"
 
   bottle do
-    manifest_sha256 "a1cbf7f1c3f4c238a3d69527ccad696506b95708d0f9f8fd982b38a9bcd0e684"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "295684f1ca6ee1ce7222019a404139de3582caa3ddb209348ba3e850d632ce0e"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "114edb9847f073e1ca8512c82d4acd66e143ff67d410437e285a63304ea75874"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "6249e8c24033fa1c3cf3f0f32c30c30d732890568f215d54665a76f0757b5a7a"
-    sha256 cellar: :any,                 arm64_linux:       "a75af05aeba574e79364f678b2e41d37edd1ef31efab718b6a3f4a13b3a9bff9"
-    sha256 cellar: :any,                 x86_64_linux:      "b6cce92d56e8857bc359e58aa9bd2ae07003b21756e37dfa5e6b76ad0b008789"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "2087e68f306d64ba6c0e2bb4700c4db239574a32b68cd49ebee68bac05eb3b05"
   end
 
   depends_on "rust" => :build

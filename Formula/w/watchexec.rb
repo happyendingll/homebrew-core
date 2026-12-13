@@ -12,12 +12,8 @@ class Watchexec < Formula
   end
 
   bottle do
-    manifest_sha256 "70e9488daf08efd9ab0a724d326d412283f34a2f22580e25d4de03a11411fe75"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "6bd2bb832d184a53e24744fdf273ed18c5ba286fb4d57b6c052f45519f9aca0f"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "f214835ded1547eb3c5662729fd4bcb99050f8439321c65101caec2d756f9cea"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "47da73fa7c511d4f706291230184ceedd7763781b76958e28eb03c8715e78ad7"
-    sha256 cellar: :any,                 arm64_linux:       "02ebb7e5694c8fa61429e3ef3f1141ac859f569e3dd441a1446dc5a92d736004"
-    sha256 cellar: :any,                 x86_64_linux:      "749a80e0a71132c22ac086329ef78f5dd8e1edca29fc5fbf37c8aab4107c8d56"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "aa48961285cc13f37db89036e57a374ad319ff8ae408d80e1fa9c7ca5618b361"
   end
 
   depends_on "rust" => :build

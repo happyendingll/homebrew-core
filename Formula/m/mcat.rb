@@ -7,12 +7,8 @@ class Mcat < Formula
   head "https://github.com/Skardyy/mcat.git", branch: "main"
 
   bottle do
-    manifest_sha256 "1f3446a0282965ea74005b968bd83d7487a4fea35b113e5564c03cc0ecc2c8b9"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "be628a47faf9840647e6d14227077e8721779d393c6113b23651ce53b4a52a38"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "e37c24d21d1dbc89e0528239fe545098c7ad6ecc101eafc8ff3d239c43c7062e"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "c08537bf20e5366c24dcc01e52d128af00ed8901f4ee9aee9d0b1622e32608c3"
-    sha256 cellar: :any,                 arm64_linux:       "6218bb8ee5f78ff1cf51cf8d9eb34a48891197ab877bf33e12121567f24f985c"
-    sha256 cellar: :any,                 x86_64_linux:      "3d069d38e60848d55b8712a200100a1fcda07793f1e84934ca3dca4e481b1adb"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "c32dcc58ed116e6a06f7b7beba490cbc8d5bc041eddfb8946a9e0a157d581882"
   end
 
   depends_on "rust" => :build

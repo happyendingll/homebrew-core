@@ -12,12 +12,8 @@ class Protobuf < Formula
   end
 
   bottle do
-    manifest_sha256 "c9868af9b28cec7aa5f8b3607c1d6f1700f816d72da76d57cabb21a99a914eea"
-    sha256 cellar: :any, arm64_golden_gate: "f14884903d2bc45c9ed4597dd440450ed6a64cf5364d02125bb722522427cbad"
-    sha256 cellar: :any, arm64_tahoe:       "75f6a07ed13cb59fe63caf06aeb5f6116f75ee01971ffc5ba43cab2ce04b7904"
-    sha256 cellar: :any, arm64_sequoia:     "4bf61778f460509b74ef61dbe7378497cdedb28f5005a695a7687361621e6e54"
-    sha256               arm64_linux:       "6c4265c80f0b25a27d05bbab066898f9f93c80a336e8ceea55f260908e61d177"
-    sha256               x86_64_linux:      "d05ea70bdcf38d2631672b530fce7deb5807cd981929a073489b244bfe44af86"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "84685bd1408a89801bee0624920d595318f646748fbd12e2e33b84723faf1b7a"
   end
 
   depends_on "cmake" => :build

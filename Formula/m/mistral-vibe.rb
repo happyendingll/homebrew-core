@@ -9,12 +9,8 @@ class MistralVibe < Formula
   head "https://github.com/mistralai/mistral-vibe.git", branch: "main"
 
   bottle do
-    manifest_sha256 "e5a9ed780a75129cd1f4f917f6516c44386df1395faafd499dd1926a13272bb8"
-    sha256 cellar: :any, arm64_golden_gate: "67e36876252730d5b652084b32f8e6d2e2b6d200339298f9e0293705a3efe15a"
-    sha256 cellar: :any, arm64_tahoe:       "cb5f3fe239009cb8a81425db4f7351ec652c87c8f4ce5a537e48d17cf261058e"
-    sha256 cellar: :any, arm64_sequoia:     "701aa389e3c140001874f739d238e0dec3075e518bcd47e1452bf889982258ac"
-    sha256 cellar: :any, arm64_linux:       "94e8cea6f1ea6ca3243764d3b870076c2226097375ff4ac4e33adabb20475abe"
-    sha256 cellar: :any, x86_64_linux:      "d90c6fc1560453d7fe230f8692cde44e528504f88cd75d35e7f371ec9ce137f0"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "defce22d1f4f1d4098fcf13a5caa97cb73ff155ee23783da2af3c08ba5c0dc4d"
   end
 
   depends_on "pkgconf" => :build

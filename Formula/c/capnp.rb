@@ -13,12 +13,8 @@ class Capnp < Formula
   end
 
   bottle do
-    manifest_sha256 "530da8398b0eb05b7d1d643a4a9b507fc6bf225d53d5f73327ff806139caec2e"
-    sha256 arm64_golden_gate: "7d07244306f1c8d792a7bbaa0437519e06ac5431d89d073466690df8e4e88d2e"
-    sha256 arm64_tahoe:       "5b1b3b30c36a50ab22a43db709bd49d4101940f21fc7c09c0f1afa535503ce08"
-    sha256 arm64_sequoia:     "ff084480b6684b46e69da469d52ed1bb2f4b61899a346811e59787307e7aa0e6"
-    sha256 arm64_linux:       "7dedd1bd4fba29667f4b74e40c7a38963132a7682fb6b43b2b122a8e76b0a988"
-    sha256 x86_64_linux:      "849f2de69443171693d24ae1ef2a19acb1577c76b36c9e59141d855671409e7d"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 sequoia: "96ddd4987f75a28eab014d65bd059d6c9f1d340d40c6e368b0d0d12dd0fe74cf"
   end
 
   depends_on "cmake" => :build

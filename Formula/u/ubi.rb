@@ -7,12 +7,8 @@ class Ubi < Formula
   head "https://github.com/houseabsolute/ubi.git", branch: "master"
 
   bottle do
-    manifest_sha256 "e6b2fd41193d4ad8fb801150ab5c9446c39201403bf39bda03a975d5ddaa55da"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "1e4e20fd62017c3ef78af33d3143d6d7d5bc8c3c2ecf80830412c1342f87694b"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "b7ca3f7df66309472e8cebc4d5f6b98a10b9a218c7665869eb0e6ee6a2971332"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "f1f227839233296edf0bc9dc8e50f2343bef8ece53665a991364be068206a275"
-    sha256 cellar: :any,                 arm64_linux:       "dbce4e1cce2252dc780af5e0e2a554638ea09f107e81fdce82f7730b95ba6912"
-    sha256 cellar: :any,                 x86_64_linux:      "e8b298269cf523a253f9563125935e812176fdd4b9cde6effd551f661ab59179"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "01e4d5c40d8354064553591ad70ce83962c63951a37f1d923a9e12f2cf54f5c2"
   end
 
   depends_on "pkgconf" => :build

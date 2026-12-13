@@ -14,12 +14,8 @@ class Cdrdao < Formula
   end
 
   bottle do
-    manifest_sha256 "a36627dfd12191341e384eec99db39e92fd73bee1c9137d0d48f063f51f348ad"
-    sha256 arm64_golden_gate: "b0c4e8d8e29c974d737170fb287268c60801cf69ad60d0ed99bfcd5e3249f0b9"
-    sha256 arm64_tahoe:       "b2caa861d3e816920776bbf118f390d329ae5f7cceb89dc49a6a895d3df70d91"
-    sha256 arm64_sequoia:     "afd3d035480242586cdcd36f7a8d5198deb819395dbc927daf53f59605740708"
-    sha256 arm64_linux:       "1d20def89b74e2c29208ce9393512fabd95008bc274c68833e5f43f3b2701373"
-    sha256 x86_64_linux:      "727cf8cf0c11fa9f1256f4ad45d31133d7ccd42fff688c65baee405e887d147b"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 sequoia: "1de024acb678de132ad5d76494162c32761d45ccebc5536d7688ff9f47d72cab"
   end
 
   depends_on "autoconf" => :build

@@ -7,12 +7,8 @@ class Mcpsnoop < Formula
   head "https://github.com/kerlenton/mcpsnoop.git", branch: "main"
 
   bottle do
-    manifest_sha256 "69e85711bfc3d383b78a2f68b0394e764b9f8646146caa322c20af5fe7aee380"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a1ca9bec3f7ed0e96022301ae6da82349a6f8cdb934c8dee896fc30e427d2a55"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "a1ca9bec3f7ed0e96022301ae6da82349a6f8cdb934c8dee896fc30e427d2a55"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "a1ca9bec3f7ed0e96022301ae6da82349a6f8cdb934c8dee896fc30e427d2a55"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "6b3517e15ac3607d87c723f4b1c693372bb384c6730c4d935ec3d883281b8135"
-    sha256 cellar: :any,                 x86_64_linux:      "9e360190bb77e16cbb636b69a03df272a30353da6732118867593485cf19c44c"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "885431d484220b25aa178eebd2cabe0408e6a87d927675a5b3c0491e15e13630"
   end
 
   depends_on "go" => :build

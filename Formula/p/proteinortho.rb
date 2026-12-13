@@ -6,12 +6,8 @@ class Proteinortho < Formula
   license "GPL-3.0-or-later"
 
   bottle do
-    manifest_sha256 "a975cf37e82379e6670eee008186e82801c1963c143582846f6abad8adb9f626"
-    sha256 cellar: :any, arm64_golden_gate: "65de0e38a38fcf7c929637b98493784b98d621d362e5ff8df656c9c10409c099"
-    sha256 cellar: :any, arm64_tahoe:       "8d25cb761146a438c2d432eaa17f0674fc30ee7807dcb08c5189b36a5de4f6c0"
-    sha256 cellar: :any, arm64_sequoia:     "5554fc536b9b058873b3efec25617bf37d1a6fdcb37892d05ea55af3ce7a0cc7"
-    sha256 cellar: :any, arm64_linux:       "73e5525b36a8da844b26ae91bf9883eb2986cbb45dfaa8bec2356ceec79dc4f5"
-    sha256 cellar: :any, x86_64_linux:      "325266f063189cafe7cc7847e836efc8221ea1bec720a53f9baee4f9869c9d83"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "af03afe29e82c8399284674686dae63a2a90747fd93fa99340ee77ab1f5f494c"
   end
 
   depends_on "diamond"

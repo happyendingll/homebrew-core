@@ -16,12 +16,8 @@ class Curl < Formula
   end
 
   bottle do
-    manifest_sha256 "c184bc1b00d896c3e667d5a01ef74f47edc718cdb65b528d22e633dffd266f12"
-    sha256 cellar: :any, arm64_golden_gate: "41db9dedba9ef5a861967fec67c80e82d6fcc6b38c6a68c85d9957491b829e85"
-    sha256 cellar: :any, arm64_tahoe:       "3a70383ebdb6e616d75167c96694c1ed497ce7eba11b811cfeee62360f12f5ab"
-    sha256 cellar: :any, arm64_sequoia:     "2a71236b6923700c42a788452b6d585c628f434b182b73b1f6a0f71c39615025"
-    sha256 cellar: :any, arm64_linux:       "1f3ad6651c7c28c727d344ba4003aa62bb6eb9e26c15098205e00264e685b6fd"
-    sha256 cellar: :any, x86_64_linux:      "2bf23f476ccc79b37ee749cf2f2c17aa8eb693e40e42137bed49fcd7cfcbb537"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "3e89d46f905ce6e2049d4e460502271051ea97861032fd108dd20944c5ec7963"
   end
 
   head do
