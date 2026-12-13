@@ -13,12 +13,8 @@ class Flatbuffers < Formula
   end
 
   bottle do
-    manifest_sha256 "ba4c2e535220519bf50251f0f2f169146a2982d25b593f048cadeba9c82bf593"
-    sha256 cellar: :any, arm64_golden_gate: "f8f6703237482c9bb0fd8c76cfed863e60172a733674955f8faf1016c3e83f62"
-    sha256 cellar: :any, arm64_tahoe:       "1abe0b0f10febc8e4625b1600d89a3ce45eaae7dcd0370102a19b70e50abfdbd"
-    sha256 cellar: :any, arm64_sequoia:     "eb00758b5637a732b756248af02421d9864d824c4734faa1c3e9c4b06fb5ba09"
-    sha256 cellar: :any, arm64_linux:       "cf0b571ad4ba3996979bef1c1e4144983c2ebf653b3543204737428a5fada7aa"
-    sha256 cellar: :any, x86_64_linux:      "9cde5c8d8901b073d93c3f1da57e836d6ff8aad3015e053df4002c2219be7685"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any, sequoia: "681778798729deed695f4839687c3ff2a62feca0995cb843b3cf1d8d942bc956"
   end
 
   depends_on "cmake" => :build
