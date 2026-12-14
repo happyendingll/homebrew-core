@@ -9,12 +9,8 @@ class AwsSamCli < Formula
   head "https://github.com/aws/aws-sam-cli.git", branch: "develop"
 
   bottle do
-    manifest_sha256 "6a59a942d827a8e9615937d1a43a55b3045fd69dd3d6a02ad78082768acb34ab"
-    sha256 cellar: :any, arm64_golden_gate: "ffb5f2e0cf7e6a929b2413fa24992e7bf22354bfcc1f3280cc3c1d005ea987cf"
-    sha256 cellar: :any, arm64_tahoe:       "e55b32d5dc976d7213a10e970d95c0e2c09b111c5b0f32202c4503b6fa0b6f8e"
-    sha256 cellar: :any, arm64_sequoia:     "772a02aaa94b8530646aee1c0c90da82c8377ba3c213708d02814663b6ca57e0"
-    sha256 cellar: :any, arm64_linux:       "c5e7af361fd580e75c793a1bf99455cc46fa076bddcd711ae02596e3769384ea"
-    sha256 cellar: :any, x86_64_linux:      "3bc2a1059780e83a405da81a0c6a085ae7cebf0cef8388f96ec77eea8ce85eba"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "9b840d3845965538b8c731c17eb60f5a499f9e7654b37cec536d8c24b2e38095"
   end
 
   depends_on "go" => :build

@@ -8,12 +8,8 @@ class AwsCrtCpp < Formula
   compatibility_version 1
 
   bottle do
-    manifest_sha256 "49a443677f1efab3f8615c61420804ad8ce56073736a80b13e60b8aade3041f4"
-    sha256 cellar: :any, arm64_golden_gate: "e40c0959d713844bbf828651950811448e22d3a4166c0b98ad33cce3313235ff"
-    sha256 cellar: :any, arm64_tahoe:       "12d6e297410c498b1f2a683ec7a5a1e14d95f582c64183603304bf0ba94adb91"
-    sha256 cellar: :any, arm64_sequoia:     "59271f6aa1637ef9d6d06523484e6cd0c571a7054bb39d76282ccf5c8a04e2d0"
-    sha256 cellar: :any, arm64_linux:       "b25bbe213024def0d8b5b88f95282154672f1000cf2355f0bfcb72616d9d8be3"
-    sha256 cellar: :any, x86_64_linux:      "cc0394eb8cc5e421071d2976eebbceca0687c2f7dca9f6119bc45fd8b4921e44"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "6e354438a9c5486975b727adc0166b565bafc7181a86d93ae570504b410d2288"
   end
 
   depends_on "cmake" => :build

@@ -15,12 +15,8 @@ class Onnxruntime < Formula
   end
 
   bottle do
-    manifest_sha256 "ec2b98d901a60b1c0e4f4ceb0a222906892d7fdc0207477ffe75f1d4c2d83c55"
-    sha256 cellar: :any, arm64_golden_gate: "deb7476a24565d80fde14b6314ec31840c961907bf3318082f577573c77250da"
-    sha256 cellar: :any, arm64_tahoe:       "b4bdc5dcd6f010eaf692abc3bd7d64e47c92f01dddf634605d9e3cdcfc96c9f9"
-    sha256 cellar: :any, arm64_sequoia:     "4b81a082b492948f7be6c4b816972cd5d9bd952325eed1fbf1210e4d2d09a0a1"
-    sha256 cellar: :any, arm64_linux:       "ca58a69bcb5d936da1cf66c7c462910836f6081e38899945c7507428d75a3c5e"
-    sha256 cellar: :any, x86_64_linux:      "d89bda6158ef8e9b48f2e7b913fd80a1cc87ca53af70da561fa3d89d35122df2"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "84a23d52c2d00ca4ebdf075fd50971231f47ecc7400e81f20cd6425fca243f3a"
   end
 
   depends_on "boost" => :build

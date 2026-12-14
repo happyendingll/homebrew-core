@@ -12,12 +12,8 @@ class ProtocGenGrpcWeb < Formula
   end
 
   bottle do
-    manifest_sha256 "5701a545263a1e69d94e546377a84a0ec178fa5c2386a6159422932ccc392bcd"
-    sha256 cellar: :any, arm64_golden_gate: "e34daeba9626a5e67c7594b41439606e43cce479faed540aa8453fe3e342de34"
-    sha256 cellar: :any, arm64_tahoe:       "235b9f5af00cd7a47f855d2a14795ef5d7f32b3b27a6e605317a24b3b26d1a17"
-    sha256 cellar: :any, arm64_sequoia:     "36eaab718758eb1811fd7ff9619edbb19a3519b829dcfe4908ecdfed3b57e3a8"
-    sha256 cellar: :any, arm64_linux:       "3d609158b2b4a15910070f6adc02569a0dcf9c43b7ab46268e580855f3d9c4f2"
-    sha256 cellar: :any, x86_64_linux:      "6bb20c7eee29c428192384171899b643e1c7bd86dd155e3dd70003cdd864b8fa"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "46e99476e6ee54eaca92b04f4c3a4d6183a578346f105b39351f6ebab187eabe"
   end
 
   depends_on "cmake" => :build

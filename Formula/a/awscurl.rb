@@ -10,12 +10,8 @@ class Awscurl < Formula
   head "https://github.com/okigan/awscurl.git", branch: "master"
 
   bottle do
-    manifest_sha256 "2d75f8ed04e03d12ec2cccba02848ba33aa92688abebdb7fc871a18a1b13ab7a"
-    sha256 cellar: :any, arm64_golden_gate: "5c0b07201040c5e703aa32a2a010e194335d72ff3c86b6c572127b11c99b71ca"
-    sha256 cellar: :any, arm64_tahoe:       "9ba30afe86be355180797185875ca0b608540e6e2f725bb093afdd1b5181a9fc"
-    sha256 cellar: :any, arm64_sequoia:     "5a9064d757e1259e3e157b5e25c87fd343b85c2277376ed2af8566b37e426fa6"
-    sha256 cellar: :any, arm64_linux:       "5131db9d9a36e090aee92d8bdb7654a755ed5145687acbf43adb4b275a87266a"
-    sha256 cellar: :any, x86_64_linux:      "0b4d18ee95fa7becb7c5b6dbb2a7a3aaea315f292ae42d155ae931d621d9fed7"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "50cdcd25f9ce6b61c0adbb2ed80d08e86ce2a86a23f25062b66a94f1e5dd214d"
   end
 
   depends_on "aws-c-auth"
