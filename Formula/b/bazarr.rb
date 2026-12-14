@@ -3,15 +3,18 @@ class Bazarr < Formula
 
   desc "Companion to Sonarr and Radarr for managing and downloading subtitles"
   homepage "https://www.bazarr.media"
-  url "https://github.com/morpheus65535/bazarr/releases/download/v1.6.2/bazarr.zip"
-  sha256 "82d1c61ea8508b28503d820bd5924360cc503467e7de51fa29205cac34c2627b"
+  url "https://github.com/morpheus65535/bazarr/releases/download/v1.6.3/bazarr.zip"
+  sha256 "95e15581e9f764ef956095f3593ffa21a9eeb61345b05cfdb99367897827f921"
   license "GPL-3.0-or-later"
-  revision 1
   head "https://github.com/morpheus65535/bazarr.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-4"
-    sha256 cellar: :any_skip_relocation, sequoia: "db42dcce908a984294be6cdf712020f5be01861fc3d3998e338320f1e156954e"
+    manifest_sha256 "4719e76c76357a8527adb298047313c73bb95e8d4a5c132932b3f3be54971f16"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "f92c12b1e4497f3b76ee2b5b8ad2e796d05d23fe7ea7ae313e3519ff01724674"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "53a03532b80913ac145f6c76bc1365137164e76eee4e2b409e42735854550147"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "0d0ff4f32014ca411a77107410a3639ca380413afc2fd32170879c65fcd8efb8"
+    sha256 cellar: :any,                 arm64_linux:       "fab9ebdabaf1edd99fe2c91e0533a9ced7cb34dd37ce4a7a5c6b5105c1494d9d"
+    sha256 cellar: :any,                 x86_64_linux:      "214e0f5e045a478c38f2b110569ae5316613edcab55f4ecefd895eaab8655add"
   end
 
   depends_on "node" => :build
@@ -32,8 +35,8 @@ class Bazarr < Formula
                 extra_packages: ["lxml", "setuptools", "webrtcvad-wheels"]
 
   resource "lxml" do
-    url "https://files.pythonhosted.org/packages/23/ad/28ecd7cb894d172f3c9c80a075eeeb2017ac62e3632cee05a5f9493547eb/lxml-6.1.3.tar.gz"
-    sha256 "45222d94ddd511536f3b2f7d9deae3b2339b4ce0f075f1ca25703b07cad9dd21"
+    url "https://files.pythonhosted.org/packages/7c/b6/bf9f4746ced527642368ca56a9afe7f8c640fbf672c0f3d64d90f3d4a11f/lxml-6.2.1.tar.gz"
+    sha256 "6cb01e7459e7a99d0e446ef323ec4e2c50549407d606756d1ed5f3e0dc82b8c6"
   end
 
   resource "setuptools" do

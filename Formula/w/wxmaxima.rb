@@ -4,6 +4,7 @@ class Wxmaxima < Formula
   url "https://github.com/wxMaxima-developers/wxmaxima/archive/refs/tags/Version-26.12.0.tar.gz"
   sha256 "30e4465493ae6532cfa90e9ea6ff7869b5e6b141cfa99e09f45dade95c50833f"
   license "GPL-2.0-or-later"
+  revision 1
   head "https://github.com/wxMaxima-developers/wxmaxima.git", branch: "main"
 
   livecheck do
@@ -12,8 +13,12 @@ class Wxmaxima < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 sequoia: "c6885eb283b6b20f61bfd5fafc68a9e55f0c05e0b44aae7137202e59d474dca4"
+    manifest_sha256 "f276b5370d7ac5d8bba70777cde936bef0b799fbf50488a0fc8bf1b4d679b705"
+    sha256 arm64_golden_gate: "2b7fe0c553c04de7120dc8851439eb1e09e48316f12c5aa1ea290723b08359ee"
+    sha256 arm64_tahoe:       "dc199835e37a1aba359b6c4f5729f5457084c2f664bf63621c1bb6189eed0c1a"
+    sha256 arm64_sequoia:     "eaa4cdb3bce114b1fe7f5b878595d68deeacb6362ed0c556504d259ec38cdca2"
+    sha256 arm64_linux:       "ae6862fffcfcd5437f03de02b00a196b480f87df718b613ef29959892966c969"
+    sha256 x86_64_linux:      "810c5559d34352882b019d40e18e552e6990e460b7c1dbf9074e7d1996fad7ad"
   end
 
   depends_on "cmake" => :build

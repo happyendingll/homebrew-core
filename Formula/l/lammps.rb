@@ -1,12 +1,12 @@
 class Lammps < Formula
   desc "Molecular Dynamics Simulator"
   homepage "https://docs.lammps.org/"
-  url "https://github.com/lammps/lammps/releases/download/stable_30Sep2026_update1/lammps-src-30Sep2026_update1.tar.gz"
+  url "https://github.com/lammps/lammps/releases/download/stable_30Sep2026_update2/lammps-src-30Sep2026_update2.tar.gz"
   # lammps releases are named after their release date. We transform it to
   # YYYY-MM-DD (year-month-day) so that we get a sane version numbering.
   # We only track stable releases as announced on the LAMMPS homepage.
-  version "20260930-update1"
-  sha256 "60e648992f6edf3c47e2093a1c0a0bcce42fb89b7ac4370f15ab56abc0b0eea6"
+  version "20260930-update2"
+  sha256 "7514f87229189158911e09562b5649d8d298d4916f6fb204c9057b2e65db7090"
   license "GPL-2.0-only"
 
   # The `strategy` block below is used to massage upstream tags into the
@@ -27,8 +27,12 @@ class Lammps < Formula
   no_autobump! because: :incompatible_version_format
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-5"
-    sha256 cellar: :any, sequoia: "6796fdcc06fd82f13a0614d3e0cac09603377f482c03fd6db5a70f1ecca5ad19"
+    manifest_sha256 "38e21f3c651dc910dec0c473df541512e6fce7ff6a317b50bcc6010e67ed575f"
+    sha256 cellar: :any, arm64_golden_gate: "303dc29a6ea9ada297e33f7760d2f1d95aa02e72bb54ee70fcfc8c81fe839b18"
+    sha256 cellar: :any, arm64_tahoe:       "14576c2d12226f02d4e08105adac8026ad5df99925d8a67adbd193d56fcbbad9"
+    sha256 cellar: :any, arm64_sequoia:     "cc162d032cf4e070a15b6faff1e9d2d6a396d82b364bc1cbe90c786861e3453f"
+    sha256 cellar: :any, arm64_linux:       "6967cd6ed7a60610e2efc144faa99fd7618eb457c166a548d941c1ca41004085"
+    sha256 cellar: :any, x86_64_linux:      "afb051e0ce00fcf44b4dae2e468f1416a1d736c9fa3a78e76677b5dd0737893a"
   end
 
   depends_on "cmake" => :build

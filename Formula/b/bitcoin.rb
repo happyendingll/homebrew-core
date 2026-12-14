@@ -8,7 +8,7 @@ class Bitcoin < Formula
     "BSD-3-Clause", # src/crc32c, src/leveldb
     "BSL-1.0", # src/tinyformat.h
   ]
-  revision 1
+  revision 2
   compatibility_version 1
   head "https://github.com/bitcoin/bitcoin.git", branch: "master"
 
@@ -18,8 +18,12 @@ class Bitcoin < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any, sequoia: "1ff00661469c72ed56998de27d60716673dc3e0d625e0884e1eaca4c23b13098"
+    manifest_sha256 "06e6a4e8c2295f324a55b5cd6a818879230cfcc5322d645c32034fd7d102f6a2"
+    sha256 cellar: :any, arm64_golden_gate: "10e855b199c29f84fa80a5c19ff07626f57db4952785b11c8cbb6f4587207607"
+    sha256 cellar: :any, arm64_tahoe:       "9ca932a3d5098c2c27858cb0bdeef2b42969c4f0b847bf8740bd02962241ed3c"
+    sha256 cellar: :any, arm64_sequoia:     "9c3dc58eaa2545f84c2f5126453156c95a580187fd63f4ac4fe2dade4b61772d"
+    sha256 cellar: :any, arm64_linux:       "2aa1bc646aa566464d71197a3c62a4a1df1e74674337cb67883d826d39000cb4"
+    sha256 cellar: :any, x86_64_linux:      "13b779234747749d60b3537aa452ff1e16151ed0f4d5b08a6c2673fc44a69964"
   end
 
   depends_on "boost" => :build

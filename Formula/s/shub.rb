@@ -3,14 +3,18 @@ class Shub < Formula
 
   desc "Scrapinghub command-line client"
   homepage "https://shub.readthedocs.io/en/latest/"
-  url "https://files.pythonhosted.org/packages/70/c0/bd84bf1831769db659c682d68645538aaec083dda54c43c2aaeda82701b1/shub-2.19.0.tar.gz"
-  sha256 "18bdfda7628e8da66743805746002b7b87a7e482dd30e69b350175da43363ce2"
+  url "https://files.pythonhosted.org/packages/40/ae/7dd2b0393ea7f32be8205c79ee5021f4399c32092d5805882fc3a01618f6/shub-2.19.1.tar.gz"
+  sha256 "3c8450112f73d59af9a22418a9d235d4569bf9c076d5f856791df5c7019414c3"
   license "BSD-3-Clause"
   head "https://github.com/scrapinghub/shub.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any, sequoia: "ca3a1f2402c76fbd4f0f874e4ac36d6d996dab893cbc4251aa35c27281df31c0"
+    manifest_sha256 "34426dd22c0594980ac559eb6cffd51008fdca5bb71abdc97f504c045d0e07bb"
+    sha256 cellar: :any, arm64_golden_gate: "3c3ead6c4ecae8103de632e3a76c81adf3f3461d4d02648eb0b2fd479ffadaf6"
+    sha256 cellar: :any, arm64_tahoe:       "14a8e567501d3ab280acaa6686b2e0b0892cd9b770c77e0a9a9940d5263e5515"
+    sha256 cellar: :any, arm64_sequoia:     "dc1f3960a89f3ffde5dccc1caacf22c9a001bb24e9d6498eaa2e118db1f4401c"
+    sha256 cellar: :any, arm64_linux:       "5f1a6d62d2c806ce39eb6e08bdcb7a6749b3a49932c4a5e65b99b903d93bdcb6"
+    sha256 cellar: :any, x86_64_linux:      "f7e4142b95a3cdc40243c58ecc842e81ac97a7069792ef4dba590c1d72010895"
   end
 
   depends_on "certifi" => :no_linkage
@@ -35,8 +39,8 @@ class Shub < Formula
   end
 
   resource "idna" do
-    url "https://files.pythonhosted.org/packages/7b/f2/49de8a3ad60ecb57466235a74f9446cf644604ae187b9d8bde736ba95a62/idna-3.21.tar.gz"
-    sha256 "13c8b14853c5c336eaab526f3390817e9c8fcd8fa175abdd1a7480a5c94f99cb"
+    url "https://files.pythonhosted.org/packages/f4/93/83426e4c44739bb1a111a50d9bbb4a6153da9626b0a662a5abf646d95a02/idna-3.22.tar.gz"
+    sha256 "136575f565152762663bf6bd8c7f11b78fc2e31c9b7bc2305c5a7bc61b7788ed"
   end
 
   resource "packaging" do

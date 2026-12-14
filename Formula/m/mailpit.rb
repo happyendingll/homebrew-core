@@ -1,13 +1,17 @@
 class Mailpit < Formula
   desc "Web and API based SMTP testing"
   homepage "https://mailpit.axllent.org/"
-  url "https://github.com/axllent/mailpit/archive/refs/tags/v1.35.0.tar.gz"
-  sha256 "879003b95c7f8b4835bab8ca0e04235f07a5d586001a1886daac6bbd0a10615b"
+  url "https://github.com/axllent/mailpit/archive/refs/tags/v1.35.1.tar.gz"
+  sha256 "f1670393c2d205772e4d80c2ded4e9b01815096e9c619dacae9709a772871ef0"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any_skip_relocation, sequoia: "894d6b7d37e8d5f4a0dc19a67a01c0d1426b7a566a37aec304e90c8a30e919f5"
+    manifest_sha256 "894224fbfff53afe14cd1750ee3dbcc52944add08d0e015ff23ecee59f600c5c"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "dae9e796a38595eda4e4d313c7ce077b9799e1c8e2853a944fa873ce088848fa"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "c6f1b10ed5497c38adc298f2d38d795b4768bbe3be99c063f6153ba209886d1f"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "fb5454468f278ce068b0be53c5512aea7b9979d1333e737fc7ba5e833389c7fb"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "d451923224f416d68da41b730338bec8bfaf773e16387dc9e62b9411b5fb362d"
+    sha256 cellar: :any,                 x86_64_linux:      "0da2f354ab511d11d1e77330300009627059f36a228c2985f3fd9ca1039639b3"
   end
 
   depends_on "go" => :build

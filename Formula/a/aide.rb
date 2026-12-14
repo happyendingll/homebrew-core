@@ -1,13 +1,17 @@
 class Aide < Formula
   desc "File and directory integrity checker"
   homepage "https://aide.github.io/"
-  url "https://github.com/aide/aide/releases/download/v0.19.5/aide-0.19.5.tar.gz"
-  sha256 "6b004557e9493048ceb5fa84fb44b904c16e23bed8850dc21316e7c44247a350"
+  url "https://github.com/aide/aide/releases/download/v0.19.6/aide-0.19.6.tar.gz"
+  sha256 "8e7ac66ed002e79667edcbdc1ad6694f4b38a8926968367b9778919031091dbb"
   license "GPL-2.0-or-later"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-4"
-    sha256 cellar: :any, sequoia: "e413236ae82091ebce778d959e1eb04eb4952ac61431028094a08e72b49402c3"
+    manifest_sha256 "c86934cdf72ec3c1ae196b3be3fc5059cbb5d62127b423152de7916327a4e89c"
+    sha256 cellar: :any, arm64_golden_gate: "1f5ffad1ab8122ed1b2ade1a70cef6d353a50f05af78c19aba92a942f5894082"
+    sha256 cellar: :any, arm64_tahoe:       "395e40eb3a59d187ea01712d263cc20d04e18e7ddf330241c251dfde743af00e"
+    sha256 cellar: :any, arm64_sequoia:     "a051c5a3211b8cd1119285e854ebee58eb93d56b34abcd7729f9c16e639f26af"
+    sha256 cellar: :any, arm64_linux:       "c67099471dc7363fc2371a33095ea24da3e06a684c87ef656b34fac98e19fdf5"
+    sha256 cellar: :any, x86_64_linux:      "adaeda9b9363892e3aa0a264b9df8fa045b04b5dad57f8e8d8535e2f7db9fc1f"
   end
 
   head do

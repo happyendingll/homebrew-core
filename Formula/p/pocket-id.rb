@@ -1,14 +1,18 @@
 class PocketId < Formula
   desc "Open-source identity provider for secure user authentication"
   homepage "https://pocket-id.org"
-  url "https://github.com/pocket-id/pocket-id/archive/refs/tags/v3.0.0.tar.gz"
-  sha256 "6f4e86c9920fa4955217a375a1e0d0f1ecbacca5c14f3a233ae4fa236d2ef9c8"
+  url "https://github.com/pocket-id/pocket-id/archive/refs/tags/v3.1.0.tar.gz"
+  sha256 "2ecdee7517f9dd6fae8d8ee6db4fb6ce5ed85b6cbd552fb2a2195d94acfa8bce"
   license "BSD-2-Clause"
   head "https://github.com/pocket-id/pocket-id.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any_skip_relocation, sequoia: "1ad9af75d56b1c5ca9c9ec773c86456fe4861f6544b9d2b360aff37e28cc4356"
+    manifest_sha256 "69811bcdc60bde43678a4e4faee5256261f989e050ce0430c32536a11c336dce"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "b7314231da5b09fd10775359053b23e4c1d3c5488b6653bf0c9f39522abbdf29"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "ef12e0612de161914b5b2b6f1e5c3a04e4606dda9aabc7b3a0790b0fb25b5cd2"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "823b4bda4a70a121ea423e45861f50d06deda24e9b80d67af9b60903faf5a888"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "a09e5434137b5e2b98ff59379853e35cd0aee3bb9777d3a6fcbea76c0e3607ef"
+    sha256 cellar: :any,                 x86_64_linux:      "af9db5a1f4d4ff23757be9d99a1c64fcbe4d02829536795203bfd74828829a83"
   end
 
   depends_on "go" => :build

@@ -1,14 +1,18 @@
 class Copa < Formula
   desc "Tool to directly patch container images given the vulnerability scanning results"
   homepage "https://project-copacetic.github.io/copacetic/"
-  url "https://github.com/project-copacetic/copacetic/archive/refs/tags/v0.15.0.tar.gz"
-  sha256 "603d0882485fc41d27173a52b5d9c50c92223066bc40592cec2423f6da35d142"
+  url "https://github.com/project-copacetic/copacetic/archive/refs/tags/v0.15.1.tar.gz"
+  sha256 "2e287a8bbfffb9e06af57674e7b9a80c8d4ff3ca9587ad61f93a7d0bd0b01f08"
   license "Apache-2.0"
   head "https://github.com/project-copacetic/copacetic.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-1"
-    sha256 cellar: :any_skip_relocation, sequoia: "0ed65e8cee8580661a80b23092c7ae701d46c511142888728045bf5fb2c1eb44"
+    manifest_sha256 "a134ba9cc76a4521c8220207e398bc82e57274d9759a3222b544d2669149c95c"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "f991f5d22f9a81a64f57dc11b406be2cc753497619b38998449e62257c866045"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "f991f5d22f9a81a64f57dc11b406be2cc753497619b38998449e62257c866045"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "f991f5d22f9a81a64f57dc11b406be2cc753497619b38998449e62257c866045"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "bff964745580cbb47eacf1549fe2126cc3b50dcb9c92c9c3cd48d4324a93d390"
+    sha256 cellar: :any,                 x86_64_linux:      "b79cf160b6c751664051bac947992ae1690e2f1aeb3d64aec0176a87d97bd155"
   end
 
   depends_on "go" => :build

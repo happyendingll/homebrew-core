@@ -1,13 +1,17 @@
 class QwenCode < Formula
   desc "AI-powered command-line workflow tool for developers"
   homepage "https://github.com/QwenLM/qwen-code"
-  url "https://registry.npmjs.org/@qwen-code/qwen-code/-/qwen-code-0.29.9.tgz"
-  sha256 "4b861be1407164ee314f5be1ff055d0a2d7f1aff2ed9e61a03985b6e5510b332"
+  url "https://registry.npmjs.org/@qwen-code/qwen-code/-/qwen-code-0.29.10.tgz"
+  sha256 "4d8f7905dd92c0de1a87e45302de02422dc2c2f8f511f434718ddee8cd30b890"
   license "Apache-2.0"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any, sequoia: "3a76276d5e7354b17804d4020b47b3d1ffdc3c684f86c0fb7031b500430044d4"
+    manifest_sha256 "29d8c6aa51aaf3d4af323e9a7563ac924671584efd8f6827896879690744e036"
+    sha256               arm64_golden_gate: "ddfe997029f661cc318549f9091dd9eb8e234c4060cba3d652ef613ac7657dd6"
+    sha256               arm64_tahoe:       "ddfe997029f661cc318549f9091dd9eb8e234c4060cba3d652ef613ac7657dd6"
+    sha256               arm64_sequoia:     "ddfe997029f661cc318549f9091dd9eb8e234c4060cba3d652ef613ac7657dd6"
+    sha256 cellar: :any, arm64_linux:       "dc3839198ca0c7c4f9d24c5d3af67109abb030e2e9206e23c9ca87add3566dde"
+    sha256 cellar: :any, x86_64_linux:      "fb9696ff244ecf5ea898f97f0f6894302b3ed021b19623aeb73474edc1036c9b"
   end
 
   depends_on "node"

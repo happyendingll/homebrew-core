@@ -2,7 +2,7 @@ class Gstreamer < Formula
   desc "Development framework for multimedia applications"
   homepage "https://gstreamer.freedesktop.org/"
   license all_of: ["LGPL-2.0-or-later", "LGPL-2.1-or-later", "MIT"]
-  revision 1
+  revision 2
   compatibility_version 1
 
   stable do
@@ -26,8 +26,12 @@ class Gstreamer < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 sequoia: "83f7ea61e127f8c5e4aa8c80906557cd7a051b1b88edbd22a3c9e11efcf0913d"
+    manifest_sha256 "46bd7ef16da98821415dd74bfd9b6ca2fc1fca4877ef5ea0530df40e47d87c00"
+    sha256 arm64_golden_gate: "4a00671f98d3db9a0e6872e8743194049f70aa8feb251978022e9882bdafc2bd"
+    sha256 arm64_tahoe:       "f673bbab49e50915b5e73b6312ce163aa197116eb094b222a4cb3a174ef3a62b"
+    sha256 arm64_sequoia:     "31f487766db28e88917b076712d683bb9a5a23cefac0c8b2cf64d31fa07dec69"
+    sha256 arm64_linux:       "7c6c48aade56fb07a5eee603eee6dfc4bd9fd935c2bbd603effe3f1c5f7f89ab"
+    sha256 x86_64_linux:      "8a22b26dfe8e926e01e7f427c81a9797c9faa8e9a67e80d4a30aad1f2bb1f6cd"
   end
 
   head do
@@ -195,6 +199,7 @@ class Gstreamer < Formula
       -Dgst-plugins-bad:opencv=disabled
       -Dgst-plugins-bad:sctp=enabled
       -Dgst-plugins-bad:sctp-internal-usrsctp=disabled
+      -Dgst-plugins-bad:vulkan=disabled
       -Dgst-plugins-good:soup=enabled
       -Dgst-plugins-rs:closedcaption=enabled
       -Dgst-plugins-rs:dav1d=enabled

@@ -1,10 +1,10 @@
 class Capnp < Formula
   desc "Data interchange format and capability-based RPC system"
   homepage "https://capnproto.org/"
-  url "https://github.com/capnproto/capnproto/archive/refs/tags/v1.6.0.tar.gz"
-  sha256 "0d2e4bea0a07566cc610530ec361662d1d0ff6be99e9de8adcf9d48a3c96e3db"
+  url "https://github.com/capnproto/capnproto/archive/refs/tags/v1.6.1.tar.gz"
+  sha256 "b293b30426b0cb7cf528a24c118ba484aaf9fbed887b723aded02ce4f369bfa2"
   license "MIT"
-  compatibility_version 4
+  compatibility_version 5
   head "https://github.com/capnproto/capnproto.git", branch: "v2"
 
   livecheck do
@@ -13,8 +13,12 @@ class Capnp < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 sequoia: "96ddd4987f75a28eab014d65bd059d6c9f1d340d40c6e368b0d0d12dd0fe74cf"
+    manifest_sha256 "e3336aa5038247f9fce6365a6f7b795bd4ff3eb4027a82ce731d34c526f4d554"
+    sha256 arm64_golden_gate: "28f1483ddffc1244d05c573842624c354b2ac8b46c4c36181c1c6bf5520b26e9"
+    sha256 arm64_tahoe:       "849e7be93e3c32829cd24477a83893c33eaefd40e633af0527266838ceb99229"
+    sha256 arm64_sequoia:     "f997ea52ad6a412f2f0570616c9e7644023034721dbac209a573b218839f4893"
+    sha256 arm64_linux:       "e6878becdc40a56a75f613f6faa61d36560d4b6ce3c705a99b6bc5a42931878c"
+    sha256 x86_64_linux:      "7cdad3dafeb3740844e17ef07d36ddafd65037c7e9c26d3ec2580d9373fb6f7a"
   end
 
   depends_on "cmake" => :build

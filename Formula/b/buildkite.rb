@@ -1,14 +1,18 @@
 class Buildkite < Formula
   desc "Work with Buildkite from the command-line"
   homepage "https://github.com/buildkite/cli"
-  url "https://github.com/buildkite/cli/archive/refs/tags/v3.75.0.tar.gz"
-  sha256 "c53961ec6bbe509f10aa41e227a57296602859fa81f31c5700a54c7069206dac"
+  url "https://github.com/buildkite/cli/archive/refs/tags/v3.77.0.tar.gz"
+  sha256 "b8cf06e1246e633b4c9a348ee57c69db7ec4c87218ab110d2562b6c6e384d6f3"
   license "MIT"
   head "https://github.com/buildkite/cli.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any_skip_relocation, sequoia: "33687e1104d8fa14549abbf7e8f24624b0330a1f608fa373e33c9cd3980d7dad"
+    manifest_sha256 "c500911390fc77dca4d6a5d85ae896b9bf18a3b4c0308e8d05204c91ed439a5e"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "799b0015166dbca6d5e5c44e455196814932d9eadbdffdfb6d8f2d4bfab78ec8"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "799b0015166dbca6d5e5c44e455196814932d9eadbdffdfb6d8f2d4bfab78ec8"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "799b0015166dbca6d5e5c44e455196814932d9eadbdffdfb6d8f2d4bfab78ec8"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "1c7f2fbb1462824c4c8caeeb591559bd6050750b1d0323a0d87d13fa6148f923"
+    sha256 cellar: :any,                 x86_64_linux:      "3872b7cf7c0aacab17f72bff4a6aef2662d4abebdd65662603dead56b802d09c"
   end
 
   depends_on "go" => :build

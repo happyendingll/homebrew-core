@@ -16,8 +16,11 @@ class Fail2ban < Formula
     sha256 cellar: :any_skip_relocation, sequoia: "fee6d87f480b182d7672188717d8fe342f6547a29bf0a8f6326b6600e3a9bbf3"
   end
 
+  depends_on "python-setuptools" => :build
   depends_on "sphinx-doc" => :build
   depends_on "python@3.15"
+
+  deny_network_access!
 
   def install
     Pathname.glob("config/paths-*.conf").reject do |pn|
@@ -49,7 +52,7 @@ class Fail2ban < Formula
       s.gsub! "platform_system in ('linux',", "platform_system in ('linux', 'darwin',"
     end
 
-    system python3, "-m", "pip", "install", *std_pip_args(build_isolation: true), "."
+    system python3, "-m", "pip", "install", *std_pip_args, "."
     # Fix symlink broken by python upgrades
     ln_sf python3, bin/"fail2ban-python"
     etc.install (prefix/"etc").children

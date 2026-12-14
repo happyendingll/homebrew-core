@@ -13,6 +13,12 @@ class Tunnelite < Formula
 
   depends_on "dotnet@10"
 
+  deny_network_access!
+
+  def fetch
+    system "dotnet", "restore", "src/Tunnelite.Client/Tunnelite.Client.csproj", "--use-current-runtime"
+  end
+
   def install
     ENV["DOTNET_CLI_TELEMETRY_OPTOUT"] = "1"
     ENV["DOTNET_SYSTEM_GLOBALIZATION_INVARIANT"] = "1"
@@ -25,6 +31,7 @@ class Tunnelite < Formula
       --configuration Release
       --framework net#{dotnet.version.major_minor}
       --output #{bin}
+      --no-restore
       --no-self-contained
       --use-current-runtime
       -p:AppHostRelativeDotNet=#{dotnet.opt_libexec.relative_path_from(bin)}

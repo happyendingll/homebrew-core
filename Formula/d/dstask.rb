@@ -1,14 +1,18 @@
 class Dstask < Formula
   desc "Git-powered personal task tracker"
   homepage "https://github.com/naggie/dstask"
-  url "https://github.com/naggie/dstask/archive/refs/tags/v1.2.0.tar.gz"
-  sha256 "b3128e88b4d55ff335e6ca61e04034c04fc7734952283bb66f74641b455c3c2a"
+  url "https://github.com/naggie/dstask/archive/refs/tags/v1.3.0.tar.gz"
+  sha256 "15ad4db9c5f1999e748d8a78b13b9a93078ffbca312bf6d3c8bb93c1bee5ce2d"
   license "MIT"
   head "https://github.com/naggie/dstask.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any_skip_relocation, sequoia: "9d2518b70e1a8135a05c253bd11172954dcf9322ee5b1c925d54898f4b5cfd1c"
+    manifest_sha256 "5fc34e472f33bfaa013f3de922f1c3e5bd703978058c99fa854cdb6d7f14db85"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "bc92ac9067439dabd7c9c97377490014d400d025255bc27105e157b6dcf7572e"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "bc92ac9067439dabd7c9c97377490014d400d025255bc27105e157b6dcf7572e"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "bc92ac9067439dabd7c9c97377490014d400d025255bc27105e157b6dcf7572e"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "4f278c6e727afc099cf21683c0c2eab45273334a009883fb27144189ca9b7168"
+    sha256 cellar: :any,                 x86_64_linux:      "00c068265ef14ce55a3fcbb15e6f2cab2925eddbb3a95494ec09d1e66d79aee1"
   end
 
   depends_on "go" => :build
