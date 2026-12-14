@@ -6,12 +6,8 @@ class Jqp < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "0a4176a69278b53c5bd358fdca1b6b02b4857613864cdad1c281545249c573a1"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "ea958efb8358d8d70e3a4591dde203061b1755f9e82ab0e19337830fb74aefdb"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "ea958efb8358d8d70e3a4591dde203061b1755f9e82ab0e19337830fb74aefdb"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "ea958efb8358d8d70e3a4591dde203061b1755f9e82ab0e19337830fb74aefdb"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "90452d86776348cc64fe46a6abecf7e7cdcc33f3ed40349ee385e410ad867636"
-    sha256 cellar: :any,                 x86_64_linux:      "11496cbb1979be14079e6aa6827499e72bf1a85fa3c807fa3a8c090ddab6cc93"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any_skip_relocation, sequoia: "ef94ebb1b03bcddcbaddee2a86d77826d9b0f41316e1281fa987d42858a15018"
   end
 
   depends_on "go" => :build

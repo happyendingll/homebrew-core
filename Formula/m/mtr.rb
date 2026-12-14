@@ -13,12 +13,8 @@ class Mtr < Formula
   head "https://github.com/traviscross/mtr.git", branch: "master"
 
   bottle do
-    manifest_sha256 "898efd783d9d040a5c64498fe7f7a1ee798371e1a70aed0d03b634bcf17c7ce0"
-    sha256 cellar: :any, arm64_golden_gate: "c015e8e3f7110930bb34a31480ddcabcc4d3b8c0c73a6f3521dc649a6daef0f2"
-    sha256 cellar: :any, arm64_tahoe:       "b5882b9f55c26bc1b73782a81057cf73bfb115b3a4fc6b25a160f3d27cc99213"
-    sha256 cellar: :any, arm64_sequoia:     "724489937de38cce61cb1e8bcf2126a97124ef23463d6df4b010b595974404a5"
-    sha256 cellar: :any, arm64_linux:       "265202723448545358c2dbeefab5b10291fd30a6a3461756b5034f28ca8e9f8a"
-    sha256 cellar: :any, x86_64_linux:      "714f0aacbaee7df10e998a289047ade4b5ef57f6c8df797165f9f7a5cd2e76be"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any, sequoia: "f665e0d50cdaa00fb59b063265c075eb1e8ea7659a46acb7b02f4b9ca4a1353f"
   end
 
   depends_on "autoconf" => :build

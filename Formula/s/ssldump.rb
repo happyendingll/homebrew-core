@@ -6,12 +6,8 @@ class Ssldump < Formula
   license "BSD-4-Clause"
 
   bottle do
-    manifest_sha256 "daa8da436bbdbf7edd6027fa93b873483c4d287d6c0cb9d12622735a06b938ce"
-    sha256 cellar: :any, arm64_golden_gate: "654f34e67e654d56afa4d7f6d9d1e95a4946b2ce814b7d832aad00006d9a7522"
-    sha256 cellar: :any, arm64_tahoe:       "397d386d527b5ca2135eec41a71137fb938036034654952946e4b694f2e4e598"
-    sha256 cellar: :any, arm64_sequoia:     "328994fe8fb3b0ee95d197ec552f4cdcac4431c85341769cd626d08056b2f135"
-    sha256 cellar: :any, arm64_linux:       "4757c5b210abda3f7073ad69412ffbeae18084b35cf5dd6ffd3782acd9fba71d"
-    sha256 cellar: :any, x86_64_linux:      "bea6dca713cdfae8d60d1438b39a145e5f1bff995739588c5f363a78cffaa65e"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any, sequoia: "eca47547a1717e2e8d6e064efb50f1a2f435c6504393197bb764b99d94308ebf"
   end
 
   depends_on "cmake" => :build

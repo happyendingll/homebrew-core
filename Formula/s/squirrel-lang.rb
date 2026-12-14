@@ -51,13 +51,8 @@ class SquirrelLang < Formula
   no_autobump! because: :incompatible_version_format
 
   bottle do
-    rebuild 1
-    manifest_sha256 "70eb509a64f84754f2ed6b706c4749e1e4959c8d1ce0b690d5283f4de4f0fff2"
-    sha256 cellar: :any, arm64_golden_gate: "47e1144af68e30977da0afa164d581f91c06ab3964c033edef50fd2404fa1ab9"
-    sha256 cellar: :any, arm64_tahoe:       "83f1ec9650afdb32f4292b2f0c44df8f7b2fe59e9821b1641b8ccf984a5100b7"
-    sha256 cellar: :any, arm64_sequoia:     "842a7798de115e58111a092df87a84c1a9cbb1d1e88a3626703c7be02b86a4e2"
-    sha256 cellar: :any, arm64_linux:       "d64e6d1b78a61f2e3ef47d3f10198ecb87c9645d7a2062f3637b849edda807ca"
-    sha256 cellar: :any, x86_64_linux:      "58e0181c39867384eb71f6fcdf4ae12886c5ed36c12995c1829d10cbce77b5eb"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any, sequoia: "d2bf32dbe59c1dbede771ef0aee23944dbb6386798a8d2a253b31dec43f446c9"
   end
 
   depends_on "cmake" => :build

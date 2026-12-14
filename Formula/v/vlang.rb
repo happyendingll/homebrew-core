@@ -12,12 +12,8 @@ class Vlang < Formula
   end
 
   bottle do
-    manifest_sha256 "484d17615c10fadb74429a1e33a5744777a1be205f1d0e95cc8550037a88fb7f"
-    sha256 cellar: :any, arm64_golden_gate: "fe52cc5cc9664125cdc27f79b5cf11498ac216d69a79fccff398a317c208b12c"
-    sha256 cellar: :any, arm64_tahoe:       "4eec1cfb8e860a6c5cb994435c739ed861809adec3cc63073747abbff808ac56"
-    sha256 cellar: :any, arm64_sequoia:     "ab823ca250ab6d74a6ae66e33f4db93dfd35e51ce01623d06e2f7433b208011c"
-    sha256 cellar: :any, arm64_linux:       "f4cd68813e176b6868d78f6df6bd4fd998b87e98f6e4f22c678ecfb1f831e092"
-    sha256 cellar: :any, x86_64_linux:      "c7b38645e7aa26a9694a8b02d4a6fea4bc03636cebdfa17e25329dbd3bbceb3f"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any, sequoia: "0f43445e71a842e43b7865cf8889b13bf376fe15c75c934e38de45fe20731bf2"
   end
 
   depends_on "pkgconf" => :build

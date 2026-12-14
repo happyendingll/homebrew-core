@@ -15,12 +15,8 @@ class Tdb < Formula
   end
 
   bottle do
-    manifest_sha256 "27c95d9c409bce91c265aa0c9f962d88707461ba682b2b092bf83d457d8b52cb"
-    sha256 cellar: :any, arm64_golden_gate: "aea5c1bc9203b976b11c0a049cd79560c27c7ea6210221606ecc2f4ff02a019d"
-    sha256 cellar: :any, arm64_tahoe:       "1df9f195ce317ec2fe261109407407645c32c99225334300a077aea3683f4226"
-    sha256 cellar: :any, arm64_sequoia:     "14b22bf5417901d71600a6e93f66fdb1cabc3b654ec44285ae7384f73ca9cf8b"
-    sha256 cellar: :any, arm64_linux:       "2fd02b8b5a9366bfc7699f4f7eac09f346f7bdca95960a01b261c8b20ac623fc"
-    sha256 cellar: :any, x86_64_linux:      "e24f2aa46dd8ba617903fb6e56d49e4c2b4a2f06ee1086095a13fcea991af9b7"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any, sequoia: "6e0f23ffab9354f96c34d6c479cab218d2645a919fcd5d4c5fba64036ffe154c"
   end
 
   uses_from_macos "python" => :build
