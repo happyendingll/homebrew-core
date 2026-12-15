@@ -3,13 +3,17 @@ class Flexget < Formula
 
   desc "Multipurpose automation tool for content"
   homepage "https://www.flexget.com"
-  url "https://files.pythonhosted.org/packages/9c/0c/8ed2375355768e92d62444a456d1fabd69895cc4481b6a4d0616ff7a6d01/flexget-3.22.20.tar.gz"
-  sha256 "e7233259a2bf61fc1655b2b72b7ff0bbf1847f1dba0e0c75d3222d0877b9c274"
+  url "https://files.pythonhosted.org/packages/f4/4f/bcce4ede7476b2567d6d78dec8e5974b302a07a556c6f89d43c39f00b422/flexget-3.22.21.tar.gz"
+  sha256 "ebd911d989b8a74395ec6c567ad53330b0e66f07a6d85e20f9c13d1bd7e0dadd"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any, sequoia: "76f7c6c5bcf6ab8e52042b69d06f636f45abd3dec6149078e7ae4243744419ae"
+    manifest_sha256 "2d65a40bb762822d60aa5643c2c328d7796ccbfe0aa6ef928e063ede3f6c7b2b"
+    sha256 cellar: :any, arm64_golden_gate: "005fca149bb931260dcafe43d049207c98bf64ff9aab794700e8d084c1de064b"
+    sha256 cellar: :any, arm64_tahoe:       "1c43ae4ddf80f8cc913ddde13823e938baf710ceb048d79ef82cd9e4ad229ab1"
+    sha256 cellar: :any, arm64_sequoia:     "6177d205e5a7789b1fd3c08f2d74104ce9e0f800fdd46ee82ccd7761add25ca0"
+    sha256 cellar: :any, arm64_linux:       "b8138f93991e2bbd9c451b96e06e40b4262721160be40ffeace10c44d2ce607d"
+    sha256 cellar: :any, x86_64_linux:      "c185ea1591c93d244ffc1e2c35d004712924c56188f5cc5d55d49e4d6522e2c0"
   end
 
   depends_on "rust" => :build
@@ -341,8 +345,8 @@ class Flexget < Formula
   end
 
   resource "soupsieve" do
-    url "https://files.pythonhosted.org/packages/0c/68/ea74670eae744f7da505778c4e555dbd7b59bf4458342f56fded9fac09f0/soupsieve-4.1.4.tar.gz"
-    sha256 "9f12cb9fabef3bbde8eea07539412512960fe2320d67834b3c5be71d9aea522f"
+    url "https://files.pythonhosted.org/packages/6a/1a/6be7f2948e3451db491bda7a8aaa4838d93c41953a3bc450ddba343b2038/soupsieve-4.1.5.tar.gz"
+    sha256 "ecf116ecab8a6e45683751760e7b0808a830695ee0323ccb297bb25cb2f40646"
   end
 
   resource "sqlalchemy" do

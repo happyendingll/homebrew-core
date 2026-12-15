@@ -51,6 +51,8 @@ class Tsduck < Formula
     cause "Requires full C++20 support"
   end
 
+  deny_network_access!
+
   def install
     if OS.linux?
       ENV["LINUXBREW"] = "true"
@@ -59,9 +61,9 @@ class Tsduck < Formula
       library_rpath = rpath(source: lib/"tsduck")
       ENV["LDFLAGS_EXTRA"] = "-Wl,-rpath,#{library_rpath}"
     end
-    system "gmake", "NOGITHUB=1", "NOTEST=1"
+    system "gmake", "NODEKTEC=1", "NOGITHUB=1", "NOTEST=1"
     ENV.deparallelize
-    system "gmake", "NOGITHUB=1", "NOTEST=1", "install", "SYSPREFIX=#{prefix}"
+    system "gmake", "NODEKTEC=1", "NOGITHUB=1", "NOTEST=1", "install", "SYSPREFIX=#{prefix}"
   end
 
   test do

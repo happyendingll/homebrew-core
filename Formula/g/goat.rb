@@ -1,13 +1,17 @@
 class Goat < Formula
   desc "General purpose AT Protocol CLI in Go"
   homepage "https://github.com/bluesky-social/goat"
-  url "https://github.com/bluesky-social/goat/archive/refs/tags/v0.2.10.tar.gz"
-  sha256 "259ade7fab8301c65a88d3a4add23b1a286bc3ff0b7bc233c5e45cb03679c498"
+  url "https://github.com/bluesky-social/goat/archive/refs/tags/v0.2.11.tar.gz"
+  sha256 "b0eff04c3e9073596d34c8ba2be88e9a4397aeb831ec15aec6610ffec31a6cf0"
   license any_of: ["MIT", "Apache-2.0"]
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "4d5424c13f58a9e2dc66aaccefa9277fec3239b832b07d7cd8fe8832bb4ecd59"
+    manifest_sha256 "24f523215479c9219258a5ec9449061e538fea49e0a98abc0735786ad9438d2c"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "e60486f8c9337c23c82c4673c9ae128b0040ae0ebb65be7de72c186e3ecd5088"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "c8ff77aff4b191a8e6b756b8a989adb1864dd54368aeace5cc829b9766b597c5"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "b21232cf1355b9f448bc3fd221939fc7c24957de3aca89df62e2777e5a48e2c8"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "f39523bfbf766ece6d2f409eae9e7bd18bd730e22a672cc4a0c2e1d7894f03fe"
+    sha256 cellar: :any,                 x86_64_linux:      "1b7f189d5c73bbc3065c5e4e156487b6885ed7331bef4242449d1b222a1a086b"
   end
 
   depends_on "go" => :build

@@ -1,14 +1,18 @@
 class Erpc < Formula
   desc "Fault-tolerant RPC proxy with re-org-aware permanent caching"
   homepage "https://docs.erpc.cloud/"
-  url "https://github.com/erpc/erpc/archive/refs/tags/0.5.0.tar.gz"
-  sha256 "54c1776002ed22a93741296781fc7996a1bf64bf3f243da23545958b2f182138"
+  url "https://github.com/erpc/erpc/archive/refs/tags/0.6.0.tar.gz"
+  sha256 "86ed748b4eef3bfaf0c58f85649b1e8cd175aeeade5efc17b9668f9b671f143b"
   license "Apache-2.0"
   head "https://github.com/erpc/erpc.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-4"
-    sha256 cellar: :any_skip_relocation, sequoia: "ca19c50fa554ac16e0b3d04bc8c884d45f60aaec2fe3cd55c1d540642f356602"
+    manifest_sha256 "620b8166a472d5dd59aa2c4c7a58f22e20a2b83500eaa1c8935084ed00f5f636"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "13c5182beb654a36cc0fc75bfb7da8b468a0155668e413c0a1e8fb2cea1f2e5e"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "a09485b3b55493891f4275cb479a1538a22ceeb20e56457255a664c0f57d0610"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "b1b23f359766a40c8c6494983419506fd52add21a86b5d88aa514f2c4c505929"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "a3697f152a729ab6086fc0c2a3b85abf62c2f7161b7c43426623dae3abad5b7a"
+    sha256 cellar: :any,                 x86_64_linux:      "283993019df9696fceb848c75d4ea272fa9b26acdf032aeaa4126f31476014d5"
   end
 
   depends_on "go" => :build

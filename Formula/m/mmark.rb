@@ -1,8 +1,8 @@
 class Mmark < Formula
   desc "Powerful markdown processor in Go geared towards the IETF"
   homepage "https://github.com/mmarkdown/mmark"
-  url "https://github.com/mmarkdown/mmark/archive/refs/tags/v2.2.50.tar.gz"
-  sha256 "236498e7013d30186685afb8fcd65e9aa5898dd9df4a215f8b6d2d7e1d0fad8f"
+  url "https://github.com/mmarkdown/mmark/archive/refs/tags/v2.2.52.tar.gz"
+  sha256 "1426ebd52fb93af3837db9ed699c550366b69d60642b13e03d9edb96db21856f"
   license "BSD-2-Clause"
   head "https://github.com/mmarkdown/mmark.git", branch: "master"
 
@@ -15,8 +15,12 @@ class Mmark < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any_skip_relocation, sequoia: "1d6240fb72718d1c6f7a9e9528b16b9b5596d1b9c9553a9d8df91f89a96a057a"
+    manifest_sha256 "8901bed38e79407b466d4e41dcb65981c187b3c7d89a756fb3e64b1f8d932036"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "ad90a22eef17a1d116260ae82698fbea5e4bbe3aa8e8bebe111a2c0f10923480"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "ad90a22eef17a1d116260ae82698fbea5e4bbe3aa8e8bebe111a2c0f10923480"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "ad90a22eef17a1d116260ae82698fbea5e4bbe3aa8e8bebe111a2c0f10923480"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "1e20687452a6b1236dcdfb33b581a42bf6183cb372ad7e0b71fcda942ea039bc"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "eb3399bca10dcafd5c4b342c055adcc183938687ee4db2fb70f903945b374fc1"
   end
 
   depends_on "go" => :build

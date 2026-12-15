@@ -1,14 +1,18 @@
 class Doggo < Formula
   desc "Command-line DNS Client for Humans"
   homepage "https://doggo.mrkaran.dev/"
-  url "https://github.com/mr-karan/doggo/archive/refs/tags/v1.4.2.tar.gz"
-  sha256 "9c5d1d0d800f72e80d35f6731fa3a80435f5a1af08af900a6b77142600e19395"
+  url "https://github.com/mr-karan/doggo/archive/refs/tags/v1.5.0.tar.gz"
+  sha256 "b69036fa3d0d44e5097e60bb866710b6c0dbd3b8864c61915a8ce16d17aa2ba4"
   license "GPL-3.0-or-later"
   head "https://github.com/mr-karan/doggo.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-3"
-    sha256 cellar: :any_skip_relocation, sequoia: "8f2871f1f4de3931e58fd53cfefe13b8ed329b833115e27a73478d4912652447"
+    manifest_sha256 "13a9d734b2718b9cf3c59522f644bc91065f25adc94fb7b1754a7e099d236760"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "387c8f4239e97341180dd31a8733ce9a498da487afef45873a41a469876c28f5"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "387c8f4239e97341180dd31a8733ce9a498da487afef45873a41a469876c28f5"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "387c8f4239e97341180dd31a8733ce9a498da487afef45873a41a469876c28f5"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "5d1c5b0fbcb1fc13b02db2b23798862e3e8858bf6eb89ab3baf26243a40107f7"
+    sha256 cellar: :any,                 x86_64_linux:      "0381d0b0f9b10fd2534008241a1787b8ee192af5e89efe2f7b1b66fe7ea3e22b"
   end
 
   depends_on "go" => :build

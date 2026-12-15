@@ -1,8 +1,8 @@
 class CargoNextest < Formula
   desc "Next-generation test runner for Rust"
   homepage "https://nexte.st"
-  url "https://github.com/nextest-rs/nextest/archive/refs/tags/cargo-nextest-0.9.152.tar.gz"
-  sha256 "b93dfdf2c5d187f0154e71ee86bcfc40e8ea39abfe7bf20f95f1fa05c12afb2f"
+  url "https://github.com/nextest-rs/nextest/archive/refs/tags/cargo-nextest-0.9.154.tar.gz"
+  sha256 "a28b89f691c23ad41b0181598be87863878dc1b2be4a8e24716abbe39c6e6205"
   license "Apache-2.0"
 
   livecheck do
@@ -11,8 +11,12 @@ class CargoNextest < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 cellar: :any_skip_relocation, sequoia: "bcc05e50a16557e3dc35e48830529f748d3724710298c1e52eda7dc09b5e4976"
+    manifest_sha256 "802a1a550490668ffa3f1d87923a19c9239ee25917ae57063d66b643edade523"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "d304b0e6eb1a66021a8fd9e5bc9f1f8f9b5388f76374f54f64c171621f0e3106"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "b28081193f2a461bae4d01822342b440240e5d1ed9d80409cfd53506b0fa80c0"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "522e8c24135928b800bba4aa6d7aeb7271851521f6b31bf20203e92539908f50"
+    sha256 cellar: :any,                 arm64_linux:       "d8dfb66721d7a4d83ad27e20968fe9f1dc09f5a6e137fc6e83508c01eff8fcf9"
+    sha256 cellar: :any,                 x86_64_linux:      "dff9120cf9aeb5f5733a58a4848ea398c64dd760904c53acde386fca75d8dbc3"
   end
 
   depends_on "rust" => :build

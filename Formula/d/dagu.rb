@@ -1,14 +1,18 @@
 class Dagu < Formula
   desc "Lightweight and powerful workflow engine"
   homepage "https://dagu.sh"
-  url "https://github.com/dagucloud/dagu/archive/refs/tags/v2.28.1.tar.gz"
-  sha256 "af0d4342b484550e6a2d0a4fcc99dc4c0a15757575b71ef23d5d52189901de0e"
+  url "https://github.com/dagucloud/dagu/archive/refs/tags/v2.29.2.tar.gz"
+  sha256 "4772cca392e946007feb66551468fab57a44d004efe587dec5eb26b7f5659f3b"
   license "GPL-3.0-only"
   head "https://github.com/dagucloud/dagu.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "e2a93adbc0fd782db514dd723e95ad1bc92762c3e73f145a2afb28516b90aa68"
+    manifest_sha256 "1410d8306fbaa66503fa4df569f8a46b6120bb32533c991ce47b272da176d868"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "20e8ae013ef83e8e26812d0e90438329122ce8335efe6add95aa40c68618942e"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "8c0720440f3b5450d5875b728d20b77d0b5fee5fcef7edbb6df348998d51d68a"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "6eef2c940eda0b371ba3a55c356f9256de2d8f896c6aa9c7cc8b2136cfd6992f"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "78d5c4f80c1e1ec51fe49a6a2083d33c1153a4684fb89dc69376f042b9fbe3cd"
+    sha256 cellar: :any,                 x86_64_linux:      "7f14489653b8fd53e66cc33dc89a5a3c785da7e25e537f5c2d4ee5a4981ca7b9"
   end
 
   depends_on "go" => :build

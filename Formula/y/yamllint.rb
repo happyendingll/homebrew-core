@@ -14,6 +14,7 @@ class Yamllint < Formula
     sha256 cellar: :any, sequoia: "4d64abd8f790e18ae12dad24f1fefc90115bfc5d8ac97c5e38d781ecbeb14e53"
   end
 
+  depends_on "sphinx-doc" => :build
   depends_on "libyaml"
   depends_on "python@3.15"
 
@@ -31,6 +32,17 @@ class Yamllint < Formula
 
   def install
     virtualenv_install_with_resources
+
+    # Use default theme instead of `sphinx_rtd_theme`.
+    # Avoid adding `sphinx_rtd_theme` PyPI package as
+    # we don't need HTML docs
+    inreplace "docs/conf.py" do |s|
+      s.gsub! "html_theme = 'sphinx_rtd_theme'", "html_theme = 'default'"
+      s.gsub! "sphinx_rtd_theme", "sphinx.ext.autodoc"
+    end
+
+    system "make", "-C", "docs", "man", "SPHINXBUILD=#{formula_opt_bin("sphinx-doc")}/sphinx-build"
+    man1.install "docs/_build/man/yamllint.1"
   end
 
   test do

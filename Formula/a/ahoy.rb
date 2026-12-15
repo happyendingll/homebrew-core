@@ -1,14 +1,18 @@
 class Ahoy < Formula
   desc "Creates self documenting CLI programs from commands in YAML files"
   homepage "https://ahoy-cli.github.io/"
-  url "https://github.com/ahoy-cli/ahoy/archive/refs/tags/v3.0.2.tar.gz"
-  sha256 "28a4a005126c797411b269fd873cb9c8c3a15eb47cdc63608be0d904fb9c4f23"
+  url "https://github.com/ahoy-cli/ahoy/archive/refs/tags/v3.1.0.tar.gz"
+  sha256 "d61d685c5a45d5a832f59e83888aa8976128ddd65ca32e9edff6c35b53fbf9d2"
   license "MIT"
   head "https://github.com/ahoy-cli/ahoy.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles"
-    sha256 cellar: :any_skip_relocation, sequoia: "f4fba13a11190633de1d32d8c878916711c61443f413e25d31b1726f286675f9"
+    manifest_sha256 "be607e5ea9aa038d074ac92ac47b7533b50cd59639f42d6dbaad36529ce20e38"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "fd59067a40084a8cce80d9e84303996289bce2ef16ab5c0fb53c7fe3a14e3d60"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "fd59067a40084a8cce80d9e84303996289bce2ef16ab5c0fb53c7fe3a14e3d60"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "fd59067a40084a8cce80d9e84303996289bce2ef16ab5c0fb53c7fe3a14e3d60"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "bbeb83ac3ed6f3e3ef5d7afcbc7301fe9df18a82fffc69187693af7375023902"
+    sha256 cellar: :any,                 x86_64_linux:      "685b1ae69398c31d8dcee2455710acf5180dd910ddce531bbe2de265c7ea7f35"
   end
 
   depends_on "go" => :build

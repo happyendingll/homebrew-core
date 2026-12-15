@@ -1,14 +1,18 @@
 class Libcotp < Formula
   desc "C library that generates TOTP and HOTP"
   homepage "https://github.com/paolostivanin/libcotp"
-  url "https://github.com/paolostivanin/libcotp/archive/refs/tags/v4.2.2.tar.gz"
-  sha256 "52baa968de23be3d54465f214ba2733f848702b211711ba625db2535e14433b7"
+  url "https://github.com/paolostivanin/libcotp/archive/refs/tags/v4.3.0.tar.gz"
+  sha256 "ee727c977a0052ea26b567656068e436549dd4b05655bfc886bccc9adb8080f6"
   license "Apache-2.0"
   head "https://github.com/paolostivanin/libcotp.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-2"
-    sha256 cellar: :any, sequoia: "0ecd05be83081b09de08a8be0d692ed1c3853f2bc222df2bd56d004d9b093799"
+    manifest_sha256 "bc0bddbf7eded887716de919c2bda01385e164990dfd2bf624968d5849c2e9bb"
+    sha256 cellar: :any, arm64_golden_gate: "28dc9b5390ac00148cfdffc55750dbd449cbcc78479b5f28ebfe334844a89d4c"
+    sha256 cellar: :any, arm64_tahoe:       "9d6e43e0ba19f2a2381fd23b6a14cd8a4e31213d8e2c6d851699706fea94a70b"
+    sha256 cellar: :any, arm64_sequoia:     "13fd4fb9055a41d7b5a3abeada1562166b6e6ffcf875069e0d6a289f8400c328"
+    sha256 cellar: :any, arm64_linux:       "1ceb3af2d06ef5226accabd35806fc685031152d69216bc20629dfcdfee1f606"
+    sha256 cellar: :any, x86_64_linux:      "280bace85fa38ba958888ff63e76e958b6ef9345244031413d1510ed504969bd"
   end
 
   depends_on "cmake" => :build

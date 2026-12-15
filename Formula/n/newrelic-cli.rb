@@ -1,8 +1,8 @@
 class NewrelicCli < Formula
   desc "Command-line interface for New Relic"
   homepage "https://github.com/newrelic/newrelic-cli"
-  url "https://github.com/newrelic/newrelic-cli/archive/refs/tags/v0.117.8.tar.gz"
-  sha256 "97ab7a3c72800b09eec9ea17cc0de80c76ad19599752c900443db6c00414d27e"
+  url "https://github.com/newrelic/newrelic-cli/archive/refs/tags/v0.117.9.tar.gz"
+  sha256 "5b8166a6d5653027a918dd8335dc231d08ad25e6b8ca817b19c78c4d60a8fde5"
   license "Apache-2.0"
   head "https://github.com/newrelic/newrelic-cli.git", branch: "main"
 
@@ -12,8 +12,12 @@ class NewrelicCli < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any_skip_relocation, sequoia: "e14df4a6427c9c18140b07ae12edd6c615dff0ae7da53034504d78132c805d89"
+    manifest_sha256 "8839f73aee9f1c3f1ea76d2e7c91546d53a75ca72451ec4ad3a87861a89119b2"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "804b988b4c2179a6953bca58e9a49be56bc6cc58d99befcf047f304576e4ca7a"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "66cc0939e5da993865665cac699481f5b8d0e602aca189202ae7dbcf20e0a4b7"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "5be83850cb70165586b6970bc91e39b156240cebc2766af6612f35a5f6f7bbd4"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "34a68f3ff4622861b20956dace05b40d46acc3ac2db49a123dc1ca8f1ce4cdc5"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "736412870e89dab3cf7482d6c1e4e66eb65e623c903dd61cb108ccb9a33aade9"
   end
 
   depends_on "go" => :build

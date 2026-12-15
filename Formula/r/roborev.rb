@@ -1,13 +1,17 @@
 class Roborev < Formula
   desc "Background code review with AI agents"
   homepage "https://roborev.io"
-  url "https://github.com/kenn-io/roborev/releases/download/v0.78.0/roborev_0.78.0_source.tar.gz"
-  sha256 "bc524d4d5fe9e56a8401b95734aa23654c4f8f6ae3da04941672bea0efa3b436"
+  url "https://github.com/kenn-io/roborev/releases/download/v0.79.0/roborev_0.79.0_source.tar.gz"
+  sha256 "a3d448eeef1dff39ccd6801ef299956594fee1b8fe417478f05b08cc6816ecc9"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any_skip_relocation, sequoia: "f8e31ca3b5baa65313a8414ff52f64a63b4136de876e791ae55450eb5806a9f0"
+    manifest_sha256 "19afa7ef74cd7956c5d2647060d2d2c7a943056efed7e6b680bffb5f67fa13a7"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "068c1e80a3b5b3dcf8966cc444fac13110c9df1e3411c19e83b31d23c3f2e520"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "24b2490c1c13edfde495780c786fa1dc75dc1285fa52063bfbe55b07cbf980cc"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "d0b93f75bd7d199907315606122dd2e99790f9e38a74f24d9b658c1ee6d74ad0"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "627053a32392164c5821c20add6cd05cdf99e48961c2f239c16d2b1f8be70225"
+    sha256 cellar: :any,                 x86_64_linux:      "2ea4c688d754894a9350fd0c7bd78fffee5c1d885a2df2b79285ae0a17b1a7a9"
   end
 
   depends_on "go" => :build

@@ -1,14 +1,18 @@
 class Edgevpn < Formula
   desc "Immutable, decentralized, statically built p2p VPN"
   homepage "https://mudler.github.io/edgevpn"
-  url "https://github.com/mudler/edgevpn/archive/refs/tags/v0.37.7.tar.gz"
-  sha256 "8ee1fafd679eacda4548492f3fd777cef88a524a4d87367b72c1893c7d3057e5"
+  url "https://github.com/mudler/edgevpn/archive/refs/tags/v0.37.8.tar.gz"
+  sha256 "ff75c9d94478de21dbfc4ce437c0cfcadeae2ed9f4d15526a1896ad2030ab10e"
   license "Apache-2.0"
   head "https://github.com/mudler/edgevpn.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any_skip_relocation, sequoia: "0883e846984b757ec7b935e474a851b5c9638ad30d4aa23cf35898837c2cef06"
+    manifest_sha256 "9a396bbd0c6c8da97583e4bc3beeeac2cf747087ccee49c9998c172a46faa826"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "c925aa48f13441880082829d858c78fcf8d140860b85c5052d7c1c4dc8b59785"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "c925aa48f13441880082829d858c78fcf8d140860b85c5052d7c1c4dc8b59785"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "c925aa48f13441880082829d858c78fcf8d140860b85c5052d7c1c4dc8b59785"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "bcb5c3ac3da42afb8769470bf34194c0878cd316a4f67385322c09bfe2e898ea"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "6326aa6e756079ed220e8ad8cdbd184340e52f7d2628bbecaf1ec6e38b1f36f6"
   end
 
   depends_on "go" => :build

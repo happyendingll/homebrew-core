@@ -29,6 +29,7 @@ class Lensfun < Formula
 
   depends_on "cmake" => :build
   depends_on "pkgconf" => :build
+  depends_on "python-setuptools" => :build
   depends_on "glib"
   depends_on "libpng"
   depends_on "python@3.15"
@@ -36,6 +37,8 @@ class Lensfun < Formula
   on_macos do
     depends_on "gettext"
   end
+
+  allow_network_access! :test
 
   def install
     # Workaround to build with CMake 4
@@ -58,7 +61,7 @@ class Lensfun < Formula
     system "cmake", "--install", "build"
     rewrite_shebang detected_python_shebang, *bin.children
 
-    system python3, "-m", "pip", "install", *std_pip_args(build_isolation: true), "./build/apps"
+    system python3, "-m", "pip", "install", *std_pip_args, "./build/apps"
   end
 
   test do

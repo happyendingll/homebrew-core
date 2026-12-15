@@ -24,6 +24,8 @@ class Libnatpmp < Formula
     resolves "https://github.com/miniupnp/libnatpmp/pull/22"
   end
 
+  allow_network_access! :test
+
   def install
     # Reported upstream:
     # https://miniupnp.tuxfamily.org/forum/viewtopic.php?t=978

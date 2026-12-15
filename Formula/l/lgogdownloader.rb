@@ -4,6 +4,7 @@ class Lgogdownloader < Formula
   url "https://github.com/Sude-/lgogdownloader/releases/download/v3.21/lgogdownloader-3.21.tar.gz"
   sha256 "1d02d5a0491915bc645a91706b73224a6bc65670b5bceda77956c295177da6df"
   license "WTFPL"
+  revision 1
   head "https://github.com/Sude-/lgogdownloader.git", branch: "master"
 
   livecheck do
@@ -12,8 +13,12 @@ class Lgogdownloader < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any, sequoia: "8249ed73ef7a19f91812643987e4d7c1c703f7a5dd81ac47499f0e9890c016eb"
+    manifest_sha256 "196b1175ebd86b89922a334828b5027231f0c8a3b09a0ae0133b745bae1ac8ef"
+    sha256 cellar: :any, arm64_golden_gate: "c8e72d0fa6d02ca9974679511e777dc4e6c5d8fecd586057be00a92e5cab65ed"
+    sha256 cellar: :any, arm64_tahoe:       "44b94829fdbff94a2ffb314a795c24baaed2de66e8cdf893d20f4762b70d6185"
+    sha256 cellar: :any, arm64_sequoia:     "0d3e63d80b3e28194d44ad1da44d2d062ee7be83a5777ad47900a9d1bda1e029"
+    sha256 cellar: :any, arm64_linux:       "060ed2e99b9a12881500b33568e393e1d05ed3ef5f0ce9247785b5e3e1bc6612"
+    sha256 cellar: :any, x86_64_linux:      "7c80a75d5dd10bbcca86d8eda448c01c4aba12af9defc4febec495aeb53d43b0"
   end
 
   depends_on "cmake" => :build

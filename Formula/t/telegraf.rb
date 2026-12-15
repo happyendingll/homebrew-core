@@ -1,8 +1,8 @@
 class Telegraf < Formula
   desc "Plugin-driven server agent for collecting & reporting metrics"
   homepage "https://www.influxdata.com/time-series-platform/telegraf/"
-  url "https://github.com/influxdata/telegraf/archive/refs/tags/v1.40.4.tar.gz"
-  sha256 "1770b4eba7e3e7885928c29b7aa09fb438ba2f1e1b4ababf2411ae50b2e8c537"
+  url "https://github.com/influxdata/telegraf/archive/refs/tags/v1.41.0.tar.gz"
+  sha256 "8146fbfcff3a00c7031fa6f2a6cc94288d719d86fe70c717d5c7c66f2a69c5f8"
   license "MIT"
   head "https://github.com/influxdata/telegraf.git", branch: "master"
 
@@ -12,8 +12,12 @@ class Telegraf < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "24e620a6f22b260493d4d67e333e8df68f52aa29b446aba1bfc4c314fd635eb0"
+    manifest_sha256 "9b78e49e161d776b985d74dada250ad2e88d2eea16cae6d1546fc124a22d80fb"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "141b787794509f3869419a0aec8ce2890e6c64ae9aad81c852a4eeb5c018786f"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "509e50b9d094384b9c174f05e7c72cfdf1f4d649a1c315e19a787bec29bb7752"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "6ab5a9f17e64a1b07a7ad98020c2a457e5223f28de08d408fcd4b93962a2dd5f"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "a2e03213dfece3d81ed0314a037ef9f77e71e6ce412651e0051400e0503594d1"
+    sha256 cellar: :any,                 x86_64_linux:      "49fbd31233020e5e1646a313d4734f5d3436f3b31e9302551d4ea9641d27a963"
   end
 
   depends_on "go" => :build

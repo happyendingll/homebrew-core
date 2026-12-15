@@ -1,13 +1,17 @@
 class Echtvar < Formula
   desc "Rapid variant annotation and filtering"
   homepage "https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkac931/6775383"
-  url "https://github.com/brentp/echtvar/archive/refs/tags/v0.2.4.tar.gz"
-  sha256 "e4d04d16d9c8e02aa9c216d7c7173e4d35ed3a9f848d05e5908d60e74b5c128b"
+  url "https://github.com/brentp/echtvar/archive/refs/tags/v0.2.5.tar.gz"
+  sha256 "c952bc30c48bf54918abaa86f977aa74c1a15f4fe017e603ea095ffb7bd4dea4"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-2"
-    sha256 cellar: :any, sequoia: "a0d6b76f63bba221e1d5e9a8984aa879e28d64b9c24fedea953115971cc53add"
+    manifest_sha256 "5387aad8543590515b2deea423319257fb06ae8b43f5813e8fc117c736e218d5"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "1e3fba441c8ec59180325a223bcba6e810da6b3aa9947ad77e46e6811008ef4d"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "cd989313ce034a15c4a94dfcc15ac4b983863f4a2b9ad2f1f06a7a76e2257379"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "2a4b90546d3541aadb3ace0711b0bedc0949ce99ad3500c0fb0c50497caef68f"
+    sha256 cellar: :any,                 arm64_linux:       "a5f97dcbe2a08c00a36cc2c7aa3c64b994d9c9ba6bf48993b950392dceb72c02"
+    sha256 cellar: :any,                 x86_64_linux:      "10808a680e9083393764f672e641c4f9fae200ade66e0ad176fba30690c010cf"
   end
 
   depends_on "openssl@4" => :build
@@ -29,14 +33,6 @@ class Echtvar < Formula
   resource "hts-sys" do
     url "https://static.crates.io/crates/hts-sys/hts-sys-2.2.1.crate"
     sha256 "fc7e68eb880b02c80cfb41e8dc7904062a3ea7e27b7c4556e88d648dd2f038da"
-  end
-
-  # Fix build with hts-sys 2.2.1 bindings (no lockfile upstream)
-  patch do
-    url "https://github.com/brentp/echtvar/commit/5d3b3600d0f3a9243b19ed5617076b46276c62fb.patch?full_index=1"
-    sha256 "4ef184305ca098f3b8466b1c08e27354c346aa01653312af99cff657a7c2459b"
-    type :unofficial
-    resolves "https://github.com/brentp/echtvar/pull/59"
   end
 
   deny_network_access!

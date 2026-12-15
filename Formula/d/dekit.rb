@@ -1,14 +1,18 @@
 class Dekit < Formula
   desc "Process manager for dev and prod"
   homepage "https://dekit.run"
-  url "https://github.com/pvolok/dekit/archive/refs/tags/v0.11.0.tar.gz"
-  sha256 "43f61dbc58ae923395f4b1d832a60e68a7118b03b7b524190a89c5159d5ded84"
+  url "https://github.com/pvolok/dekit/archive/refs/tags/v0.12.0.tar.gz"
+  sha256 "4b49b714cf96fc54ee4834456ce39e90134e5a2c04e98bd34b2109e466cb38a7"
   license "MIT"
   head "https://github.com/pvolok/dekit.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "01651dea1ec90ec5b4028069c1eedd8c396c68b150c077eae2f38f32481e88d7"
+    manifest_sha256 "9d62919b1a4e7619a0b6e8b8fa01b5242e230046a9664ab72af030860ce181f0"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "acb884bed2bf75b1b9f9271144f756dbabfc58c3f41091beb15c4a353bbd3a96"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "9f54d10d9fee1403577b235d0e74c2640472babfe28d3f068c432d7d565df23f"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "0bbdee69757a7204469800629bfc6c56fa4083146e29ecd27b52ab0e89edd732"
+    sha256 cellar: :any,                 arm64_linux:       "306fb841976cecd7b669a32699e77c04de27f94d82656d8cc017a54c89cfbdea"
+    sha256 cellar: :any,                 x86_64_linux:      "9a0846d2095c7a7346d7aed5d872593530aefaac30ec558b7b5b57e4be14a501"
   end
 
   depends_on "rust" => :build
