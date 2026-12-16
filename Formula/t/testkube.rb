@@ -12,12 +12,8 @@ class Testkube < Formula
   end
 
   bottle do
-    manifest_sha256 "898a8633a572b5aa8156b1f85ad6b9598b0b08f765eef8ddb8af902db79c1ea1"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "97c816683c0cad7b9870db472efc4973eaccbc414b7c3affb090b7dc0bb9c8c5"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "0c80ab85ead3b97255dfb71ce5bc2f9514704f9d54b562f018cb0af0c78240f0"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "c8e7bace7383704964ac0eddfdbc54859514da24c8fe5cabb6fcfda3d9a8e4b4"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "8f676a1fedf72fd7a715818025f5790d802b38680785be1fcb5833eb58653dc3"
-    sha256 cellar: :any,                 x86_64_linux:      "5fa15bc800d3fa9652054295e2be9e4cd5c0b6ba49f40cc3f9a71d788d001afa"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "c820c3005491d7beb2e76e0aea4d045d41f62dfdb43043a3a41c4ca214e2665e"
   end
 
   depends_on "go" => :build

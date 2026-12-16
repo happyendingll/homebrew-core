@@ -9,12 +9,8 @@ class Etcd < Formula
   head "https://github.com/etcd-io/etcd.git", branch: "main"
 
   bottle do
-    manifest_sha256 "4910014c8c58a03687da209af404cf66e99b63ca431fc47bb26a552e454eaa9c"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "ae3f2fc3fe6dbd1a8c50921059c7868a767fc87b7dff850e9147faeebb447b7c"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "ae3f2fc3fe6dbd1a8c50921059c7868a767fc87b7dff850e9147faeebb447b7c"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "ae3f2fc3fe6dbd1a8c50921059c7868a767fc87b7dff850e9147faeebb447b7c"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "160f6d7905827512a1b3f9c9e28fc1f97a6d258c04d7cc1b09e7af4787a6bcf4"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "0c805af56afbb8060fbb4c420b6b35c6d9be204e4f7e187fdcafa8b6909a1dff"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "87f6fe4b5a6d9be34f1e06b49432f0cc3deda3a1c02e7c2de704579aca908b57"
   end
 
   depends_on "go" => :build

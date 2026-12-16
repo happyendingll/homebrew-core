@@ -20,12 +20,8 @@ class Rocq < Formula
   end
 
   bottle do
-    manifest_sha256 "0065639f07dd1bc5a118f3bb5e5a6826e76af31d81c0b3514fe0e7b80f19a109"
-    sha256 arm64_golden_gate: "622c9b6253a02421518e223554bffb951c842bccb80fe70342df5d54a3739f63"
-    sha256 arm64_tahoe:       "af54b771abdb10caf05f651b1dfe217f7e198ecea4500a3910433d5b8b6a0b83"
-    sha256 arm64_sequoia:     "00a91efe05f46ff2d99af207bb7719458dbbdb37fffe39f8551df3ab75c272dd"
-    sha256 arm64_linux:       "2b002ab6f12ccd5fcb716555b707e4f860242de7afcc47d71b355f9cdda7c7a1"
-    sha256 x86_64_linux:      "97ea927a482a49c73469127a0c287d3984ae7415ad9d5f1da3181baad0180551"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 sequoia: "32a1e7ab3857db4b6c1ee0fe8b372eb0f5e2b6047afdf1f5e2a766b41959484e"
   end
 
   head do

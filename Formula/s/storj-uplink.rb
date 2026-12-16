@@ -18,12 +18,8 @@ class StorjUplink < Formula
   end
 
   bottle do
-    manifest_sha256 "bdd9313b929bed3d13f6e0ec42b8a3af179ceacfd831ee50ec6c8970ae0b721a"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "177a6624e4010d9ce48a9ecd48d9f6a48b601da6098e59083c23100e28bc78cf"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "177a6624e4010d9ce48a9ecd48d9f6a48b601da6098e59083c23100e28bc78cf"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "177a6624e4010d9ce48a9ecd48d9f6a48b601da6098e59083c23100e28bc78cf"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "ef97b1f9cc43047436dd8f5126c89110adb58f47a08e020009a5aaf2a7e9ae64"
-    sha256 cellar: :any,                 x86_64_linux:      "ea688eda49d6c844124489ce2008b5b150342650cf5e879d983e957bc22a7565"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "ea13ee26689b3b9098a47dc3743d02e34b4db945d920ef52b00bc6b5a26cbef5"
   end
 
   depends_on "go" => :build

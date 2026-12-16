@@ -8,12 +8,8 @@ class Pyspelling < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "216c002a0371d066da2d3c97a9ffc9c1ec34d5c27c24d2634e03ea24a1dd3e98"
-    sha256 cellar: :any, arm64_golden_gate: "5e824f70a4462d6c6e501f3fc9040c6f59ed7707101585136bbf06b4da1ad93c"
-    sha256 cellar: :any, arm64_tahoe:       "43e4ca96a63e5fdb8369c3c8958f457b86412de4f97ffe262bc815553d396394"
-    sha256 cellar: :any, arm64_sequoia:     "88b73f8bd0e3e02567829a2b66e59ec05b7ace0edad0514f911ccd37e15a818a"
-    sha256 cellar: :any, arm64_linux:       "6713a2da7a0af8e39e29a7ad6e807155d0a48c12ba3695f7873d175835d28c96"
-    sha256 cellar: :any, x86_64_linux:      "97aa4998c7ef45315e49c4ffd1ea2c77d53ede90d45ff73e7dcfc4f13400ddce"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "97dace0cafe966e318954464c2815a25445fc7e6a6dd544860d8a155547ae0d3"
   end
 
   depends_on "aspell" => :test

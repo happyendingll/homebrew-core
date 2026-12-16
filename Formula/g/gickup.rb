@@ -7,12 +7,8 @@ class Gickup < Formula
   head "https://github.com/cooperspencer/gickup.git", branch: "main"
 
   bottle do
-    manifest_sha256 "664ca9b728f2b7f58468664d4bfb2502867323e6a73be3a94a56a5a725a65019"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "4fdf66acae966774066013ef5667b33b0e5be8d16727f8012b2eb4a06cfce808"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "f700e79335e3cb08d4bb0f1f3ad8b1cc2c82b9fd823154df96a322f9e756071e"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "f9a063d98180531497c4ec9ab70b72db9ddecc05468acba96ef84876ab5cbf6e"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "d26564ab85a64ab2bfa6047e11fc817dbb201bcabdbe7a843de4e24933cb8243"
-    sha256 cellar: :any,                 x86_64_linux:      "3874588421b42237d6ab478292b5d791083a957acaec7b014a04afa6da8c1781"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "407c0f09000477f54dcbe10ac5e2c23268755027f75a78f649a3216d5febd0a3"
   end
 
   depends_on "go" => :build

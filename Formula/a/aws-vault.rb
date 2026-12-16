@@ -12,12 +12,8 @@ class AwsVault < Formula
   end
 
   bottle do
-    manifest_sha256 "664213ca098221615a20c0d4c7fdf3bdd7500f1e3034f4fd4bb9d9e9efb11fab"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "ca65e65cc9e3fda3226c1af47097490d0148aecb1d679ce2fce2f704826a5054"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "841536110f800daff8f5d31aa1260ae63bc3fc8def4d52f98bec0c37dd85697e"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "ac6088179c33bcc952054f1a2ce6f0e8fe3c8ca681320366e6709bd2ea56230e"
-    sha256 cellar: :any,                 arm64_linux:       "65596c1289f31b851bd148017e875c9cf8b4e1051f9d4f0f5e4dd05d3bd3a4f5"
-    sha256 cellar: :any,                 x86_64_linux:      "c92ce188a312cdef0835fe04a90cfa228c121baac24284183439f5de57784374"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "7161959ed5da8beac71ee6fb6fd885796bcdae6891ad0c5a6fcb00ff8aba456a"
   end
 
   depends_on "go" => :build

@@ -12,12 +12,8 @@ class Lego < Formula
   end
 
   bottle do
-    manifest_sha256 "fa1e38c440a42b32a149350cf9a227ad48928883621647e32875b6bae8d7af3e"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "c4dee5146f4fec71b3ec8816ed4f95eba75160bfc05a296890a41aee80e6d1d4"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "c4dee5146f4fec71b3ec8816ed4f95eba75160bfc05a296890a41aee80e6d1d4"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "c4dee5146f4fec71b3ec8816ed4f95eba75160bfc05a296890a41aee80e6d1d4"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "987b4d3c54c30bdca66a4f1f3fd48540ac83ee6eb8077a7204f005841569c648"
-    sha256 cellar: :any,                 x86_64_linux:      "0d60ad4b8d2aaa1cb6c066325af1aed75b6c629b3a8aeffdc54355d0dffac235"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "1e4ec77b77c18e3731112ce7f9df71607eded7cda2ac5ccdbf9f69e53dde973d"
   end
 
   depends_on "go" => :build

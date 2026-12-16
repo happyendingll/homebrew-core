@@ -12,12 +12,8 @@ class Libhdhomerun < Formula
   end
 
   bottle do
-    manifest_sha256 "503603b0420afa0fbd92ff3e89e225fd7774af52505fa024cb1a1503bc9a7525"
-    sha256 cellar: :any, arm64_golden_gate: "5b36aef6a93ba7d27aa42b31fa23a12b451688ea036046d343457020e5e74ee8"
-    sha256 cellar: :any, arm64_tahoe:       "06c2be99a53ffaa5124b8fde1f3cfd18b1aed2f4bf713eace503bfeed3988234"
-    sha256 cellar: :any, arm64_sequoia:     "6c6e96320dcdf1700b0f9b113682aadd7deae41b5e400d25efb9a313a5f077e3"
-    sha256 cellar: :any, arm64_linux:       "2195d85b22366fd81cda0e1c49f11f6122d3971de1edebfb675607709709248a"
-    sha256 cellar: :any, x86_64_linux:      "691f514dd43a06847d33aa4e1776ab0a566758650cea4a440413f79ba3b133fa"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "3de695090cd7eb7d99f983a7e8f328b5450543b25f787b7bbface8321b389904"
   end
 
   allow_network_access! :test

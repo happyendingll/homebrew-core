@@ -14,12 +14,8 @@ class Zpaqfranz < Formula
   end
 
   bottle do
-    manifest_sha256 "eadb8a171c12ede0ca7ddda31835637532a11de3a48fe255340654d189900a62"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "f07996919d48d4e9e4562cf50f72ba136664bc1fa57ff1e4acd26b3ec8181fe9"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "186e12ff275ca57e463d71422d4915ba9ba1df3f2eacccba1a3a7a1d83adf1fa"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "78a40b6ed45e26abbaae7480b8b92196b4c8d2428e2b7c0bf5eeda69692cc971"
-    sha256 cellar: :any,                 arm64_linux:       "f56336295d6f4affeb0885a47a9e9160a187d5d705cf8ce7324761a42e7a5978"
-    sha256 cellar: :any,                 x86_64_linux:      "9ca38d205ca45357a1e73b11e04954b92eaa070a491c2930ed11db1f8deea90b"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 sequoia: "798c0f8f044e5f28412172ed55f24deb3c2e50aa6f76d70b49f1f5a874fbcdaa"
   end
 
   deny_network_access!

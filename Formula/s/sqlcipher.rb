@@ -8,12 +8,8 @@ class Sqlcipher < Formula
   head "https://github.com/sqlcipher/sqlcipher.git", branch: "master"
 
   bottle do
-    manifest_sha256 "84e3404d880d684a78220e0d21ff2a9313314147c250f620146c60f98db086eb"
-    sha256 cellar: :any, arm64_golden_gate: "b87ef8b0e382a94d5d01222190b9e7c6027b366ad0ff0f76ffa27165b8983e7f"
-    sha256 cellar: :any, arm64_tahoe:       "61a2d15eb26eed62cb08db9347360f8c48e1b2e677baef00059b22295a022e32"
-    sha256 cellar: :any, arm64_sequoia:     "c32ebb50b1e3303ede7763c246da1cbf95b0b166d47484916c48995e9e612c1a"
-    sha256 cellar: :any, arm64_linux:       "e7a252568ebf49465a159d6da472ce72f4f10f08e7ceb99418dbc08447d68d32"
-    sha256 cellar: :any, x86_64_linux:      "1cf42221ccfddcb2a68ed57d5a7a5b659294d1d642dac813bdb1edd6464f2d15"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "18d2fa57bb8a382acd8008d4d91a957a67e767b60d5426ffa42ebc0cf487936c"
   end
 
   depends_on "openssl@4"

@@ -8,12 +8,8 @@ class Trafficserver < Formula
   head "https://github.com/apache/trafficserver.git", branch: "master"
 
   bottle do
-    manifest_sha256 "3005406720f8f795b711ec15d3d45b67815bca83052427a58002034413081273"
-    sha256 arm64_golden_gate: "0dd8d6fba304141c1e5f31a4c72759f561d4e7ee4f8a78d195337adc0320cc6a"
-    sha256 arm64_tahoe:       "7178f2cdb1de3b1c281e0c05576228d6220355779af5b6682567e88908c02d77"
-    sha256 arm64_sequoia:     "8e15ceb0259463848276d833a8948e08e1022b999ff3b0ebd2432705d9f8e599"
-    sha256 arm64_linux:       "65df406ae310331b58e139b5464b19d16cc237071c0cbe54affeb30d6e710c99"
-    sha256 x86_64_linux:      "084936905a1869bb3d6274ef3f37429aeeeec933efb433d0ce5ca2dfd57be18e"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 sequoia: "e2502e1880b57c7c55fe1d7f362f538c12489a215338e40ecb2d1fb9e75f0f9b"
   end
 
   depends_on "cmake" => :build

@@ -13,12 +13,8 @@ class Suricata < Formula
   end
 
   bottle do
-    manifest_sha256 "f911e0f07ec42b95a1dcdc1829d4bbbbcba339879d79e26225d49a20ade27619"
-    sha256 arm64_golden_gate: "db7907ae76d23b47099c68b208203c2ecf8608ffbed41a71726898b0f3c11bb9"
-    sha256 arm64_tahoe:       "6468c19b1aec422ee9684cdbbc138d640b482b518d5e7d17135dca566c4e983c"
-    sha256 arm64_sequoia:     "4569a2dec8e8d0ae11c323390f3f94ef6f0fb42d6f842e841d3af114026ff26c"
-    sha256 arm64_linux:       "5d7cabff42d7ed8548fd67dd3641c7e5ba4e9c095670afe7b38196d2025357ca"
-    sha256 x86_64_linux:      "3dd5405eafa33e5c5865c8919b58fab5a1b6a8a14138a2e166f3d2c183d7d6a8"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 sequoia: "507ee4029bd56c47100729ab44318a3d3234d4fbec2554d44dd57b8574872618"
   end
 
   depends_on "pkgconf" => :build

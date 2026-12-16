@@ -13,12 +13,8 @@ class Libfabric < Formula
   end
 
   bottle do
-    manifest_sha256 "10b64f9d8b9ab1f23841c9f0a7780846e6594556a7dde4cb1669b7c99b965e28"
-    sha256 cellar: :any, arm64_golden_gate: "298dfff746483c5f82783f9f54c1eea419b1ba14b4c24015ccad1ef7354f3a5f"
-    sha256 cellar: :any, arm64_tahoe:       "8d08ff7215f44f5a9c1a2ab8d3eb395adbef082e343621d35bc8e90087708144"
-    sha256 cellar: :any, arm64_sequoia:     "a32d9a3c1123527531a2a996dd691a98e5698a14e36742fcb9e01278393a68e2"
-    sha256 cellar: :any, arm64_linux:       "2a4ae6cb82d73471f6dd660315b75e2e63cf80876523e1bf5f362e620d44fb80"
-    sha256 cellar: :any, x86_64_linux:      "4a0d662b57b8dc3142c19346ebf7e45f3c4f57e6465603391a1a618891e8626f"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "eb9ac0bb2d11f1fba7e509a145cc426ba542c396d46f3c5a210d47a0651d21cc"
   end
 
   depends_on "autoconf" => :build

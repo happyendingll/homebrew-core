@@ -7,12 +7,8 @@ class Pixtuoid < Formula
   head "https://github.com/pixtuoid/pixtuoid.git", branch: "main"
 
   bottle do
-    manifest_sha256 "d81053847f36597454262dafa2ff39e61916d692abbfe1c57b8b735310dabfcc"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "422c11b58bc1aea59379925ea57685a4edaa232ed98d18fc468a75525b1027f2"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "1e1a6248fbdb425f4881d91531c3c506a2e432bef323e00f22d3e93bd6393921"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "5c9de81506fceec0200d9f32dd162c222da14f558312ad5e8f008ce75b0ce3e7"
-    sha256 cellar: :any,                 arm64_linux:       "76609e1aa64cccbaff1c78154ffa2b0768fed92c0ad48b0c410a48538c8525e8"
-    sha256 cellar: :any,                 x86_64_linux:      "2bffe0c12835f599f330ec8160b71cc9c310b5d318b3ff7beec1252919aa3610"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "71423fd7ed12b489b0e0f621da4b1bf60afc058df12bd0791e0b5c8ef565ab18"
   end
 
   depends_on "pkgconf" => :build

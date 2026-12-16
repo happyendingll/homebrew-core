@@ -6,12 +6,8 @@ class Oxfmt < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "92b0af075d52caba76325cedd47f0813192f6c0cd45c8d59b9c9d495ccd9992b"
-    sha256 cellar: :any,                 arm64_golden_gate: "a55ccde549de787919bfc193c1e106c62a8611d6620751d7ff6fda150171f9af"
-    sha256 cellar: :any,                 arm64_tahoe:       "a55ccde549de787919bfc193c1e106c62a8611d6620751d7ff6fda150171f9af"
-    sha256 cellar: :any,                 arm64_sequoia:     "a55ccde549de787919bfc193c1e106c62a8611d6620751d7ff6fda150171f9af"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "eef0340ffe10a58906d86dcf89bcf36f6fb702b71e6326d965b620994bc4b35a"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "10d8cd4c933fb6210420b87a66646e43561ad5ee6bf1f1b7f960470204925653"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "e99d0689cd803f286694172b644e755f5b637a16b40f25dc50e249d6746a430d"
   end
 
   depends_on "node"

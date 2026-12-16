@@ -11,12 +11,8 @@ class Pgbouncer < Formula
   end
 
   bottle do
-    manifest_sha256 "6e094ec203054c9276f02382d1ad496efe90eddd880344106e9da208128ae02e"
-    sha256 cellar: :any, arm64_golden_gate: "cf97c79c077dfe2a799cf76a0c78df062d7708cf570e1347a1ab1ada75969fda"
-    sha256 cellar: :any, arm64_tahoe:       "54cfe961ae51bf483f918b3a293c9f2249149d68ca14ef78c93dd32955587a44"
-    sha256 cellar: :any, arm64_sequoia:     "46c7dd6b09b15369f7c2c31af107f9c3ec51911561763b4816bd686b80890ad0"
-    sha256 cellar: :any, arm64_linux:       "31b78948217ce28c818b1434e8cb357ad7b95c6021eb878a06b94f4951223122"
-    sha256 cellar: :any, x86_64_linux:      "bcbe2c61247887841c0872474c5bd5a56fdc575fd4825fd96e2fa29e98caf5ce"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "1d3c288fa8912b7cf775e8abc82cedce7a497b6882b619ed504d6064299789a1"
   end
 
   head do

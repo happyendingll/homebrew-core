@@ -7,12 +7,8 @@ class Zls < Formula
   head "https://github.com/zigtools/zls.git", branch: "master"
 
   bottle do
-    manifest_sha256 "1acbd5345f1cb190fadcf425d567d4dd99b2e8043c4a3f94967dfd83a364052c"
-    sha256 arm64_golden_gate: "4158a76afcbf4b847116ef83153dac87a2879991155949ed1c0bffe48b257e40"
-    sha256 arm64_tahoe:       "da14acabf6fa18128294a9e87d1fdf02ffe9b4b3cc1f89e8679fdd5304b3318c"
-    sha256 arm64_sequoia:     "bd11321fa09967597b5e8cccaf5cdba8cb84b745003f93f38c050308b36f5394"
-    sha256 arm64_linux:       "c44e2fb40e1f42a9f7c6c0cb26bd0ea78e30ef2213fb44f301094c6540d53e24"
-    sha256 x86_64_linux:      "466f9b83b3a168eb579f5410b8648e0487721407781d07f33e4bd520ddaa4e5a"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 sequoia: "2334d69f53d8861e63d53230dc839ebceac392e6211f0f384d966ba3967460ac"
   end
 
   depends_on "zig"
