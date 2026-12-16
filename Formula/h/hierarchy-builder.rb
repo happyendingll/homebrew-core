@@ -13,12 +13,8 @@ class HierarchyBuilder < Formula
   end
 
   bottle do
-    manifest_sha256 "c50788da1f446dfadc60f630b52c887d63294b2ccbe4ffc1a0dc25cb34f003b2"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "8a854b43fd26af2de540fe0a83b0ffe1b180042663580bb4d8e43da414a46a64"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "a7268bb17e488e61fb1c66ecf6f57d0f818b9fba5b59246dba74170bd2922615"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "f0ee61b33631c9a53297c6594db8656a01ac8509f15c5e362970c8e3f9d0fd9c"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "733caf65c462fc6065c0d4f2d915a8b60b60adec1345acc4f45045313ed8ec72"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "1f2ea24ff57068cf1db6832af60fb0df43e84d0d28eecf3c715ce79987f082b7"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "6ee4c2d701c6e0c7a158993fbd49d59d2857329fce2339ec2a9dd77f7182f821"
   end
 
   depends_on "rocq"
