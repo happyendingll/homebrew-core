@@ -14,12 +14,8 @@ class RocqElpi < Formula
   end
 
   bottle do
-    manifest_sha256 "5dee37a4eaf813e83a5fc80a737ffbd1ebc0c743e4ddef47b772582b87ca9018"
-    sha256 arm64_golden_gate: "580d19227cf176efc2143f80f15bfa175035dd6c997e9e64be49a446bf47d315"
-    sha256 arm64_tahoe:       "709ee29a29f6a7d666987700b7e4db42dce4f73e446e00f89228b42f90567de4"
-    sha256 arm64_sequoia:     "7b914c9efb0db094deaba2bd7baeb72491f0ddbff5e89becc971497c8ae28525"
-    sha256 arm64_linux:       "02e1744d6b4d3c2b9fb96730900383dc2d4af4f0cf2e850a14f6562bbb8033fc"
-    sha256 x86_64_linux:      "0d44a526713f42e95ca36e8c4334b79d7ceab6701cdb50d4323e84d7a8e9dfcc"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 sequoia: "c15a40c6e41b367a3c5103ea26b7eca19946e11be02e212e48d38073e4a2cae5"
   end
 
   depends_on "dune" => :build

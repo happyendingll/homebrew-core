@@ -7,12 +7,8 @@ class Fnox < Formula
   head "https://github.com/jdx/fnox.git", branch: "main"
 
   bottle do
-    manifest_sha256 "e23ff014122dfd96d5577531f1651eab0b5a2804b4714b2183ddaf378cad650e"
-    sha256 cellar: :any, arm64_golden_gate: "9eebf28b92f69823fb663eded8aa95c11af974a8df94a77a85bcfd6550ddb74d"
-    sha256 cellar: :any, arm64_tahoe:       "71cd1260484c7d5c10e91e4979f7620cea2cc4187a843c8d0cfeb5281c210710"
-    sha256 cellar: :any, arm64_sequoia:     "11b913fda9513cb5189897c23a7a428768ee558b6235bad517b18cb4ce24ad03"
-    sha256 cellar: :any, arm64_linux:       "9ccabc47fd35d8ad06f1be74f8caa4f166b6f71ba04c459436a99cc6b4cca6a8"
-    sha256 cellar: :any, x86_64_linux:      "35abaad54b487dac57c7b12643a8c66ae64a82b8bc071dadf6f8d1da2041b112"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "4ff19b9d9f030fba2c537c9ca22173ae0b544c0e74ea97dccbe07c75063d6c80"
   end
 
   depends_on "pkgconf" => :build
