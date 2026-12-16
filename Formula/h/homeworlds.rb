@@ -8,12 +8,8 @@ class Homeworlds < Formula
   version_scheme 1
 
   bottle do
-    manifest_sha256 "ba817bce87c9a4fcac15fdccf7c7605bcc456c4a8adc472026012e395f16d4c4"
-    sha256 cellar: :any, arm64_golden_gate: "b3b130d4651d1e3b2578777c9111db72fbde1904f1e81e55805b2b3e3b1ed9a9"
-    sha256 cellar: :any, arm64_tahoe:       "281b339f6bfd92676b7c7c343df37027ace2610e6754d7e2a7beacb20d7d45bd"
-    sha256 cellar: :any, arm64_sequoia:     "f2b3ea5652083517837b4b689bb9cfb4e4349237cd9a30ad615052e299e61a69"
-    sha256 cellar: :any, arm64_linux:       "69adff820ec070dd6ff2afaa379378978818215854d4cdbea6a356a92e668cc5"
-    sha256 cellar: :any, x86_64_linux:      "06e2b7138b1bebae025d949ce7b47eb5ac1915d4f28132bcd557b0265dc6d4db"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "2cba040a91ff8b9653924053af170c91fc8ba57a8cfbe40913d5ec3f55c9a5d1"
   end
 
   depends_on "wxwidgets"

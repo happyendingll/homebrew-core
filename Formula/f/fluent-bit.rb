@@ -12,12 +12,8 @@ class FluentBit < Formula
   end
 
   bottle do
-    manifest_sha256 "e1c4b65bbf040a58d0830b324cf23fcdf0a1f3e83674fd39f77e3a8180d495f7"
-    sha256 cellar: :any, arm64_golden_gate: "a1e3766ef7cb248480c3eef56f1b78fc6d9cf157386d8c5b181cf9622b624074"
-    sha256 cellar: :any, arm64_tahoe:       "5424e1adc1882ce018522ae8d04cccd83423e4bb2819bcd5b44c6e7727a35242"
-    sha256 cellar: :any, arm64_sequoia:     "939062e37ec1113b2924e85723c60787a9a751b44330f1e06355b421d955afe7"
-    sha256 cellar: :any, arm64_linux:       "b89280b4b3c109f4062c530a9cf05d7fb52dc1b423603fcab42d161151a4dc1d"
-    sha256 cellar: :any, x86_64_linux:      "99b4c718d08cdc6832f496c4a82e6a74a51fed1ea539f979065524a3ca3a50d1"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "d22c964792d38a8d513081cc953b7f4438448258de221e4fd0e00a1678b14170"
   end
 
   depends_on "bison" => :build

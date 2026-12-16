@@ -12,12 +12,8 @@ class Gambit < Formula
   end
 
   bottle do
-    manifest_sha256 "cb7b00294564a5fc29a84c675fc7ef9c2349edbf35a89c74433e712394b702a3"
-    sha256 cellar: :any, arm64_golden_gate: "328cf0fca238abb6531e64d4469c556b906e6ae4898d79db540d7909e20c597a"
-    sha256 cellar: :any, arm64_tahoe:       "b7f4f23a9caf98011d4c5b35e962505b8126a8cd5a974ff7b04d53003203e379"
-    sha256 cellar: :any, arm64_sequoia:     "338422417725ed37d2153a304b1d80eb3de7a969182c8326f0cc31ece13a7851"
-    sha256 cellar: :any, arm64_linux:       "87d33d2b3bed2e2abf44e9caf0d8957b60899a9a2153a23238cd3e1e52407e1b"
-    sha256 cellar: :any, x86_64_linux:      "910b32c3e094afd2503e9afe13429172fa3d8f9946b8b0447f02f2ebc32b9e40"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "65a789032471ffcdb0f41815ce71d81dda68fc6ee6a33d502e52e4271f2e0082"
   end
 
   depends_on "wxwidgets"

@@ -8,12 +8,8 @@ class Libheif < Formula
   compatibility_version 1
 
   bottle do
-    manifest_sha256 "9e63db6f79739fbbeeea7c50a728a608cb16a266508842d7632f92f088e79f5e"
-    sha256 cellar: :any, arm64_golden_gate: "95511c400a41eea898ed27ad02b32e1c73beded5cc142a814638ca97ef4cc62f"
-    sha256 cellar: :any, arm64_tahoe:       "d47b8b0929fef8df9e90baf42b3f9d938f6bfe1f6173a03beae30bcb1a98f426"
-    sha256 cellar: :any, arm64_sequoia:     "976ccd9343ec96c81db48d061733814372b0b65bd77158cfe311e726d6804428"
-    sha256 cellar: :any, arm64_linux:       "e31d1e8a60d05017a13a80453b7a1175fc57399d9f52dfc682fea09b6d0fabc3"
-    sha256 cellar: :any, x86_64_linux:      "fbc86dbefd5e138bbd81b7ae2d946d00718b28a8f1536b44748a2cc054e6fc22"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "6fc4c2b22fc0b71ea7346dc43aa4dbd91b537b5c9fa5d99e4492e597ae0009bb"
   end
 
   depends_on "cmake" => :build

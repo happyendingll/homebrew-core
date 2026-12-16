@@ -12,12 +12,8 @@ class Kyua < Formula
   end
 
   bottle do
-    manifest_sha256 "e41597cadc0cb377b3ecbc350a2bf668e9e5c6b531d04b8cb8d6aaf034b0d010"
-    sha256 arm64_golden_gate: "023e0107c801a01430114fcb6f234515ba2e997fe7c02364e2a1c2e568466d19"
-    sha256 arm64_tahoe:       "f7368196cbdd09a90f83d3aa339826300f4b570a95c884e14e32bb1aa0458400"
-    sha256 arm64_sequoia:     "b5f2b37d24631bdb6512637f9a9bfe1cb457f0b013b3c552938dc6295e525a91"
-    sha256 arm64_linux:       "e12c43fbaf89def4ebf4b3851efc5f47c74a08cbbaa5ee0c2d1e18cbfb9a9110"
-    sha256 x86_64_linux:      "87620454be19bd8ea2901a0477b3bb87d1148b9f0ddac73bf3ce175ef7528873"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 sequoia: "6a5b46833ccaa9c38b18edee9047af122a085bc19a5d1f2fdbb0f15a7c5f66a4"
   end
 
   depends_on "pkgconf" => [:build, :test]

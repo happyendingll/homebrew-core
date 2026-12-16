@@ -33,12 +33,8 @@ class Krb5 < Formula
   end
 
   bottle do
-    manifest_sha256 "ec769b4eed58502865fbcaca6c6363da94b88e025ace9c94272a1df180371bd3"
-    sha256 arm64_golden_gate: "1cf1044ff64af758d10481e8b8493f4644ed617873c0aff8713f4d46b2784d25"
-    sha256 arm64_tahoe:       "a9eaa8f6695ca427547fe21f2e5e9d538d99c79b62474b0e5b37c5616d2c6a53"
-    sha256 arm64_sequoia:     "cfed38fb8d3610cf15bfd96f9a7a6de64f899af16c97ab49a34e2f0d82bb8116"
-    sha256 arm64_linux:       "8ce5df58627369f02f03f46e52d6bb624622ceec1f70150f28cbb6087d51cfc0"
-    sha256 x86_64_linux:      "59fd585fd9f41e6488adc827d99478ba831bb9e19cfa74a99a5f6af999309fca"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 sequoia: "904f190540e30741a9f117c90e72ffab8def80554cc1c2aa298084973b035811"
   end
 
   keg_only :provided_by_macos

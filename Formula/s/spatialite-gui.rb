@@ -12,12 +12,8 @@ class SpatialiteGui < Formula
   end
 
   bottle do
-    manifest_sha256 "549a1a0cfc46bf29b21bedd28dcbf57ddc55bfa5d9b56959ea356965bcd2ead5"
-    sha256 cellar: :any, arm64_golden_gate: "88e37ba794df7616a0a016e88527f18696df3aabfdcb4944068f3230a5c0b260"
-    sha256 cellar: :any, arm64_tahoe:       "8498cbe9c44ada906ef6c2e7e428f3677538de346e0985fe9c3c4ebfd369afcc"
-    sha256 cellar: :any, arm64_sequoia:     "5354b84a0cc8b317027c75d8f26f0fbea0811fe904c13574daee3f589b951b96"
-    sha256 cellar: :any, arm64_linux:       "ab5eca7833992d13dddecc5f85cb0da86c4ad30a694cf6bf4833b42cabb4025a"
-    sha256 cellar: :any, x86_64_linux:      "3027de6f481c68e5974621e3ef2e83282d9cb96d7dc93fe34dad7749dd3f7e7e"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "6dadc35a9385cc04ee1d40203522d02fa79fbc39e247589a0bf88f0a81ed7460"
   end
 
   depends_on "pkgconf" => :build
