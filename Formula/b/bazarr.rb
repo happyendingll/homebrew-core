@@ -9,12 +9,8 @@ class Bazarr < Formula
   head "https://github.com/morpheus65535/bazarr.git", branch: "master"
 
   bottle do
-    manifest_sha256 "4719e76c76357a8527adb298047313c73bb95e8d4a5c132932b3f3be54971f16"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "f92c12b1e4497f3b76ee2b5b8ad2e796d05d23fe7ea7ae313e3519ff01724674"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "53a03532b80913ac145f6c76bc1365137164e76eee4e2b409e42735854550147"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "0d0ff4f32014ca411a77107410a3639ca380413afc2fd32170879c65fcd8efb8"
-    sha256 cellar: :any,                 arm64_linux:       "fab9ebdabaf1edd99fe2c91e0533a9ced7cb34dd37ce4a7a5c6b5105c1494d9d"
-    sha256 cellar: :any,                 x86_64_linux:      "214e0f5e045a478c38f2b110569ae5316613edcab55f4ecefd895eaab8655add"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "8f3a9e9a9b9cc885dee27af930dd963f58c952df18af4b9a60bdcdd4149a4f33"
   end
 
   depends_on "node" => :build

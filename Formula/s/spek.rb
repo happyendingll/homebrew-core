@@ -7,12 +7,8 @@ class Spek < Formula
   revision 10
 
   bottle do
-    manifest_sha256 "75e9a14f72bc00ae020adcf7f4966db51821165dbcf789a586e75d1ce629e496"
-    sha256 cellar: :any, arm64_golden_gate: "243b02b6434f676f6bfba559d23ea8f86bf0188225b194737b8c3c23be05a5f7"
-    sha256 cellar: :any, arm64_tahoe:       "2f14e4e575e8e26a56b51a58acbfb56fa58da488de5fcaf7366feb0afefb6835"
-    sha256 cellar: :any, arm64_sequoia:     "3538ce89e539ba00f23f155eef4029b730c22251e4cd8f9a5eea74298e254d56"
-    sha256 cellar: :any, arm64_linux:       "d0d2884fb700148120854250a9f737f0e833f22374f09533431193dc495e482c"
-    sha256 cellar: :any, x86_64_linux:      "dd276f94bc5f56df104d8e644653499dfb8af36ad11877ef1cf5aebf4c9e210e"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "f0503010242335e48e860e98ff2b26819946fdc9b00659e65cf6658ddf42482c"
   end
 
   depends_on "gettext" => :build
