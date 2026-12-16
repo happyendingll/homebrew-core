@@ -8,12 +8,8 @@ class FluidSynth < Formula
   head "https://github.com/FluidSynth/fluidsynth.git", branch: "master"
 
   bottle do
-    manifest_sha256 "bfee61b47c5377091dfff2bf902478d80dc50a75519612a52104e71fb4484c84"
-    sha256 cellar: :any, arm64_golden_gate: "a6438dc69f754fea050177d90ab2a784d14218c0eef1665073e306c3c5a645aa"
-    sha256 cellar: :any, arm64_tahoe:       "1d2cbfe300d6ad423169c4da8b508ea1087e8decbcff9e2fb7557c9dcb229def"
-    sha256 cellar: :any, arm64_sequoia:     "aeb9a879d99b68b7bdb8280bf46157b59cbfe75c55da2479183dd7cdfe26ad61"
-    sha256 cellar: :any, arm64_linux:       "e5031dc024d740d2a59bea15ffc59566001daa0b7d794d123faf786fb0198415"
-    sha256 cellar: :any, x86_64_linux:      "9080a435b9a0e76fec6ff4df24c0991441a99f31f9669686233a0c47e905e92d"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "a443808415e546eb1d117a62f8e764e5c2f5e061fb03142faa4a7b696b56be62"
   end
 
   depends_on "cmake" => :build

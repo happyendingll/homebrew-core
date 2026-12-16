@@ -12,12 +12,8 @@ class Greenmask < Formula
   end
 
   bottle do
-    manifest_sha256 "9b4fe37fdd3ec3227795918bfc4bc160165bfd8149388115b98533f2bfedb734"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "4e510f6b874a717dfb01855616520db56c305d8d2537e34969a3cd0e56153264"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "4e510f6b874a717dfb01855616520db56c305d8d2537e34969a3cd0e56153264"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "4e510f6b874a717dfb01855616520db56c305d8d2537e34969a3cd0e56153264"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "756b46f6e7c2bef446182ba2f01c6deaed1b21f2c1a9ea77f5805fb0aa8c2680"
-    sha256 cellar: :any,                 x86_64_linux:      "6749e1c2cd2648bd15236843a3ee655a7a3110f08aa203b5c1b6a66a99648a9b"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "5ed00099180499d94c8aeb36b004e31154858439e51e0d7cbb219c6aad86e7fd"
   end
 
   depends_on "go" => :build

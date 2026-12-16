@@ -7,12 +7,8 @@ class Weechat < Formula
   head "https://github.com/weechat/weechat.git", branch: "main"
 
   bottle do
-    manifest_sha256 "864da1e577fb51e8cfc114dc362b4a38f9aad14c1300c549766e28efc8c70bce"
-    sha256 arm64_golden_gate: "2159fd1163a2695654cf7aaa7bff02fe7c3c1afbf81fe86e946a595e57076b2d"
-    sha256 arm64_tahoe:       "7586033e8626db28ce8ed83356ef2449cd8ec78475347258dbdb84627c5a8f7a"
-    sha256 arm64_sequoia:     "0028da86651e01620263e3285044be50ee8b16e6df12320ea647d9d9476ea29f"
-    sha256 arm64_linux:       "c11e5227e0945b916bf43192824bef5c330b56c4a651417716eb4d4c4347737f"
-    sha256 x86_64_linux:      "dee9b243dbb39b969c7d4dc7d9d4c98e96de45ec59a7db633b865c23a027b5fb"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 sequoia: "f3d60cd4aab74e7bc6eb9277679f147aae2fa2ba5adeb8469c4910f48a82207f"
   end
 
   depends_on "asciidoctor" => :build

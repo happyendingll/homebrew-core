@@ -7,12 +7,8 @@ class Zxc < Formula
   head "https://github.com/hellobertrand/zxc.git", branch: "main"
 
   bottle do
-    manifest_sha256 "fcf318bea26c4aa860b247de7aa8ab02aa035407a1215d6e78b354ac195b698c"
-    sha256 cellar: :any, arm64_golden_gate: "fa62277e465f9ce5306a17f6da21be60be083bb836277c43fcaa37307171ea4b"
-    sha256 cellar: :any, arm64_tahoe:       "becde29b146a26ced38b0d521ed6ed6faad6958ceb71c6878eaa6a1b35f5eecf"
-    sha256 cellar: :any, arm64_sequoia:     "cae929148d5bf18d220d9486bce12b4a49e25053b1550be623f423bade1a6056"
-    sha256 cellar: :any, arm64_linux:       "efdae1c3b36378aae9d65d7baf5f73b3cb38bcb9a859c7a12da3378a84f284a2"
-    sha256 cellar: :any, x86_64_linux:      "580738d6bce975f9bca4dcfd3d2c035c5c7a14bf41e7ed6b0e40f62c15c526dc"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "2c425f0d4434eeb8ec9b53bac8dcecfb59785a412ed4dd7a1e670d2e0c4e1c5d"
   end
 
   depends_on "cmake" => :build

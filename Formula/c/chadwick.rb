@@ -11,12 +11,8 @@ class Chadwick < Formula
   end
 
   bottle do
-    manifest_sha256 "de24a929582b224aef1b04b8a8b8e60bf1cc9d56738e4225871234c7726d2492"
-    sha256 cellar: :any, arm64_golden_gate: "6c281976c50da7a2edc4567af3c412e103888c1c3c8b83a0c237976a8fd81f93"
-    sha256 cellar: :any, arm64_tahoe:       "b9712423090584375e12bbb813b85c10af06eb59ee6c315ab9a73f4581cd59a5"
-    sha256 cellar: :any, arm64_sequoia:     "fdd643884c1474792e243a9282f27138986c4e6e8b54208658b8f79da3e64c26"
-    sha256 cellar: :any, arm64_linux:       "7b23fa51d2c04b34f2be2d161254dc4185479e14b6444129106fb9ae3e665310"
-    sha256 cellar: :any, x86_64_linux:      "649fd12c867ae8df1ed54a02b11849e193179931734ca42debb6b9e7f7103a4b"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "30f5b290fa0b4e4c9866d4729f0b0295847ba7ba241194eacd7d697a1df16941"
   end
 
   deny_network_access!

@@ -12,12 +12,8 @@ class GoSizeAnalyzer < Formula
   end
 
   bottle do
-    manifest_sha256 "2262a59690f2e861d7947eb26aa15089f5a1aeacc08c3e580097476ecfcc30a4"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "b2cbf145bea30bc89480de6e97cfbd450c8e72044cdb5f783f69795a9c125995"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "4630aa7d193522d54911675d5794505640a57a71b8bc221bb68402566f483540"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "c845a41072537a2c7d7578f54474b3912ca85e2a16c74f384a89f950562256a4"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "80d57a255382241e55ef6a7406a27d9e7720653bfdb82ef290a87f61cad15986"
-    sha256 cellar: :any,                 x86_64_linux:      "e0128d2ea9d760b75835a35c0a8dfdd205e9f3e4ed12ba9e3df3d5566a2946dd"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "24e07e337ffd6a0379deb0dbf3125701e5ca2abf5ce4277d61e3a1f766512d77"
   end
 
   depends_on "go" => [:build, :test]

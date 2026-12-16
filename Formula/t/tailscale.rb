@@ -13,12 +13,8 @@ class Tailscale < Formula
   end
 
   bottle do
-    manifest_sha256 "d72c5ab31aa71a0d23d5000fa2041b95de23e63c29bd693e808582fce237ed2c"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "36f9f32cddf85362290b9c077e802fc1384d8a6b81a202bfdf70c79c8394723a"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "9309f79047af163f51f53920cc8b5761a0dd44c47fb4bd984a0e5f0a038c2f76"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "f34a45ba51787251610827638a61125332f12220540ecd3213e757034f3c5146"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "f396743f0ab8bec92d910a3074bbd09c025068c7f86726c92ac4f15a3519f591"
-    sha256 cellar: :any,                 x86_64_linux:      "0af191efaf8b3723f2cd1b2332b3e10dfab089bb7b93d30ee70708c3c017aefd"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "83f1322dc92000cc794e05f84204ac468e0046fe8e47f9f21dd7352536ef7e7c"
   end
 
   depends_on "go" => :build

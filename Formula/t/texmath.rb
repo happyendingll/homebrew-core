@@ -7,12 +7,8 @@ class Texmath < Formula
   head "https://github.com/jgm/texmath.git", branch: "master"
 
   bottle do
-    manifest_sha256 "b9015f6da1baf69125530903b6df89e758809ac65724f8a3160a48cafb649cda"
-    sha256 cellar: :any, arm64_golden_gate: "73016536cbef0ac21c6f1d1125f7e2cf86cec655b3f541e323531ab783f469be"
-    sha256 cellar: :any, arm64_tahoe:       "bc6673ceb63af27ea13e135ce32ef83cf368e5ea846b31387460ef35f1552a14"
-    sha256 cellar: :any, arm64_sequoia:     "7e199f36c711947097c9e2e674aa7b2fdadb43c44abb5aa2d95b64cb4a71e091"
-    sha256 cellar: :any, arm64_linux:       "b3af41671dcb3e220b061487594ae05bfeb969362819a8a2cefa8c9c14777ce2"
-    sha256 cellar: :any, x86_64_linux:      "5f5aa08cc81b5e491d0db533e4b9244ed5e9cbec249348247637e060e804cb25"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "b981a95b1111e7662e178e02fd307c901e1d8afdd9c3caf5f43631e680ae6f49"
   end
 
   depends_on "cabal-install" => :build

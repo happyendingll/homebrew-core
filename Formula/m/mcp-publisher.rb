@@ -7,12 +7,8 @@ class McpPublisher < Formula
   head "https://github.com/modelcontextprotocol/registry.git", branch: "main"
 
   bottle do
-    manifest_sha256 "0f754eeeaaeb8cb68e0633d181e7259610d67a880adaede7f54db56854a34c47"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "f96d8e3dab9ae80a2e7929594eb06f69547f12d1996dbd0ce04c42d8df0458f8"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "f96d8e3dab9ae80a2e7929594eb06f69547f12d1996dbd0ce04c42d8df0458f8"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "f96d8e3dab9ae80a2e7929594eb06f69547f12d1996dbd0ce04c42d8df0458f8"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "d965bfbba9f066332bc19f3d9e32a193f7538a2c148f5b51b2582b09b4f4578e"
-    sha256 cellar: :any,                 x86_64_linux:      "b989f2e958c47931ed203987b31b2d9a931f3f9b0c791d18c2b679c6b08b3317"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "bb13614c5047b71966fe36dd602c9b77f7aa412e288191f4503b0957d8a6409e"
   end
 
   depends_on "go" => :build

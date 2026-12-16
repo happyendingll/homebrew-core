@@ -8,12 +8,8 @@ class Icestorm < Formula
   head "https://github.com/YosysHQ/icestorm.git", branch: "main"
 
   bottle do
-    manifest_sha256 "8efe2dec9fd1d3cb7879f211ad5c756c652db2432776aac760b481f537a5a4a1"
-    sha256 cellar: :any, arm64_golden_gate: "56754168e79ec8067bc9135fd0efdac17a1ff0625b6da32eb21bc8e09cda592b"
-    sha256 cellar: :any, arm64_tahoe:       "3abfc9d3bae7404eb8a064c78e083765fe5500b24a4f0f84eb7140e90cfbdb23"
-    sha256 cellar: :any, arm64_sequoia:     "d7fbe1b2c5c773f72f98a67498e3267346e60d5986e8020201f3a6253b0e99ca"
-    sha256 cellar: :any, arm64_linux:       "65d24122a435805dc24b4f56db38a6ba0e64846aac71115e0b5110c62b407b25"
-    sha256 cellar: :any, x86_64_linux:      "24218365bf79f51e711d31e8b258d31770e06fd1e325f7ff4902ccd13d9cc02b"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "571c5dea4e68fc6dcf6f89d5976100193692e3cc6d3545c7ac669041df72c136"
   end
 
   depends_on "pkgconf" => :build

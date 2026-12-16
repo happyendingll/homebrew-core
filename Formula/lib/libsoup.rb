@@ -7,12 +7,8 @@ class Libsoup < Formula
   compatibility_version 1
 
   bottle do
-    manifest_sha256 "654194ef785077871d3eace49dad3d201c5c7f4585fa6c71e9c5c2a3fe94d7bd"
-    sha256               arm64_golden_gate: "87b50879a63e0aa927da2ed6e7b3e27ae48101fc099e1038c0defdf0accc92b5"
-    sha256               arm64_tahoe:       "a86a905cb776ad1ab9dcd5d806cdeb16867221a6b4ba33f4c4692c4afe79d5fe"
-    sha256               arm64_sequoia:     "61ae75b78967914e4aaf73902088b0fdde886115d7361c06462fa7aa79852e6c"
-    sha256 cellar: :any, arm64_linux:       "2a481451770113a69e3918e2d0bfa450539f7a13dcd3897fa50473d1d3db7893"
-    sha256 cellar: :any, x86_64_linux:      "fd54adaa1110569bfa79076fce470b26e8ada4e1af9206d4f820071ce1e0100f"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 sequoia: "793d0ca2ff7f9ae8e784ab1960f4742efc9d496f8197c27801efe75206e3e331"
   end
 
   depends_on "gobject-introspection" => :build

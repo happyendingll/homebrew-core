@@ -9,12 +9,8 @@ class Virtualenv < Formula
   head "https://github.com/pypa/virtualenv.git", branch: "main"
 
   bottle do
-    manifest_sha256 "a8ec5723f53a2e2a8af82951945c9baa929636e685c45ed291f1923d3641c5a1"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "d27f9df8540e2ce4654f7bfa6480eb16b2fef4a7889f7426df09d0e3b5df11c0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "d27f9df8540e2ce4654f7bfa6480eb16b2fef4a7889f7426df09d0e3b5df11c0"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "d27f9df8540e2ce4654f7bfa6480eb16b2fef4a7889f7426df09d0e3b5df11c0"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "03058e1728bf09af74b6128ca8e6d346f4a12638db5883c84d53cbfff0572558"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "03058e1728bf09af74b6128ca8e6d346f4a12638db5883c84d53cbfff0572558"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "9c7b2a226567e5d250f0aa2c34373e7c3b88b07d4038f43b68697f41c178eafc"
   end
 
   depends_on "python@3.15"

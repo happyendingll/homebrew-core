@@ -13,12 +13,8 @@ class Yq < Formula
   end
 
   bottle do
-    manifest_sha256 "323853bfd2b262f0c9d7bdb5dd3b1a519ba3b36b94cb230e3422b1cd07498406"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "0426959d4541cabe3916b8232c12e06c9d77813d45f44b9e821b3771fccab8bb"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "0426959d4541cabe3916b8232c12e06c9d77813d45f44b9e821b3771fccab8bb"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "0426959d4541cabe3916b8232c12e06c9d77813d45f44b9e821b3771fccab8bb"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "38e45325b09d82d9e8b20db92868742fc1ec6a76cadf0b1be1df1a36cc617e08"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "a9df923466756cfeea35e0a1be5d01e62cfbe96bddee627c5d9c1f4ac46f39b9"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "d3a2b3dfa53f824abdb6e29cf6dfe22a4dd8901e4e39b3dabf7cb855cd2bea97"
   end
 
   depends_on "go" => :build

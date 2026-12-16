@@ -6,12 +6,8 @@ class Havn < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "1e24c089c3b0b1805acc55cafe5f1a02c06ab520b53e699698d996c01e9171fd"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "9490d051ba470b721e8d2eedeb97769f2aa378e6d23873e96eb1819b2056b975"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "022ba6ce92d1977e20c4fb3c1920a8c406bb62a04803e236070de6324ddd6414"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "190bcdf37e2264595691a01352340e5726931ac8d4af73df11d45865a9fae609"
-    sha256 cellar: :any,                 arm64_linux:       "fb59a87c31ec036695317e5a0eb0e67f08e2cb1ef805f898567ac4922f0b2689"
-    sha256 cellar: :any,                 x86_64_linux:      "18021050dd4f343975e1d88d7c4bc6c2dcb8eba7ae04168d45611de1e1581a6c"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "db17ec31e8f0d322f19637a97894a3bf332ef93979b4ac73b6eddb20ac7c4905"
   end
 
   depends_on "rust" => :build

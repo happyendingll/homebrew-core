@@ -7,12 +7,8 @@ class Mdcat < Formula
   head "https://github.com/BIRSAx2/mdcat.git", branch: "main"
 
   bottle do
-    manifest_sha256 "d38198d6496ea0a4fa6365ef5f4d8af69d5705ed9614748c022db383473a119c"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a51d2cbe34eb8964b210b6678e9041190a8a110de0030c6d7a017649867cddca"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "8cd8be3a1a359089712c7d9afd05c7407b474b33bf29f039a84d16a4503d4f11"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "19973e5c2ef9b6ba2d750b456ee69e6403db9fce990aa1d67acbc6c2a1512eaa"
-    sha256 cellar: :any,                 arm64_linux:       "4bbc8204ca2714f8c35739326561b99b8e75f43b6cfde1f22ffe4b3577dcf549"
-    sha256 cellar: :any,                 x86_64_linux:      "779b13f9029f1c522eadea1521615870b2ca025d38f52d83a20c6b24e563e174"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "2289eded0726c468dce671f74cf6161793135cc33228160661965ad9ad37fc31"
   end
 
   depends_on "asciidoctor" => :build

@@ -12,12 +12,8 @@ class Libsepol < Formula
   end
 
   bottle do
-    manifest_sha256 "f41c5741da823cb0ebda8a1587f253e147630796c38482efea2146617502a903"
-    sha256 cellar: :any, arm64_golden_gate: "ff1117c2f28bef42e928bc50af35ea4857c097b5a54057613a4932b512d91180"
-    sha256 cellar: :any, arm64_tahoe:       "d3fc3a01444f5ede424f1c7c0ce4b95cb2b1b1725187e06387fdd9ee9a963090"
-    sha256 cellar: :any, arm64_sequoia:     "e058c1643bb9e4c29556d985b1d7d0e9c9e9a16b48b760e16ed99d4af5788956"
-    sha256 cellar: :any, arm64_linux:       "e0c6cb4da98e16973026c91952eb90292ff7d3c9d766db97f7b526f79267f522"
-    sha256 cellar: :any, x86_64_linux:      "178c4c844aa9645a6e11e0deec400b1704bf8ca59b361ed1cdb50f0f03b920a8"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "39288f3ebee4b16bfed158de5f9746fad32fde89c9b1bae45a8c3634b3200222"
   end
 
   uses_from_macos "flex" => :build

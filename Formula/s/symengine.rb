@@ -6,12 +6,8 @@ class Symengine < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "fe3082523b0350c6fa74b9bb18639ad688757303adac3e606d46440d6b1becde"
-    sha256 cellar: :any, arm64_golden_gate: "6e0903facd6dc7fe1a99f6163531b50baf2528fd81336ea0c2ecfdcb8c4bf34e"
-    sha256 cellar: :any, arm64_tahoe:       "b29671b9eb008522fa03bbd8ccf63fd22e16e6c5528d2208b7f9d6a1b9382106"
-    sha256 cellar: :any, arm64_sequoia:     "6f13fcc7c60625724a50eb1874f5c3350aa7e6e2f0fc760877f5b69330add1d6"
-    sha256 cellar: :any, arm64_linux:       "eaa9903037e9da85d242ccb79822c4fa1679af9f1ce92e6e89b8f380bcdf2b8f"
-    sha256 cellar: :any, x86_64_linux:      "b0361aed75aa00f0ff6870f6a2f30a4f1e6c8a36967fffaff2c92f984dad07d6"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "c82f00a9860663281a43c496925b577af288f0c15f7daa7abf9f7b5deeb380af"
   end
 
   depends_on "cereal" => :build

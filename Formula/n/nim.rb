@@ -13,12 +13,8 @@ class Nim < Formula
   end
 
   bottle do
-    manifest_sha256 "5d2d3445d49876540e310b3de9be6cf40b0a345f245478fbbeb4b3d3e65ac296"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "29c1ff877f4a6fbe5ede188cfdbf16151b71939d9645356d74c85321ff39b3d0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "6b6f4ea776226dc0573716f36179bc89d5f0660d1918c282cb4a6d4ca156e5ca"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "9b3851646ac3f51516bcd8f22f3d0be22e74a68382e00d605172c2c00a89ce8a"
-    sha256 cellar: :any,                 arm64_linux:       "e94c9dcb2a5feb159cc903d2d1e594a64a920e5bc96d9e21521b7b1970887957"
-    sha256 cellar: :any,                 x86_64_linux:      "faffe7b2d34efbbcbf1f640c77691782de8ff1c8807479fbd0991422a3708bed"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "b00dc8b3af9ac1f1cf7c21b2c8c7428f5b90cd1a8960b1586af9fc24ed551256"
   end
 
   depends_on "help2man" => :build

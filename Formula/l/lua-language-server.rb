@@ -9,12 +9,8 @@ class LuaLanguageServer < Formula
   head "https://github.com/LuaLS/lua-language-server.git", branch: "master"
 
   bottle do
-    manifest_sha256 "a69ad6e5ab83ba2c626ad4d865d8d43bc8187245277a602e4f8f0bc878d613e2"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "c259e4c25490742cac8d8070f4ce2a5b770c8ee70f0c514cbd53883320a88e87"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "c16556ed4f30914e6bfa4241ac7f3abfca0c5a3b9341c87cc0eb34c8f4a1d2e0"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "47952ac2a2b0cdf17df9ac86a7cc5e531717102c98735370dd2432c5392947d6"
-    sha256 cellar: :any,                 arm64_linux:       "a5ee1854927b2c1591fb9c83c5f270ef56cfd6dcb2609e1a7afd83a2aa541c0a"
-    sha256 cellar: :any,                 x86_64_linux:      "5f220d27593d6242f475ba8257a57bdb27e96186d0030313ac1af04a3e629d68"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "d11ccf49031bb2dfc5dcacdf19d99cdcceb77e92bc95389f01eb0bf3115a0e86"
   end
 
   depends_on "ninja" => :build

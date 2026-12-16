@@ -7,12 +7,8 @@ class GoAir < Formula
   head "https://github.com/air-verse/air.git", branch: "master"
 
   bottle do
-    manifest_sha256 "3ac3aa677d06931f9d45d2b7d2191c6496ec51e5cefd3c1d24deb7d2cfe3d780"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "fd5adcbdb7f6975762b25aab246073a8f6172c1286de10a9e98a63c39eda52dc"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "fd5adcbdb7f6975762b25aab246073a8f6172c1286de10a9e98a63c39eda52dc"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "fd5adcbdb7f6975762b25aab246073a8f6172c1286de10a9e98a63c39eda52dc"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "92a35a3ff30f9eb55f283b92a07218609d11980408b34433167e87058930403a"
-    sha256 cellar: :any,                 x86_64_linux:      "30ed1749ef0e513fcf6e13c4e8a09cf695bca818b6ee52c8eb079ed5da4ab72f"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "c1fc86d28a70f3d499035b5a3af3bee8299ef0db0fe7be1bfd63d3080566910c"
   end
 
   depends_on "go"

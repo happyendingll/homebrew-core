@@ -7,12 +7,8 @@ class Pitchfork < Formula
   head "https://github.com/jdx/pitchfork.git", branch: "main"
 
   bottle do
-    manifest_sha256 "b29305018dcf40e8427e72df9ed55b549567f698a41b249ab5a1a1c96a58bf0c"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "145c3218f2d299ab01ecd5419171b46c98db8e93e42dc3fc43fdbc3ecb36f9f0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "dea46608b85c810902a1d03e9490b850601adf8eaead46eff09ba3e1668e25a0"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "bb6f062adec0b8672ae46455ea43f7c5fd788b3a62ebc2c55d74d17c25f65769"
-    sha256 cellar: :any,                 arm64_linux:       "daf8092a3c17c6c3d8e3a63b5b11b45d28c947643ef6fce0bb48acf70e9ffe0f"
-    sha256 cellar: :any,                 x86_64_linux:      "476bcfd25aa34e30483e3411cd69e3691f369f0b4b53541771d101bd5af02873"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "8aad098cfd69bbdad09d6616c6ed99f5e078baccb45af0d96a84a07348078acd"
   end
 
   depends_on "node" => :build

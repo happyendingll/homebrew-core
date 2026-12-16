@@ -11,12 +11,8 @@ class Scamper < Formula
   end
 
   bottle do
-    manifest_sha256 "8357bcd6b681fc922eebcfebda2f7ff93851478561c5ea21d2a0e5a3670e4f01"
-    sha256 cellar: :any, arm64_golden_gate: "baa1c4821d25b4e42fe9671070352608d48b22e424ab556d70b169c2afdf8b74"
-    sha256 cellar: :any, arm64_tahoe:       "95697bb4b26e6f71168fa9f202dc3c030e3d80b8a258ad5dd299a0cfa56e81a4"
-    sha256 cellar: :any, arm64_sequoia:     "a4b91b1b2e8c53985bf5e8251ae0210db110fd2c15c9fc53fca98f72ccddf4cf"
-    sha256 cellar: :any, arm64_linux:       "f8dc86c9f0afe960736b3ad30c8485c62500fa10e508aef3d35af5ecd44e92e0"
-    sha256 cellar: :any, x86_64_linux:      "f5e593b2c59f734f169e87a827a0f5d2bf7fa2d8218e917e720710c41b186c59"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "b50a84ac1af39c1c9136d3823c71ec6bd30ecbaf7cb43ba97f09f0cc46ca2155"
   end
 
   depends_on "pkgconf" => :build

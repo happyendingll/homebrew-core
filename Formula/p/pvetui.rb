@@ -7,12 +7,8 @@ class Pvetui < Formula
   head "https://github.com/devnullvoid/pvetui.git", branch: "master"
 
   bottle do
-    manifest_sha256 "a20b1a11e1fa659303c37e9d1c0fa06fc3f1089ecac4bc057652348d27631c73"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "5abdb912f96efdc3fa3801bd116524289eeafb3f318803b8036689ffbf9da0d7"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "5abdb912f96efdc3fa3801bd116524289eeafb3f318803b8036689ffbf9da0d7"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "5abdb912f96efdc3fa3801bd116524289eeafb3f318803b8036689ffbf9da0d7"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "f3dc97cc89531e03e49403e5185ebfd39e9d347ac725ab77da41d66c58fc8583"
-    sha256 cellar: :any,                 x86_64_linux:      "58586339693f2f7b079fca3e841f1c1ad151abeebd29e03f58659c79795b8c16"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "fb445557468365727fda5b9d6d20230d0c2577cfa9f8075ea8ac50d31490f909"
   end
 
   depends_on "go" => :build

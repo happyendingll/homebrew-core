@@ -7,12 +7,8 @@ class Zeroclaw < Formula
   head "https://github.com/zeroclaw-labs/zeroclaw.git", branch: "master"
 
   bottle do
-    manifest_sha256 "e88d1f855373a713d09671a8547806c6106f424e441ca66ad91a28a0dfb95a37"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "9d34008e37a926467c0326203d4d22887a3b1390e2f131b0e08dd16b8d841147"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "1e8ec42c8cc74e3fbf18ba2708a8a041840edb2ab25ea1951a51032572a67b1a"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "fbd31e2e18a358da49cf7bf31721059eedfdd4640390b0393bf92fe2ae66f0d0"
-    sha256 cellar: :any,                 arm64_linux:       "c1e0520feff9318c770e6453130dee363f5f3f969c38e1f930ba775f3f485bed"
-    sha256 cellar: :any,                 x86_64_linux:      "9ee34432bf107aadccbff07237fabc0519a8a5cf1191eb58161a9bdd2bf0b2a1"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "821fe231e5f91db6fd9d4865a53dac2326b925c7b0ab564ffa498faf99794ea8"
   end
 
   depends_on "rust" => :build

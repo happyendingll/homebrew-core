@@ -7,12 +7,8 @@ class Libxc < Formula
   compatibility_version 1
 
   bottle do
-    manifest_sha256 "04494548b8bbf3983604f2f4fa5bbd7b813a5c1201db7fb0d5428f2b6c3db1ee"
-    sha256 cellar: :any, arm64_golden_gate: "66fddf0698d80e1bdfa62eda7b9d7c377d40a41eecdacbc6dfd1e906acb898e4"
-    sha256 cellar: :any, arm64_tahoe:       "8a4ab7201f0ae719f656727cbd86bc591f6f218b14fb34e15622cf3b5b35e913"
-    sha256 cellar: :any, arm64_sequoia:     "39a3fd9421d6f7d6790031c6b86237968305ac27d6e690152158db73e93ba962"
-    sha256 cellar: :any, arm64_linux:       "94a11db8be650ff4169cac227f596123bf0515ed85f732aaba1d90e4e1b1b4f5"
-    sha256 cellar: :any, x86_64_linux:      "b461144e9881271487d743ee10010dc8296af2640a5a6ad6eda509ac5dece92a"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "9a59fd52cf80ee1cdac1c16b978fb0f305ae93f53f4e2cb1006670767b942d8b"
   end
 
   depends_on "cmake" => [:build, :test]

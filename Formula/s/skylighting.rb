@@ -6,12 +6,8 @@ class Skylighting < Formula
   license "GPL-2.0-only"
 
   bottle do
-    manifest_sha256 "c713ce144e75da3808db2540e57a0831ec1e9ea7cc292dff365f8354c26221f9"
-    sha256 cellar: :any, arm64_golden_gate: "64b5cdd95a4a14e40138b354976f8d5287025ad8875b5d4c17d71fd6eb4d280d"
-    sha256 cellar: :any, arm64_tahoe:       "ee6e35a2746226583eae7b1b6ac8c7cd54211b545a31b823b48315a3bad19c65"
-    sha256 cellar: :any, arm64_sequoia:     "a6ccba3bdd1e7962cd27b712c80fceda121d212240758379f27b5c3292e0cfe1"
-    sha256 cellar: :any, arm64_linux:       "709cfb405dc21fa2697c678f467d33174d8653a935dedea60d9d6ce83c5b09cc"
-    sha256 cellar: :any, x86_64_linux:      "5017ff5538fe36afbc1677bb9887867371ca816e1a275143379978d869262a52"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "ede7614d12929f149d9ee3aa194ee82c0b0aa4cb64d6fa9a36cc70808ae68b17"
   end
 
   depends_on "cabal-install" => :build

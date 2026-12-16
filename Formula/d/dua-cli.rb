@@ -11,12 +11,8 @@ class DuaCli < Formula
   end
 
   bottle do
-    manifest_sha256 "f4c8c9193de93adaa1c821da20e4ff1502d386c2026ab14ef816969338858abd"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "fb8955568d1ba1dd3199e89a51bd80ba652fb5f961922778bb3b82b9ab2439d7"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "277071c9dd2fa39e4689f26a5d115f5965f59b3f3adc9d2d1f92d29aec40eb13"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "9bad92d38eab2af52989c5eb26316bd60f877e71a7ce478b9e2d6f60f458a9c1"
-    sha256 cellar: :any,                 arm64_linux:       "1e209b95257950c075287241fb40f87f8eb9995eb0f1aeb5bc9e2079b0fd67c2"
-    sha256 cellar: :any,                 x86_64_linux:      "fb6f5e110ef827929e35438c98fc48df809e3ef6b238cf8a0df10df37ef8ba2e"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "f88a31794bacd61fcf936d1f425ba9f61da1924b3c2026aa0a7098181edaadf6"
   end
 
   depends_on "rust" => :build

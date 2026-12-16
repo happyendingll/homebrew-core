@@ -6,12 +6,8 @@ class RvR < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "a2aa945541fd0a663a348f06a3d02e19b6c17973f011550c06cf2b3361a5a7ea"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "c32c2aababb5de22cc8907ab3b3a37135212493334bc49560d8fb4dbf8356366"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "67a34f8935c549c8e9f317075fa0ac73f63d356962df44514c97791f085f058d"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "e1e42ccfac9ff9af998f4869a277f399769a53c6d903c46be6827673d3b51df9"
-    sha256 cellar: :any,                 arm64_linux:       "1424c6c9c2ba2890b1d455f67e603880d0a50fa8822ef54a00cd3eba92b8ede5"
-    sha256 cellar: :any,                 x86_64_linux:      "b5c77e0e18cee43d4a68fa83817c8ecda5b265f492cdb874197e7a84897f9d27"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "0c6c2991c6675d262e5416d43a4ba564991ae60838fba3dd9eb912d938bbf2e4"
   end
 
   depends_on "rust" => :build

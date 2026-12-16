@@ -11,12 +11,8 @@ class Minuit2 < Formula
   end
 
   bottle do
-    manifest_sha256 "4c2e4bcea0f0334b0714a5cd409ddf164d168c3a90422c68aed7629f0ae210da"
-    sha256 cellar: :any, arm64_golden_gate: "e48ea79ce3a124da9207dd9f9eb69c4f8cca7c4807d30237f7f3306d06a6e14f"
-    sha256 cellar: :any, arm64_tahoe:       "8c2ba0ddf7a9475652447903015fe1dd25b2b52c4aa57da7720674c764967fcb"
-    sha256 cellar: :any, arm64_sequoia:     "a459cc146689f5c88d792e55513274e83647af5041b98f4f53b83d1328f073fb"
-    sha256 cellar: :any, arm64_linux:       "0d2af177c48f9ee8bf060c7f1ee8250d1dc3eb13f2ac3540fcdafa5185104c54"
-    sha256 cellar: :any, x86_64_linux:      "d2c4ff2acc54bd4615175df9dbde59fdfc4ca846a2df14bc35c467bae4ab469a"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "bc20803f027a1662e99ab95ea5e385c4b3de4309df3b4055c106393c9e9a2f0c"
   end
 
   depends_on "cmake" => :build

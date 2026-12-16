@@ -7,12 +7,8 @@ class Zlint < Formula
   head "https://github.com/zmap/zlint.git", branch: "master"
 
   bottle do
-    manifest_sha256 "97f4742142b4e6872b8b1971dbfd0f0053720293a6b4166bab36ad8e6b2c8958"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "ee3c648609f90d9a0afeb9530be6f657645b93a89885c3c8c0c60fa9b3c67866"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "ee3c648609f90d9a0afeb9530be6f657645b93a89885c3c8c0c60fa9b3c67866"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "ee3c648609f90d9a0afeb9530be6f657645b93a89885c3c8c0c60fa9b3c67866"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "639ad6f5f7dfaa0ffc249d306de6bda8ac2753268559784cc081103db509510d"
-    sha256 cellar: :any,                 x86_64_linux:      "e42b5f5843532164d0db4332006ef958aeec75cb5e69888f78a7bd3e2ac60358"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "d053450d0264c299b2ef7ddbd1669c4525614cf817dd0a3ad928a0ddc38b2567"
   end
 
   depends_on "go" => :build

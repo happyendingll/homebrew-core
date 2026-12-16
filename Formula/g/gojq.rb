@@ -8,12 +8,8 @@ class Gojq < Formula
   head "https://github.com/itchyny/gojq.git", branch: "main"
 
   bottle do
-    manifest_sha256 "7a430962178f3bba026a96821352e447f442f7065142c3ac49d39224f0452837"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "7cadc5f6990fc3686a95aaec657a658565b47e34d828410b5a31c96bdc5474f5"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "7cadc5f6990fc3686a95aaec657a658565b47e34d828410b5a31c96bdc5474f5"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "7cadc5f6990fc3686a95aaec657a658565b47e34d828410b5a31c96bdc5474f5"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "e7d4ee033fe3fbc972dd34310062a62cfd529090b7ebb89440a395ac6482c65f"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "8726f9adec2f9c3d31dd6ac159ae75069309c38fe4df0faca24615d224c317b8"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "6532a137f126cc65799445ddb276e111cd516f2ade76ec87cd3e07c55a4c098e"
   end
 
   depends_on "go" => :build

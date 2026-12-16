@@ -7,12 +7,8 @@ class Copa < Formula
   head "https://github.com/project-copacetic/copacetic.git", branch: "main"
 
   bottle do
-    manifest_sha256 "a134ba9cc76a4521c8220207e398bc82e57274d9759a3222b544d2669149c95c"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "f991f5d22f9a81a64f57dc11b406be2cc753497619b38998449e62257c866045"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "f991f5d22f9a81a64f57dc11b406be2cc753497619b38998449e62257c866045"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "f991f5d22f9a81a64f57dc11b406be2cc753497619b38998449e62257c866045"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "bff964745580cbb47eacf1549fe2126cc3b50dcb9c92c9c3cd48d4324a93d390"
-    sha256 cellar: :any,                 x86_64_linux:      "b79cf160b6c751664051bac947992ae1690e2f1aeb3d64aec0176a87d97bd155"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "bc4a82d4d65573c55db497d6fff2dc2c59726ecc6e0405ffbd622432a02769e7"
   end
 
   depends_on "go" => :build

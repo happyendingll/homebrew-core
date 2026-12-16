@@ -7,12 +7,8 @@ class Packslip < Formula
   head "https://github.com/jdx/packslip.git", branch: "main"
 
   bottle do
-    manifest_sha256 "ed212183409ee418f5f05da7860b42e59aea5c0b4ce53446a3f9badc17fe0412"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "690093734b65a5fed7dd3050c6a6ffbc732a673efed661964f660f0bca894e2f"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "2a9b88957482acfcc7d4a923e1293999347b61ae2b913e6fe76b447ec4f12deb"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "2d5825a1841ea46039886ba481f4a63571839444caddb043091a2080223c9b66"
-    sha256 cellar: :any,                 arm64_linux:       "73b7b8d167fbdf2597482f80d2641f2a3fc4dd4a9f4d6b489a8fe5b63db4e6ef"
-    sha256 cellar: :any,                 x86_64_linux:      "e5855358698100a1cd9397530c0be06707e67a73dd9020652d3ba40bf5c702ca"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "144264dde04a5d8298344268a48d8f9f3a5b70eb411fbeb360190baaa33a50ce"
   end
 
   depends_on "rust" => :build

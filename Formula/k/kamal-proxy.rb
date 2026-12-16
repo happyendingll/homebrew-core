@@ -7,12 +7,8 @@ class KamalProxy < Formula
   head "https://github.com/basecamp/kamal-proxy.git", branch: "main"
 
   bottle do
-    manifest_sha256 "c251bb5da6d04b4a95a898430c58cb970e5afe598533041b71408202b868e03d"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "233989bb1a48d335fb5208c07afbd7b7b7578bd9fff30ea8bbe25a0d4e51130c"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "8f18189168767f1751110369c503130a6631a7fbdcb8e57145014fe96ade7bc3"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "b0060fffb6c63adbe0cbfb9e133dad100cd9faa5f14131ee5e8e29033567d15a"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "0ff2690e57c2b1f3c6879da26d5df2b71a8f60d0fd7cc4acb428b5d1a7e147c4"
-    sha256 cellar: :any,                 x86_64_linux:      "171838f0407c2fee8883eea233c77b8eac2ba1ef1d1d568c4c219ce7e0a8ed06"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "2f491e109ac9831b14485b50174db344d788eac8f57dfb4369db7e303f3dce77"
   end
 
   depends_on "go" => :build

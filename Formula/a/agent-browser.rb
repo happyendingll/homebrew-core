@@ -6,12 +6,8 @@ class AgentBrowser < Formula
   license "Apache-2.0"
 
   bottle do
-    manifest_sha256 "0a8b140d2d4031e249e36c02b67ba746c43adb6c897ffbd2d376249a6c8dbc4d"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "c30389b6a3f5d1ace743ea237f613ea370482460b7ec4805c68a22a4b7071349"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "152c0497ca59e08001f504bfd9b745fabc859219a5f5b1f888f34fd702691fac"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "64be01c1d4b60387ad659e1b98715dc79d8010393b0ab41b912f2b92ecaa4792"
-    sha256 cellar: :any,                 arm64_linux:       "5a35e0fef3dbb6d4a284a8d2f111b8796c45b550f2e048d2d3482f0fc838c081"
-    sha256 cellar: :any,                 x86_64_linux:      "7b14e321fb64dc9b817e4add5a40dbcd51fe694aa4e93bcce3dceb89021e1d3c"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "db19695b21fc7c387ee27a852a0ed344dc65ae6236570cb12d35916e7e1de069"
   end
 
   depends_on "pnpm@11" => :build

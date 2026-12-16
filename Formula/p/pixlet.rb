@@ -7,12 +7,8 @@ class Pixlet < Formula
   head "https://github.com/tronbyt/pixlet.git", branch: "main"
 
   bottle do
-    manifest_sha256 "fe45481cf0866ceb6a25f78d5706d3def13dfd884fcb466fa5b586b5bfe55ae6"
-    sha256 cellar: :any, arm64_golden_gate: "f4aa7c82d469e6513496e8fb0c1ae0d2eca7ef92539e6ce74a25e4cae85f41a1"
-    sha256 cellar: :any, arm64_tahoe:       "fc5c427a0ed6d08206553ed8f4ec121cc02b3f010c4e83349cee5cef15ba0fd7"
-    sha256 cellar: :any, arm64_sequoia:     "1315c69baf07144f56d8e94e618a6e75fe06f06e4b4cee4d15673ade6bf436d7"
-    sha256 cellar: :any, arm64_linux:       "2ad042eeff96466e42d8a45989ecf7d1dd96b526b26ede01ec0823d95f52f187"
-    sha256 cellar: :any, x86_64_linux:      "36213ee9e20e5376b5d794af783bfd3e21bb33e0c1cc7321fd438e0583a09956"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "5adee8e3d313b16c9ac8381d6247c8e825c28cf3772ef6586b61ef345f1eaa2c"
   end
 
   depends_on "go" => :build

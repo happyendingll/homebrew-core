@@ -7,12 +7,8 @@ class Mbt < Formula
   head "https://github.com/SAP/cloud-mta-build-tool.git", branch: "master"
 
   bottle do
-    manifest_sha256 "69d1a00212ce13c8f1771cf5bd0944e7b119b11571a73559863df40bf6c14b87"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "1e001b09a14c13d94a576efa7d4f3f2d362897b28e5437e362bbc74baa18981e"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "1e001b09a14c13d94a576efa7d4f3f2d362897b28e5437e362bbc74baa18981e"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "1e001b09a14c13d94a576efa7d4f3f2d362897b28e5437e362bbc74baa18981e"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "3e4a90c74bae39681806988fed8753e735221ece22f3ab9b13490b8800ba0d04"
-    sha256 cellar: :any,                 x86_64_linux:      "b2283c6cace868f19d393c45c03cb69827f3e69b8ef1cd42cbe2a065c2c78a37"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "f0b60e1051f57cf53f1299f4fec8e993af97103e9d56ee3e235cdfaf274c1878"
   end
 
   depends_on "go" => :build

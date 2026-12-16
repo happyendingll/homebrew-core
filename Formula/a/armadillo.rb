@@ -12,12 +12,8 @@ class Armadillo < Formula
   end
 
   bottle do
-    manifest_sha256 "fbe9b0608351ec59e827fc1d825d1e07db215d315c8a61f58756dd7fb95fe1b4"
-    sha256 cellar: :any, arm64_golden_gate: "528dba9cd7758b07e640e1e6ac8b0283c0b7e636986ed2dcc2ce2fda114a9043"
-    sha256 cellar: :any, arm64_tahoe:       "51faea78fa88e051cc0086748e7cc07c8ddc38211653c1ac833f8e879389674b"
-    sha256 cellar: :any, arm64_sequoia:     "afe5d772e788f3f32c74d62086307ba13b153c508ae087431958876d61cd0cb6"
-    sha256 cellar: :any, arm64_linux:       "01b665b25916b82dffff5802053d86464e6c1d95ca3f375082e689f46e3abc02"
-    sha256 cellar: :any, x86_64_linux:      "c7255fcc90fcbb72f341591ff40517a2db9d96c64903a4975120a962b81c78e5"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "b02afb89aab5e97eeb25a44793b748c6d8b92d064e84936851b28dee1bd15bf3"
   end
 
   depends_on "cmake" => :build

@@ -6,12 +6,8 @@ class Modsecurity < Formula
   license "Apache-2.0"
 
   bottle do
-    manifest_sha256 "cd47367e0e1698fb818178a4fedb787fe3434b4b57f9fca24d30c8bdec705efc"
-    sha256 cellar: :any, arm64_golden_gate: "1aa3efaf5cfa776c6bb3418f17e5d66b56d5faa77a0cdcdc1e03eb8035fda586"
-    sha256 cellar: :any, arm64_tahoe:       "0d7957ce27f099b5f898e2da126a652cedb38bd05c5d00f2c9e4fa8404246084"
-    sha256 cellar: :any, arm64_sequoia:     "bbefd027a6fdc4a3b7445767121ad9defb8bd9ba02f362b9e3c3ad51c6175110"
-    sha256 cellar: :any, arm64_linux:       "4e9bc6b9d6e670a9ff30a3ecea93575c1d1bca3a2cdcdb330a101efcfe4b00c2"
-    sha256 cellar: :any, x86_64_linux:      "008670d4ee19c31bf44f96f1100d3870ebe83af87931c08ce8f594d5b658d062"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "7aabe443a842a9c720c1541f11c36ffc2aefbfefcbeb2d704d183821bb20cea0"
   end
 
   depends_on "autoconf" => :build

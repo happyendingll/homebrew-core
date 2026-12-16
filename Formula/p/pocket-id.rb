@@ -7,12 +7,8 @@ class PocketId < Formula
   head "https://github.com/pocket-id/pocket-id.git", branch: "main"
 
   bottle do
-    manifest_sha256 "69811bcdc60bde43678a4e4faee5256261f989e050ce0430c32536a11c336dce"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "b7314231da5b09fd10775359053b23e4c1d3c5488b6653bf0c9f39522abbdf29"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "ef12e0612de161914b5b2b6f1e5c3a04e4606dda9aabc7b3a0790b0fb25b5cd2"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "823b4bda4a70a121ea423e45861f50d06deda24e9b80d67af9b60903faf5a888"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "a09e5434137b5e2b98ff59379853e35cd0aee3bb9777d3a6fcbea76c0e3607ef"
-    sha256 cellar: :any,                 x86_64_linux:      "af9db5a1f4d4ff23757be9d99a1c64fcbe4d02829536795203bfd74828829a83"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "d0949f4a104d582e0ba14eb99278d550f4253f7aedd9475b3826f489491e5397"
   end
 
   depends_on "go" => :build

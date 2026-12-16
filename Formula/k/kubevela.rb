@@ -8,12 +8,8 @@ class Kubevela < Formula
   head "https://github.com/kubevela/kubevela.git", branch: "master"
 
   bottle do
-    manifest_sha256 "7d4a32f89c8781f3f14ecd5fbfe7bfacca2b420038534d861349e710cb5472e3"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "605fceff6ecd208e902c3f304f9437d845173ff75c59255907dba5304d7bfaf8"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "605fceff6ecd208e902c3f304f9437d845173ff75c59255907dba5304d7bfaf8"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "605fceff6ecd208e902c3f304f9437d845173ff75c59255907dba5304d7bfaf8"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "a99a9ca2b9630386a59f678ecbdeafb2d2763ee7c464b04e9407d22abdb58d0c"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "c73ce61edf1f28bfd1f459179c1d536767715e23ccdf900da7b0a1b74ea3b5dc"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "a21eaf404bcbf19a02f3eef9e24704199d6158e365bcaf964feb213a0732c350"
   end
 
   depends_on "go" => :build

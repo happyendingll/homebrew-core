@@ -12,12 +12,8 @@ class RattlerIndex < Formula
   end
 
   bottle do
-    manifest_sha256 "e6743d31f4e86d40fb03a4c8eab94c2b0249f0b185cbbbc7a5d2e5f54edad60c"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "cd1d892d662d9ce7c509f665b8cd41dba9d81e84f7d829a91181454ab923abe4"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "301b549af94849b731c1eb63de2d8b6366c65b8c14455ee64b5ef53c0b50c7b5"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "bfdc839630eadbf4ab508c868601046409e16008950133e57dd5055d1fbc6829"
-    sha256 cellar: :any,                 arm64_linux:       "e42efb9e38c206eb32a12b5119c18a1d02593625d68de7743df344b2e46d580b"
-    sha256 cellar: :any,                 x86_64_linux:      "6de752f6c221ec62b00af71f9c491d625a5193ce1d6c60340ef975811b8e8587"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "0a0a768ad924b052a2b604261e6dbd016b3c042b4491e9489577093494f47ac0"
   end
 
   depends_on "pkgconf" => :build

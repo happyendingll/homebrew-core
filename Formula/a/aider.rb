@@ -12,12 +12,8 @@ class Aider < Formula
   head "https://github.com/Aider-AI/aider.git", branch: "main"
 
   bottle do
-    manifest_sha256 "ddaab2b368f1d15b757d107eaa2a66027d46a4fa6a065d1a276c1d0a9313a33c"
-    sha256 cellar: :any, arm64_golden_gate: "740a8cc11286370ff2b334d63a55ffe9914e802d7349eba6e931ef8552f048df"
-    sha256 cellar: :any, arm64_tahoe:       "b7dd69e9499f6cd0ecd58956761f1ae2cb3519bbca0818688c6a932dfbfa5b4e"
-    sha256 cellar: :any, arm64_sequoia:     "ebe7f61169df7d135c8610af4fff95cfa900da5b18796886df39c44e6eb0f7fa"
-    sha256 cellar: :any, arm64_linux:       "6cdf78315fd03b3bc81f4d51b783ae6bf2dc494abaec54d393cb7da53e2b67d0"
-    sha256 cellar: :any, x86_64_linux:      "b6df3bb421f01dd55dd03d8569bc0ce932be2119764d396656d585ab8585eff0"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "600a03fb14e69332aec892f22e19d51d4cfd5ac80597dac7f5ad5c9a769a8c57"
   end
 
   depends_on "ninja" => :build

@@ -6,12 +6,8 @@ class Officecli < Formula
   license "Apache-2.0"
 
   bottle do
-    manifest_sha256 "471df365fce3267fb3496274a7f92fcf8f581b2a72044cb05f617279ce3587c1"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "f95932efd3edfb1b2ef06191288268fadf6d38cb0f1d9c6256660e35be72f024"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "7f43f9ced48ece1a2d1548fca70024f666ff5790d548366b7edaab8bb0f1a00e"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "b6c9250df21e1a2fae555d31eba50f8c89bb11595429d78d017d13a249602cf5"
-    sha256 cellar: :any,                 arm64_linux:       "de0ec89f3f9f7c1e5d4d2d69972d82ec1b48d74a976ac426514f67c17b9bb768"
-    sha256 cellar: :any,                 x86_64_linux:      "99329c497a017309d61d8685a5d90e6b83329ed2e72b83067d883afc8c37abee"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "8c1f5f609ec0ce756b35d7071dd8eda39d82f25102e80617a11278e359b3dfd6"
   end
 
   depends_on "dotnet@10"

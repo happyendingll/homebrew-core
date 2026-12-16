@@ -8,12 +8,8 @@ class Fzf < Formula
   head "https://github.com/junegunn/fzf.git", branch: "master"
 
   bottle do
-    manifest_sha256 "7743ae94b2f5234576e909c0cc0f7b9a976a3de2817ca73046b5d0d2e298e7ff"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "adcce72e6db2c6f34ae0cb1bdb0e6a9e0c98a00cacc9c392dc6c098f8525e19d"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "adcce72e6db2c6f34ae0cb1bdb0e6a9e0c98a00cacc9c392dc6c098f8525e19d"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "adcce72e6db2c6f34ae0cb1bdb0e6a9e0c98a00cacc9c392dc6c098f8525e19d"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "c765feda3dfeaf7900387cce9bff1fa67f4cf7c33a983fe676917cfc13ac6c8b"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "19cd4ae51c978130fe924916eedaa3a04389bda86b6141df610a028096f48900"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "c7833be6a73f4c05f5b138a10e89f0161a4972f0741050adf9eb1a7a84d726b4"
   end
 
   depends_on "go" => :build

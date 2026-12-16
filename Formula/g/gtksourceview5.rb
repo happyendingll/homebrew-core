@@ -12,12 +12,8 @@ class Gtksourceview5 < Formula
   end
 
   bottle do
-    manifest_sha256 "b68dd1fae4882654a07f55915fdc4f6f5f25b933527f19147c63ef8e216e8351"
-    sha256 arm64_golden_gate: "900b0deda90b07bc66a48f4eab09e282e8530683d6c4c647de899e3b6040d2e1"
-    sha256 arm64_tahoe:       "fbc78894c07aded9acb5ac546c06cf614db97f35d8dadd6a5f122f55efe8f50e"
-    sha256 arm64_sequoia:     "56eac1098d916b7a6ecffdf474f7c6b4467c7f6978a35d47e7222be323303350"
-    sha256 arm64_linux:       "616693873a9f85c94133912adc191ea7192569d380116deef292abe14e3f63df"
-    sha256 x86_64_linux:      "5d6d5e0ca5d0f4d02b340c23465f217177b633b01642c354f2ff192a614c8eb0"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 sequoia: "67a891fbcd37870c39f84626ec05ac3bd70c71b11c0d1e08403187b0ff21fd3f"
   end
 
   depends_on "gobject-introspection" => :build

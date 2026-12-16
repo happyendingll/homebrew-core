@@ -12,12 +12,8 @@ class Hunk < Formula
   end
 
   bottle do
-    manifest_sha256 "89db6446d80c4834fa6f5145c5f1ee76b92214379b1309b2e248b14bdbf61380"
-    sha256 arm64_golden_gate: "0052db833dbbda928f9f42a663bf4bdd2f76a321a74f97e6ff21e4b5b0f6db10"
-    sha256 arm64_tahoe:       "f52902c4679c2382b9bf0d868336bf2761f8afdd4448ff41031ad11641ca369a"
-    sha256 arm64_sequoia:     "177bd3f0d9e677c3c175d6dd8bb6216ae415221c4291e8dd6c7d6dfaa54c5874"
-    sha256 arm64_linux:       "0e33f5b4f4fce53d76eb6827b0d9ea7a0dee6129a0f5c7be4913dab9eba1096d"
-    sha256 x86_64_linux:      "95eb03153f0d38eab894232a8e9eed19e71f85c05fc6d29817c62de76d321fa2"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "63fc74941f83a21d1772806b0677dd9718f5321ecd43be515d61168b6db44cb9"
   end
 
   depends_on "bun" => :build

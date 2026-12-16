@@ -7,12 +7,8 @@ class Vacuum < Formula
   head "https://github.com/daveshanley/vacuum.git", branch: "main"
 
   bottle do
-    manifest_sha256 "7121e29e90074e61079c99a36cad7ae88e450feba49c3b5493ba8a154ba3b9fc"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a2c6124371e56943b0f3ddc01da6bfc7c19c8d049c1750e4f946d83c2aecf1a8"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "8ef857167613c8c507fc6120dd38b1b86bf1ff1e20654b1f9ca3c25b2ac4740f"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "b5d89a6815e90a1e72524d36857e792fb9a07267de3cadb71bf7763dc5027da5"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "9e34c5517882e95e01ea4eafc0ad270a49cad5af53205f9b48ba9c1b20894054"
-    sha256 cellar: :any,                 x86_64_linux:      "e0bee22c9851d5bb516bb6087e25b5c6713cae0b305ac808ffc7c5adc281bedd"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "578df04f35a25ef6da9b2ab4e8c55dd77984027c2e5d6703c3808ef61d249c21"
   end
 
   depends_on "go" => :build

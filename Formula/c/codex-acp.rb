@@ -7,12 +7,8 @@ class CodexAcp < Formula
   head "https://github.com/agentclientprotocol/codex-acp.git", branch: "main"
 
   bottle do
-    manifest_sha256 "b01df70cf047866473db75d93e934863ffcc4fbc844d59492497972830b41878"
-    sha256 cellar: :any, arm64_golden_gate: "b412010882a85fe69fac68e11035d05ed754d9995eb744d24a216642d7af1985"
-    sha256 cellar: :any, arm64_tahoe:       "b412010882a85fe69fac68e11035d05ed754d9995eb744d24a216642d7af1985"
-    sha256 cellar: :any, arm64_sequoia:     "b412010882a85fe69fac68e11035d05ed754d9995eb744d24a216642d7af1985"
-    sha256 cellar: :any, arm64_linux:       "db6363b6571a63e0a3b556afd7ab34e9d5519f9bce6eac5b2a52c5ef297bc763"
-    sha256 cellar: :any, x86_64_linux:      "138c17870c73d85c154a3966fc53895987c93c069461f9d39002b08866a2ada4"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "56b62d7b2de62e5748ce41d75eb963f8e39f5cc6cc6488032a2fb163d33ff82e"
   end
 
   depends_on "node"

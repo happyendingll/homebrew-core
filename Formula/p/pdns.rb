@@ -16,12 +16,8 @@ class Pdns < Formula
   end
 
   bottle do
-    manifest_sha256 "547b2e290bd92276d247b5fb55862a44ba2a40a50c3e953efdfdd51b447f9586"
-    sha256 arm64_golden_gate: "f792eb8daa99fe5323a072e8155fec63b47f3216d8457a94bff320ad9b6b90a8"
-    sha256 arm64_tahoe:       "7575216b6625497d29c6cd175fbf6512659838815996727695d40f5c88872ded"
-    sha256 arm64_sequoia:     "310eea6732e87b0eb78790e109e6bcb1f46d597f0bd7fd15fb5fb3e5e3c61b64"
-    sha256 arm64_linux:       "3697f79181b40bf91ceb0a14c74f9ce7653db81de3ab376928c0d5c9de3ac58a"
-    sha256 x86_64_linux:      "46b85da81956e37dea544b5119f0966a8af1d60f8d8acda30400fbfa5a907fdd"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 sequoia: "bc3258ce73120c55e9c18b2d4fc96b7d9d8fa290a927a4974a826ed48d10076b"
   end
 
   head do

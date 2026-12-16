@@ -13,12 +13,8 @@ class TreeSitter < Formula
   end
 
   bottle do
-    manifest_sha256 "3bc1e068a7d9e22115644597db1aa719ab330ac4de07412e4f0ef58d1ab8622c"
-    sha256 cellar: :any, arm64_golden_gate: "e2c2e4bd16eb8f8be1ccc72d64f7ef94b612d8d3ad0fca0df506dc491573abbe"
-    sha256 cellar: :any, arm64_tahoe:       "7240c6508d26eedb8b97131fb6e87cb0fe33fb5892ef75b718ea7282043e2fc9"
-    sha256 cellar: :any, arm64_sequoia:     "a1691cdc176aa1f0eb6bd492881f28ea2975542688f74d3324ac25a7d5c09612"
-    sha256 cellar: :any, arm64_linux:       "efa6e6e43dea066b9b9d7faa08f15098125f6d56e09c8fabb6ebd8d619f507a9"
-    sha256 cellar: :any, x86_64_linux:      "84549014840c971fc490e95dc5cb80fb308c16f183f648e3b1ad67954ec9cd02"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "5a67e3d964a69c0b5fe28f5316318ce1e7248156bbf3c9883b141e20bb6531b9"
   end
 
   deny_network_access!

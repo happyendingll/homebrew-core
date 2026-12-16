@@ -13,12 +13,8 @@ class Keploy < Formula
   end
 
   bottle do
-    manifest_sha256 "b39fae67eddd18ae4b4b64c332c05e72c352f81bc25effdfa44a336ac8daf362"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "ac3babdab02e0f6a401a077fd1b9602d4d01ee6b708f9d01d62b52d293f31c4e"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "ac3babdab02e0f6a401a077fd1b9602d4d01ee6b708f9d01d62b52d293f31c4e"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "ac3babdab02e0f6a401a077fd1b9602d4d01ee6b708f9d01d62b52d293f31c4e"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "65aaf9bd4de7f10b41b3ade31efa6e61adede78a0b30a2e6feb91bb917d367b3"
-    sha256 cellar: :any,                 x86_64_linux:      "80e0457c6a4ad08b406d61e5c81fcc04f4272ceca05425d5d12099295f99567f"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "e8765b000e5c81f58a2585cc78cc930d797f5900712b1f2b333d8b816c0447cf"
   end
 
   depends_on "go" => :build

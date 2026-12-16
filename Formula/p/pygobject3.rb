@@ -7,12 +7,8 @@ class Pygobject3 < Formula
   compatibility_version 1
 
   bottle do
-    manifest_sha256 "c2883af17f3f728b60a07a9ad3028c7128c80a066677b4fb4ac9ee371e711e16"
-    sha256 cellar: :any, arm64_golden_gate: "12d3b1efb7090d325430ec0341736a48fdb2a76ff951c8ae60ebfe3abc0f3a28"
-    sha256 cellar: :any, arm64_tahoe:       "45a03098e57cebe4fd25c1a2622611615d3324d7dd9b4b78c0a9e735667d1524"
-    sha256 cellar: :any, arm64_sequoia:     "a6a85fd988942a73ab8faf0915f07270604f14768f5c55bf3133f35beffbc165"
-    sha256 cellar: :any, arm64_linux:       "b09d000c69c070d22afbf60188454421a49f0ce3ff27dc9f9844f9bfff498f2b"
-    sha256 cellar: :any, x86_64_linux:      "8de1518734b91afb8c5c616832913a6d53908d84cff3e8b6a14565af2bf9c7ca"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "7ede8b21c821b1b26db0bca93aa4ad0e529d7df6ba5e0700ae4d5df4df82426d"
   end
 
   depends_on "meson" => :build

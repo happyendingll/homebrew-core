@@ -8,12 +8,8 @@ class Pipdeptree < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "b65002a2bd58257eba00199f902e197ce3591a3a4577b7d95f8673ec05cb0b04"
-    sha256 cellar: :any, arm64_golden_gate: "00d73ab5d452634c92656380b421d2e701a77e29c48496226de268924116a5ba"
-    sha256 cellar: :any, arm64_tahoe:       "f6d6bd9201188f47245481cc6b22a24b6842044590a189471eae06d18cc4784b"
-    sha256 cellar: :any, arm64_sequoia:     "2cc8f2263555e2b6f03710559a5a7e106460eb8eec3771dad97b93b1e0724f04"
-    sha256 cellar: :any, arm64_linux:       "10724725d5cf50557ed133e533557036959728bd8d158c18881c119347d161c1"
-    sha256 cellar: :any, x86_64_linux:      "e46603bb79bc7aee305120bf1759c4690ba3409fa9e7376f6bb25f05c1f2cb00"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "77ac29c9ff026da02df46cf5245df0afe593c4bdfedf9278d63425f14b4fbd78"
   end
 
   depends_on "meson" => :build

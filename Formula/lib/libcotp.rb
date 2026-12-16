@@ -7,12 +7,8 @@ class Libcotp < Formula
   head "https://github.com/paolostivanin/libcotp.git", branch: "master"
 
   bottle do
-    manifest_sha256 "bc0bddbf7eded887716de919c2bda01385e164990dfd2bf624968d5849c2e9bb"
-    sha256 cellar: :any, arm64_golden_gate: "28dc9b5390ac00148cfdffc55750dbd449cbcc78479b5f28ebfe334844a89d4c"
-    sha256 cellar: :any, arm64_tahoe:       "9d6e43e0ba19f2a2381fd23b6a14cd8a4e31213d8e2c6d851699706fea94a70b"
-    sha256 cellar: :any, arm64_sequoia:     "13fd4fb9055a41d7b5a3abeada1562166b6e6ffcf875069e0d6a289f8400c328"
-    sha256 cellar: :any, arm64_linux:       "1ceb3af2d06ef5226accabd35806fc685031152d69216bc20629dfcdfee1f606"
-    sha256 cellar: :any, x86_64_linux:      "280bace85fa38ba958888ff63e76e958b6ef9345244031413d1510ed504969bd"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "0bb831af41fce71664803651f69806a11c72843247c4d2ff42f13cabf694314f"
   end
 
   depends_on "cmake" => :build

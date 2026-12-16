@@ -15,12 +15,8 @@ class Pixi < Formula
   end
 
   bottle do
-    manifest_sha256 "e994aff86cfc2c2fceba0d1bb8d405fbc7a358750e4c5efb8c8234902706dd71"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "08760f250e2fb2bca0e51999a84a0faa736f33f37f49df1d0d495f484e06d197"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "38e2bc5dd082e36fedc9beec7b8f592a4954653e43699661f1af5f706781afdf"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "e47772a1de8170ad28649dfb1243b9c92771fc23cac5037a21e5aebb280cef19"
-    sha256 cellar: :any,                 arm64_linux:       "50ae7d0a56da9dfe19765de000468448d101883bbaca6d2f70f6bf6a6275aab6"
-    sha256 cellar: :any,                 x86_64_linux:      "4fddbc0545a3dccd211eb83d67906fdcfe7597ac78f1f1030073b008000f99ff"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "e06ec1de80f423d3208a73ecca217909ab9e2764fb552ec928d14b18a210c296"
   end
 
   depends_on "cmake" => :build

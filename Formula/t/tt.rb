@@ -14,12 +14,8 @@ class Tt < Formula
   end
 
   bottle do
-    manifest_sha256 "fdf0dc0a80b5d4c348ff60aa1d20dd6f5f19ab36cd15d7d29e0d3ec38985b1a4"
-    sha256 cellar: :any, arm64_golden_gate: "9694f67967680ecebea4000714480e10475a3054d37493c4d8a81354d36c326a"
-    sha256 cellar: :any, arm64_tahoe:       "bfc268d707eeae7e744409fc0bfdfdf65b70789ff87bde2fca9c04f01f03223a"
-    sha256 cellar: :any, arm64_sequoia:     "6b5b38605df471764581df34a1ccdbb1aea7e2aa69375606d4736a7d04c3dfcc"
-    sha256 cellar: :any, arm64_linux:       "fad548c6da74858fd3d07dda709801bbfedd2ba848245d707598caf00d67091b"
-    sha256 cellar: :any, x86_64_linux:      "99e751d523efde9ca9517ab93ee71a83fb7baf9791cc51b2ea872856cf50c0b1"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "a9b316e8f4eee6ae9b0b93a6d8e6cafcdb7490af579fc40f8bba2de956d4c87d"
   end
 
   depends_on "go" => :build

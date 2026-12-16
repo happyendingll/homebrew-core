@@ -14,12 +14,8 @@ class Wxwidgets < Formula
   end
 
   bottle do
-    manifest_sha256 "0b8f8d48ea0f9fd597ea75c271b4c1e1fc7083d59fbc041c5cabdbd57a720fe8"
-    sha256 cellar: :any, arm64_golden_gate: "837c92c94e565ff96b322b60eec40ce74690aff38da18f3dae095f49f45f3db5"
-    sha256 cellar: :any, arm64_tahoe:       "e78734afee36f716624c656930e2ea48427c55709c406e29b25cb0aca0d27945"
-    sha256 cellar: :any, arm64_sequoia:     "bb32f3bc9b44c293cf550699f747af012d26f8a5e14c2ef6101cd798d9ce8779"
-    sha256 cellar: :any, arm64_linux:       "c0c826deb91ad0405adfbdd3bd0bc543568d2f93de6f4b2d97760bb185639d20"
-    sha256 cellar: :any, x86_64_linux:      "f4ec178b71fd2ac6d4a7c2698467a80fc7c57e195884152ce60b3e1a44eeba2e"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "58cea7327adb3b3b037be767f63f284f61d0055669f6e11ee88bedf85aeb49fb"
   end
 
   depends_on "pkgconf" => :build

@@ -14,12 +14,8 @@ class Atari800 < Formula
   end
 
   bottle do
-    manifest_sha256 "01ce63af4360194863a34c3c57534ad78e61dd7e14524d38c2da4a52b4b31967"
-    sha256 cellar: :any, arm64_golden_gate: "9378f75ab5e58b3b09c395f6676d93caa40d39400758c2478b483c36af2cb769"
-    sha256 cellar: :any, arm64_tahoe:       "862041c8d8993970b4ba348d5a41189f452faf3a9b9c60d35541a669a7b6947a"
-    sha256 cellar: :any, arm64_sequoia:     "bfad143f74dbfd6d8c7803ec06685631e65d06c560596403907d3a1c905e18ce"
-    sha256 cellar: :any, arm64_linux:       "0a1bf8ada340e85540bb4d19aa7aa87366c71683c6dcce0d387056f5e42c2d64"
-    sha256 cellar: :any, x86_64_linux:      "12d79c4eaa659510e43b18b080f5d915e8005f60a1685d89640e42cc15ed7e4b"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "0babf1d3ccf5c935c00e7dd8dc6d643c2866941fa533cdbd927cfb7dfcc164f7"
   end
 
   head do

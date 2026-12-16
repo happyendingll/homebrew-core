@@ -11,12 +11,8 @@ class Byobu < Formula
   end
 
   bottle do
-    manifest_sha256 "c977e34e31c2b14b815b7bc413038d156c7c91827f21431fb593d050c08c85f0"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "743faaeee27d01f9a1136e7a849bd70fbd4eac11f3cd870e4b4c580eba98956b"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "743faaeee27d01f9a1136e7a849bd70fbd4eac11f3cd870e4b4c580eba98956b"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "743faaeee27d01f9a1136e7a849bd70fbd4eac11f3cd870e4b4c580eba98956b"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "3bcb38afad29aa27afbee6c307c28a2107aad16cf6c6e862de4f6e3cbd342275"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "3bcb38afad29aa27afbee6c307c28a2107aad16cf6c6e862de4f6e3cbd342275"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "5bf317d86a9efa4b2a9d864b9f669e60dac4871bcf0008d56d667601d76dec8c"
   end
 
   depends_on "autoconf" => :build

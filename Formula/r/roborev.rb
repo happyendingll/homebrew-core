@@ -6,12 +6,8 @@ class Roborev < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "19afa7ef74cd7956c5d2647060d2d2c7a943056efed7e6b680bffb5f67fa13a7"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "068c1e80a3b5b3dcf8966cc444fac13110c9df1e3411c19e83b31d23c3f2e520"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "24b2490c1c13edfde495780c786fa1dc75dc1285fa52063bfbe55b07cbf980cc"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "d0b93f75bd7d199907315606122dd2e99790f9e38a74f24d9b658c1ee6d74ad0"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "627053a32392164c5821c20add6cd05cdf99e48961c2f239c16d2b1f8be70225"
-    sha256 cellar: :any,                 x86_64_linux:      "2ea4c688d754894a9350fd0c7bd78fffee5c1d885a2df2b79285ae0a17b1a7a9"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "726b0a1c471c8259e9e2629c8912bffc6b9ac3af4f4bbe1946227b2e6cf367e5"
   end
 
   depends_on "go" => :build

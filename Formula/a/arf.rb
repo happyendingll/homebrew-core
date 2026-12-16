@@ -6,12 +6,8 @@ class Arf < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "a0b73d568edb92fdb7917cd9b81a0caa38b0e1f99fc71fff96c57d4d6c9f7454"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "ec7db217efa00f71a6c3446fb63602c2b1d6f2852b99c5d28e4f161c8ba486e2"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "cd049671a876fbb6a3f80c6f2f4389513e8610bf5809541be3eaaf24933f6b95"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "38ac41a135d7cb6a679e6213e2a444af327214be9ca6ed5cd0cfd8eaf6b89f47"
-    sha256 cellar: :any,                 arm64_linux:       "a295b9f2b8c70591a0d22c7862b5e4c07a24423b9b8a0bb6a56fe17f8319aa76"
-    sha256 cellar: :any,                 x86_64_linux:      "1025d1b40d36b8aa5f0d4c0d042bf3760e88f67d6dafcd7810e84c88efeb6309"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "86d6818f1693ccfe9bcd39fbe48a511562fe92985ed420368b16f6a84bd16583"
   end
 
   depends_on "rust" => :build

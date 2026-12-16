@@ -20,12 +20,8 @@ class Codec2 < Formula
   end
 
   bottle do
-    manifest_sha256 "c1fbe20af379fc4fdd5c484704e356e2689208c6bbba4c5be8a6cde5d76c83cb"
-    sha256 cellar: :any, arm64_golden_gate: "f739fdf54c7f1a3adf7a4623599accb87ed194b988731be44075c986ab946f48"
-    sha256 cellar: :any, arm64_tahoe:       "4a74efedadacfa5c9c0f7d2ae4f577e5ecf7862bb3bfe4ba4c8457c9cdcfcd1c"
-    sha256 cellar: :any, arm64_sequoia:     "037c356b1e854a635677179604b842167065aae86e8a68be5a82193f30562834"
-    sha256 cellar: :any, arm64_linux:       "f4c9d1f195db4a2fdec9f1c9612dbb648a13f08541b31f2fd5a99a60bce54fe7"
-    sha256 cellar: :any, x86_64_linux:      "18634a9dc84adb208b3d45a70b4ea080bd654acfb7db94a3c3822c05ff93c32a"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "4e94d548840cb59b2215d5c200e825b4000936c1206052554f79969e821cd68a"
   end
 
   depends_on "cmake" => :build

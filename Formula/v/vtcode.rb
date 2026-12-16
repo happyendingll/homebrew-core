@@ -11,12 +11,8 @@ class Vtcode < Formula
   end
 
   bottle do
-    manifest_sha256 "df052e51a96aacc74d5117e48421d39c2bb6e8610be8177cf070bc4380ea6fc0"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "78dd5d6b43e3797cc795cb68bf8960e64e8794c8c7c50f0baedc85cbcb1c9f7a"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "82f8ef34e6382dc5ca152961e7299012322113b66ff01a1a7a15f43716a5f794"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "188b0e07f6c8f43f4d4a3255936553dddb5e5c3c00ac9d2e599b636101ed9851"
-    sha256 cellar: :any,                 arm64_linux:       "c7ba5cd48d1d30239cfa72da22c63012958c6a418deff1dc78d192543cdc4e40"
-    sha256 cellar: :any,                 x86_64_linux:      "735c95f9cd8b0be9f0ca2384c2ab48446041ed40bccab67a365f54d480c17498"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "7b0aea3fdde59df3efa7347ce566484235e5dca4712e28e721b14d5284b42e19"
   end
 
   depends_on "pkgconf" => :build

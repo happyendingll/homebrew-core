@@ -7,12 +7,8 @@ class Gecode < Formula
   compatibility_version 6
 
   bottle do
-    manifest_sha256 "be32941cace852638ae9f0436a4f0bef6cca61170ac8bd0328b659f5f467ca11"
-    sha256 cellar: :any, arm64_golden_gate: "318027f302425ef5803614f65b67627f47494bd7a8f252a6a0a64512d90525d2"
-    sha256 cellar: :any, arm64_tahoe:       "24095b491705ede3e0ee741109d4e57dc4c53d8d89a4d5b7642798d2498709f0"
-    sha256 cellar: :any, arm64_sequoia:     "936615177e5c6bc3c3a37010e60b35cc28bb8d4a357ac16e60eff9bfff0fb448"
-    sha256 cellar: :any, arm64_linux:       "b77adeac61254ed086b085d86a692ba7c92dc6fd05d9faf31f403fa636cf7fcd"
-    sha256 cellar: :any, x86_64_linux:      "8bfb1edd8cd1ee730d74b1a3eb958b0238a594a88e8b68b84da861968619457e"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "b96a8a96a9f4de813b99f70504084840ae7e392b4a568b7f76b0c663a2c0fcde"
   end
 
   depends_on "cmake" => :build

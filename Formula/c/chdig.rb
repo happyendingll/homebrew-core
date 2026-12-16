@@ -7,12 +7,8 @@ class Chdig < Formula
   head "https://github.com/azat/chdig.git", branch: "main"
 
   bottle do
-    manifest_sha256 "03958992681b690e2ebd584857c9036ab3a2a5f73413555e856995470bf863cb"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "43553b135fb9e79c461aa974f5c013de4005fec34bec719545ccd44e986f94fb"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "ac80f1f265060da70fe919b96627019ff7c6ef27b5656b26aab25a8a4668362a"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "15e8f38d573a2d6bcf31930f030ef783c3331aa83f820beb29966fd48e4ba2c3"
-    sha256 cellar: :any,                 arm64_linux:       "49d0f8f5bdf6da2db85297b59636009204046e5220ac16151abf71f02994be6a"
-    sha256 cellar: :any,                 x86_64_linux:      "8002895bba858ea8be3c85803ca65b73dac08ba4c84ac855d523e058666f31a8"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "af59b073c0ea440112510e545f864fbca9c1f6387c355e4750a2c477591af91f"
   end
 
   depends_on "rust" => :build

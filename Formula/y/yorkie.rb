@@ -12,12 +12,8 @@ class Yorkie < Formula
   end
 
   bottle do
-    manifest_sha256 "77a791cf993813c4a550d423fc528631a5fa4d9b7be6f655b5498a0ebe231f25"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "ff6ad127298bd4c269e602f42416914b45e16068b33af58982f289117bdbf982"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "188a9f162d9427a7bbbe73babe055a93f5c1e27d68a9d1ac52f4c4be5b7f2072"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "211d969286af689894719aab2669949be18098d5ebc6a698518ed27779db8ae2"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "c91ffcec1629602a0640b4327301f7f8d8a544a32301131deac43eec34ede877"
-    sha256 cellar: :any,                 x86_64_linux:      "97600bbc29bc8a3180a21c95569acae3adf00ebe78a1591d5857b025cbba8945"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "bcd44173e87efe0ee4dd148d76332830a9ca8cfaf6d6eb0c1e5658c86dd769f1"
   end
 
   depends_on "go" => :build

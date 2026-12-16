@@ -7,12 +7,8 @@ class Kool < Formula
   head "https://github.com/kool-dev/kool.git", branch: "main"
 
   bottle do
-    manifest_sha256 "b5d11c3595c7f3ccd2df932e69b0c44729ef0f7e400e17f2c5c0e683ba7ab55a"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "8e5664513c325726a9a901a467c200bf833a7d9e7a3fe7c97c338f5cd9c9545f"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "8e5664513c325726a9a901a467c200bf833a7d9e7a3fe7c97c338f5cd9c9545f"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "8e5664513c325726a9a901a467c200bf833a7d9e7a3fe7c97c338f5cd9c9545f"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "1ddf382e342ad40b76dcbe22c9192e8f706e3c5dda57f1864f2282c06093ffe8"
-    sha256 cellar: :any,                 x86_64_linux:      "de889d2da0fda4bba05663e70a31f28f4e39c9ae05f9e4718f2c4e0524dc4f12"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "cdccfb5e2180f1ef76a44aaef3a186edac4fad9c692dd5b159e89114d2673211"
   end
 
   depends_on "go" => :build

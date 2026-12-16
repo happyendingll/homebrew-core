@@ -12,12 +12,8 @@ class Telegraf < Formula
   end
 
   bottle do
-    manifest_sha256 "9b78e49e161d776b985d74dada250ad2e88d2eea16cae6d1546fc124a22d80fb"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "141b787794509f3869419a0aec8ce2890e6c64ae9aad81c852a4eeb5c018786f"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "509e50b9d094384b9c174f05e7c72cfdf1f4d649a1c315e19a787bec29bb7752"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "6ab5a9f17e64a1b07a7ad98020c2a457e5223f28de08d408fcd4b93962a2dd5f"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "a2e03213dfece3d81ed0314a037ef9f77e71e6ce412651e0051400e0503594d1"
-    sha256 cellar: :any,                 x86_64_linux:      "49fbd31233020e5e1646a313d4734f5d3436f3b31e9302551d4ea9641d27a963"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "f39cc4e9408ac890dfbd97c769ca466281a0846d121bf86c5ddcfe27c58aadac"
   end
 
   depends_on "go" => :build

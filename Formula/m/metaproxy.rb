@@ -13,12 +13,8 @@ class Metaproxy < Formula
   end
 
   bottle do
-    manifest_sha256 "6a6d300eded8b0c868280a60bd382e4b98980340852f36d9459f55faa9336e20"
-    sha256 cellar: :any, arm64_golden_gate: "451d70d0004ff35e4308dd9eeb2f948338bb47315676100382477b62a7309c23"
-    sha256 cellar: :any, arm64_tahoe:       "1dde3b7f8dbb572682d1ad358edd8cd0e86443568a6fa2a9507eea87eec1ebe3"
-    sha256 cellar: :any, arm64_sequoia:     "ee9236c1a3059dcbb60f17a6db94d2747cb99774843eb9bbd602db9c33a8cef6"
-    sha256 cellar: :any, arm64_linux:       "53658923650b5aed7bcd1324005cd284b9479de5a8fbb4e84175daf888458f78"
-    sha256 cellar: :any, x86_64_linux:      "cd30a50002bc1da22179e490deeaff1a73d280b7d70609ac45b6410910a794da"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "3d5843a3999cdf1409038fdfcf642133da4b40a858c6b88c8642d96f2e2059d2"
   end
 
   depends_on "pkgconf" => :build

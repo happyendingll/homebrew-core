@@ -6,12 +6,8 @@ class BehaviortreeCpp < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "6f07f613ed9add1491eb2f8f2d289f77ffadf3e9b8808226e59beafc3c36b7c6"
-    sha256 cellar: :any, arm64_golden_gate: "428cfb3c780a8f07953d1abd9ebd72bb7565fa755bf68164d2bd59d4489e6e18"
-    sha256 cellar: :any, arm64_tahoe:       "a023b4d7dd9320a08c1f7d44123eb6904b1a2ef75003f598b25fa96da442b1ec"
-    sha256 cellar: :any, arm64_sequoia:     "758ab754928307d96462c83dba576a3a4b026b5277b478a8d4c8cea15753aeab"
-    sha256 cellar: :any, arm64_linux:       "2c537004db382f73924d7c995bb596dd9acd529a359442e3ea9c94ce0cdb4992"
-    sha256 cellar: :any, x86_64_linux:      "29302930e474e813ea39198a0b252c1d092b2115d0c82dec5cffc7e1dce9a5c2"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "0883a2b3f4640c8a5febbcb91feffdd0950d90dda54c39f36a46e11b7dfdc2cd"
   end
 
   depends_on "cmake" => :build

@@ -12,12 +12,8 @@ class Yazpp < Formula
   end
 
   bottle do
-    manifest_sha256 "4b5bd74ee2e6ef2260a88a492e9c81e1ff2b8d75707dcbcd2ba0691177a7bccd"
-    sha256 cellar: :any, arm64_golden_gate: "45ccbcbb31e69bc360bb1f4c0c78d70b278cc8a60d63028008953f18329618b2"
-    sha256 cellar: :any, arm64_tahoe:       "6c66d9eae4548456c8ada790055c5f2004574ca733e6d7fd9704199eb19d8f65"
-    sha256 cellar: :any, arm64_sequoia:     "85d1f4a59ae743eb71028660db2c0977d04fc356c21539b401a6ba7670831799"
-    sha256 cellar: :any, arm64_linux:       "c1da1666e250f06d42a3d2976b922cbefa953ba2c254dbcfb4ba5bb404406113"
-    sha256 cellar: :any, x86_64_linux:      "1f5b554506da35af9258e7ca36637e0bc5b204f24654bf489a81a4a890d67593"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "a413a7924d8238aed76b61ff4fdaf610d72b21b3ed1fa2ca5206f0779e43f573"
   end
 
   depends_on "pkgconf" => :build

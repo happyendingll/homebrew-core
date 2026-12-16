@@ -12,12 +12,8 @@ class Esphome < Formula
   no_autobump! because: "macOS resources cannot be updated on linux CI"
 
   bottle do
-    manifest_sha256 "6aeb94371d65444fb1a35cbf32c140f2416aa4c9d3646b355e951968250692a4"
-    sha256 cellar: :any, arm64_golden_gate: "637f10fda00a10ac26c9089901be02f346576f5d2e41a728a96037e4e620f21c"
-    sha256 cellar: :any, arm64_tahoe:       "d878338d1077837a367e1142f7b16321184ddfe169ed444c0bcdc8e9374d0f3d"
-    sha256 cellar: :any, arm64_sequoia:     "6040943c95f64971d42f8f27e351c689c865432e4290b37ab03c61c0ae9ff8b6"
-    sha256 cellar: :any, arm64_linux:       "edaf69fc735d0890842d45f265212a59bbc1889a8c69611d9503a1b64514df48"
-    sha256 cellar: :any, x86_64_linux:      "4d14b92136e5a6666958d5e94808d5009b89f663e278b0fbe78a7a5548fa0fe9"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "5d97400de3d7270bf1771c3a4d1560bca7d0ddfd2c02eedd7671374fdb7739e7"
   end
 
   depends_on "cmake" => :build

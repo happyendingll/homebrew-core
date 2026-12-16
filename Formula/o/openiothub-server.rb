@@ -8,12 +8,8 @@ class OpeniothubServer < Formula
   head "https://github.com/OpenIoTHub/server-go.git", branch: "master"
 
   bottle do
-    manifest_sha256 "d452b3038a4a1267a2ce6f75fb217d7ef1196d1de62a9388a29cf70e795b0941"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "cf660a48acd90613c6af0f35e50492b7ba12ec845fefcea907288363524a814e"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "cf660a48acd90613c6af0f35e50492b7ba12ec845fefcea907288363524a814e"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "cf660a48acd90613c6af0f35e50492b7ba12ec845fefcea907288363524a814e"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "2e8a537a42403b7235b925104951e284ee3ea63056d660bc5ba6c0e4c2f07353"
-    sha256 cellar: :any,                 x86_64_linux:      "404eb429fd432e654a9061b4dad1a1ae20487551b2f8cf7649a793d95ecce5a0"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "6c3e0d82bc7906431a4e5405abf7925e9ddcf8f4b08471231e3873bb0f0a8acb"
   end
 
   depends_on "go" => :build

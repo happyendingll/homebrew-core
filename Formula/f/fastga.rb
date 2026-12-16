@@ -7,12 +7,8 @@ class Fastga < Formula
   head "https://github.com/thegenemyers/FASTGA.git", branch: "main"
 
   bottle do
-    manifest_sha256 "90cd345eb922508a3df93626ca2382ec101e6008685465b3ac0e4a8bfd232588"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "177877f3ed9df790192df3e5dae03417d061cb7a32786fc34fc3c096bc9ed640"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "0ae5f59a5c720e29ac44b586975e91fa99b3d41777753c6cb21243958e7d7db4"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "fdfd0efab9ef32081bc91f33a78ced0385f4a2f497c36c3450260f8c37534959"
-    sha256 cellar: :any,                 arm64_linux:       "18c3a2c46c52bc28d6738a642306fb41e2f269ace20a0413c9a05d82760ad20c"
-    sha256 cellar: :any,                 x86_64_linux:      "9e7c9dfbce4ba7fb07aa47c65ba4ff7f3b80307533fa2ea426be73e59b4262ad"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "624f2797d2437bee4a3482d720e8c2df889b0d02eecd4984a2852ef984a78f03"
   end
 
   on_linux do

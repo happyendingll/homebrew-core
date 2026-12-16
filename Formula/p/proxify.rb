@@ -7,12 +7,8 @@ class Proxify < Formula
   head "https://github.com/projectdiscovery/proxify.git", branch: "main"
 
   bottle do
-    manifest_sha256 "d48f4af605ffaa4c23488d09b811b5c26ef38b8b9ab7e217982165ade67a1ab1"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "b6b32868fba7013c36b10e9065c54d221abf2e2b9df40e6de9a7f2bc1fafa2a5"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "11011ec092bb9e90bc5890993a28e058e4bdac43e005305d5fb61b0cdbe3b522"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "211557e5983695d9992401c16beb05202f56bd59bdc486f1bc97fd152666dd72"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "a63dfcfa5fcf9a8061c1b2d62ec04b7112b9aa57a601e77b70266e6accc60756"
-    sha256 cellar: :any,                 x86_64_linux:      "fa771b68c39187e969ba3219a384b7357c62aa6deb2fcdff5bce7e53b1985eea"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "334388ca6043a81efb4517143e5c709813846f9b0d016ed5aaddbc6358aa8e7c"
   end
 
   depends_on "go" => :build

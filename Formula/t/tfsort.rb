@@ -7,12 +7,8 @@ class Tfsort < Formula
   head "https://github.com/AlexNabokikh/tfsort.git", branch: "master"
 
   bottle do
-    manifest_sha256 "8996d7d62a3b2bad54c6185ee07de32c1fd7f9d6f57459d472d79ce4af3d23b9"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "2c004e6ef57abac694653a370c278a598596d7d982b8bdb6ee6097c36df1117f"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "2c004e6ef57abac694653a370c278a598596d7d982b8bdb6ee6097c36df1117f"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "2c004e6ef57abac694653a370c278a598596d7d982b8bdb6ee6097c36df1117f"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "c9c73d21967a6ebe303412b0303ee63ea8937d2fbef2f882509a2e020121892c"
-    sha256 cellar: :any,                 x86_64_linux:      "1303e7db85cd681596d7f4b56d82ca0e5c64c3a1ab7308857eac7e8b93c4b9e7"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "0f0d0345c8c866a82c3878aa9595033767fd9a19aeef23791640000ec48373c0"
   end
 
   depends_on "go" => :build

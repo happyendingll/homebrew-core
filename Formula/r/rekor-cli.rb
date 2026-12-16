@@ -11,12 +11,8 @@ class RekorCli < Formula
   end
 
   bottle do
-    manifest_sha256 "4e9f79e8d9d0bb4a8475ef59b33968e3f8def96a73edfaec9bf781ee78d2ace6"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "86e3656bd870324e9aa2a360f89be0f1a30735cc3438edad4458c8444d7574fd"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "497c19572aa46dc336c016677ddc03a7a8e672112e92eb8fce80a34e08dabd93"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "9a6eb29328e6e3fa97f07b3513ff5664fbcf67e42b4578007dd5c5a1a98a9769"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "21d3532ce87f37d8cb6cf0ab2f941348e1b7c5cfad3cdcf9c5a2648554b8f824"
-    sha256 cellar: :any,                 x86_64_linux:      "5a945b55f11092f681866b71e12f8512ad436abf47b4ea8787987168d864ca05"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "ea8f6d0f46df0f712194a527b787b797eec5b367f5439e96f853065bda6123f7"
   end
 
   depends_on "go" => :build

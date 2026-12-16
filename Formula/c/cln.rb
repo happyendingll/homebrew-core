@@ -12,12 +12,8 @@ class Cln < Formula
   end
 
   bottle do
-    manifest_sha256 "d76398d3ffe18470bcc5358aa0a4437a989552bb5183f828b1ae062e378e9d82"
-    sha256 cellar: :any, arm64_golden_gate: "4a67fb0d90e133294b177e29d69d88e9a4971112368d20d4a497cdf8ca5d35ba"
-    sha256 cellar: :any, arm64_tahoe:       "db4e6105c5db38138861c3e34767091f609e70c1e4dfbd1fe03d5e769982a9e4"
-    sha256 cellar: :any, arm64_sequoia:     "adc120cb87b24b8e61988b8da4cf8a2338a60590241401866a6e1a4304b7bdf6"
-    sha256 cellar: :any, arm64_linux:       "fc1807e047034051629db6fe045f6966925eb50322400ec238a8497e4dbc1596"
-    sha256 cellar: :any, x86_64_linux:      "341557817adedbe227d22e4821630d7db980fff4c38f7256733074a150126a47"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "658e85f46eb28ed505c8ca6b3082a980667251ee5ea786fc671a91fc2033b415"
   end
 
   head do
