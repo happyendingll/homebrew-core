@@ -1,8 +1,8 @@
 class Libomp < Formula
   desc "LLVM's OpenMP runtime library"
   homepage "https://openmp.llvm.org/"
-  url "https://github.com/llvm/llvm-project/releases/download/llvmorg-23.1.7/llvm-project-23.1.7.src.tar.xz"
-  sha256 "dad1251bcc0b96000c6dc68097b571b7de9794cb77c30c0adbd35d297de6923c"
+  url "https://github.com/llvm/llvm-project/releases/download/llvmorg-23.1.8/llvm-project-23.1.8.src.tar.xz"
+  sha256 "3c29e3e3f31b01df916fabbbf3590bb1901e6e88f96daa1891f9722a33916433"
   license "MIT"
   compatibility_version 1
 
@@ -12,8 +12,12 @@ class Libomp < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any, sequoia: "4abb283248b44c19e30b8c2ffdbe0da092bf6c2c11d2d3114bac3ff826f72554"
+    manifest_sha256 "c0174550c32e23e981229849eb428131f1c50f9f051f7e831679a80ec8d60d60"
+    sha256 cellar: :any, arm64_golden_gate: "81c2c3fbb09bbf5cebea7b86959f2629f1b50744311509c333323bc1720c6ac2"
+    sha256 cellar: :any, arm64_tahoe:       "211399390bff43a0e62f556f4d08bfea51662340f1474d0afc707d187d09e39f"
+    sha256 cellar: :any, arm64_sequoia:     "f0d34883385b7aeefce47d23b3cc61783a66ea8ef8a3dcc5ee278381d082e982"
+    sha256 cellar: :any, arm64_linux:       "d53946e3ba2de6cd2acdea4895110e49449124e944dbe75e30a920fc1a799932"
+    sha256 cellar: :any, x86_64_linux:      "0f9aa326552b00c94532e0384d0e30d7381bc55cb51706d6e14533f858b0f041"
   end
 
   # Ref: https://github.com/Homebrew/homebrew-core/issues/112107

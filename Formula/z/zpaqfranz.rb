@@ -1,8 +1,8 @@
 class Zpaqfranz < Formula
   desc "Deduplicating command-line archiver and backup tool"
   homepage "https://github.com/fcorbelli/zpaqfranz"
-  url "https://github.com/fcorbelli/zpaqfranz/archive/refs/tags/66.4.tar.gz"
-  sha256 "9cf877e143779de0d64f086df76c55526024f832c263d43df6d5ab43b4761b5d"
+  url "https://github.com/fcorbelli/zpaqfranz/archive/refs/tags/66.5.tar.gz"
+  sha256 "1385da8e46193fea697b77c02259517389237c5a4c3336821f095675a20b85ae"
   license all_of: [:public_domain, "MIT", "Zlib", "Unlicense", "BSD-2-Clause", "Apache-2.0"]
   head "https://github.com/fcorbelli/zpaqfranz.git", branch: "main"
 
@@ -14,8 +14,12 @@ class Zpaqfranz < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 sequoia: "ce1bb1b9dc939d0b2ec3f1ae8fc6e46f8f6f8c4a22e1fb03cc3504295a30aafb"
+    manifest_sha256 "eadb8a171c12ede0ca7ddda31835637532a11de3a48fe255340654d189900a62"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "f07996919d48d4e9e4562cf50f72ba136664bc1fa57ff1e4acd26b3ec8181fe9"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "186e12ff275ca57e463d71422d4915ba9ba1df3f2eacccba1a3a7a1d83adf1fa"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "78a40b6ed45e26abbaae7480b8b92196b4c8d2428e2b7c0bf5eeda69692cc971"
+    sha256 cellar: :any,                 arm64_linux:       "f56336295d6f4affeb0885a47a9e9160a187d5d705cf8ce7324761a42e7a5978"
+    sha256 cellar: :any,                 x86_64_linux:      "9ca38d205ca45357a1e73b11e04954b92eaa070a491c2930ed11db1f8deea90b"
   end
 
   deny_network_access!

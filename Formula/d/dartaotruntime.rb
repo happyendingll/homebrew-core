@@ -2,8 +2,8 @@ class Dartaotruntime < Formula
   desc "Command-line tool for running AOT-compiled snapshots of Dart code"
   homepage "https://dart.dev/tools/dartaotruntime"
   url "https://github.com/dart-lang/sdk.git",
-      tag:      "3.14.3",
-      revision: "a1c36d80a694895d4174b7229251261d7d524d2d"
+      tag:      "3.14.4",
+      revision: "d3a238dfe09ec01d7a421364e6bca21e8d677ad3"
   license "BSD-3-Clause"
   compatibility_version 4
 
@@ -12,8 +12,12 @@ class Dartaotruntime < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any_skip_relocation, sequoia: "88a0d8ce4d2d843954ef03d18294f9397cbd6cd8475d94612cd3213714003064"
+    manifest_sha256 "867ef4add8761b1d3eb0e99fedd0142b0607b8b5564c99b2da482f6e658417a3"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "4e44ea35bfcd7c321de9542e4bb5d07166e858a17d4e1360df180991c0b0d8e3"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "72b1f4ddbd74e1960baf0aec2b560e781d457b4d6ad00f6892b40f84f64a329b"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "2ab70353309368fe0ccfc83a3f720eb80123d25b523e97abe24b4ef73d222018"
+    sha256 cellar: :any,                 arm64_linux:       "6b259b402bf51a37eb76bca8652003e8b601c1c1abdd35f04e82dd6277b71af0"
+    sha256 cellar: :any,                 x86_64_linux:      "17723b9cb8939efca4b038b8f458a42f1c4747210ac10a6f001849e8af545004"
   end
 
   depends_on "ninja" => :build
@@ -29,8 +33,8 @@ class Dartaotruntime < Formula
   # always pull the latest commit from https://chromium.googlesource.com/chromium/tools/depot_tools.git/+/refs/heads/main
   resource "depot-tools" do
     url "https://chromium.googlesource.com/chromium/tools/depot_tools.git",
-        revision: "ef300f0110c296bf8fe1ca5875f8880c8a69bad1"
-    version "ef300f0110c296bf8fe1ca5875f8880c8a69bad1"
+        revision: "85d0a225084de9575bd1ae560bd94f313c6dc4db"
+    version "85d0a225084de9575bd1ae560bd94f313c6dc4db"
 
     livecheck do
       url "https://chromium.googlesource.com/chromium/tools/depot_tools.git/+/refs/heads/main?format=JSON"

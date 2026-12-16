@@ -2,8 +2,8 @@ class DartSdk < Formula
   desc "Dart Language SDK, including the VM, dart2js, core libraries, and more"
   homepage "https://dart.dev"
   url "https://github.com/dart-lang/sdk.git",
-      tag:      "3.14.3",
-      revision: "a1c36d80a694895d4174b7229251261d7d524d2d"
+      tag:      "3.14.4",
+      revision: "d3a238dfe09ec01d7a421364e6bca21e8d677ad3"
   license "BSD-3-Clause"
   compatibility_version 4
 
@@ -13,8 +13,12 @@ class DartSdk < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any, sequoia: "a2c577bb46e0f4831551f8de0a4b49a0eae6b5ef539d8f1e29b0ac271b9f09c6"
+    manifest_sha256 "476097b81fd037faa819ffca17158495cd91be04f0b31f963925ccbcf0bdef10"
+    sha256 cellar: :any, arm64_golden_gate: "beeba9504a4aa2db2d1827e864dfe9a7b4f692d4c9383fd4323f2703ebbd66ff"
+    sha256 cellar: :any, arm64_tahoe:       "bd3165cfec40d794f907539a93c1b9ddd8840253a40ce21e963634ede467027b"
+    sha256 cellar: :any, arm64_sequoia:     "68c78a88fb2b72dfb864919d7b57fa3ee4dc9513893c6607edd8b331f8fb0a1a"
+    sha256 cellar: :any, arm64_linux:       "fb95ec7a53b98532a11785b371249e44dcc8d209c1b019d615c639942809b3c0"
+    sha256 cellar: :any, x86_64_linux:      "84255afd8184e2e01fd6dcf2413e2006088af31437c04e09e5d1e1c20e398202"
   end
 
   depends_on "ninja" => :build
@@ -31,8 +35,8 @@ class DartSdk < Formula
   # always pull the latest commit from https://chromium.googlesource.com/chromium/tools/depot_tools.git/+/refs/heads/main
   resource "depot-tools" do
     url "https://chromium.googlesource.com/chromium/tools/depot_tools.git",
-        revision: "ef300f0110c296bf8fe1ca5875f8880c8a69bad1"
-    version "ef300f0110c296bf8fe1ca5875f8880c8a69bad1"
+        revision: "85d0a225084de9575bd1ae560bd94f313c6dc4db"
+    version "85d0a225084de9575bd1ae560bd94f313c6dc4db"
 
     livecheck do
       url "https://chromium.googlesource.com/chromium/tools/depot_tools.git/+/refs/heads/main?format=JSON"

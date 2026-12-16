@@ -1,13 +1,17 @@
 class Libyang < Formula
   desc "YANG data modeling language library"
   homepage "https://github.com/CESNET/libyang"
-  url "https://github.com/CESNET/libyang/archive/refs/tags/v6.4.13.tar.gz"
-  sha256 "bf78a437225027ce9e20d2c449b7853204d7fd450bb00fb01e83339145561a86"
+  url "https://github.com/CESNET/libyang/archive/refs/tags/v6.5.2.tar.gz"
+  sha256 "b86c52a0ec5cd33769e0519cf90c21effc304ea9eb70263dba8e75c4b7ccd7ec"
   license "BSD-3-Clause"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
-    sha256 sequoia: "700d8eee1f1d289a9dc25654d2e002d7c0e2d77baee5733570991254d31fdd9b"
+    manifest_sha256 "d752109065d469cf83f566b7964b74d610e66f74e8b0bb398d1bc5afae18bb13"
+    sha256 arm64_golden_gate: "282c50f788bc2a69d2b0dcb188ff746ca54946f5b940936c6c0c698d2cb0f518"
+    sha256 arm64_tahoe:       "6ea9ecded195f519a8856afbe41e38535b69e86edc2d34ceac0108c79934acc3"
+    sha256 arm64_sequoia:     "a146894e30ff6d3861b9fd5593b96be5269f024326e73da1e810e9e90a5239c4"
+    sha256 arm64_linux:       "b6be58a58606f3f7a5ffca9d9bcb3a0478bc65f102101329a3bcb381071c97f0"
+    sha256 x86_64_linux:      "1887cc4ed88f4174bf01c1c04303830aea37ae57e053bb65f68d0c212dabf652"
   end
 
   depends_on "cmake" => :build

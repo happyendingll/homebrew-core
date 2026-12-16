@@ -1,8 +1,8 @@
 class NatsServer < Formula
   desc "Lightweight cloud messaging system"
   homepage "https://nats.io"
-  url "https://github.com/nats-io/nats-server/archive/refs/tags/v2.15.3.tar.gz"
-  sha256 "034a2a7535d67ae6f28962976a530dad1bd912dd2d9af05a3990f3b7e674008e"
+  url "https://github.com/nats-io/nats-server/archive/refs/tags/v2.15.4.tar.gz"
+  sha256 "c713341c8a3a9a5c00bb4f652bc0495bc752bd15336585ee51f1df781c949b96"
   license "Apache-2.0"
   head "https://github.com/nats-io/nats-server.git", branch: "main"
 
@@ -12,8 +12,12 @@ class NatsServer < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 cellar: :any_skip_relocation, sequoia: "1cb75fecbe74cfc004093b180107144aa004712914c2b7351f732fe4b9ebe0a8"
+    manifest_sha256 "607eb2114cbc701a6b8a57eff390dc922d50ec9e45f422c7535588c2728f0390"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "e3a2757b4b838ca8e02fb0f484933fa7a7a14431746423ac54a75c28154a097a"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "e3a2757b4b838ca8e02fb0f484933fa7a7a14431746423ac54a75c28154a097a"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "e3a2757b4b838ca8e02fb0f484933fa7a7a14431746423ac54a75c28154a097a"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "85ae555e94d84f1e4ed406381fd0eb79386ee1c52b4abb5dd2bfa647fb9b12fc"
+    sha256 cellar: :any,                 x86_64_linux:      "af7835a3d36782a1bc8f6b1d4256bbf9deea2a149426603d0ae6f889a80a29c1"
   end
 
   depends_on "go" => :build

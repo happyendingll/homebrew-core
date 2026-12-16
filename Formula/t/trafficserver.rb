@@ -1,15 +1,19 @@
 class Trafficserver < Formula
   desc "HTTP/1.1 and HTTP/2 compliant caching proxy server"
   homepage "https://trafficserver.apache.org/"
-  url "https://www.apache.org/dyn/closer.lua?path=trafficserver/trafficserver-10.2.1.tar.bz2"
-  mirror "https://archive.apache.org/dist/trafficserver/trafficserver-10.2.1.tar.bz2"
-  sha256 "352957dc55cab2dd9accfa6b02f1c827109a6b6bb34607381743dbfb8de3b87f"
+  url "https://www.apache.org/dyn/closer.lua?path=trafficserver/trafficserver-10.2.2.tar.bz2"
+  mirror "https://archive.apache.org/dist/trafficserver/trafficserver-10.2.2.tar.bz2"
+  sha256 "f4be2b5cd49d50414d520e64b4aa6695a1d5be3ab9f1c115d1bc88c78afabe9d"
   license "Apache-2.0"
   head "https://github.com/apache/trafficserver.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-3"
-    sha256 sequoia: "83f04627415ca7ec8d7c5f58a7ae1f821e9aa8e5aa2b6eb777f087d057aa0dee"
+    manifest_sha256 "3005406720f8f795b711ec15d3d45b67815bca83052427a58002034413081273"
+    sha256 arm64_golden_gate: "0dd8d6fba304141c1e5f31a4c72759f561d4e7ee4f8a78d195337adc0320cc6a"
+    sha256 arm64_tahoe:       "7178f2cdb1de3b1c281e0c05576228d6220355779af5b6682567e88908c02d77"
+    sha256 arm64_sequoia:     "8e15ceb0259463848276d833a8948e08e1022b999ff3b0ebd2432705d9f8e599"
+    sha256 arm64_linux:       "65df406ae310331b58e139b5464b19d16cc237071c0cbe54affeb30d6e710c99"
+    sha256 x86_64_linux:      "084936905a1869bb3d6274ef3f37429aeeeec933efb433d0ce5ca2dfd57be18e"
   end
 
   depends_on "cmake" => :build

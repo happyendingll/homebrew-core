@@ -5,6 +5,7 @@ class RocqElpi < Formula
   url "https://github.com/LPCIC/coq-elpi/releases/download/v3.7.0/rocq-elpi-3.7.0.tar.gz"
   sha256 "56c8279b16fdc01d972aab28bbe672a3c93067d497cde98884d8305ea65a6a5a"
   license "LGPL-2.1-or-later"
+  revision 1
   compatibility_version 6
 
   livecheck do
@@ -13,8 +14,12 @@ class RocqElpi < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 sequoia: "fe98807099418b1b52bc56bf4e0f73d2b53f7e4d740a442ae3db6326b7ef5965"
+    manifest_sha256 "5dee37a4eaf813e83a5fc80a737ffbd1ebc0c743e4ddef47b772582b87ca9018"
+    sha256 arm64_golden_gate: "580d19227cf176efc2143f80f15bfa175035dd6c997e9e64be49a446bf47d315"
+    sha256 arm64_tahoe:       "709ee29a29f6a7d666987700b7e4db42dce4f73e446e00f89228b42f90567de4"
+    sha256 arm64_sequoia:     "7b914c9efb0db094deaba2bd7baeb72491f0ddbff5e89becc971497c8ae28525"
+    sha256 arm64_linux:       "02e1744d6b4d3c2b9fb96730900383dc2d4af4f0cf2e850a14f6562bbb8033fc"
+    sha256 x86_64_linux:      "0d44a526713f42e95ca36e8c4334b79d7ceab6701cdb50d4323e84d7a8e9dfcc"
   end
 
   depends_on "dune" => :build
@@ -36,6 +41,8 @@ class RocqElpi < Formula
     url "https://raw.githubusercontent.com/janestreet/ppx_optcomp/refs/tags/v0.17.1/ppx_optcomp.opam"
     sha256 "59af9cf06bdc1d2682de3eb95bd179e48659d4dc76bd60e15feb5fbe07d42400"
   end
+
+  allow_network_access! :build
 
   def install
     # Use libexec as root to avoid risk of moving non-relocatable binaries

@@ -1,9 +1,9 @@
 class Krb5 < Formula
   desc "Network authentication protocol"
   homepage "https://web.mit.edu/kerberos/"
-  url "https://kerberos.org/dist/krb5/1.22/krb5-1.22.3.tar.gz"
-  mirror "http://fresh-center.net/linux/misc/krb5-1.22.3.tar.gz"
-  sha256 "fe90af8441ad9fa9b064b8e53077cefb782a96f8a68276b031dc54af1789ff0b"
+  url "https://kerberos.org/dist/krb5/1.22/krb5-1.22.4.tar.gz"
+  mirror "http://fresh-center.net/linux/misc/krb5-1.22.4.tar.gz"
+  sha256 "f5e132ab96875c4baeadaa14073ee90c10af30da69c1be931a19410fd47cd06d"
   # From Fedora: https://src.fedoraproject.org/rpms/krb5/blob/rawhide/f/krb5.spec
   license all_of: [
     "BSD-2-Clause",
@@ -33,8 +33,12 @@ class Krb5 < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 sequoia: "2d4f3422abb19675df5849bf2e14c0c3b47f53ed0ccfb63f0e1abeb76a6f7393"
+    manifest_sha256 "ec769b4eed58502865fbcaca6c6363da94b88e025ace9c94272a1df180371bd3"
+    sha256 arm64_golden_gate: "1cf1044ff64af758d10481e8b8493f4644ed617873c0aff8713f4d46b2784d25"
+    sha256 arm64_tahoe:       "a9eaa8f6695ca427547fe21f2e5e9d538d99c79b62474b0e5b37c5616d2c6a53"
+    sha256 arm64_sequoia:     "cfed38fb8d3610cf15bfd96f9a7a6de64f899af16c97ab49a34e2f0d82bb8116"
+    sha256 arm64_linux:       "8ce5df58627369f02f03f46e52d6bb624622ceec1f70150f28cbb6087d51cfc0"
+    sha256 x86_64_linux:      "59fd585fd9f41e6488adc827d99478ba831bb9e19cfa74a99a5f6af999309fca"
   end
 
   keg_only :provided_by_macos
@@ -51,10 +55,6 @@ class Krb5 < Formula
 
   def install
     cd "src" do
-      # libgssrpc calls secure_getenv, which falls back to k5_secure_getenv
-      # from libkrb5support where libc lacks it (e.g. macOS).
-      inreplace "lib/rpc/Makefile.in", "-lk5crypto $(COM_ERR_LIB)", "-lk5crypto $(SUPPORT_LIB) $(COM_ERR_LIB)"
-
       # OpenSSL 4.1 returns const pointers from X509_get_ext() and X509_get_subject_name().
       inreplace "plugins/tls/k5tls/openssl.c" do |s|
         s.sub! "    X509_EXTENSION *san_ext;", "    const X509_EXTENSION *san_ext;"

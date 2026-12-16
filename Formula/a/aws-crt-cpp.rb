@@ -1,15 +1,18 @@
 class AwsCrtCpp < Formula
   desc "C++ wrapper around the aws-c-* libraries"
   homepage "https://github.com/awslabs/aws-crt-cpp"
-  url "https://github.com/awslabs/aws-crt-cpp/archive/refs/tags/v0.44.7.tar.gz"
-  sha256 "3e107a0a2769a8dc1a25219d5b4b504d10d5a38bdd4cc41f02c042b270a33642"
+  url "https://github.com/awslabs/aws-crt-cpp/archive/refs/tags/v0.44.8.tar.gz"
+  sha256 "015b76be64f9015371f36255a22b7c7292dc194cc28501de6e2ae20ee74837f4"
   license "Apache-2.0"
-  revision 1
   compatibility_version 1
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any, sequoia: "6e354438a9c5486975b727adc0166b565bafc7181a86d93ae570504b410d2288"
+    manifest_sha256 "35b370578746288ead9871f6a0e9652d205f2974289b5af592df17bce8e2d69c"
+    sha256 cellar: :any, arm64_golden_gate: "8a41ce87d3685c88bb0786ec795f41f03956800380866363ec1fa4703d053580"
+    sha256 cellar: :any, arm64_tahoe:       "0252fcb5f4cf7143fd1e123f0ee8bcd33c56dbb86d1a38838873b22ba6dd6bae"
+    sha256 cellar: :any, arm64_sequoia:     "b70b1bc18ee28a0ddc49218fa88429e88e9aa50789da17a90ffcc50cad649c0f"
+    sha256 cellar: :any, arm64_linux:       "df06d6c980289e6f9357f7da6e264619886acbdf9a11261589a1f59181aacae0"
+    sha256 cellar: :any, x86_64_linux:      "8a40d31749539fe4379b41dff68dd47c1b91ad95f0ee24b4147cb3c6dc3dc5a3"
   end
 
   depends_on "cmake" => :build

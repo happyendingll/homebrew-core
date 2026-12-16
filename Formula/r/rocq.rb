@@ -2,12 +2,11 @@ class Rocq < Formula
   desc "Proof assistant for higher-order logic"
   homepage "https://rocq-prover.org/"
   license "LGPL-2.1-only"
-  revision 1
-  compatibility_version 3
+  compatibility_version 4
 
   stable do
-    url "https://github.com/rocq-prover/rocq/releases/download/V9.3.0/rocq-9.3.0.tar.gz"
-    sha256 "3f0fc283e8644394aa9c7a6e3995b6d9ebbe1e6dda712bf431f9c372dcef95ad"
+    url "https://github.com/rocq-prover/rocq/releases/download/V9.3.1/rocq-9.3.1.tar.gz"
+    sha256 "2faee603cb93d283558ece301961d06ded0cb60cdb27d312b18e03d7002f53c3"
 
     resource "stdlib" do
       url "https://github.com/rocq-prover/stdlib/releases/download/V9.2.0/stdlib-9.2.0.tar.gz"
@@ -21,8 +20,12 @@ class Rocq < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-4"
-    sha256 sequoia: "385b75e57caf24edf9e7074a71c0daea6d95327e56cac5fe36f7001c742c8839"
+    manifest_sha256 "0065639f07dd1bc5a118f3bb5e5a6826e76af31d81c0b3514fe0e7b80f19a109"
+    sha256 arm64_golden_gate: "622c9b6253a02421518e223554bffb951c842bccb80fe70342df5d54a3739f63"
+    sha256 arm64_tahoe:       "af54b771abdb10caf05f651b1dfe217f7e198ecea4500a3910433d5b8b6a0b83"
+    sha256 arm64_sequoia:     "00a91efe05f46ff2d99af207bb7719458dbbdb37fffe39f8551df3ab75c272dd"
+    sha256 arm64_linux:       "2b002ab6f12ccd5fcb716555b707e4f860242de7afcc47d71b355f9cdda7c7a1"
+    sha256 x86_64_linux:      "97ea927a482a49c73469127a0c287d3984ae7415ad9d5f1da3181baad0180551"
   end
 
   head do
@@ -41,6 +44,8 @@ class Rocq < Formula
 
   uses_from_macos "m4" => :build
   uses_from_macos "unzip" => :build
+
+  deny_network_access!
 
   def install
     # Work around for https://github.com/Homebrew/homebrew-test-bot/issues/805

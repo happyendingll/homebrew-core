@@ -1,14 +1,18 @@
 class Kubeone < Formula
   desc "Automate cluster operations on all your environments"
   homepage "https://kubeone.io"
-  url "https://github.com/kubermatic/kubeone/archive/refs/tags/v1.15.1.tar.gz"
-  sha256 "1c67b92fab6e495c4ba4cc3f2b12d488510b1a835c25245e8337ff8e43b2ffae"
+  url "https://github.com/kubermatic/kubeone/archive/refs/tags/v1.15.2.tar.gz"
+  sha256 "4d93eecdc77de36b7754df6980cc83d11d85965ab160526ed6592a3fd45b71e1"
   license "Apache-2.0"
   head "https://github.com/kubermatic/kubeone.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "bc155250d13f903a7bf59c2d671a0586ba38e3511be1b6ce39bf606262dcdafc"
+    manifest_sha256 "964bcbe39dbaf918f2c4c05943865145877186fa5c4fc6c20514918c84c48ecd"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "c878068373dea920ff2f35c19af0af0f886f9920ddc4d0bf92cad1b43418812c"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "f86d51cefef2e8fbdd4d65271c5da250cb590c55a0c44edb0594e6c42896f93d"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "a27d6e1f462ee9de1b12ad6b26e23dd79377f01335904b61fe6fb525fc03c4ae"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "479ed7705721d6eeb496e515fc5337ca78b6e46b3e52c0924b80cb8a299303e7"
+    sha256 cellar: :any,                 x86_64_linux:      "c46bd315ef30dc10a6ffe7741f41a41a9b247cd5deee02ebe27a158c5f17dddc"
   end
 
   depends_on "go" => :build

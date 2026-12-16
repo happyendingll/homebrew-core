@@ -1,14 +1,18 @@
 class Kargo < Formula
   desc "Multi-Stage GitOps Continuous Promotion"
   homepage "https://kargo.io/"
-  url "https://github.com/akuity/kargo/archive/refs/tags/v1.12.8.tar.gz"
-  sha256 "5fa08f2678f980206f89a443e0f11ba633066581eefbd499c8a557533eb76590"
+  url "https://github.com/akuity/kargo/archive/refs/tags/v1.12.9.tar.gz"
+  sha256 "43a5484ef2e10dbe29bc092c80caf52bfed8381d4ae7c20683f4491c87fd0a0e"
   license "Apache-2.0"
   head "https://github.com/akuity/kargo.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "2b38a5df41e15aa0ccde8a9cb205efe42880dfcaf1d2955851cf6c67b4f4fbc5"
+    manifest_sha256 "4c26c591da7959054f9dc8f7bead3be8f72bb7b1e4e7bbd85a6879049aa119d9"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "9c325fc3babd88f0d51a99c696287336a54c5725b133be89abe616385aa4089e"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "adf629be0f3cc87136ff94ee718b66a3dc83b5fc406f097a7c46c2c156f71a95"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "fd8116f46882d15f32da261ee88f733f3a7acbd0f74d5e75e5c069940191b00c"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "1ba035f7c43dbabcfe5c22cd2cd53dd57ce36cc4dec2c4bd1c66be8c54aac31f"
+    sha256 cellar: :any,                 x86_64_linux:      "fa638427296532a87d67029f7064842804fba42d103c930aa88a30a6739c2344"
   end
 
   depends_on "go" => :build

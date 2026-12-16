@@ -1,8 +1,8 @@
 class AwsLc < Formula
   desc "General-purpose cryptographic library"
   homepage "https://github.com/aws/aws-lc"
-  url "https://github.com/aws/aws-lc/archive/refs/tags/v5.17.0.tar.gz"
-  sha256 "c3b70500ed9e693ee9174bf5eb6a0c56210ceed7389dd4b72d0ad1a707836ff5"
+  url "https://github.com/aws/aws-lc/archive/refs/tags/v5.18.0.tar.gz"
+  sha256 "f42816a0882ad20bf6d510d5fbafc5976840aa1e6127736d2907ee41b0d06f13"
   license all_of: ["Apache-2.0", "ISC", "OpenSSL", "MIT", "BSD-3-Clause"]
   compatibility_version 1
 
@@ -12,8 +12,12 @@ class AwsLc < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any, sequoia: "64e3696352a3c2430f9ce6465d3335b5d9b06e19ca706a620ff8239da7e79240"
+    manifest_sha256 "4b54dfcc8d2e4d1307d691044a777993adf8ef8372b90d2a02b87208a967874d"
+    sha256 cellar: :any, arm64_golden_gate: "cd5a11ce3a7d492cd3ac60d90481e693a7d67b441f1295752a2f7c6506a1a9cf"
+    sha256 cellar: :any, arm64_tahoe:       "03073bc8e8b8d8348d353c5586e1fab8895e465355917e479ccb0c2c9a59536f"
+    sha256 cellar: :any, arm64_sequoia:     "124edc089f5a9312e8cc092679e964f060451a48982aebba92d45bbe2f5402e5"
+    sha256 cellar: :any, arm64_linux:       "d53e1fe03f0c2af276c48cab85c9b5c1f1151bc111eadc045fc0c5fc22782cfa"
+    sha256 cellar: :any, x86_64_linux:      "43938f897b3f5f8ed8ca24bf18e60582fb31e116aa5d3a6d24efd50ad05d129d"
   end
 
   depends_on "bindgen" => :build
