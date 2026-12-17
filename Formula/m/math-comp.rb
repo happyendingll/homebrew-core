@@ -8,12 +8,8 @@ class MathComp < Formula
   head "https://github.com/math-comp/math-comp.git", branch: "master"
 
   bottle do
-    manifest_sha256 "3fde5f7be21d6eb3d8a6133b5cc21a43bc5e3d2ba45ecee212940425eb473626"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "84d37a978db4c36eb42382681e30eeec08189cfb6b636474d01fee0ebc67fff3"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "69a5f971a12a280e1d493e7edf6b460ae77af20c664f03b0e2bc112f8d618526"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "62a5c69ba2ed66177aa6d3052d910f18731b85a0e73e61ab105dd7211a68dd2a"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "075b5fbe071bd6a9ee8e4f81f6f8e75d1fb12dd9799d0b56c3314dbaa11ee37f"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "2b185d984a1d2b3c6f112f7261cf0bef9f5589725994b0ec1ff92ce5f58a0f9f"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "529fae4c1ff2f95bf1836f8404c2f124d7b6ac8c7d4cebeab8e2e4cfac37217b"
   end
 
   depends_on "ocaml" => :build
