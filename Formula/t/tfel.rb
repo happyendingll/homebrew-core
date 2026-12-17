@@ -1,14 +1,18 @@
 class Tfel < Formula
   desc "Code generation tool dedicated to material knowledge for numerical mechanics"
   homepage "https://thelfer.github.io/tfel/web/index.html"
-  url "https://github.com/thelfer/tfel/archive/refs/tags/TFEL-5.1.0.tar.gz"
-  sha256 "1afd98200de332e97e86d109ce0e1aaa8f18cc6c6c81daec3218809509cdfad7"
+  url "https://github.com/thelfer/tfel/archive/refs/tags/TFEL-5.1.1.tar.gz"
+  sha256 "0e4531f46f2e438a729bbfe95fd466c1cabaf104cb3fe325d78f29f6bc2d1ecd"
   license "GPL-1.0-or-later"
   head "https://github.com/thelfer/tfel.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
-    sha256 sequoia: "95e29be4aae7c07c4cf4c6c84785e2fedc79b0cf9452d7f50510c769d5c7f14c"
+    manifest_sha256 "27345180f698099fdf0ad6e9c57006ec5697e4bdf34b267cf3abcc5804b18ed1"
+    sha256 arm64_golden_gate: "0abe56374dc5357f8aed3e919260056e93e19d46ace940f6f01022da2ec2f208"
+    sha256 arm64_tahoe:       "38abfc5d083543e4769c053159768bc01acfb99dfb79b97f1829a036e51f0598"
+    sha256 arm64_sequoia:     "5026c8a7b3ac81bfdd0b82f89b3e44ab4ba17d39eb6961e5966f62c0344a1990"
+    sha256 arm64_linux:       "5da8307e3c104c43be910bb3156914046e2ab36cea92fce6ee0f99589145a2d5"
+    sha256 x86_64_linux:      "d364c4e6a6cd62a118df82226cc7a01045c29d811da2691f4a660729ad2cdb16"
   end
 
   depends_on "cmake" => :build

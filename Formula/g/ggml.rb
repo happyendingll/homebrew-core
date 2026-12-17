@@ -1,15 +1,19 @@
 class Ggml < Formula
   desc "Tensor library for machine learning"
   homepage "https://github.com/ggml-org/ggml"
-  url "https://github.com/ggml-org/ggml/archive/refs/tags/v1.2.0.tar.gz"
-  sha256 "ed0e3f032e719572b14b420f4c01b16ac3cc38e8164c2ed4e0f7ea126102db42"
+  url "https://github.com/ggml-org/ggml/archive/refs/tags/v1.3.0.tar.gz"
+  sha256 "23607509b44d9a6ced6f0ebfbc19505c014a47395e8edd1082b1a9fc61322832"
   license "MIT"
   compatibility_version 2
   head "https://github.com/ggml-org/ggml.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 sequoia: "e51d487959f52aae55d0b1ab3b53796d820bffa185d25b188e8160d0f2ef9673"
+    manifest_sha256 "623d403e141585b421cf3d2588b9a5748beca8df590758ed1d3362ef29d62ab8"
+    sha256 arm64_golden_gate: "3b36fee859c43b3fff1d1dcf03d9c5a660dd9eff72ebb076c09dfb8e5ebd6705"
+    sha256 arm64_tahoe:       "16923b3ecd09919b48e6f3a86007c4fbdc314a98c1b02055f436e990db326992"
+    sha256 arm64_sequoia:     "5b2fe178a2385a46ee3f83fe1f09dcd387d36067b3f457f724b4e35b758791aa"
+    sha256 arm64_linux:       "4db677a7b9ac1b1e4f24ee0cb92b5a377632e6edec4e4a497bf459ed2303c734"
+    sha256 x86_64_linux:      "ee4a365263bda1bbe5c418d81c47413a1dd17363a23fe38e3038969a42b6dde5"
   end
 
   depends_on "cmake" => [:build, :test]
@@ -20,8 +24,8 @@ class Ggml < Formula
 
   on_linux do
     depends_on "pkgconf" => :build
-    depends_on "shaderc" => :build
     depends_on "openblas"
+    depends_on "shaderc"
     depends_on "spirv-headers"
     depends_on "vulkan-loader"
   end
@@ -38,8 +42,8 @@ class Ggml < Formula
 
   # Lengthy test so not worth installing. Shorter examples/tests haven't been ported to new DL backend
   resource "test-backend-ops.cpp", :test do
-    url "https://raw.githubusercontent.com/ggml-org/ggml/refs/tags/v1.2.0/tests/test-backend-ops.cpp"
-    sha256 "70372c64cc630f60c0edde15b2ebae11aed61a75128977456ce5d9a135f04149"
+    url "https://raw.githubusercontent.com/ggml-org/ggml/refs/tags/v1.3.0/tests/test-backend-ops.cpp"
+    sha256 "61e794ae876de16354fe78d3de66c7edf6ff93fd5f8768d427411a0166754dac"
 
     livecheck do
       formula :parent
@@ -72,7 +76,16 @@ class Ggml < Formula
     args << "-DGGML_CPU_ALL_VARIANTS=ON" if build.bottle?
 
     # Enabling OpenBLAS for BLAS support and Vulkan for GPU support on Linux
-    args += %w[-DGGML_BLAS_VENDOR=OpenBLAS -DGGML_VULKAN=ON] if OS.linux?
+    if OS.linux?
+      args += %w[-DGGML_BLAS_VENDOR=OpenBLAS -DGGML_VULKAN=ON]
+
+      # Link Homebrew's shaderc instead of downloading and building a static copy
+      inreplace "src/ggml-vulkan/CMakeLists.txt", "include(cmake/shaderc.cmake)\nggml_vk_add_shaderc()", <<~CMAKE
+        find_package(PkgConfig REQUIRED)
+        pkg_check_modules(SHADERC REQUIRED IMPORTED_TARGET GLOBAL shaderc)
+        add_library(ggml-vulkan::shaderc ALIAS PkgConfig::SHADERC)
+      CMAKE
+    end
 
     # Not building Metal backend and Sapphire Rapids on Intel macOS
     if OS.mac? && Hardware::CPU.intel?

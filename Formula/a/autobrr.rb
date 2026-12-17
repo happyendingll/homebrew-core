@@ -1,14 +1,18 @@
 class Autobrr < Formula
   desc "Modern, easy to use download automation for torrents and usenet"
   homepage "https://autobrr.com/"
-  url "https://github.com/autobrr/autobrr/archive/refs/tags/v1.92.0.tar.gz"
-  sha256 "79b7e53b064e619c60a7cf40a1d99a92a711378f1f53321a06909127902d8f02"
+  url "https://github.com/autobrr/autobrr/archive/refs/tags/v1.93.0.tar.gz"
+  sha256 "06a09730066f1aaea260df215bc64e646d703ec2be99fe6c808f235ec40739ae"
   license "GPL-2.0-or-later"
   head "https://github.com/autobrr/autobrr.git", branch: "develop"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any_skip_relocation, sequoia: "6751d2ddbb4b9de2c0a040830f3019ef1b33797aad926cd2eee406f630b5cf0d"
+    manifest_sha256 "e6b73dda68b73d26cb799cd2a4adf6669b087527eacd6330508ca569831a683b"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a8d327707eaa3d7b6645fbb5adf0ec5704791f1907d354f1767cad9a79949f1c"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "0841f8245b6a248cfdad8e9170d6d9a50af73787ec404eeb69038f93a9049c56"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "026fd9508fd74b4f603f9e837cdb40f663b66f79def6c7354eb356bf2c2021d4"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "ee5d0fd9fc9c165c4170933e4d72fcc9c014fb85fafd30f59a4066e0dea45d34"
+    sha256 cellar: :any,                 x86_64_linux:      "cbbf58355a168ae15a81caffdb1b1b2b8841b8ff399ef976cd5c153fd512155a"
   end
 
   depends_on "go" => :build

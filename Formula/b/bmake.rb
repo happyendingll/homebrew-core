@@ -1,8 +1,8 @@
 class Bmake < Formula
   desc "Portable version of NetBSD make(1)"
   homepage "https://www.crufty.net/help/sjg/bmake.html"
-  url "https://www.crufty.net/ftp/pub/sjg/bmake-20260912.tar.gz"
-  sha256 "b6bd32964cbe451be2838822c9d200b7c7e76a2a5947c03feb71dc6bd72988bd"
+  url "https://www.crufty.net/ftp/pub/sjg/bmake-20261212.tar.gz"
+  sha256 "a28f0b96120463a00cc6760a9d7b3bda312ba7ef7bf94d745d01ede6e7477bb9"
   license "BSD-3-Clause"
   compatibility_version 1
 
@@ -12,8 +12,12 @@ class Bmake < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles"
-    sha256 sequoia: "c78e7df1415ef220ab7be249733b20f13f7a742d5647a27fd94ee6da7405d4e1"
+    manifest_sha256 "218fe227aba1c35e28bb9b8aa650fd583b9d29e4ed91068f69c3dc09181ed234"
+    sha256 arm64_golden_gate: "357b24ab686bcaa8e8f5815aed6cadda48561bb100b36d155eb9f529606ef2a3"
+    sha256 arm64_tahoe:       "fbc82bec41651ea046ec42fd2f96c7ae9f4933481546edc78e6d2229608025d5"
+    sha256 arm64_sequoia:     "e9ff251dcee7a85e1179f0b0fdc0f85942b1b9cde7ccc792e79c3ca56007273d"
+    sha256 arm64_linux:       "afa336fdae1ca4b7fe29817c5cfc57701cd37c7025d5f37a01117dd72be4df7c"
+    sha256 x86_64_linux:      "7135c3e0a7ca25654985230280833d2a367d1c54d92a11e74271fbc0d85375e1"
   end
 
   uses_from_macos "bc-gh" => :build

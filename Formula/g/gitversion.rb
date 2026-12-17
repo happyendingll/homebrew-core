@@ -1,15 +1,19 @@
 class Gitversion < Formula
   desc "Easy semantic versioning for projects using Git"
   homepage "https://gitversion.net/docs/"
-  url "https://github.com/GitTools/GitVersion/archive/refs/tags/7.0.1.tar.gz"
-  sha256 "a6b01ce3850e132760da786be07b8603eb1a1492ba0476dd243117cd5e472731"
+  url "https://github.com/GitTools/GitVersion/archive/refs/tags/7.0.2.tar.gz"
+  sha256 "785e03956232fa7b87ed7d9fc6b93b3a03919b75c91d8108db0c3ef3a1afad1b"
   license "MIT"
 
   no_autobump! because: :bumped_by_upstream
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 cellar: :any, sequoia: "6bbfed25fe0c70033d8c1667e8ce1ae9a7311cb8fa8b170fb433f6b805a73d5d"
+    manifest_sha256 "99937b44e38db45c5d4fd7d5c7883ad00f9a4cff453edfd0ceb04056fbf52ad9"
+    sha256 cellar: :any, arm64_golden_gate: "5c4a41e72689ab6e393ea10674a3f9805103f619960275f297db233599cb16ec"
+    sha256 cellar: :any, arm64_tahoe:       "1c55929ea8b6eaa5e6d306383832b26d4242419d70eb6a71401aba07e7fcd918"
+    sha256 cellar: :any, arm64_sequoia:     "b9b1b3a608c797fa9a166e05a57b592954674f0d3bf43706e8ab2dab4b11ac40"
+    sha256 cellar: :any, arm64_linux:       "4f2cdfef2fdbbd74db1ee2211b6605e38cc3be3812bfcf6de8eecda71f6ff5dc"
+    sha256 cellar: :any, x86_64_linux:      "9e66014c788004513ef3f13334789dc4f62c30677f07fc62bd2d6d8b3066d79e"
   end
 
   depends_on "dotnet"

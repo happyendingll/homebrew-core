@@ -1,14 +1,18 @@
 class Tfsort < Formula
   desc "CLI to sort Terraform variables and outputs"
   homepage "https://github.com/AlexNabokikh/tfsort"
-  url "https://github.com/AlexNabokikh/tfsort/archive/refs/tags/v0.8.1.tar.gz"
-  sha256 "a87dbd3fd3cbd483dccb338b8bc3e3d4f152e650e872c23ac41f05039b1509ab"
+  url "https://github.com/AlexNabokikh/tfsort/archive/refs/tags/v0.9.0.tar.gz"
+  sha256 "d6d1177f1f688bf6947afde83094002712ebd9dfbb0910257147e25623710d52"
   license "Apache-2.0"
   head "https://github.com/AlexNabokikh/tfsort.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
-    sha256 cellar: :any_skip_relocation, sequoia: "0f0d0345c8c866a82c3878aa9595033767fd9a19aeef23791640000ec48373c0"
+    manifest_sha256 "b5111387e72cc9436b84aad03ca80ce6fb0405b2b0c71a288560e387ba03ea7a"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "de5251b6a93495470952bfdeb5cca5089c38a228c3407b21eb3ee61757f965c6"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "de5251b6a93495470952bfdeb5cca5089c38a228c3407b21eb3ee61757f965c6"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "de5251b6a93495470952bfdeb5cca5089c38a228c3407b21eb3ee61757f965c6"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "1d96c8b4174f1c0df829d0222599201a3702d199441ced54202aedf7d308da25"
+    sha256 cellar: :any,                 x86_64_linux:      "026af88ad09b5451ffe19f5a99a7163eeb60c681502fa100b9f8fa00ca9fcafb"
   end
 
   depends_on "go" => :build

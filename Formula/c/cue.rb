@@ -2,14 +2,18 @@ class Cue < Formula
   desc "Validate and define text-based and dynamic configuration"
   homepage "https://cuelang.org/"
   url "https://github.com/cue-lang/cue.git",
-      tag:      "v0.18.0",
-      revision: "81b90d2963ed1d60b99306e45507fe6d73f37bb5"
+      tag:      "v0.18.1",
+      revision: "b2415e82bb03a0c2aa857bd7fe414ed975027673"
   license "Apache-2.0"
   head "https://github.com/cue-lang/cue.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
-    sha256 cellar: :any_skip_relocation, sequoia: "5766d1ddc11c7d62e56b7f7a255612a85d84d729e65289a40f14c3d3068b3708"
+    manifest_sha256 "0fab2fd9c28f2b4ca705aa84b6c081f3973df202fb69442aa4edd5d57d301b5a"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "17fe3c2996eca17f20933e2ec16121131968313f6c0a02f05fc6a614ff434a33"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "17fe3c2996eca17f20933e2ec16121131968313f6c0a02f05fc6a614ff434a33"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "17fe3c2996eca17f20933e2ec16121131968313f6c0a02f05fc6a614ff434a33"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "e55d99dcec5c5ed9eab2488864dda3caa74dd96af7a7fb423fe18f57946e2eac"
+    sha256 cellar: :any,                 x86_64_linux:      "a59153d115f7f3d67c62213f894cfa801fe376887260788fcc69d36dfa5fd60f"
   end
 
   depends_on "go" => :build

@@ -1,8 +1,8 @@
 class Aoe < Formula
   desc "Terminal session manager for AI coding agents"
   homepage "https://github.com/agent-of-empires/agent-of-empires"
-  url "https://github.com/agent-of-empires/agent-of-empires/archive/refs/tags/v1.28.0.tar.gz"
-  sha256 "b75085d3ca9837b06555b9ff2cb16a1e8c2eed0cd786a86fac67ae1cde8ae769"
+  url "https://github.com/agent-of-empires/agent-of-empires/archive/refs/tags/v1.29.0.tar.gz"
+  sha256 "f1f8748dc65316190694b09832b03529e4b43786f98ee788b8485708e8f28b6b"
   license "MIT"
   head "https://github.com/agent-of-empires/agent-of-empires.git", branch: "main"
 
@@ -15,8 +15,12 @@ class Aoe < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any, sequoia: "3e2cf560cd481c5732d6301d4b401a18e730f43b38981b78d3caad39e32efc9c"
+    manifest_sha256 "d8d176810c436eef8b0125ffdd3530ad32473ec0fffa5a486c7b147c250faf2b"
+    sha256 cellar: :any, arm64_golden_gate: "6173d1307ac6b6e16eeb8ca910eb077ec0732e312245ae621f14af3008901877"
+    sha256 cellar: :any, arm64_tahoe:       "2e3482bab3a9f6429414f6e86a770fd4ac64dd06f86a291f75d4b97ea196219a"
+    sha256 cellar: :any, arm64_sequoia:     "5a9d461744c03293f7190c438a472cf51f60c8418a954d1cf06f2029efe16c5e"
+    sha256 cellar: :any, arm64_linux:       "fcaf000987b44cf770395f78fad289f640a845c6f77fe211974fb55de31d70b0"
+    sha256 cellar: :any, x86_64_linux:      "ade85556c2de7d2194124f8e2a74a5c57fe51db4435f231659e32862daeee3ef"
   end
 
   depends_on "node" => :build

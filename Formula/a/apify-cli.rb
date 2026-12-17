@@ -5,8 +5,6 @@ class ApifyCli < Formula
   sha256 "1d9725a680ff13ac20369be55960bf49590f7760c3c329cbe4b130055cbe60cf"
   license "Apache-2.0"
 
-  no_autobump! because: :bumped_by_upstream
-
   bottle do
     root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
     sha256 cellar: :any, sequoia: "33c364b4b8fb19ee87193a429cc97e622bc9459164ff721a9dbd784aa2e9f564"

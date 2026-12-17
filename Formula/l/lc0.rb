@@ -11,11 +11,11 @@ class Lc0 < Formula
     sha256 cellar: :any_skip_relocation, sequoia: "7a82ee1f0cd5afc51928cb073bdefadae4547a2c475266d0aea04de88b6d553f"
   end
 
-  depends_on "cmake" => :build
+  depends_on "eigen" => :build
   depends_on "meson" => :build
   depends_on "ninja" => :build
   depends_on "pkgconf" => :build
-  depends_on "eigen"
+  depends_on "abseil"
 
   uses_from_macos "python" => :build # required to compile .pb files
 
@@ -30,6 +30,15 @@ class Lc0 < Formula
     url "https://storage.lczero.org/files/networks/3e3444370b9fe413244fdc79671a490e19b93d3cca1669710ffeac890493d198", using: :nounzip
     sha256 "ca9a751e614cc753cb38aee247972558cf4dc9d82c5d9e13f2f1f464e350ec23"
   end
+
+  # Cherry-pick commit to unbundle Abseil
+  patch do
+    file "Patches/lc0/system-abseil.diff"
+    type :cherry_pick
+    resolves "https://github.com/LeelaChessZero/lc0/pull/2248"
+  end
+
+  deny_network_access!
 
   def install
     ENV.append_to_cflags "-I#{formula_opt_include("eigen")}/eigen3"

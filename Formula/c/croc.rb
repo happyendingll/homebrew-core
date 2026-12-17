@@ -1,8 +1,8 @@
 class Croc < Formula
   desc "Securely send things from one computer to another"
   homepage "https://github.com/schollz/croc"
-  url "https://github.com/schollz/croc/archive/refs/tags/v11.7.3.tar.gz"
-  sha256 "6c7d4e526bc85d6cccb767c98fe130889dfd43567ee74add4d742da3885e3571"
+  url "https://github.com/schollz/croc/archive/refs/tags/v11.7.4.tar.gz"
+  sha256 "e27a943811ced886d652a52682f41816cc02d13a2b6c9fe7eb94fdb2f9f1e440"
   license "MIT"
   head "https://github.com/schollz/croc.git", branch: "main"
 
@@ -15,8 +15,12 @@ class Croc < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
-    sha256 cellar: :any_skip_relocation, sequoia: "b755d6756505e9e6bb22e91f05ca04ea113ad2e3661fc987d020cdac5124f659"
+    manifest_sha256 "495377812731465c9e975e197fe333f61fcbfce0714b6359c2b13c6ae7757c63"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "e0c2adac02bd25ca0d8cfbc0972f3801dc46ec84a4762d8dcc52220db3bdef55"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "22b1994cd4b0e0c0b677a193afd705fff25837d1103c792d8df490b621a8c060"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "980a7f65f15db192bd83f5dc8361e1e8cfb04dd03f4bf87f8d7fef445757a644"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "7122a3f6f0f30abb3deab03c65c96bceb0ba6efd4d12f789fc6a9bad3a7ec632"
+    sha256 cellar: :any,                 x86_64_linux:      "4835cdd299add019d3e883c99f0c015f7eeacfbf9dbbacbb46a40241c3de5169"
   end
 
   depends_on "go" => :build

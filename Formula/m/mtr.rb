@@ -1,33 +1,29 @@
 class Mtr < Formula
   desc "'traceroute' and 'ping' in a single tool"
   homepage "https://www.bitwizard.nl/mtr/"
-  url "https://github.com/traviscross/mtr/archive/refs/tags/v0.96.tar.gz"
-  sha256 "73e6aef3fb6c8b482acb5b5e2b8fa7794045c4f2420276f035ce76c5beae632d"
+  url "https://github.com/traviscross/mtr/archive/refs/tags/v0.97.tar.gz"
+  sha256 "ac613e53c982300f3c6c1111be0e07e27271a7fec8a15d37f1c32a7a8c365d75"
   # Main license is GPL-2.0-only but some compatibility code is under other licenses:
   # 1. portability/queue.h is BSD-3-Clause
   # 2. portability/error.* is LGPL-2.0-only (only used on macOS)
   # 3. portability/getopt.* is omitted as unused
   license all_of: ["GPL-2.0-only", "BSD-3-Clause", "LGPL-2.0-only"]
-  revision 1
   compatibility_version 1
   head "https://github.com/traviscross/mtr.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
-    sha256 cellar: :any, sequoia: "f665e0d50cdaa00fb59b063265c075eb1e8ea7659a46acb7b02f4b9ca4a1353f"
+    manifest_sha256 "c4cf670ec4e864175c2f48d8e0feefd9134eca530226f045781560e74f2928f2"
+    sha256 cellar: :any, arm64_golden_gate: "b202a1495e80ffb8173b73459802ef3024cb3a3cd7dba979769b861b85cdcb80"
+    sha256 cellar: :any, arm64_tahoe:       "21f0f520a555578eb22bbf4a969caed320c195ef6e9abb99d4975af45633090b"
+    sha256 cellar: :any, arm64_sequoia:     "c23fc8780b9870a2ab8f64400f2c1413c7b16ec7f07ed2f0cb9d933fd52c78e0"
+    sha256 cellar: :any, arm64_linux:       "0c41b06405f12379995526cae23aee20ac7474b5ff58e78c80a46115ca69ae13"
+    sha256 cellar: :any, x86_64_linux:      "70391e9bf486af3c6dc426ddeffed585787173e13a8674ceb8a4146b18590c89"
   end
 
   depends_on "autoconf" => :build
   depends_on "automake" => :build
   depends_on "pkgconf" => :build
   depends_on "jansson"
-
-  patch do
-    url "https://github.com/traviscross/mtr/commit/48e1794414d338ce47abc0f27c25ade8788af9c3.patch?full_index=1"
-    sha256 "9723f259bcbe2bcb3d80e6d39b2782fcbaaae59d692ac6fafe7316b1678e1209"
-    type :backport
-    resolves "CVE-2026-14461"
-  end
 
   allow_network_access! :test
 

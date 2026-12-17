@@ -1,8 +1,8 @@
 class Nano < Formula
   desc "Free (GNU) replacement for the Pico text editor"
   homepage "https://www.nano-editor.org/"
-  url "https://www.nano-editor.org/dist/v9/nano-9.3.tar.xz"
-  sha256 "a9affc52c9596ee0682bcdd4ceb3c0b235eb221d83d733dfd9b0dff45897cb0d"
+  url "https://www.nano-editor.org/dist/v9/nano-9.4.tar.xz"
+  sha256 "f3b688f50d7458cd6cfcea1200a8dad7405fe92da7036200eb7ecf42480c99be"
   license "GPL-3.0-or-later"
 
   livecheck do
@@ -11,8 +11,12 @@ class Nano < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
-    sha256 sequoia: "dd5c9a13b3a71ec1c05e5b86c111b5706342cb2d4cb31b621deec91f6134f812"
+    manifest_sha256 "2b0273199626fdaccd4ca33d21e8afc55e0129ac18a23bbd0b239582a430f322"
+    sha256 arm64_golden_gate: "98ecf5bf6c253ffb196afa1d2d339e1e4eca6f1b185c2243cd5d5492a6980e93"
+    sha256 arm64_tahoe:       "87e35cea140dcc16bed4876aba641920c8fee2491f5664ba6286410b7ba1b332"
+    sha256 arm64_sequoia:     "7a854c68f7480f71053554de355285b3d8176450981df17991081986987fde96"
+    sha256 arm64_linux:       "6ca0391d6e2455b7c0159b561fc2a3456d36a320a76541e1d74aa41348ebea6a"
+    sha256 x86_64_linux:      "b345c16e8f0b728008d948c10412d596c6bbccaa4fa2050c71b115cd07c55c35"
   end
 
   head do

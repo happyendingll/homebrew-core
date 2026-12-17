@@ -12,6 +12,7 @@ class Pygit2 < Formula
     sha256 cellar: :any, sequoia: "2de24c6669b4ca6d4934ab84524bb0a56aabd264f1cfdc86253e703f4b0e4cf6"
   end
 
+  depends_on "python-setuptools" => :build
   depends_on "python@3.14" => [:build, :test]
   depends_on "python@3.15" => [:build, :test]
   depends_on "cffi"
@@ -19,9 +20,11 @@ class Pygit2 < Formula
 
   pypi_packages exclude_packages: %w[cffi pycparser]
 
+  deny_network_access!
+
   def install
     python3_interpreters.each do |python3|
-      system python3, "-m", "pip", "install", *std_pip_args(build_isolation: true), "."
+      system python3, "-m", "pip", "install", *std_pip_args, "."
     end
   end
 

@@ -1,14 +1,18 @@
 class GiteaCli < Formula
   desc "Official command-line tool for Gitea"
   homepage "https://gitea.com/gitea/cli"
-  url "https://gitea.com/gitea/cli/archive/v2.1.0.tar.gz"
-  sha256 "1e19d30013aaece63d69fdf36e0218344ce609dc87b44dcd332083226c420957"
+  url "https://gitea.com/gitea/cli/archive/v2.2.0.tar.gz"
+  sha256 "052483a18b1c9db50db323fe46482be9e7499bc6df63560b647992a9b09738ad"
   license "MIT"
   head "https://gitea.com/gitea/cli.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any_skip_relocation, sequoia: "83e5803344b5b0deeb035f7ac67d84748b9abfdfcd65a13984f8dd9f402c7fd6"
+    manifest_sha256 "8d0b69c69d52c7b3af1a6806e2819c1e48d3abd9c9bd07b3f77b4300bd1f78a9"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "74e3c5daa6980f4187a046731ae254039bc59f22be14909731f61bfd824d2b40"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "74e3c5daa6980f4187a046731ae254039bc59f22be14909731f61bfd824d2b40"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "74e3c5daa6980f4187a046731ae254039bc59f22be14909731f61bfd824d2b40"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "b27862ac382206be91fda2f84faba0facd8330c8af4785f9888e32b820092ba8"
+    sha256 cellar: :any,                 x86_64_linux:      "e1962d84a55d484c7eb8edf3ee4afb9d5a93229b6b56e7fe697700dd84ad1eab"
   end
 
   depends_on "go" => :build

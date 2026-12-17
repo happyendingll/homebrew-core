@@ -1,8 +1,8 @@
 class Aube < Formula
   desc "Fast Node.js package manager"
   homepage "https://aube.en.dev"
-  url "https://github.com/jdx/aube/archive/refs/tags/v2.12.0.tar.gz"
-  sha256 "222f987765da1e82a31feee39aac93deda8f32f9c906077fa3b9550ce313409d"
+  url "https://github.com/jdx/aube/archive/refs/tags/v2.12.1.tar.gz"
+  sha256 "21bb3c68b0ed370b76adf224f88f850d99d6c4832076958d7507657ffa73da1a"
   license "MIT"
 
   livecheck do
@@ -11,8 +11,12 @@ class Aube < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
-    sha256 cellar: :any_skip_relocation, sequoia: "cc0dd5bb1def628ec78f9a9c0296cb999432b068741c4c98e54b805edb14def6"
+    manifest_sha256 "a8fd3df207e20a7376a86614223206c01861446c697befb1cb3a443706959d71"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "48ec3304f5557f47261a26a6ec7731c08c294e48158ceff548443bacd46d4a40"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "d6a54f74c783aeb2ed67f504eec29998be558db694ac2740cc7a042346f7c193"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "0039452ea8630be6cdad5fc1e4b344534bd3577a48d6d76af53db3785659f558"
+    sha256 cellar: :any,                 arm64_linux:       "fa16c1a1a0b473f6ef3f29964b917383186de46267a7bc05b636c21e445d5bd8"
+    sha256 cellar: :any,                 x86_64_linux:      "d2ee303a2b87b029701a85e1032aa5128950b45809f9570602d296018d81d5a8"
   end
 
   depends_on "cmake" => :build

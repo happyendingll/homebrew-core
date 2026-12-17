@@ -1,13 +1,15 @@
 class Clippy < Formula
   desc "Copy files from your terminal that actually paste into GUI apps"
   homepage "https://github.com/neilberkman/clippy"
-  url "https://github.com/neilberkman/clippy/archive/refs/tags/v1.10.1.tar.gz"
-  sha256 "5f26f38a62a358aa12ea48937e1fa490e7ea11b10e08fdb4f3d9262fd30b08c1"
+  url "https://github.com/neilberkman/clippy/archive/refs/tags/v1.11.0.tar.gz"
+  sha256 "c647d1d7742ac634605976b95f8446febea22a13cf05508811574cc0262d10a1"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any_skip_relocation, sequoia: "ba41730a40de6286b3a7fbf4a60952b41b8651ed382fdc645ad0daa72158a493"
+    manifest_sha256 "e45a1e2bc0520f0f48f5426606e91d875a05a206fdc98da4e7775515b97679d6"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "55d577887cffb1857dddd6399f4a17cd0713d0adeb42e0cfcb70832c602adcf6"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "e27e3baeb0fc3b1e2b221789983feda9f95d0a1b3102863a80b665ed381f3b36"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "734ac21f48d8870dfaedfc8a8a24efc41ec12fc1d38c8c59ed862931259cc958"
   end
 
   depends_on "go" => :build

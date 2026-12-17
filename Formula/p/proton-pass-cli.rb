@@ -1,13 +1,17 @@
 class ProtonPassCli < Formula
   desc "Command-line interface for Proton Pass"
   homepage "https://protonpass.github.io/pass-cli/"
-  url "https://github.com/protonpass/pass-cli/archive/refs/tags/2.8.1.tar.gz"
-  sha256 "9bceade49998684a89a8464f65272d764a81845923631dc5b63e5056b8d1d50d"
+  url "https://github.com/protonpass/pass-cli/archive/refs/tags/2.8.2.tar.gz"
+  sha256 "7712b670c36090381fd67175cf87cb4eec8cfe39fc07a8ecd87bb026bc26bb0a"
   license "GPL-3.0-or-later"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any, sequoia: "b811950bf235632e0cc4a0acb1d74ad6b436e39ab16532bd8b3911467f22517c"
+    manifest_sha256 "a5bba94207ec48282a4dda055fe0ba5867f9f96b2998d88fd697489b6460f94d"
+    sha256 cellar: :any, arm64_golden_gate: "b099afd82109b855322e1638ca9e843e8c7fb21376da2be296a91020a07385b6"
+    sha256 cellar: :any, arm64_tahoe:       "6d59a8fa4099f2fba0fdc3986aa927d70fdb49b9c3b9a41c103db4bfcf7727f2"
+    sha256 cellar: :any, arm64_sequoia:     "c51c0b9c0643d039f01005f65f380edcff89d419338c27e3b544089f9a813f82"
+    sha256 cellar: :any, arm64_linux:       "8244fe9a9ec0a759100e5c2cb1e11e96fea9deb165abf7e38a52caf399d2d990"
+    sha256 cellar: :any, x86_64_linux:      "e6e4f1f0d0474bcb9e8a0adad2d9d7f9b498dab84df80f4b1e3bc36f9a5ec367"
   end
 
   depends_on "pkgconf" => :build

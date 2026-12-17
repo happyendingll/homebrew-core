@@ -1,13 +1,17 @@
 class OpenclawCli < Formula
   desc "Your own personal AI assistant"
   homepage "https://openclaw.ai/"
-  url "https://registry.npmjs.org/openclaw/-/openclaw-2026.12.11.tgz"
-  sha256 "36573062b58574b26d6fd5c622918075db082e3bc3febb654bac6ddd598cc837"
+  url "https://registry.npmjs.org/openclaw/-/openclaw-2026.12.13.tgz"
+  sha256 "ef1ccd7228bba9786735dcc0bdaee5e75b20a56349a76a3ffefa14ded3661a20"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
-    sha256 cellar: :any, sequoia: "401d7d084d80b456bd80a0d705ae7d3a9a7a2f83defb7795bf1e783abba37889"
+    manifest_sha256 "6b1f1459ac4b1307cc258ca1fcc0a83dae57a0a62235fa2ea8c81f61c86d8e6e"
+    sha256               arm64_golden_gate: "6d224e9277ad31f6bff79144cd149cf83a0d307dcc44cb3846c9c705e01cbf6f"
+    sha256               arm64_tahoe:       "6d224e9277ad31f6bff79144cd149cf83a0d307dcc44cb3846c9c705e01cbf6f"
+    sha256               arm64_sequoia:     "6d224e9277ad31f6bff79144cd149cf83a0d307dcc44cb3846c9c705e01cbf6f"
+    sha256 cellar: :any, arm64_linux:       "772451b0e009a883f426a9b930902683e4cc082dc214bdec525bb5d928452393"
+    sha256 cellar: :any, x86_64_linux:      "5b30e0134c6fb6ced308bdeb30df7f8aab33a0cc07e9ebc2fbdeaa9a0ce9742d"
   end
 
   depends_on "esbuild"

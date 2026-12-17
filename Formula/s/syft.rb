@@ -1,14 +1,18 @@
 class Syft < Formula
   desc "CLI for generating a Software Bill of Materials from container images"
   homepage "https://github.com/anchore/syft"
-  url "https://github.com/anchore/syft/archive/refs/tags/v1.57.2.tar.gz"
-  sha256 "1cf84a0b5481cc9b6bfa158e2cf1f51a69f4b3d2da1bb79be25511891f2dc473"
+  url "https://github.com/anchore/syft/archive/refs/tags/v1.58.0.tar.gz"
+  sha256 "6c1029eee0ec6cc1f038b0114ede1d849a379b2127e41fd459577e643f1986b0"
   license "Apache-2.0"
   head "https://github.com/anchore/syft.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 cellar: :any_skip_relocation, sequoia: "66acd2a39c85ee36a14feef6fae242e6e137b5a4d3fe8f864e40d4d00f773d76"
+    manifest_sha256 "89afda862c92de202f19c2cb8ae987d95e7788bd187e52eb8968ef8249a9711d"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "48db71e29ee153f79ebd78df8ed0347435aed3a7f8deb12714edfd911985a4ed"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "2257d523cf8e7c59bb6cdc372f073d68f5699af72d77b9faf04389fd66da541e"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "9bf20fa50e7d5329fe713989e9ab54bda00568f04ca8cbd36cfe73ab41f7486e"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "7eab74c2de614d501724ae6540fbeede55338b5db755d0eb3f222df43c129d60"
+    sha256 cellar: :any,                 x86_64_linux:      "146bc943044a6af1673b208787be36479b0ee5c999846f769bcf6e7f9a3b167b"
   end
 
   depends_on "go" => :build

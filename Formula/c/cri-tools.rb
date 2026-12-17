@@ -1,14 +1,18 @@
 class CriTools < Formula
   desc "CLI and validation tools for Kubelet Container Runtime Interface (CRI)"
   homepage "https://github.com/kubernetes-sigs/cri-tools"
-  url "https://github.com/kubernetes-sigs/cri-tools/archive/refs/tags/v1.37.0.tar.gz"
-  sha256 "ef81c240412a5b77b164ae6570857b7a0f347770031a697764ba5167389842d8"
+  url "https://github.com/kubernetes-sigs/cri-tools/archive/refs/tags/v1.38.0.tar.gz"
+  sha256 "5ade7257a6fdb2f6b46fa2af3fc087059eb37f07dd62facebc7a8d62ac10e96a"
   license "Apache-2.0"
   head "https://github.com/kubernetes-sigs/cri-tools.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-1"
-    sha256 cellar: :any_skip_relocation, sequoia: "27afecc0a54224430dbb8c2c54eb58401c8ebdf32b095dde40f99230a35357e6"
+    manifest_sha256 "d1c86d6313740012184139d5537d359195c30f7921a591106bbe8ad603c52f29"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "767367cf44a6313392b4f411ed8d9169992f5376422c64fd6651c956b06ab4e5"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "767367cf44a6313392b4f411ed8d9169992f5376422c64fd6651c956b06ab4e5"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "767367cf44a6313392b4f411ed8d9169992f5376422c64fd6651c956b06ab4e5"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "1023f1f39f59f37595148138ad560014976455e754f437120016ff8d2fba54d1"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "4c9bb01d315e3f1f176bd20ffb6bbc31995613d2cf51450062744a7948cd2c15"
   end
 
   depends_on "go" => :build

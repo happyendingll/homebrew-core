@@ -1,14 +1,18 @@
 class Pup < Formula
   desc "CLI companion with 200+ commands across 33+ Datadog products"
   homepage "https://www.datadoghq.com"
-  url "https://github.com/DataDog/pup/releases/download/v3.2.5/pup_3.2.5_source.tar.gz"
-  sha256 "90219a2029e823fcabd5417bff0fa708d96c71f98183d0ae314272b6fe65af70"
+  url "https://github.com/DataDog/pup/releases/download/v3.2.6/pup_3.2.6_source.tar.gz"
+  sha256 "3f848fe8a3a9a198e355ba2c8544e341e1b3868b72985df99f4253f17891d067"
   license "Apache-2.0"
   head "https://github.com/DataDog/pup.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
-    sha256 cellar: :any_skip_relocation, sequoia: "a812dd10af366cbc8694f1e3b155bd7b5bff55eb8e60c0d88f46ac6cd59fe48a"
+    manifest_sha256 "14b77313a8dd72d0786e842e6cdb035ea6851b89df3b8b863b383986b5770014"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "6df48b07933058f8cc64c3fc811cbd64daa9b04d6c4791582e940cb04383b4ab"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "bc577108b68e3cf03c390ebabfb7c0a12b7a0c88dd8fe4422e6986441cd63e9b"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "a6830ea4cc113e9f047dfe3d2de509083679d8cdc57780e68cdf6a41f7314ebd"
+    sha256 cellar: :any,                 arm64_linux:       "526d663001db3431041190f9a66b7892807964858e30a4d50c02a63f485753fd"
+    sha256 cellar: :any,                 x86_64_linux:      "f2cda4b54ec7b3ea5d838098aa51803a8bf15354e7c5107f905f391749b70af6"
   end
 
   depends_on "pkgconf" => :build

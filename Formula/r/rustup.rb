@@ -8,14 +8,18 @@ class Rustup < Formula
   stable do
     # TODO: Remove curl when release has following:
     # https://github.com/rust-lang/rustup/commit/747057342d4616d6cd2cda6b00826c0ebdd0e671
-    url "https://github.com/rust-lang/rustup/archive/refs/tags/1.29.3.tar.gz"
-    sha256 "e830fb32300e2bb69068321e701a328a5ebbfe86ec468dbda82f4fc3f6d3f276"
+    url "https://github.com/rust-lang/rustup/archive/refs/tags/1.29.4.tar.gz"
+    sha256 "8a0b6c3eba8712fc93e94f451c6c468e8d3af0422706d8c62e13d0c5dcfa558c"
     uses_from_macos "curl"
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-5"
-    sha256 cellar: :any, sequoia: "1c40206a54278a4ad4a61ee58acbe6143a711a832f9551871c31b240fc9f960a"
+    manifest_sha256 "6b1a008043dce1b9df6130350b898b21e1be17d30ebc4ec82f64dbebfb2a4ade"
+    sha256 cellar: :any, arm64_golden_gate: "d2219bb26dc64bda8f5cd376a5982d8c104d2d2481612badff11110ab50f02e0"
+    sha256 cellar: :any, arm64_tahoe:       "f139152a752c60c690a5023ef7dca72df4769ce668b3e4275d6824cea26fc2ef"
+    sha256 cellar: :any, arm64_sequoia:     "ea8c8d085e4306b28ada33c178e584ee5d643282ced63e3fd36d1e68bb5c5b5f"
+    sha256 cellar: :any, arm64_linux:       "dc88164dea8edc1143ec1749875d9944058a343d1aa33219ed3e9e508289c7ac"
+    sha256 cellar: :any, x86_64_linux:      "a2f0d18b2fbac602713235f7b04438da65dbf9a02d0819eee628f6ec6dc40be7"
   end
 
   keg_only "it conflicts with rust"

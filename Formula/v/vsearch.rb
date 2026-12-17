@@ -10,6 +10,11 @@ class Vsearch < Formula
     sha256 cellar: :any_skip_relocation, sequoia: "c44281d419b762035c0f2bb513f16587a881c583ec4b5d60852736f68bc89945"
   end
 
+  uses_from_macos "bzip2"
+  on_linux do
+    depends_on "zlib-ng-compat"
+  end
+
   deny_network_access!
 
   def install
@@ -23,5 +28,13 @@ class Vsearch < Formula
     FASTA
     system bin/"vsearch", "--rereplicate", "test.fasta", "--output", "output.txt"
     assert_path_exists testpath/"output.txt"
+
+    system "gzip", "-k", "test.fasta"
+    system bin/"vsearch", "--fastx_uniques", "test.fasta.gz", "--fastaout", "uniques.fasta"
+    assert_match "AGCTTTTCATTCTGACTGCAACGG", (testpath/"uniques.fasta").read
+
+    system "bzip2", "-k", "test.fasta"
+    system bin/"vsearch", "--fastx_uniques", "test.fasta.bz2", "--fastaout", "uniques_bz2.fasta"
+    assert_match "AGCTTTTCATTCTGACTGCAACGG", (testpath/"uniques_bz2.fasta").read
   end
 end

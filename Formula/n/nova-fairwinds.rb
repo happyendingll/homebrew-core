@@ -1,14 +1,18 @@
 class NovaFairwinds < Formula
   desc "Find outdated or deprecated Helm charts running in your cluster"
   homepage "https://github.com/FairwindsOps/nova"
-  url "https://github.com/FairwindsOps/nova/archive/refs/tags/v3.12.5.tar.gz"
-  sha256 "f36deefe22a9bb44a7cfe1dbdaed77c9f9441beb18b5e8ef49eabf5655b39a99"
+  url "https://github.com/FairwindsOps/nova/archive/refs/tags/v3.13.0.tar.gz"
+  sha256 "b3d2dffcc1e45b72187e641d3876b08b084e6abb0c512f064459e98015ed0cb1"
   license "Apache-2.0"
   head "https://github.com/FairwindsOps/nova.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any_skip_relocation, sequoia: "bd89148620fe3d17c856c894cc8e34f2429b7cabf729b6afb4f950eda89ed9f1"
+    manifest_sha256 "3c26bcc63117039f062d4998ae0ae34bbbf3995bbd714c523176a53ec95096ac"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "8168a34ef3c13a9377b886e38a71494d09b6f039d42cfd32eebea2300c5a294b"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "8168a34ef3c13a9377b886e38a71494d09b6f039d42cfd32eebea2300c5a294b"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "8168a34ef3c13a9377b886e38a71494d09b6f039d42cfd32eebea2300c5a294b"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "c8c70dd4b1d1685a511194c7d1dce6ef04bea4f75df12ae4903da47ce1e2abb4"
+    sha256 cellar: :any,                 x86_64_linux:      "bfe891acdb3260cd5f488b026a2402f3c1e317199a18734411d03f3bb2c18213"
   end
 
   depends_on "go" => :build

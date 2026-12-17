@@ -1,8 +1,8 @@
 class DartSass < Formula
   desc "Reference implementation of Sass, written in Dart"
   homepage "https://sass-lang.com/dart-sass"
-  url "https://github.com/sass/dart-sass/archive/refs/tags/1.109.0.tar.gz"
-  sha256 "af600b2934d89a68dd820006ca33df70fe31a6a0492e38b03cc287b82d545d60"
+  url "https://github.com/sass/dart-sass/archive/refs/tags/2.1.0.tar.gz"
+  sha256 "89e9de64e720d58c191f5e2a67b2bd34867e2575618ed4a74ec57cac99c0a724"
   license "MIT"
   compatibility_version 1
 
@@ -13,20 +13,21 @@ class DartSass < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any, sequoia: "9f6c60d5a81c6ea74b14cabaa7c7bf8d51f4de05f7f92cd4e6cdf9c48961ada3"
+    manifest_sha256 "9ac4a2edd061d51e4bb4c3d1d46320b07975e5bf2e3765925be92e9004afac3c"
+    sha256 cellar: :any,                 arm64_golden_gate: "574fb942d3ef53e022e9b4243a6e8af3f64692c528b9e7510b7d871340f92975"
+    sha256 cellar: :any,                 arm64_tahoe:       "2db4e1726bbd20c4e8036a21c1a41c40bbbfadf0a5079e105d1bf894fd45f586"
+    sha256 cellar: :any,                 arm64_sequoia:     "39ddb9f52da4ded3b17da3414c6cfa128550db55d3bbd3d8c9025279d625b5d0"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "f164b13fcd3aca7635fd72466fb35a985dfe3115f59eea323146b5eb2cb95276"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "36ffad6af5dfd92067c79c8d04f7407cf4c067f4a956c022e6006e2cd2688ff7"
   end
 
   depends_on "buf" => :build
   depends_on "dart-sdk" => :build
   depends_on "dartaotruntime"
 
-  # 1.107.0 needs `fatal_deprecation_except` from sass/sass main, which is not
-  # in a tagged embedded protocol release yet (EMBEDDED_PROTOCOL_VERSION is still 3.3.0)
   resource "language" do
-    url "https://github.com/sass/sass/archive/53e8d7548be7dc56b13e6914a82eedd69f0bd719.tar.gz"
-    version "3.3.0"
-    sha256 "f639f6ff603d89bd190bdf215b5caf4d11a29680db9f8c810782c888f36b5de8"
+    url "https://github.com/sass/sass/archive/refs/tags/embedded-protocol-3.4.0.tar.gz"
+    sha256 "fc83f0ba13ecd5fee23566aa7372b8c5a369a8cc4840cb7fd4d8f2c752480c9b"
 
     livecheck do
       url :url

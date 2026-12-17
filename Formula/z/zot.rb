@@ -1,14 +1,18 @@
 class Zot < Formula
   desc "Lightweight coding agent harness written in Go"
   homepage "https://www.zot.sh/"
-  url "https://github.com/patriceckhart/zot/archive/refs/tags/v0.5.9.tar.gz"
-  sha256 "a15301eb39c5f9e99e3e411199e1a3ae35c6395b9bb9ef4d7c282a1b63950dfb"
+  url "https://github.com/patriceckhart/zot/archive/refs/tags/v0.5.10.tar.gz"
+  sha256 "004418e81dd4a08f29963eb61c5868adebf8c2a2c7bcdcb3ae6698cc0a8e0c57"
   license "MIT"
   head "https://github.com/patriceckhart/zot.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
-    sha256 cellar: :any_skip_relocation, sequoia: "082ef7a85a9722b066af76669c4bdc4302610cd7e120adb39a0c9eacce4e1d78"
+    manifest_sha256 "815697544ce57d5c19ae8b635704b2c63b0cfc0c85bd73e548a439b0b4bf5492"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "ba12509d12493cfaceacb46fe88e261f315fe4dde1731c3e140d33dd7d982c84"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "ba12509d12493cfaceacb46fe88e261f315fe4dde1731c3e140d33dd7d982c84"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "ba12509d12493cfaceacb46fe88e261f315fe4dde1731c3e140d33dd7d982c84"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "ead94852a87fca2905547d3f8cdb22ff10ff39f18bc07f581f3e2d24694570db"
+    sha256 cellar: :any,                 x86_64_linux:      "9cfc6e672799ec943a6f2faf4b2c70b8ffb29f24a9ba34c758e7ccc06055ef6e"
   end
 
   depends_on "go" => :build

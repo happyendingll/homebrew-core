@@ -1,8 +1,8 @@
 class VulkanVolk < Formula
   desc "Meta loader for Vulkan API"
   homepage "https://github.com/zeux/volk"
-  url "https://github.com/zeux/volk/archive/refs/tags/vulkan-sdk-1.4.363.0.tar.gz"
-  sha256 "1547d8d74395d4048fb3f4a6313da56db626e89b55db238d0d7e8944c8a645f3"
+  url "https://github.com/zeux/volk/archive/refs/tags/vulkan-sdk-1.4.370.0.tar.gz"
+  sha256 "95a1baa6c87a59da748f16a8aa96e44e6b2a5ae37d5e4969d6a00f39a0024292"
   license "MIT"
   head "https://github.com/zeux/volk.git", branch: "master"
 
@@ -12,8 +12,12 @@ class VulkanVolk < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-2"
-    sha256 cellar: :any_skip_relocation, sequoia: "153f94cce000e8bbd0ea77c9948d935704a8d1513b4ca2440d2316316e6f9d38"
+    manifest_sha256 "8798d3e1c00442e1a5a888547eff71c7a92835d056ffff66001c394a66f6298a"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "5e5e3eabfc11689ffdd48db3a0fd7484f932a286fa80ff1be1cf316e7e813c04"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "50490fad08d878f50680caa99edeed91e03c7cc496b0d83f2b83c549827cf42d"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "cdaaa83056288c58a6942af2b1e52ef03525dfa86555e537fd0a58c866aa1c9f"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "0488f6e613338bae7c7f20af25d6f7d55a291c67b12097f7674247851c338c52"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "4d45e281829f06c4f33b82dc772d3053d31bfcc6ad3ab21c3f3b7c8279e08db5"
   end
 
   depends_on "cmake" => :build

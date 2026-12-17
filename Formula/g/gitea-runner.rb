@@ -1,13 +1,17 @@
 class GiteaRunner < Formula
   desc "Official Actions runner for Gitea"
   homepage "https://gitea.com/gitea/runner"
-  url "https://gitea.com/gitea/runner/archive/v6.2.0.tar.gz"
-  sha256 "50376d8028984331ad18f56fb07ce50d9ec6a302774683a784467375d5aa2a3b"
+  url "https://gitea.com/gitea/runner/archive/v6.2.1.tar.gz"
+  sha256 "3a4f6beb165db518988359303c4f25a317f7321d6d8e2e63e89d9c88b616bdc6"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any_skip_relocation, sequoia: "0633c31b35b5addd5d04790e7782d5dedfb948a7caa3a11def6e18df05be312d"
+    manifest_sha256 "ababd52f1d0da221566bbd5135125b69512da4a12aadd5765beb72e9c2b3732d"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a03f2161510de2fe0eb265957e7784a3945fff7488c9d7dc8eaf084b379d8b0c"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "86614c0ce808b74adc2e902eaca3b21b58522202bd00a466bbce925db947c482"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "df20beafab76695a4fe57c0d5c4ab8da9314ccc14705a7448934fb15b80e139a"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "88084d6dc068ddb16db25afdf03320c8ee2370a5b3eae26bffbff50cf569352e"
+    sha256 cellar: :any,                 x86_64_linux:      "2c14e07f132105664c6099b595eb641db8f39157d1108563596673d1a6f0253f"
   end
 
   depends_on "go" => :build

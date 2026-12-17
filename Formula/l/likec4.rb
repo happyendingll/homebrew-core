@@ -1,13 +1,17 @@
 class Likec4 < Formula
   desc "Architecture modeling tool with live diagrams from code"
   homepage "https://likec4.dev"
-  url "https://registry.npmjs.org/likec4/-/likec4-1.61.1.tgz"
-  sha256 "5d778c7adf94c81deef7c586c5585bfea9bf7a75478547cc80dfae5aa58f16ca"
+  url "https://registry.npmjs.org/likec4/-/likec4-1.62.0.tgz"
+  sha256 "e243ed78b153133fbdf2067be2d04bdbfd6e4b926e8be26f36da943e7121fc30"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any, sequoia: "986df61a2416663e23a4cf015ca28f473bd8b87bbbc73b6af6afad70e9ad22d2"
+    manifest_sha256 "29a7e5baa7549b02b823e4868bab985b6578242069927b73094fce6d3b2738b6"
+    sha256 cellar: :any,                 arm64_golden_gate: "f0320f11f043ee9d9be9d051d373e5ff624d04692ce2bf567bf96c6b7d981c59"
+    sha256 cellar: :any,                 arm64_tahoe:       "f0320f11f043ee9d9be9d051d373e5ff624d04692ce2bf567bf96c6b7d981c59"
+    sha256 cellar: :any,                 arm64_sequoia:     "f0320f11f043ee9d9be9d051d373e5ff624d04692ce2bf567bf96c6b7d981c59"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "5f972e9c5ab72b970dcfbec7ca37b1929b463784c20ffed6b22c71a6a398211f"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "d2f8ca2c3100f4380918e162bb31351686717af9fb0bbf20385a3a26ad836717"
   end
 
   depends_on "graphviz"

@@ -2,13 +2,17 @@ class Sipp < Formula
   desc "Traffic generator for the SIP protocol"
   homepage "https://sipp.sourceforge.net/"
   url "https://github.com/SIPp/sipp.git",
-      tag:      "v3.8.0",
-      revision: "c44a9fe5a5896665b2c6a19bfd6190e10a9144e2"
+      tag:      "v3.8.1",
+      revision: "edf1cc7b1d66d16ea0d680e86ecd94acc97be82f"
   license "GPL-2.0-or-later"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-3"
-    sha256 cellar: :any, sequoia: "5eeb2e03b52a6be562a0d2a999b4cc85d79f999cdaf28db159f409ca8a00ad5b"
+    manifest_sha256 "3748f1bfc2cbaaa29924801250fd2645c0d206a7fdddbe77561985f80b2d1907"
+    sha256 cellar: :any, arm64_golden_gate: "8912f742f9c1b4824f8afb44b13db3524a07877b96def2cf5085f491317689c2"
+    sha256 cellar: :any, arm64_tahoe:       "f4c15a244eccf3c94cd1a2d6f32a58ade9f5d47019e6fa011828fa960a6f6f1f"
+    sha256 cellar: :any, arm64_sequoia:     "257ba21acd8d2301b74cd91bb5eeb8120032a54556775be651221d83ec1e0749"
+    sha256 cellar: :any, arm64_linux:       "547747d6d63142bc0e1ced3b42eab0be592db442d4598e641a25dffc3748fb4f"
+    sha256 cellar: :any, x86_64_linux:      "f425db3782d722abdbec5a7a83b687acd746fb982d5d9521e369267507afcd03"
   end
 
   depends_on "cmake" => :build

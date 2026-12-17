@@ -1,9 +1,9 @@
 class Proftpd < Formula
   desc "Highly configurable GPL-licensed FTP server software"
   homepage "http://www.proftpd.org/"
-  url "https://github.com/proftpd/proftpd/archive/refs/tags/v1.3.9f.tar.gz"
-  version "1.3.9f"
-  sha256 "3b317c78af677d3678adb29c3a57590d3725c5446e1226d5080098f19871b9ef"
+  url "https://github.com/proftpd/proftpd/archive/refs/tags/v1.3.9g.tar.gz"
+  version "1.3.9g"
+  sha256 "4ffe82920d07cc5ab3ff06759c04471e48ff2d33927695ef29afb39094b91bf5"
   license "GPL-2.0-or-later"
 
   # Proftpd uses an incrementing letter after the numeric version for
@@ -16,8 +16,12 @@ class Proftpd < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 sequoia: "dfa1cbb308807149f8895ee86e379393c2b3f012834f893de39823a3ced07b10"
+    manifest_sha256 "37e06fdea4525526dc13b8d85eed459e3b1f51d76c447be76e8bdbdb43aa58bb"
+    sha256 arm64_golden_gate: "8a5f3c49788eaa32a307796af75abced13683af1fe586586769f59b84f5c66d4"
+    sha256 arm64_tahoe:       "ce3d21607f70ab02c3eadc8691853aefe82d6bd21d953651121a11580e811941"
+    sha256 arm64_sequoia:     "ad1bfdeddb0371d22dd4a0b112db7204ae254601e362328875b4e7a9cc2dc263"
+    sha256 arm64_linux:       "3a70bd2b3a670991e7c1739cf6da7b6eb79c1d1043568a5bad9c1427bd5e8033"
+    sha256 x86_64_linux:      "3ee765d2f6b9805db82a9291973b4d285796975a3c4820a8a2e6870ece058bd0"
   end
 
   depends_on "inetutils" => :test

@@ -1,8 +1,8 @@
 class Oras < Formula
   desc "OCI Registry As Storage"
   homepage "https://oras.land"
-  url "https://github.com/oras-project/oras/archive/refs/tags/v1.4.0.tar.gz"
-  sha256 "453bda1279b166eb6c2bd84b5995b952403c388ad8eb2f77a9f269011f69788b"
+  url "https://github.com/oras-project/oras/archive/refs/tags/v1.5.0.tar.gz"
+  sha256 "b5549183dbcbffd7f61df90e6aec852aaf0f4b7fc8e3af9e863be808998f6230"
   license "Apache-2.0"
   head "https://github.com/oras-project/oras.git", branch: "main"
 
@@ -12,8 +12,12 @@ class Oras < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 cellar: :any_skip_relocation, sequoia: "372f46cfd1baefbb4f3ce4e4353890321df0dad2eb3ee32a734f7be9985e57ba"
+    manifest_sha256 "2a59547444004947cffe869768d72f136151def0ae41401732dabce3a1619484"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "8d024f535dbb835250c54bb39df20fc9f73ed76c918b006e92bfb57a2e395a8c"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "8d024f535dbb835250c54bb39df20fc9f73ed76c918b006e92bfb57a2e395a8c"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "8d024f535dbb835250c54bb39df20fc9f73ed76c918b006e92bfb57a2e395a8c"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "69f768b03b2f6c567465191fb4c3a53da257a4943c1594c03954d88a1eda0646"
+    sha256 cellar: :any,                 x86_64_linux:      "dd3248bf0a997d8936af1c5ee07734791fba5c92bf413cd7bd8eb363dd6fccd8"
   end
 
   depends_on "go" => :build

@@ -1,14 +1,18 @@
 class Pscale < Formula
   desc "CLI for PlanetScale Database"
   homepage "https://www.planetscale.com/"
-  url "https://github.com/planetscale/cli/archive/refs/tags/v0.365.0.tar.gz"
-  sha256 "033ef65addc21beb5de84b47730ad48c74560386a18631d7bb370317bd7fc5ce"
+  url "https://github.com/planetscale/cli/archive/refs/tags/v0.366.0.tar.gz"
+  sha256 "ff095055db5a22ffb4733dc314b3fc0196fa6468599e293a143e837ce1be674d"
   license "Apache-2.0"
   head "https://github.com/planetscale/cli.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
-    sha256 cellar: :any_skip_relocation, sequoia: "3b1df703968e7d88e7d67acdaec3c62f6eaba0ce9a2f28da672b60c580ff6943"
+    manifest_sha256 "7e75569281264341a54e3401c778171cfb98f3bbc83147e79a96e417db4f9532"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "c4cd770c048c7f1e057e745cc35b0d3c7ce3237ecc6d99ebf7b96be2879197f7"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "40132f778eb61aa11500b1c82d1d007a078faebae2c87492ff4fd0293d83a528"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "e3acb811f1262a74deaa7ac7fce41f882bcc9a0ed65ca460230da6a316455a2a"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "a44d1554a06b31901e7e6b7f4a6b847787109a236ebbfefb84a7eb70a8f0f531"
+    sha256 cellar: :any,                 x86_64_linux:      "7ce76788b271bc35f43eed42062b78f13c511e067d2dd1797a659cfc2c4924cf"
   end
 
   depends_on "go" => :build

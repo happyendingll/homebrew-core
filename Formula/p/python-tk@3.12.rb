@@ -18,6 +18,7 @@ class PythonTkAT312 < Formula
   deprecate! date: "2028-11-01", because: :deprecated_upstream
   disable! date: "2029-11-01", because: :deprecated_upstream
 
+  depends_on "python-setuptools" => :build
   depends_on "python@3.12"
   depends_on "tcl-tk"
 
@@ -34,6 +35,8 @@ class PythonTkAT312 < Formula
     file "Patches/python-tk/tcl9.diff"
     type :backport
   end
+
+  deny_network_access!
 
   def install
     xy = Language::Python.major_minor_version python3
@@ -60,8 +63,7 @@ class PythonTkAT312 < Formula
               ]
         )
       PYTHON
-      system python3, "-m", "pip", "install", *std_pip_args(prefix: false, build_isolation: true),
-                                              "--target=#{libexec}", "."
+      system python3, "-m", "pip", "install", *std_pip_args(prefix: false), "--target=#{libexec}", "."
       rm_r libexec.glob("*.dist-info")
     end
   end

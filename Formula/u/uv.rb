@@ -1,15 +1,19 @@
 class Uv < Formula
   desc "Extremely fast Python package installer and resolver, written in Rust"
   homepage "https://docs.astral.sh/uv/"
-  url "https://github.com/astral-sh/uv/archive/refs/tags/0.13.16.tar.gz"
-  sha256 "770640858dd13799d06beba1abf4c6c49b1c573038330fd9b062498de4821686"
+  url "https://github.com/astral-sh/uv/archive/refs/tags/0.13.17.tar.gz"
+  sha256 "7571ba3b4ff03a0151f543f2f5ec3de24c4895c117724b55f909a9be6293016b"
   license any_of: ["Apache-2.0", "MIT"]
   compatibility_version 1
   head "https://github.com/astral-sh/uv.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
-    sha256 cellar: :any_skip_relocation, sequoia: "82536c6ef19a151401c515ae4d55823977a321c086b742f95cc361e177508ccf"
+    manifest_sha256 "b46e756a77705c477e8e6de3fc2d8cd04597bf20fd91bff1155f2082024d0870"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "c2dbb2c2abd4dc020573a888f6d446ef5315e6a1f623d209db85ad8d6e509e27"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "e57a46f8e31a0e9b1e9c2a9337dc0ac1666e1cf7cc5c3e57688466548f03a7c8"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "52caefcb94076e7de99987e847181b552604c754649336bb7b4c381c8538152c"
+    sha256 cellar: :any,                 arm64_linux:       "74e762e96f35c2879af12bd0e7b71b0769545cbd4f6e7d90b7ad5fbf3177ce64"
+    sha256 cellar: :any,                 x86_64_linux:      "6f8bcc7bee3ab75616db41b66a0862abfab8017669694514d31fc500dacc660a"
   end
 
   depends_on "pkgconf" => :build

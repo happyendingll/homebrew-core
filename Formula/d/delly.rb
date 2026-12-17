@@ -1,14 +1,18 @@
 class Delly < Formula
   desc "Structural variant discovery by paired-end and split-read analysis"
   homepage "https://github.com/dellytools/delly"
-  url "https://github.com/dellytools/delly/archive/refs/tags/v2.8.2.tar.gz"
-  sha256 "9c870926df96772cca1f784aa3e92adfb2b0f510734f1c05fb197045077150e1"
+  url "https://github.com/dellytools/delly/archive/refs/tags/v2.8.5.tar.gz"
+  sha256 "0a810127b4766d2b19b5a096bfdca037303a7363c38489c42e50225d505510a9"
   license "BSD-3-Clause"
   head "https://github.com/dellytools/delly.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 cellar: :any, sequoia: "6ee10bb05877e6323d376b95d0afda9842fb163df2cbbebcb446a3dac467e435"
+    manifest_sha256 "485b6b35087e0cb7aeac4700e508d548c3b6776c2f302f8efdf1f6cb1046cddd"
+    sha256 cellar: :any, arm64_golden_gate: "e66601569bc26eeaf4714a81e654dbc6a156354e55f88dcdbecdcea1c1ef38d9"
+    sha256 cellar: :any, arm64_tahoe:       "1c9de1620c13c8737e9abf42f4a82053fa5957a53d2871e412a174581c0ee08b"
+    sha256 cellar: :any, arm64_sequoia:     "769da9cd9ca408755e14d8f1df1c544f3172ed536429e81d57ea56714b2a34dd"
+    sha256 cellar: :any, arm64_linux:       "6c41f4fe82c4a13159c0155ee0f4d1b6f6b03a6983ada0a5abb80aa2690be9b1"
+    sha256 cellar: :any, x86_64_linux:      "f68ab47a66b4bd77445cc4f232faedd05af1d8d25cc21ddd699d1f3033aed654"
   end
 
   depends_on "boost"
