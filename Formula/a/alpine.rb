@@ -32,13 +32,8 @@ class Alpine < Formula
   end
 
   bottle do
-    rebuild 3
-    manifest_sha256 "394a631f372a26a255a046192eb93a599fd955956cd5fe4291b5b0a7a0bc586d"
-    sha256 arm64_golden_gate: "1dbe0ca3dfdda7835a6722c4e48701cbaecbf9fbb34dbb336dff5a1cee019a24"
-    sha256 arm64_tahoe:       "631b46b1cc9de304e505b5772e118159cfb21ae64da76cd26d2d547ebe92eefa"
-    sha256 arm64_sequoia:     "59bd60b825c7008a13282a1a75df927f5792d548f59aeac83c4f1266e1815837"
-    sha256 arm64_linux:       "20c7685d98282912f69b6873b5b248b8391530d8479097e99b78a4ab0781224c"
-    sha256 x86_64_linux:      "84682f6bc4948aa74246cb10e938ad761b296473379efde9a299a01b2b972eab"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any, sequoia: "613f0076922c654e5fc26bd49f5e89526014b3c2e198157d29ab05a3dbafebf0"
   end
 
   depends_on "openssl@4"

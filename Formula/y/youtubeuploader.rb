@@ -17,12 +17,8 @@ class Youtubeuploader < Formula
   end
 
   bottle do
-    manifest_sha256 "b3c750f623267f3c7fa97fcf9b571e56b56c3cf244e10260a60e62bf5d315a7f"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "44c745bb4658a5898cd304810e1fe3879520233874368994fa93a545770470a1"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "44c745bb4658a5898cd304810e1fe3879520233874368994fa93a545770470a1"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "44c745bb4658a5898cd304810e1fe3879520233874368994fa93a545770470a1"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "75c1f56edaafcf7a6155db135a8e3ebe184a2b18e44123d16aa5836810ee6d9c"
-    sha256 cellar: :any,                 x86_64_linux:      "df2b3ca60994635123002c6408a7fe20d71b0e2a1daaabdcc12cc01fe071561b"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any_skip_relocation, sequoia: "7893bd2b8e6d82d395c4116fc20298c19c78679e1a05c995feaf46e659d88774"
   end
 
   depends_on "go" => :build

@@ -7,12 +7,8 @@ class Ko < Formula
   head "https://github.com/ko-build/ko.git", branch: "main"
 
   bottle do
-    manifest_sha256 "09838e64f1bd61394ad0f19d05985f0bfe38df0ae559a8e320836b791e735af2"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "6ffad409129e124d55095772806ad88854da785f34b5089c8819196fbb620449"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "6ffad409129e124d55095772806ad88854da785f34b5089c8819196fbb620449"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "6ffad409129e124d55095772806ad88854da785f34b5089c8819196fbb620449"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "73e99055dc4940a6c82ad2dcfc344d336db94d2c3a13b575ebe612542400e7ef"
-    sha256 cellar: :any,                 x86_64_linux:      "a9ce80bc1da80d57462b4ab09cbce6b68c5c0bd542212ef69bf6c3dda77d4365"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any_skip_relocation, sequoia: "11a5f8db4bc6b1d557cf37c35a42b10693a449a19e1cbf4bbde5ba4c9b65b071"
   end
 
   depends_on "go" => :build

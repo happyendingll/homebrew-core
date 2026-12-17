@@ -7,12 +7,8 @@ class Ncmdump < Formula
   head "https://github.com/taurusxin/ncmdump.git", branch: "main"
 
   bottle do
-    manifest_sha256 "5a52c2fb3109c37e12ef125b1d3f710da1309f114651e18856e72df1419442a7"
-    sha256 cellar: :any, arm64_golden_gate: "3e653b08331dd0e61fb1609e394de344f32121590c8003d1d7696abfab4fbb89"
-    sha256 cellar: :any, arm64_tahoe:       "ee683b90fefb2f274288c2d0f023bc3753c658d9e36132b6582f06db5aa3bfcd"
-    sha256 cellar: :any, arm64_sequoia:     "bb47c6691143d7991d91b4ef18527804b69560cba7e5b686561615ad5f10b91f"
-    sha256 cellar: :any, arm64_linux:       "8aef15cbf97207c4a4ff924b01c31d5bf481d739f2aeeff4aa127206140178b2"
-    sha256 cellar: :any, x86_64_linux:      "332ff8fd085a5224f01d6babdb13ddef741e90a3c2832c7a96832775160174ec"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any, sequoia: "7aa82b0a9ee7d7e9f12c8222cc8ef22cc759c1f207b76f2addd320b8544c6fac"
   end
 
   depends_on "cmake" => :build

@@ -7,12 +7,8 @@ class Rad < Formula
   head "https://github.com/amterp/rad.git", branch: "main"
 
   bottle do
-    manifest_sha256 "27a68f6efa88b82f3b1060ed63b925ebcc494200d23f5ff37af78b4607687972"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "27692e723b9c56f036a62e317afce6aa26ee576a4a8ebced7eab25d776f4a50e"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "bb94cf5764da99e635f0ed94a6a88636482d00cbcc7f3e3331dfde43947027ef"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "26b0f1231595eee938bb612b1766b5940af6b77ce321863859b4fb5016b02dc7"
-    sha256 cellar: :any,                 arm64_linux:       "455e5ed932a3eeaff7e4300753e91d0279a06cded829f1f0eac694336e9ec121"
-    sha256 cellar: :any,                 x86_64_linux:      "aef0f99c65fba82f33aa9536bdf4fc17071d5b4467ccf64bfc6d05214abf5aa4"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any_skip_relocation, sequoia: "9b02139c53331d8bb2f6a27b276ead506135901570a7123ccfb0892ed8d64b01"
   end
 
   depends_on "go" => :build

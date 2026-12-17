@@ -6,11 +6,8 @@ class Fastbuild < Formula
   license "Zlib"
 
   bottle do
-    manifest_sha256 "01013a6a80ab8fe7cd8387abe26b88c13141e78bea2968bd1245985796a79476"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "acc5a7ffb83c17fdfdeb25ba246a266640d1f6ffbb0739272b9189b01fef781a"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "acc5a7ffb83c17fdfdeb25ba246a266640d1f6ffbb0739272b9189b01fef781a"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "36e8da6e89c9d14cb5ece45a5f8931f4079ce8bcf6c4c6c1f45cd20c71193e5e"
-    sha256 cellar: :any,                 x86_64_linux:      "dfbe5fa64abcb1c47ca23e99f41a63c520fc372f96d3491b74e48cb150ee53a1"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any_skip_relocation, sequoia: "ab7c2eb1f275c6895b46720fd28d679d506270951951de72336fdae5b99c068f"
   end
 
   on_linux do

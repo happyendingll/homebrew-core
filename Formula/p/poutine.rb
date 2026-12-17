@@ -7,12 +7,8 @@ class Poutine < Formula
   head "https://github.com/boostsecurityio/poutine.git", branch: "main"
 
   bottle do
-    manifest_sha256 "d9360c063db1e05523c326ae0a2f809053e999664b3930ec85054a0c288cdbe4"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a5a769c6888ae3d4ed0c67cc894db65bad9f22e7e509539740f5f0e51fb0d161"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "a5a769c6888ae3d4ed0c67cc894db65bad9f22e7e509539740f5f0e51fb0d161"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "a5a769c6888ae3d4ed0c67cc894db65bad9f22e7e509539740f5f0e51fb0d161"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "b5bb3ce716180a8c3e26de1733fed26e90114f6067bc29d3e126d2ca7b107320"
-    sha256 cellar: :any,                 x86_64_linux:      "8c7be618bff2b15c608bacdea510e30ff3e25ea6cbd5fd9b29ad823b3dda5a63"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any_skip_relocation, sequoia: "45e85050740c2e1ef05dacdec5e3824e41fe5dc2eef866658ea8ab186ec9d906"
   end
 
   depends_on "go" => :build

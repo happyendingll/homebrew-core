@@ -11,12 +11,8 @@ class Kissat < Formula
   end
 
   bottle do
-    manifest_sha256 "1035630a2b5023f5f4a731713128206ccb76e5030eee7e5647edf19879237d57"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "3e1bda81d0083460929ed3c969fd39433370da55089e19a947a3dbcc43b45922"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "66e769ac477236a2dfacc3c1c990d92301a51ea932deece6994779ff77cbc8ea"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "b8413d4f6d502c21b78e0c57594de6cdb991bdda85f6a595224aa0450c545956"
-    sha256 cellar: :any,                 arm64_linux:       "e1733c29b76fe5c4e422481de5e731d0ce8dcb30b94d552f814a8f7505c49aab"
-    sha256 cellar: :any,                 x86_64_linux:      "e511888692b0541d5115c2c8d16d4938aedbee9f6a575dc67c06f1c1ea66913f"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any_skip_relocation, sequoia: "68f2126c5de11c46ad602294e971b47c485f26f933a28f10a70341dce8c1152f"
   end
 
   deny_network_access!

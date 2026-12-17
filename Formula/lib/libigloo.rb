@@ -12,12 +12,8 @@ class Libigloo < Formula
   end
 
   bottle do
-    manifest_sha256 "969cb0828b21b7ed0ee042b8b7d2e2dfb4be7f33240ed7e12533894f2101dae1"
-    sha256 cellar: :any, arm64_golden_gate: "27312b6eeed9fae11c57ab39d791e0b9e0fd5414a66d37729500b2efc5951970"
-    sha256 cellar: :any, arm64_tahoe:       "cc88cf35ee91a27b889a834f69619513381e4c88a3fe620fdf61cee116f708e6"
-    sha256 cellar: :any, arm64_sequoia:     "5b7f999acee5ee13d03f613a0d0c133a7b0145d447f3d39afd2c9a401429238d"
-    sha256 cellar: :any, arm64_linux:       "6b33f0d4167a54902ccc9252ff56814264c85807faa4dff324600d512c83a1d0"
-    sha256 cellar: :any, x86_64_linux:      "66c3e26feff911b328ed8d971de7cb78b48ebb93a8b5a5b765b47037363cb6e1"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any, sequoia: "a334786d55c3b4a6a708e5ab1df7816e279647ac790f275dcf405dbca08ca3e7"
   end
 
   head do

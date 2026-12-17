@@ -6,12 +6,8 @@ class Yash < Formula
   license "GPL-2.0-or-later"
 
   bottle do
-    manifest_sha256 "013fab3ae1e1455fec8d19caa49966eb1ccb0517f7d567516a04bc92a40fcb7e"
-    sha256 arm64_golden_gate: "feb6932a881df37a4750353c8249245738a970f27e1f2146e6956f0a3f80acdf"
-    sha256 arm64_tahoe:       "8016fdf0286645b14f38c8006beccb89beb72af29aa33d4832aab422290947fa"
-    sha256 arm64_sequoia:     "23a51a757f096534abb56ca9a1d2257c2aa12ff384f3c65b7a7d509f21805831"
-    sha256 arm64_linux:       "15996beb193a19ee71cdab76c5aa63fe1d32afc4bd2546625298f60a9a280d0b"
-    sha256 x86_64_linux:      "f756de663261755cb53ce9662d60961886a770ba39b3a00159e19359bdfbeb81"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 sequoia: "4b596735016cd7a8ef01fa19a44468cf142fa1c76a4b2a2eea25ab7eaa7560f8"
   end
 
   head do
