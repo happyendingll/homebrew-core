@@ -1,0 +1,89 @@
+class Kwctl < Formula
+  desc "CLI tool for the Kubewarden policy engine for Kubernetes"
+  homepage "https://www.kubewarden.io/"
+  url "https://github.com/kubewarden/adm-controller/archive/refs/tags/v1.39.0.tar.gz"
+  sha256 "bc8e2808d98fce73b7ef53c249ef7433f354043bd6709463a60dd9587a0d27f1"
+  license "Apache-2.0"
+  head "https://github.com/kubewarden/adm-controller.git", branch: "main"
+
+  bottle do
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
+    sha256 cellar: :any_skip_relocation, sequoia: "7e3f1f39368075351ba1cf845beb69070995d332901c7fe5c4ddb8985121ddd2"
+  end
+
+  depends_on "pkgconf" => :build
+  depends_on "rust" => :build
+
+  # The test downloads a policy from the container registry.
+  allow_network_access! :test
+
+  def fetch
+    system "cargo", "fetch", *std_cargo_fetch_args
+  end
+
+  def install
+    system "cargo", "install", *std_cargo_args(path: "crates/kwctl")
+
+    generate_completions_from_executable(bin/"kwctl", "completions", "--shell")
+  end
+
+  test do
+    assert_match version.to_s, shell_output("#{bin}/kwctl --version")
+
+    test_policy = "ghcr.io/kubewarden/policies/safe-labels:v0.1.7"
+    system bin/"kwctl", "pull", test_policy
+    assert_match test_policy, shell_output("#{bin}/kwctl policies")
+
+    (testpath/"ingress.json").write <<~JSON
+      {
+        "uid": "1299d386-525b-4032-98ae-1949f69f9cfc",
+        "kind": {
+          "group": "networking.k8s.io",
+          "kind": "Ingress",
+          "version": "v1"
+        },
+        "resource": {
+          "group": "networking.k8s.io",
+          "version": "v1",
+          "resource": "ingresses"
+        },
+        "name": "foobar",
+        "operation": "CREATE",
+        "userInfo": {
+          "username": "kubernetes-admin",
+          "groups": [
+            "system:masters",
+            "system:authenticated"
+          ]
+        },
+        "object": {
+          "apiVersion": "networking.k8s.io/v1",
+          "kind": "Ingress",
+          "metadata": {
+            "name": "tls-example-ingress",
+            "labels": {
+              "owner": "team"
+            }
+          },
+          "spec": {
+          }
+        }
+      }
+    JSON
+    (testpath/"policy-settings.json").write <<~JSON
+      {
+        "denied_labels": [
+          "owner"
+        ]
+      }
+    JSON
+
+    output = shell_output(
+      "#{bin}/kwctl run " \
+      "registry://#{test_policy} " \
+      "--request-path #{testpath}/ingress.json " \
+      "--settings-path #{testpath}/policy-settings.json",
+    )
+    assert_match "The following labels are denied: owner", output
+  end
+end

@@ -1,0 +1,36 @@
+class Opa < Formula
+  desc "Open source, general-purpose policy engine"
+  homepage "https://www.openpolicyagent.org"
+  url "https://github.com/open-policy-agent/opa/archive/refs/tags/v1.23.3.tar.gz"
+  sha256 "7bb693a6243252a5ebc02fa3e1e96defc4a53a4f2e2d17fdeec4241b5a21d0e8"
+  license "Apache-2.0"
+  head "https://github.com/open-policy-agent/opa.git", branch: "main"
+
+  bottle do
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "d67cf9d6c6d1b1d43fb04e66d2dfb174d81f38767cd941d31e80e5888290b13e"
+  end
+
+  depends_on "go" => :build
+
+  deny_network_access!
+
+  def fetch
+    system "go", "mod", "download"
+  end
+
+  def install
+    ldflags = %W[-X github.com/open-policy-agent/opa/version.Version=#{version}]
+    system "go", "build", *std_go_args(ldflags:)
+    system "./build/gen-man.sh", "man1"
+    man.install "man1"
+
+    generate_completions_from_executable(bin/"opa", shell_parameter_format: :cobra)
+  end
+
+  test do
+    output = shell_output("#{bin}/opa eval -f pretty '[x, 2] = [1, y]' 2>&1")
+    assert_equal "┌───┬───┐\n│ x │ y │\n├───┼───┤\n│ 1 │ 2 │\n└───┴───┘\n", output
+    assert_match "Version: #{version}", shell_output("#{bin}/opa version 2>&1")
+  end
+end

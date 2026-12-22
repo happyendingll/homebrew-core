@@ -1,0 +1,66 @@
+class PythonTkAT313 < Formula
+  desc "Python interface to Tcl/Tk"
+  homepage "https://www.python.org/"
+  url "https://www.python.org/ftp/python/3.13.18/Python-3.13.18.tgz"
+  sha256 "99dbc847fb6a3fb26358370fb4c591215864116ebb584f2b89ab0b74c51dfa2a"
+  license "Python-2.0"
+
+  livecheck do
+    formula "python@3.13"
+  end
+
+  bottle do
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-4"
+    sha256 cellar: :any, sequoia: "e1b8375fd03aa80e7b6501d3b6f7b80cdf3f09849a399fe547587756028da864"
+  end
+
+  # https://devguide.python.org/versions/#versions
+  deprecate! date: "2029-11-01", because: :deprecated_upstream
+  disable! date: "2030-11-01", because: :deprecated_upstream
+
+  depends_on "python-setuptools" => :build
+  depends_on "python@3.13"
+  depends_on "tcl-tk"
+
+  # Backport of https://github.com/python/cpython/commit/47cbf038850852cdcbe7a404ed7c64542340d58a
+  patch do
+    file "Patches/python-tk/tcl9.diff"
+    type :backport
+  end
+
+  deny_network_access!
+
+  def install
+    xy = Language::Python.major_minor_version python3
+    python_include = if OS.mac?
+      Formula["python@#{xy}"].opt_frameworks/"Python.framework/Versions/#{xy}/include/python#{xy}"
+    else
+      formula_opt_include("python@#{xy}")/"python#{xy}"
+    end
+
+    tcltk_version = Formula["tcl-tk"].any_installed_version.major_minor
+    (buildpath/"Modules/pyproject.toml").write <<~TOML
+      [project]
+      name = "tkinter"
+      version = "#{version}"
+      description = "#{desc}"
+
+      [tool.setuptools]
+      packages = []
+
+      [[tool.setuptools.ext-modules]]
+      name = "_tkinter"
+      sources = ["_tkinter.c", "tkappinit.c"]
+      define-macros = [["WITH_APPINIT", "1"], ["TCL_WITH_EXTERNAL_TOMMATH", "1"]]
+      include-dirs = ["#{python_include}/internal", "#{formula_opt_include("tcl-tk")}/tcl-tk"]
+      libraries = ["tcl#{tcltk_version}", "tcl#{tcltk_version.major}tk#{tcltk_version}"]
+      library-dirs = ["#{formula_opt_lib("tcl-tk")}"]
+    TOML
+    system python3, "-m", "pip", "install", *std_pip_args(prefix: false), "--target=#{libexec}", "./Modules"
+    rm_r libexec.glob("*.dist-info")
+  end
+
+  test do
+    system python3, "-c", "import tkinter"
+  end
+end

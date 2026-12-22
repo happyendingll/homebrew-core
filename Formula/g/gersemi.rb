@@ -1,0 +1,56 @@
+class Gersemi < Formula
+  include Language::Python::Virtualenv
+
+  desc "Formatter to make your CMake code the real treasure"
+  homepage "https://github.com/BlankSpruce/gersemi"
+  url "https://files.pythonhosted.org/packages/53/28/0197d74d3a353171bf3b0bb1bf445f89109180266e07b34d49d2c5711a89/gersemi-0.30.0.tar.gz"
+  sha256 "394524b29533061bb5e85ca568027a15565262c7b8512d6af7330d2d77f036c2"
+  license "MPL-2.0"
+
+  bottle do
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "9244e9eac1e827cb9051f3024fa3410f30234ffb08b7e55f434e6a13547ca4b0"
+  end
+
+  depends_on "rust" => :build
+  depends_on "libyaml"
+  depends_on "python@3.15"
+
+  resource "pyyaml" do
+    url "https://files.pythonhosted.org/packages/76/b8/c0b780928e2fb1c87e9e375818c6f121da2398b071012d1747be300b83f4/pyyaml-6.0.4.tar.gz"
+    sha256 "e24bf71af8a432d7808fabff134d38dfe16d3cbb41f2873bb4b1e42422de0a1a"
+  end
+
+  allow_network_access! :build
+
+  def install
+    ENV["CARGO_VERSION"] = Formula["rust"].version.to_s
+    virtualenv_install_with_resources
+  end
+
+  test do
+    assert_match version.to_s, shell_output("#{bin}/gersemi --version")
+
+    (testpath/"CMakeLists.txt").write <<~CMAKE
+      cmake_minimum_required(VERSION 3.10)
+      project(TestProject)
+
+      add_executable(test main.cpp)
+    CMAKE
+
+    # Return 0 when there's nothing to reformat.
+    # Return 1 when some files would be reformatted.
+    system bin/"gersemi", "--check", testpath/"CMakeLists.txt"
+
+    system bin/"gersemi", testpath/"CMakeLists.txt"
+
+    expected_content = <<~CMAKE
+      cmake_minimum_required(VERSION 3.10)
+      project(TestProject)
+
+      add_executable(test main.cpp)
+    CMAKE
+
+    assert_equal expected_content, (testpath/"CMakeLists.txt").read
+  end
+end

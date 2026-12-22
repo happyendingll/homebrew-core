@@ -1,0 +1,45 @@
+class Testkube < Formula
+  desc "Kubernetes-native framework for test definition and execution"
+  homepage "https://testkube.io"
+  url "https://github.com/kubeshop/testkube/archive/refs/tags/2.17.0.tar.gz"
+  sha256 "286c09339665dbc5ce968e5bd7ed03a3811a24636e48a3cf6ed380f159353cf2"
+  license "MIT"
+  head "https://github.com/kubeshop/testkube.git", branch: "main"
+
+  livecheck do
+    url :stable
+    regex(/^v?(\d+(?:\.\d+)+)$/i)
+  end
+
+  bottle do
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "c820c3005491d7beb2e76e0aea4d045d41f62dfdb43043a3a41c4ca214e2665e"
+  end
+
+  depends_on "go" => :build
+  depends_on "helm"
+  depends_on "kubernetes-cli"
+
+  deny_network_access!
+
+  def fetch
+    system "go", "mod", "download"
+  end
+
+  def install
+    ldflags = "-X main.version=#{version} -X main.builtBy=#{tap.user}"
+
+    system "go", "build", *std_go_args(ldflags:, output: bin/"kubectl-testkube"), "./cmd/kubectl-testkube"
+    bin.install_symlink "kubectl-testkube" => "testkube"
+
+    generate_completions_from_executable(bin/"kubectl-testkube", shell_parameter_format: :cobra)
+  end
+
+  test do
+    output = shell_output("#{bin}/kubectl-testkube get testworkflow 2>&1", 1)
+    assert_match("no configuration has been provided", output)
+
+    output = shell_output("#{bin}/kubectl-testkube help")
+    assert_match("Testkube entrypoint for kubectl plugin", output)
+  end
+end

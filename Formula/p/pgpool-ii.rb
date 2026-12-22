@@ -1,0 +1,66 @@
+class PgpoolIi < Formula
+  desc "PostgreSQL connection pool server"
+  homepage "https://www.pgpool.net/mediawiki/index.php/Main_Page"
+  url "https://www.pgpool.net/source/pgpool-II-4.7.4.tar.gz"
+  sha256 "72de1c034332c70de29a10c43100031798864c418f5a33160919cb65e2695d9e"
+  license all_of: ["HPND", "ISC"] # ISC is only for src/utils/strlcpy.c
+
+  livecheck do
+    url "https://www.pgpool.net/download/source/"
+    regex(/href=.*?pgpool-II[._-]v?(\d+(?:\.\d+)+)\.t/i)
+  end
+
+  bottle do
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "09920f002c9a80c137a0a0829cc671a986a0db908c48c41627dc0976863ce120"
+  end
+
+  depends_on "libmemcached"
+  depends_on "libpq"
+
+  uses_from_macos "libxcrypt"
+
+  deny_network_access!
+
+  def install
+    if OS.mac?
+      # Work around old libtool's macOS 11+ version detection:
+      # https://gcc.gnu.org/bugzilla/show_bug.cgi?id=97865
+      inreplace "configure", "$wl-flat_namespace $wl-undefined ${wl}suppress",
+                "$wl-undefined ${wl}dynamic_lookup"
+    end
+
+    # Workaround for use of `strchrnul`, which is not available on macOS
+    inreplace "src/utils/pool_process_reporting.c",
+              "*(strchrnul(status[i].value, '\\n')) = '\\0';",
+              "char *p = strchr(status[i].value, '\\n');\nif (p) *p = '\\\\0';"
+
+    system "./configure", "--sysconfdir=#{etc}",
+                          "--with-memcached=#{formula_opt_include("libmemcached")}",
+                          *std_configure_args
+    system "make", "install"
+
+    # Install conf file with low enough memory limits for default `memqcache_method = 'shmem'`
+    inreplace etc/"pgpool.conf.sample" do |s|
+      s.gsub! "#pid_file_name = '/var/run/pgpool/pgpool.pid'", "pid_file_name = '#{var}/pgpool-ii/pgpool.pid'"
+      s.gsub! "#log_directory = '/tmp/pgpool_logs'", "logdir = '#{var}/pgpool_logs'"
+      s.gsub! "#memqcache_total_size = 64MB", "memqcache_total_size = 1MB"
+      s.gsub! "#memqcache_max_num_cache = 1000000", "memqcache_max_num_cache = 1000"
+    end
+    etc.install etc/"pgpool.conf.sample" => "pgpool.conf"
+
+    (var/"pgpool-ii").mkpath
+  end
+
+  service do
+    run [opt_bin/"pgpool", "-nf", etc/"pgpool.conf"]
+    keep_alive true
+    log_path var/"log/pgpool-ii.log"
+    error_log_path var/"log/pgpool-ii.log"
+  end
+
+  test do
+    cp etc/"pgpool.conf", testpath/"pgpool.conf"
+    system bin/"pg_md5", "--md5auth", "pool_passwd", "--config-file", "pgpool.conf"
+  end
+end

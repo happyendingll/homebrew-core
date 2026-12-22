@@ -1,0 +1,45 @@
+class Helm < Formula
+  desc "Kubernetes package manager"
+  homepage "https://helm.sh/"
+  url "https://github.com/helm/helm.git",
+      tag:      "v4.3.3",
+      revision: "cd79a8946f4c14b5c153fe988f14d0b2fe32f11c"
+  license "Apache-2.0"
+  compatibility_version 1
+  head "https://github.com/helm/helm.git", branch: "main"
+
+  bottle do
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "72142efa187c46ef0ee33a87b10e84d642d8c7e73b7713ddf3d4cbeb9a7d96db"
+  end
+
+  depends_on "go" => :build
+
+  deny_network_access!
+
+  def fetch
+    # `make build` runs `go mod tidy`, which needs the full module graph
+    system "go", "mod", "download", "all"
+  end
+
+  def install
+    system "make", "build"
+    bin.install "bin/helm"
+
+    mkdir "man1" do
+      system bin/"helm", "docs", "--type", "man"
+      man1.install Dir["*"]
+    end
+
+    generate_completions_from_executable(bin/"helm", shell_parameter_format: :cobra)
+  end
+
+  test do
+    system bin/"helm", "create", "foo"
+    assert File.directory? testpath/"foo/charts"
+
+    version_output = shell_output("#{bin}/helm version 2>&1")
+    assert_match "GitCommit:\"#{stable.specs[:revision]}\"", version_output
+    assert_match "Version:\"v#{version}\"", version_output
+  end
+end

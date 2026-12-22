@@ -1,0 +1,49 @@
+class Abcmidi < Formula
+  desc "Converts abc music notation files to MIDI files"
+  homepage "https://ifdo.ca/~seymour/runabc/"
+  url "https://ifdo.ca/~seymour/runabc/abcMIDI-2026.11.20.zip"
+  sha256 "24c10331dbb1681f10a121b95d3a676c45f0478f91760fa2c74290e8985b556f"
+  license "GPL-2.0-or-later"
+  head "https://github.com/sshlien/abcmidi.git", branch: "master"
+
+  livecheck do
+    url :homepage
+    regex(/href=.*?abcMIDI[._-]v?(\d{4}(?:\.\d+)+)\.zip/i)
+  end
+
+  bottle do
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
+    sha256 cellar: :any_skip_relocation, sequoia: "2def13adb757cec4eb5cbefad2ae6f56c886dea66a4231de9ef6e52d0b33b551"
+  end
+
+  deny_network_access!
+
+  def install
+    chmod "+x", "configure"
+    system "./configure", *std_configure_args
+    system "make", "install"
+  end
+
+  test do
+    (testpath/"balk.abc").write <<~EOS
+      X: 1
+      T: Abdala
+      F: https://www.youtube.com/watch?v=YMf8yXaQDiQ
+      L: 1/8
+      M: 2/4
+      K:Cm
+      Q:1/4=180
+      %%MIDI bassprog 32 % 32 Acoustic Bass
+      %%MIDI program 23 % 23 Tango Accordion
+      %%MIDI bassvol 69
+      %%MIDI gchord fzfz
+      |:"G"FDEC|D2C=B,|C2=B,2 |C2D2   |\
+        FDEC   |D2C=B,|C2=B,2 |A,2G,2 :|
+      |:=B,CDE |D2C=B,|C2=B,2 |C2D2   |\
+        =B,CDE |D2C=B,|C2=B,2 |A,2G,2 :|
+      |:C2=B,2 |A,2G,2| C2=B,2|A,2G,2 :|
+    EOS
+
+    system bin/"abc2midi", testpath/"balk.abc"
+  end
+end

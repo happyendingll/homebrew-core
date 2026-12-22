@@ -1,0 +1,33 @@
+class Tuios < Formula
+  desc "Terminal UI OS (Terminal Multiplexer)"
+  homepage "https://tuios.dev/"
+  url "https://github.com/Gaurav-Gosain/tuios/archive/refs/tags/v0.13.3.tar.gz"
+  sha256 "26ffb34240cc273eb7d0f3b6ee5a9a124c7c4a947f39fb22877ca2f93a539d73"
+  license "MIT"
+  head "https://github.com/Gaurav-Gosain/tuios.git", branch: "main"
+
+  bottle do
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
+    sha256 cellar: :any_skip_relocation, sequoia: "2bfaa94165e63918d36f80bafac2b943181ed4323768d01c6ff464d7c1121638"
+  end
+
+  depends_on "go" => :build
+
+  deny_network_access!
+
+  def fetch
+    system "go", "mod", "download"
+  end
+
+  def install
+    system "go", "build", *std_go_args(ldflags: :goreleaser), "./cmd/tuios"
+
+    generate_completions_from_executable(bin/"tuios", shell_parameter_format: :cobra)
+  end
+
+  test do
+    assert_match version.to_s, shell_output("#{bin}/tuios --version")
+
+    assert_match "git_hub_dark", shell_output("#{bin}/tuios --list-themes")
+  end
+end

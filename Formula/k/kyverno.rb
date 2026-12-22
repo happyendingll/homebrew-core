@@ -1,0 +1,46 @@
+class Kyverno < Formula
+  desc "Kubernetes Native Policy Management"
+  homepage "https://kyverno.io/"
+  url "https://github.com/kyverno/kyverno/archive/refs/tags/v1.20.0.tar.gz"
+  sha256 "03285a7ed3f24ee99d62b5e00829441627219f9f81702e4c8adef741c1d83707"
+  license "Apache-2.0"
+  head "https://github.com/kyverno/kyverno.git", branch: "main"
+
+  # This regex is intended to match Kyverno version tags (e.g., `v1.2.3`) and
+  # omit unrelated tags (e.g., `helm-chart-v2.0.3`).
+  livecheck do
+    url :stable
+    regex(/^v?(\d+(?:\.\d+)+)$/i)
+  end
+
+  bottle do
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
+    sha256 cellar: :any_skip_relocation, sequoia: "bc95760bd7bc170334bedaae39f7fc150e86c8b929ec6de7b86714e062697121"
+  end
+
+  depends_on "go" => :build
+
+  deny_network_access!
+
+  def fetch
+    system "go", "mod", "download"
+  end
+
+  def install
+    project = "github.com/kyverno/kyverno"
+    ldflags = %W[
+      -X #{project}/pkg/version.BuildVersion=#{version}
+      -X #{project}/pkg/version.BuildHash=
+      -X #{project}/pkg/version.BuildTime=#{time.iso8601}
+    ]
+    system "go", "build", *std_go_args(ldflags:), "./cmd/cli/kubectl-kyverno"
+
+    generate_completions_from_executable(bin/"kyverno", shell_parameter_format: :cobra)
+  end
+
+  test do
+    assert_match "No test yamls available", shell_output("#{bin}/kyverno test .")
+
+    assert_match version.to_s, shell_output("#{bin}/kyverno version")
+  end
+end

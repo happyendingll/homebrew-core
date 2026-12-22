@@ -1,0 +1,43 @@
+class Debianutils < Formula
+  desc "Miscellaneous utilities specific to Debian"
+  homepage "https://tracker.debian.org/pkg/debianutils"
+  url "https://deb.debian.org/debian/pool/main/d/debianutils/debianutils_5.24.tar.xz"
+  sha256 "bf79c301ad48e82ddb09d8c0770f6d44294ee9529ae5e54164072f7bf5c57016"
+  license "GPL-2.0-or-later"
+
+  livecheck do
+    url :homepage
+    regex(/href=.*?debianutils[._-]v?(\d+(?:\.\d+)+).dsc/i)
+  end
+
+  bottle do
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-2"
+    sha256 cellar: :any_skip_relocation, sequoia: "5ab63b3a4b32be02af62be9119af84b4ad758cd683fe4a26b06080129e9da00f"
+  end
+
+  depends_on "autoconf" => :build
+  depends_on "automake" => :build
+  depends_on "gettext" => :build # for libintl
+  depends_on "libtool" => :build
+  depends_on "po4a" => :build
+
+  deny_network_access!
+
+  def install
+    system "autoreconf", "--force", "--install", "--verbose"
+    system "./configure", "--disable-dependency-tracking",
+                          "--disable-silent-rules",
+                          "--prefix=#{prefix}"
+    system "make"
+
+    # Some commands are Debian Linux specific and we don't want them, so install specific tools
+    bin.install "run-parts", "ischroot", "tempfile"
+    man1.install "ischroot.1", "tempfile.1"
+    man8.install "run-parts.8"
+  end
+
+  test do
+    output = shell_output("#{bin}/tempfile -d #{Dir.pwd}").strip
+    assert_path_exists Pathname.new(output)
+  end
+end

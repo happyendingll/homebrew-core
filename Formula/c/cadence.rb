@@ -1,0 +1,59 @@
+class Cadence < Formula
+  desc "Resource-oriented smart contract programming language"
+  homepage "https://cadence-lang.org/"
+  url "https://github.com/onflow/cadence/archive/refs/tags/v1.10.9.tar.gz"
+  sha256 "11a9cec3090c3e5cd68ef4858ece8f303f4eaafb8676c245e3ab5a4a6c83738e"
+  license "Apache-2.0"
+  head "https://github.com/onflow/cadence.git", branch: "master"
+
+  # Upstream uses GitHub releases to indicate that a version is released
+  # (there's also sometimes a notable gap between when a version is tagged and
+  # and the release is created), so the `GithubLatest` strategy is necessary.
+  livecheck do
+    url :stable
+    strategy :github_latest
+  end
+
+  bottle do
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "aedec8c2db183aab18c26d14d71331835062669d3d8a275551b695943f7e6c46"
+  end
+
+  depends_on "go" => :build
+
+  conflicts_with "cadence-workflow", because: "both install a `cadence` executable"
+
+  deny_network_access!
+
+  def fetch
+    system "go", "mod", "download"
+  end
+
+  def install
+    system "go", "build", *std_go_args, "./cmd/main"
+  end
+
+  test do
+    # from https://cadence-lang.org/docs/tutorial/hello-world
+    (testpath/"hello.cdc").write <<~EOS
+      access(all) contract HelloWorld {
+
+          // Declare a public (access(all)) field of type String.
+          //
+          // All fields must be initialized in the initializer.
+          access(all) let greeting: String
+
+          // The initializer is required if the contract contains any fields.
+          init() {
+              self.greeting = "Hello, World!"
+          }
+
+          // Public function that returns our friendly greeting!
+          access(all) view fun hello(): String {
+              return self.greeting
+          }
+      }
+    EOS
+    system bin/"cadence", "hello.cdc"
+  end
+end

@@ -1,0 +1,44 @@
+class Direnv < Formula
+  desc "Load/unload environment variables based on $PWD"
+  homepage "https://direnv.net/"
+  url "https://github.com/direnv/direnv/archive/refs/tags/v2.38.2.tar.gz"
+  sha256 "02c5e873e9ebcf2798513f7dd3775e5b8aace99bfa1e0c1b93091b6d4cbcaffb"
+  license "MIT"
+
+  bottle do
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-2"
+    sha256 sequoia: "8a86a0445478fd70033bbdf134452a601806765fedb687c9a5919b6d99d4d59f"
+  end
+
+  head do
+    url "https://github.com/direnv/direnv.git", branch: "master"
+
+    depends_on "go-md2man" => :build
+  end
+
+  depends_on "go" => :build
+  depends_on "bash"
+
+  deny_network_access!
+
+  def fetch
+    system "go", "mod", "download"
+  end
+
+  def install
+    ENV["CGO_ENABLED"] = OS.mac? ? "1" : "0"
+    system "make", "install", "PREFIX=#{prefix}", "BASH_PATH=#{formula_opt_bin("bash")}/bash"
+  end
+
+  test do
+    assert_match "No .envrc or .env found", shell_output("#{bin}/direnv status")
+
+    ENV["TEST"] = "failed"
+    (testpath/".envrc").write "export TEST=passed"
+
+    assert_match "No .envrc or .env loaded", shell_output("#{bin}/direnv status")
+    system bin/"direnv", "allow"
+
+    assert_match "passed", shell_output("#{bin}/direnv exec . sh -c 'echo $TEST'")
+  end
+end

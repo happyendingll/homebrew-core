@@ -1,0 +1,76 @@
+class Pgroonga < Formula
+  desc "PostgreSQL plugin to use Groonga as index"
+  homepage "https://pgroonga.github.io/"
+  url "https://packages.groonga.org/source/pgroonga/pgroonga-4.1.1.tar.gz"
+  sha256 "2cf255a8f8186138a44ea60d45a579aec1147a33b11785c2b77a186ebe443d91"
+  license "PostgreSQL"
+
+  livecheck do
+    url "https://pgroonga.github.io/install/source.html"
+    regex(/pgroonga[._-]v?(\d+(?:\.\d+)+)\.t/i)
+  end
+
+  bottle do
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "0b5b7eabfb14847b9726b35eb559ce88237782472107fd7acf5359a20645eb9b"
+  end
+
+  depends_on "meson" => :build
+  depends_on "ninja" => :build
+  depends_on "pkgconf" => :build
+  depends_on "postgresql@18" => [:build, :test]
+  depends_on "postgresql@19" => [:build, :test]
+  depends_on "groonga"
+  depends_on "msgpack"
+  depends_on "xxhash"
+
+  deny_network_access!
+
+  def postgresqls
+    deps(/\Apostgresql@/).map(&:to_formula).sort_by(&:version)
+  end
+
+  def install
+    odie "Too many postgresql dependencies!" if postgresqls.count > 2
+
+    postgresqls.each do |postgresql|
+      with_env(PATH: "#{postgresql.opt_bin}:#{ENV["PATH"]}") do
+        args = %W[
+          -Dinstall_to_postgresql=false
+          -Dtest=false
+          --prefix=#{prefix}
+          --bindir=#{bin}
+          --libdir=#{lib}/#{postgresql.name}
+          --datadir=#{share}/#{postgresql.name}
+          --buildtype=release
+          --wrap-mode=nofallback
+        ]
+
+        system "meson", "setup", "build", *args
+        system "meson", "compile", "-C", "build", "--verbose"
+        system "meson", "install", "-C", "build"
+      end
+    end
+  end
+
+  test do
+    ENV["LC_ALL"] = "C"
+    postgresqls.each do |postgresql|
+      pg_ctl = postgresql.opt_bin/"pg_ctl"
+      psql = postgresql.opt_bin/"psql"
+
+      datadir = testpath/postgresql.name
+      system pg_ctl, "initdb", "-D", datadir
+      (datadir/"postgresql.conf").write <<~CONF, mode: "a+"
+        listen_addresses = ''
+        unix_socket_directories = '#{testpath}'
+      CONF
+      system pg_ctl, "start", "-D", datadir, "-l", testpath/"log-#{postgresql.name}"
+      begin
+        system psql, "-h", testpath, "-c", "CREATE EXTENSION \"pgroonga\";", "postgres"
+      ensure
+        system pg_ctl, "stop", "-D", datadir
+      end
+    end
+  end
+end

@@ -1,0 +1,41 @@
+class Livereload < Formula
+  include Language::Python::Virtualenv
+
+  desc "Local web server in Python"
+  homepage "https://livereload.readthedocs.io/en/latest/"
+  url "https://files.pythonhosted.org/packages/43/6e/f2748665839812a9bbe5c75d3f983edbf3ab05fa5cd2f7c2f36fffdf65bd/livereload-2.7.1.tar.gz"
+  sha256 "3d9bf7c05673df06e32bea23b494b8d36ca6d10f7d5c3c8a6989608c09c986a9"
+  license "BSD-3-Clause"
+  revision 6
+
+  bottle do
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
+    sha256 cellar: :any_skip_relocation, sequoia: "40f261bb94244b4dc3d9858d8b3f5a4decbeedd8c27c7c38762c4031cc182f50"
+  end
+
+  depends_on "python@3.15"
+
+  resource "tornado" do
+    url "https://files.pythonhosted.org/packages/64/2b/8ff2b41620cbba0eeb0862fed21dcaa5a2ad36c6dd9bb465f9ff7a147be2/tornado-6.6.1.tar.gz"
+    sha256 "28e6311402af59c8b02e3fa0f5e7d8eb465b25081381803b127d97e6a4395d5a"
+  end
+
+  allow_network_access! [:build, :test]
+
+  def install
+    virtualenv_install_with_resources
+  end
+
+  test do
+    (testpath/"index.html").write <<~HTML
+      <h1>Hello, world!</h1>
+    HTML
+
+    port = free_port
+    with_test_process(bin/"livereload", testpath, "--port=#{port}") do
+      sleep 5
+      output = shell_output("curl --retry 5 --retry-connrefused -s http://localhost:#{port}/index.html")
+      assert_match "<h1>Hello, world!</h1>", output
+    end
+  end
+end

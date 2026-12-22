@@ -1,0 +1,58 @@
+class Fabio < Formula
+  desc "Zero-conf load balancing HTTP(S) router"
+  homepage "https://fabiolb.net"
+  url "https://github.com/fabiolb/fabio/archive/refs/tags/v1.8.0.tar.gz"
+  sha256 "2de8fc98a9b67f6a6832e25dfc739d0f6b83e7d5e5cd47464e35d431c59c5f66"
+  license "MIT"
+  head "https://github.com/fabiolb/fabio.git", branch: "master"
+
+  bottle do
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-2"
+    sha256 cellar: :any_skip_relocation, sequoia: "f067ae8642bf48716af80e7efd5768165c99108357ce75a0757d66e060d17b62"
+  end
+
+  depends_on "go" => :build
+  depends_on "etcd" => :test
+
+  allow_network_access! :test
+
+  def fetch
+    system "go", "mod", "download"
+  end
+
+  def install
+    system "go", "build", *std_go_args
+  end
+
+  test do
+    require "socket"
+    require "timeout"
+
+    fabio_default_port = 9999
+    localhost_ip = "127.0.0.1".freeze
+
+    with_test_process("etcd", "--advertise-client-urls", "http://127.0.0.1:2379",
+                      "--listen-client-urls", "http://127.0.0.1:2379") do
+      sleep 10
+
+      system "etcdctl", "--endpoints=http://127.0.0.1:2379", "put", "/fabio/config", ""
+
+      (testpath/"fabio.properties").write <<~EOS
+        registry.backend=custom
+        registry.custom.host=127.0.0.1:2379
+        registry.custom.scheme=http
+        registry.custom.path=/fabio/config
+        registry.custom.timeout=5s
+        registry.custom.pollinterval=10s
+      EOS
+
+      with_test_process(bin/"fabio", "-cfg", testpath/"fabio.properties") do
+        sleep 10
+
+        Timeout.timeout(1) do
+          TCPSocket.new(localhost_ip, fabio_default_port).close
+        end
+      end
+    end
+  end
+end

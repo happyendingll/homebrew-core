@@ -1,0 +1,36 @@
+class Ki < Formula
+  desc "Kotlin Language Interactive Shell"
+  homepage "https://github.com/Kotlin/kotlin-interactive-shell"
+  url "https://github.com/Kotlin/kotlin-interactive-shell/archive/refs/tags/v0.6.1.tar.gz"
+  sha256 "69f62e8cb79a17525028a7884167973e8ffdd01b0240c8a01aff644dc48d04e8"
+  license "Apache-2.0"
+  head "https://github.com/Kotlin/kotlin-interactive-shell.git", branch: "main"
+
+  bottle do
+    manifest_sha256 "a333e8b7862081fe07edf663f142ba8e0019b89baca60f7684bb92d3cc2ac859"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "bc424472eb9c3be026d5fb2d117130c8c717f6940830e439139d6a6ec49774c8"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "bc424472eb9c3be026d5fb2d117130c8c717f6940830e439139d6a6ec49774c8"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "bc424472eb9c3be026d5fb2d117130c8c717f6940830e439139d6a6ec49774c8"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "244312178572d92f8f1b00296e835679f854d4bdfac29eb1648e4209200baae6"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "244312178572d92f8f1b00296e835679f854d4bdfac29eb1648e4209200baae6"
+  end
+
+  depends_on "maven" => :build
+  depends_on "openjdk"
+
+  allow_network_access! :build
+
+  def install
+    ENV["JAVA_HOME"] = Language::Java.java_home
+
+    system "mvn", "-DskipTests", "package"
+    libexec.install "lib/ki-shell.jar", "lib/ki-completion-plugin.jar"
+    bin.write_jar_script libexec/"ki-shell.jar", "ki"
+  end
+
+  test do
+    output = pipe_output(bin/"ki", ":q")
+    assert_match "ki-shell", output
+    assert_match "Bye!", output
+  end
+end

@@ -1,0 +1,86 @@
+class Rizin < Formula
+  desc "UNIX-like reverse engineering framework and command-line toolset"
+  homepage "https://rizin.re"
+  url "https://github.com/rizinorg/rizin/releases/download/v0.9.1/rizin-src-v0.9.1.tar.xz"
+  sha256 "7ac1cd7daca7afdda742e15478b1f747fc1f813e496fee71839d1e109e543dca"
+  license "LGPL-3.0-only"
+  revision 2
+  head "https://github.com/rizinorg/rizin.git", branch: "dev"
+
+  bottle do
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-2"
+    sha256 sequoia: "fa4a84a251357ff5c205f8c9b13ec265b6e094d04ab6813bd04f8869c2f0e04b"
+  end
+
+  depends_on "cmake" => :build
+  depends_on "meson" => :build
+  depends_on "ninja" => :build
+  depends_on "pkgconf" => :build
+  depends_on "blake3"
+  depends_on "capstone"
+  depends_on "libmagic"
+  depends_on "libzip"
+  depends_on "lz4"
+  depends_on "openssl@4"
+  depends_on "pcre2"
+  depends_on "tree-sitter"
+  depends_on "xxhash"
+  depends_on "xz" # for lzma
+  depends_on "zstd"
+  depends_on "zydis"
+
+  on_linux do
+    depends_on "zlib-ng-compat"
+  end
+
+  deny_network_access!
+
+  def install
+    args = %W[
+      -Dpackager=#{tap.user}
+      -Dpackager_version=#{pkg_version}
+      -Duse_sys_blake3=enabled
+      -Duse_sys_capstone=enabled
+      -Duse_sys_libzip_openssl=true
+      -Duse_sys_libzip=enabled
+      -Duse_sys_libzstd=enabled
+      -Duse_sys_lz4=enabled
+      -Duse_sys_lzma=enabled
+      -Duse_sys_magic=enabled
+      -Duse_sys_openssl=enabled
+      -Duse_sys_pcre2=enabled
+      -Duse_sys_tree_sitter=enabled
+      -Duse_sys_xxhash=enabled
+      -Duse_sys_zlib=enabled
+      -Duse_sys_zydis=enabled
+      -Dextra_prefix=#{HOMEBREW_PREFIX}
+      -Denable_tests=false
+      -Denable_rz_test=false
+    ]
+
+    fallback = %w[blake2 rzgdb rzwinkd rzar rzqnx rzspp rizin-shell-parser rzheap]
+    fallback << "ptrace-wrap" unless OS.mac?
+    args << "--force-fallback-for=#{fallback.join(",")}"
+
+    system "meson", "setup", "build", *args, *std_meson_args
+    system "meson", "compile", "-C", "build", "--verbose"
+    system "meson", "install", "-C", "build"
+  end
+
+  post_install_steps do
+    mkdir_p "{{HOMEBREW_PREFIX}}/lib/rizin/plugins"
+  end
+
+  def caveats
+    <<~EOS
+      Plugins, extras and bindings will installed at:
+        #{HOMEBREW_PREFIX}/lib/rizin
+    EOS
+  end
+
+  test do
+    assert_match "rizin #{version}", shell_output("#{bin}/rizin -v")
+    assert_match "2a00a0e3", shell_output("#{bin}/rz-asm -a arm -b 32 'mov r0, 42'")
+    assert_match "push rax", shell_output("#{bin}/rz-asm -a x86 -b 64 -d 0x50")
+  end
+end
