@@ -1,0 +1,39 @@
+class Octobuild < Formula
+  desc "Compiler cache for Unreal Engine"
+  homepage "https://github.com/octobuild/octobuild"
+  url "https://github.com/octobuild/octobuild/archive/refs/tags/2.0.0.tar.gz"
+  sha256 "ff6c54184351fb03e1997c59db98eec705a5cea2969d72d220f50110d4c34853"
+  license "MIT"
+  head "https://github.com/octobuild/octobuild.git", branch: "main"
+
+  bottle do
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any_skip_relocation, sequoia: "90edd35c7aee13f2b211c42ae7f6201c79b912e712a76af522e8d8b1e7a3ab8f"
+  end
+
+  depends_on "pkgconf" => :build
+  depends_on "rust" => :build
+
+  on_linux do
+    depends_on "openssl@4"
+  end
+
+  deny_network_access!
+
+  def fetch
+    # `Cargo.lock` file is ignored
+    system "cargo", "generate-lockfile"
+    system "cargo", "fetch", *std_cargo_fetch_args
+  end
+
+  def install
+    ENV["OPENSSL_DIR"] = dep("openssl").opt_prefix if OS.linux?
+    system "cargo", "install", *std_cargo_args
+  end
+
+  test do
+    output = shell_output bin/"xgConsole"
+    assert_match "Current configuration", output
+    assert_match "cache_limit_mb", output
+  end
+end

@@ -1,0 +1,79 @@
+class Monetdb < Formula
+  desc "Column-store database"
+  homepage "https://www.monetdb.org/"
+  url "https://www.monetdb.org/downloads/sources/Dec2025-SP5/MonetDB-11.55.11.tar.xz"
+  sha256 "a078e6b2a97c5a586703875d95155e7dcd1145799d66eee8baa516beb7db46bb"
+  license "MPL-2.0"
+  head "https://www.monetdb.org/hg/MonetDB", using: :hg
+
+  livecheck do
+    url "https://www.monetdb.org/downloads/sources/archive/"
+    regex(/href=.*?MonetDB[._-]v?(\d+(?:\.\d+)+)\.t/i)
+  end
+
+  no_autobump! because: :bumped_by_upstream
+
+  bottle do
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 sequoia: "fe2e31578e5c84c76a705a3c229291432125542ffeb17427ffc65a40d9516302"
+  end
+
+  depends_on "bison" => :build # macOS bison is too old
+  depends_on "cmake" => :build
+  depends_on "pkgconf" => :build
+  depends_on "libxml2"
+  depends_on "lz4"
+  depends_on "openssl@4"
+  depends_on "pcre2"
+  depends_on "readline" # Compilation fails with libedit
+  depends_on "xz"
+
+  uses_from_macos "python" => :build
+  uses_from_macos "bzip2"
+
+  on_linux do
+    depends_on "zlib-ng-compat"
+  end
+
+  deny_network_access!
+
+  def install
+    args = %w[
+      -DRELEASE_VERSION=ON
+      -DASSERT=OFF
+      -DSTRICT=OFF
+      -DTESTING=OFF
+      -DFITS=OFF
+      -DGEOM=OFF
+      -DNETCDF=OFF
+      -DODBC=OFF
+      -DPY3INTEGRATION=OFF
+      -DRINTEGRATION=OFF
+      -DSHP=OFF
+      -DWITH_BZ2=ON
+      -DWITH_CMOCKA=OFF
+      -DWITH_CURL=ON
+      -DWITH_LZ4=ON
+      -DWITH_LZMA=ON
+      -DWITH_OPENSSL=ON
+      -DWITH_PCRE=ON
+      -DWITH_PROJ=OFF
+      -DWITH_RTREE=OFF
+      -DWITH_SQLPARSE=OFF
+      -DWITH_VALGRIND=OFF
+      -DWITH_XML2=ON
+      -DWITH_ZLIB=ON
+    ]
+    system "cmake", "-S", ".", "-B", "build", *args, *std_cmake_args
+    # remove reference to shims directory from compilation/linking info
+    inreplace "build/tools/mserver/monet_version.c", %r{"/[^ ]*/}, "\""
+    system "cmake", "--build", "build"
+    system "cmake", "--install", "build"
+  end
+
+  test do
+    # assert_match "Usage", shell_output("#{bin}/mclient --help 2>&1")
+    system bin/"monetdbd", "create", testpath/"dbfarm"
+    assert_path_exists testpath/"dbfarm"
+  end
+end

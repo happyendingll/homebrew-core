@@ -1,0 +1,43 @@
+class Bento4 < Formula
+  desc "Full-featured MP4 format and MPEG DASH library and tools"
+  homepage "https://www.bento4.com/"
+  url "https://www.bok.net/Bento4/source/Bento4-SRC-1-6-0-641.zip"
+  version "1.6.0-641"
+  sha256 "8258faf0de7253f2aac016018f33d4a04c16d9060735e14ec8711f84aaedf0c8"
+  license "GPL-2.0-or-later"
+  revision 1
+  compatibility_version 1
+
+  livecheck do
+    url "https://www.bok.net/Bento4/source/"
+    regex(/href=.*?Bento4-SRC[._-]v?(\d+(?:[.-]\d+)+)\.zip/i)
+  end
+
+  bottle do
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
+    sha256 cellar: :any_skip_relocation, sequoia: "fe0fd4899d35cc1d2ce7f9bbebfe74a8a28a031e77338c8e3bac2d21cc342c41"
+  end
+
+  depends_on "cmake" => :build
+
+  uses_from_macos "python"
+
+  conflicts_with "mp4v2", because: "both install `mp4extract` and `mp4info` binaries"
+
+  deny_network_access!
+
+  def install
+    system "cmake", "-S", ".", "-B", "cmakebuild", "-DCMAKE_OSX_ARCHITECTURES=#{Hardware::CPU.arch}", *std_cmake_args
+    system "cmake", "--build", "cmakebuild"
+    system "cmake", "--install", "cmakebuild"
+
+    rm Dir["Source/Python/wrappers/*.bat"]
+    libexec.install "Source/Python"
+    bin.write_exec_script Dir[libexec/"Python/wrappers/*"]
+  end
+
+  test do
+    system bin/"mp4mux", "--track", test_fixtures("test.m4a"), "out.mp4"
+    assert_path_exists testpath/"out.mp4", "Failed to create out.mp4!"
+  end
+end

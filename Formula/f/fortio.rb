@@ -1,0 +1,46 @@
+class Fortio < Formula
+  desc "HTTP and gRPC load testing and visualization tool and server"
+  homepage "https://fortio.org/"
+  url "https://github.com/fortio/fortio.git",
+      tag:      "v1.77.0",
+      revision: "d940ff1a1ade9926677f96827174c5593bdae6d6"
+  license "Apache-2.0"
+  head "https://github.com/fortio/fortio.git", branch: "master"
+
+  # There can be a notable gap between when a version is tagged and a
+  # corresponding release is created, so we check the "latest" release instead
+  # of the Git tags.
+  livecheck do
+    url :stable
+    strategy :github_latest
+  end
+
+  bottle do
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
+    sha256 cellar: :any_skip_relocation, sequoia: "357aaa452c34c240e2de58bb28a4234c51590847178d0c3c0f25ed2e24d2135d"
+  end
+
+  depends_on "go" => :build
+
+  allow_network_access! :test
+
+  def fetch
+    system "go", "mod", "download"
+  end
+
+  def install
+    system "make", "-j1", "MODE=build", "official-build-clean", "official-build-version",
+      "OFFICIAL_BIN=#{bin}/fortio", "BUILD_DIR=./tmp/fortio_build"
+  end
+
+  test do
+    assert_match version.to_s, shell_output("#{bin}/fortio version")
+
+    port = free_port
+    with_test_process(bin/"fortio", "server", "-http-port", port.to_s) do
+      sleep 2
+      output = shell_output("#{bin}/fortio load http://localhost:#{port}/ 2>&1")
+      assert_match(/^All\sdone/, output.lines.last)
+    end
+  end
+end

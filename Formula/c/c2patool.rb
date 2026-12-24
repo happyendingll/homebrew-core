@@ -1,0 +1,55 @@
+class C2patool < Formula
+  desc "CLI for working with C2PA manifests and media assets"
+  homepage "https://contentauthenticity.org"
+  url "https://github.com/contentauth/c2patool/archive/refs/tags/v0.29.1.tar.gz"
+  sha256 "8e84ba35f3c51bc76afcdaab136b5c5bddea08fc950cd1d0eb7af8e05e0dfc41"
+  license any_of: ["Apache-2.0", "MIT"]
+  head "https://github.com/contentauth/c2patool.git", branch: "main"
+
+  livecheck do
+    url :stable
+    regex(/^v?(\d+(?:\.\d+)+)$/i)
+  end
+
+  bottle do
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any, sequoia: "0cb1f95d29806fb51f6f2bcc3882088755a67b84578092ed6e8de24c98783602"
+  end
+
+  depends_on "pkgconf" => :build
+  depends_on "rust" => :build
+  depends_on "openssl@4"
+
+  deny_network_access!
+
+  def fetch
+    system "cargo", "fetch", *std_cargo_fetch_args
+  end
+
+  def install
+    ENV["OPENSSL_DIR"] = dep("openssl").opt_prefix
+    system "cargo", "install", *std_cargo_args
+  end
+
+  test do
+    assert_match version.to_s, shell_output("#{bin}/c2patool -V").strip
+
+    (testpath/"test.json").write <<~JSON
+      {
+        "assertions": [
+          {
+            "label": "com.example.test",
+            "data": {
+              "my_key": "my_value"
+            }
+          }
+        ]
+      }
+    JSON
+
+    system bin/"c2patool", test_fixtures("test.png"), "-m", "test.json", "-o", "signed.png", "--force"
+
+    output = shell_output("#{bin}/c2patool signed.png")
+    assert_match "\"issuer\": \"C2PA Test Signing Cert\"", output
+  end
+end

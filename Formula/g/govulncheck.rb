@@ -1,0 +1,44 @@
+class Govulncheck < Formula
+  desc "Database client and tools for the Go vulnerability database"
+  homepage "https://github.com/golang/vuln"
+  # git checkout needed for buildInfo support
+  url "https://github.com/golang/vuln.git",
+      tag:      "v1.11.0",
+      revision: "039e9e7ff8de846d324f0c5d818718b35cb10194"
+  license "BSD-3-Clause"
+  compatibility_version 1
+  head "https://github.com/golang/vuln.git", branch: "master"
+
+  bottle do
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
+    sha256 cellar: :any_skip_relocation, sequoia: "efb6a247606fd198190edc99cddb9c48382040ac84710ba4836db0d5e8ca911d"
+  end
+
+  depends_on "go" => [:build, :test]
+
+  # `test do` block queries the Go vulnerability database
+  allow_network_access! :test
+
+  def fetch
+    system "go", "mod", "download"
+  end
+
+  def install
+    system "go", "build", *std_go_args, "./cmd/govulncheck"
+  end
+
+  test do
+    assert_match "Scanner: govulncheck@v#{version}", shell_output("#{bin}/govulncheck --version")
+    mkdir "brewtest" do
+      system "go", "mod", "init", "brewtest"
+      (testpath/"brewtest/main.go").write <<~GO
+        package main
+
+        func main() {}
+      GO
+
+      output = shell_output("#{bin}/govulncheck ./...")
+      assert_match "No vulnerabilities found.", output
+    end
+  end
+end

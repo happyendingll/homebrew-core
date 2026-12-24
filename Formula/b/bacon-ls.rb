@@ -1,0 +1,50 @@
+class BaconLs < Formula
+  desc "Rust diagnostic provider based on Bacon"
+  homepage "https://github.com/crisidev/bacon-ls"
+  url "https://github.com/crisidev/bacon-ls/archive/refs/tags/0.32.0.tar.gz"
+  sha256 "45c0ff8fecb33ce96c7e464566d338e500e37673a82bb3c80bb96fcea4c502fd"
+  license "MIT"
+  head "https://github.com/crisidev/bacon-ls.git", branch: "main"
+
+  bottle do
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-2"
+    sha256 cellar: :any_skip_relocation, sequoia: "5cab11a1ecba5a65e6292c31f9aead84999bfd2a8d8d08d85659635e909b9158"
+  end
+
+  depends_on "rust" => :build
+
+  deny_network_access!
+
+  def fetch
+    system "cargo", "fetch", *std_cargo_fetch_args
+  end
+
+  def install
+    system "cargo", "install", *std_cargo_args
+  end
+
+  test do
+    require "open3"
+
+    assert_match version.to_s, shell_output("#{bin}/bacon-ls --version")
+
+    init_json = <<~JSON
+      {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "initialize",
+        "params": {
+          "rootUri": null,
+          "capabilities": {}
+        }
+      }
+    JSON
+
+    Open3.popen3(bin/"bacon-ls") do |stdin, stdout, _|
+      stdin.write "Content-Length: #{init_json.bytesize}\r\n\r\n#{init_json}"
+      stdin.close
+
+      assert_match(/^Content-Length: \d+/i, stdout.read)
+    end
+  end
+end

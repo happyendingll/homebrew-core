@@ -1,0 +1,48 @@
+class Yq < Formula
+  desc "Process YAML, JSON, XML, CSV and properties documents from the CLI"
+  homepage "https://github.com/mikefarah/yq"
+  url "https://github.com/mikefarah/yq/archive/refs/tags/v4.55.1.tar.gz"
+  sha256 "5b1d6a76c9e2f86dc7b8440605de6416701fcfcd0749ddf98aef5dbd9dd16678"
+  license "MIT"
+  compatibility_version 1
+  head "https://github.com/mikefarah/yq.git", branch: "master"
+
+  livecheck do
+    url :stable
+    strategy :github_latest
+  end
+
+  bottle do
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "d3a2b3dfa53f824abdb6e29cf6dfe22a4dd8901e4e39b3dabf7cb855cd2bea97"
+  end
+
+  depends_on "go" => :build
+  depends_on "pandoc" => :build
+
+  conflicts_with "python-yq", because: "both install `yq` executables"
+
+  deny_network_access!
+
+  def fetch
+    system "go", "mod", "download"
+  end
+
+  def install
+    ENV["CGO_ENABLED"] = OS.mac? ? "1" : "0"
+    system "go", "build", *std_go_args
+
+    # Install shell completions
+    generate_completions_from_executable(bin/"yq", "shell-completion")
+
+    # Install man pages
+    system "./scripts/generate-man-page-md.sh"
+    system "./scripts/generate-man-page.sh"
+    man1.install "yq.1"
+  end
+
+  test do
+    assert_equal "key: cat", shell_output("#{bin}/yq eval --null-input --no-colors '.key = \"cat\"'").chomp
+    assert_equal "cat", pipe_output("#{bin}/yq eval .key -", "key: cat", 0).chomp
+  end
+end
