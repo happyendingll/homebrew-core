@@ -4,7 +4,7 @@ class PerconaXtrabackup < Formula
   url "https://downloads.percona.com/downloads/Percona-XtraBackup-9.7/Percona-XtraBackup-9.7.2-3/source/tarball/percona-xtrabackup-9.7.2-3.tar.gz"
   sha256 "9b810d2e4135315314880718f6c30266e48b33aa7cd17f36ca8f943072bef1d2"
   license "GPL-2.0-only"
-  revision 1
+  revision 2
 
   livecheck do
     url "https://www.percona.com/wp-admin/admin-ajax.php", post_form: {
@@ -20,8 +20,12 @@ class PerconaXtrabackup < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 sequoia: "cf0972b1e71ab0d20a35e84212e6eca76ac48cfd86b8cdd8c6cf13e11a6bd41c"
+    manifest_sha256 "9381f62d1527d9bb7f56e72d51a3edbc093b1d109689851c6932dafc3cad16e4"
+    sha256 arm64_golden_gate: "784f182a943896512db266ae0ebed13f31e43ce358d0d15798a27f6546ca0600"
+    sha256 arm64_tahoe:       "6520f2cf0f7b3dc405936fad7bf085b53bc0c5cb3990e78f974fb073c2c50071"
+    sha256 arm64_sequoia:     "6aec9073235459b3ed5070c0c0bea61a23c88a638464c791a62eb75067806140"
+    sha256 arm64_linux:       "4faa6b4c7a5bd3c95fc3551350b5834a06c2b07ed81eb7315dba7aa77ed45c20"
+    sha256 x86_64_linux:      "e0161f0544a8bd77e58678194c5a32c5ce46bd6866a709985c460a1430118b02"
   end
 
   depends_on "bison" => :build # needs bison >= 3.0.4

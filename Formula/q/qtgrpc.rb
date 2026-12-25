@@ -10,7 +10,7 @@ class Qtgrpc < Formula
     { "GPL-3.0-only" => { with: "Qt-GPL-exception-1.0" } }, # qtgrpcgen; qtprotobufgen
     "BSD-3-Clause", # *.cmake
   ]
-  revision 1
+  revision 2
   compatibility_version 1
   head "https://code.qt.io/qt/qtgrpc.git", branch: "dev"
 
@@ -19,8 +19,12 @@ class Qtgrpc < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any, sequoia: "f6e3b7659603e193601dfed20d266474d4c5667de198878309d79ef39c29dd35"
+    manifest_sha256 "c34691352aae64f4f4e2f70f62f9f1a336529eee7cc90a8e2987324ff11c6b97"
+    sha256 cellar: :any, arm64_golden_gate: "608d50bc6ddd77ff3ba51cef02d5bd9d588ad25fe1ac43652f9dca48bded4f45"
+    sha256 cellar: :any, arm64_tahoe:       "5c18fbf7e354d711fd543435208be5fbae9a1dd13ac331ce6d3a0e3d7a796c57"
+    sha256 cellar: :any, arm64_sequoia:     "0955ac678789835c647f3f076ccc134c5698abf84ad79b6c60ed079ec705a1d5"
+    sha256 cellar: :any, arm64_linux:       "b660fb390588c529cff7a117bf5d0451f5e3278de244bf5f8f6df336d79ebbaa"
+    sha256 cellar: :any, x86_64_linux:      "8bb07f7c1841cb4e3024fb4cd02a43e9acef03ad76316315574ac809941a8dba"
   end
 
   depends_on "cmake" => [:build, :test]

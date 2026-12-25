@@ -4,11 +4,15 @@ class Et < Formula
   url "https://github.com/MisterTea/EternalTerminal/archive/refs/tags/et-v7.1.1.tar.gz"
   sha256 "7f5ab26f5cc18e66184d806648a2437c447b549ca106a7e6107f793435e39270"
   license "Apache-2.0"
-  revision 1
+  revision 2
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any, sequoia: "06efdb12fa740b55edb0a876d5780f564c80d700d3a96e9148e93e4e662c1cbd"
+    manifest_sha256 "f7576660e537956d6f5b0a4fd5948dfc74e3859625ffd94b32ebc4777a65fa31"
+    sha256 cellar: :any, arm64_golden_gate: "5d54de4b3f154011dae1022eba0fd13cc769c8efd511559d04875b659b100a75"
+    sha256 cellar: :any, arm64_tahoe:       "9e0434fd16272c1420f1c93c4bcff91737d7141f758a51f402ed2bb8e0a6fbed"
+    sha256 cellar: :any, arm64_sequoia:     "42ed224affc3eaeb9343616a718a633998347aae0e5c92410e1b6dc627b02052"
+    sha256 cellar: :any, arm64_linux:       "177839efe54b3ecc9daf4d4ace433530fa0ef4a46b5d8cfd0826493f68d2ee4f"
+    sha256 cellar: :any, x86_64_linux:      "07db6900cec01b02ebb54713eea638ae5ddc7895b40f64ada3fc749b967d6a62"
   end
 
   depends_on "cmake" => :build

@@ -2,7 +2,7 @@ class Ola < Formula
   desc "Open Lighting Architecture for lighting control information"
   homepage "https://www.openlighting.org/ola/"
   license all_of: ["GPL-2.0-or-later", "LGPL-2.1-or-later"]
-  revision 19
+  revision 20
   head "https://github.com/OpenLightingProject/ola.git", branch: "master"
 
   stable do
@@ -26,8 +26,12 @@ class Ola < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 sequoia: "9b97f40c34e80a568ffb3653fef79e9f12db37cfdb243296edeb48568bb80862"
+    manifest_sha256 "bc9c17b4f0e690535ff1ec3e15228f06af8e401971654f3c77bbf0385c7171fd"
+    sha256 arm64_golden_gate: "7a2c482935681b6f4f147d2402ed6357221bdb4fab9d9546f21c560268ac4c15"
+    sha256 arm64_tahoe:       "f89bb69b0cbc2a5d7047b13eb82f5c5f4892275b832e11a17537d678e7e62b73"
+    sha256 arm64_sequoia:     "6b0c88218b9612dd4c0327cffbdf46133e5e0f2a2f59bc5f123fff6c679515e3"
+    sha256 arm64_linux:       "61ff641dead5cfc6fdfa4d7c9fb7fcb1120652306afee9b72200a908cc15f2ec"
+    sha256 x86_64_linux:      "add3f1b0b5a8f29ec9f0e9a3a230a3a098df4e8c30c1ea7bc1ecca8ce6228d0b"
   end
 
   depends_on "autoconf" => :build

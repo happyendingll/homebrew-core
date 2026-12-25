@@ -7,12 +7,16 @@ class Pachi < Formula
     "GPL-2.0-only",
     "BSD-2-Clause", # `caffe`
   ]
-  revision 7
+  revision 8
   head "https://github.com/pasky/pachi.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 sequoia: "d0b40a15d2e7128ed3dc08c723b77ba4174de0a6c034c5589510d78755297132"
+    manifest_sha256 "c25b0f7023ccc62aad2ff5a36cb2fb60abeaf6f97e0a3269222fe5b5d00b165f"
+    sha256 arm64_golden_gate: "28fdad96b5e8d0c8ac28a6fdf7b0e12a431932e9f4c1678081511aa3fc72fc10"
+    sha256 arm64_tahoe:       "02db29e059860760428ec8ff839ae7ab1a83ae2124eebe604701d6d9da9ad502"
+    sha256 arm64_sequoia:     "3cd4dbbc25aec97501beca28265d7ed15aae0713c5e3312ce92cdb19a1d7935f"
+    sha256 arm64_linux:       "16b7bacde4286e6695599dd355d0f7a8f4111de00c7a7cc14f91ec76026f5559"
+    sha256 x86_64_linux:      "958010768beea1b1f703dca601398b19479d0e1d5c7a1a8ff7f8230762b5fef5"
   end
 
   depends_on "cmake" => :build
