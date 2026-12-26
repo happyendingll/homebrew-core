@@ -7,12 +7,8 @@ class Gittuf < Formula
   head "https://github.com/gittuf/gittuf.git", branch: "main"
 
   bottle do
-    manifest_sha256 "948e414f8f7bb115faf6d57c7214d016599cdd0957df7b6cf6e4d8fd655d988e"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "72d1843ee7718b53c605efd681a21b8042d2560cb91967ff96f786f587d57685"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "72d1843ee7718b53c605efd681a21b8042d2560cb91967ff96f786f587d57685"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "72d1843ee7718b53c605efd681a21b8042d2560cb91967ff96f786f587d57685"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "c165ba5413290737c23c28d7a543f63bbc85a4e0e4b334ad843053bb483da70a"
-    sha256 cellar: :any,                 x86_64_linux:      "4b3fc151c7694c2ad0b7c199edbc3fc6af8c47ad0d7bc7df4cc376f1c3e819a1"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "d7cc559119dda6d5665db7fe66a28cd3140f178c1dc1350f66b36a61518772dd"
   end
 
   depends_on "go" => :build

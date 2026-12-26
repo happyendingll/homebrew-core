@@ -12,12 +12,8 @@ class VulkanExtensionlayer < Formula
   end
 
   bottle do
-    manifest_sha256 "a2edce3061172d1b00b9e0e9153e347ac7ca4e094a8ce4e2f55a6e6fea7c452e"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "f5d221ab66f20f7aee091d38ebe92dcbd22440a865722d4991041e09e55a075c"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "a19b4820f1b3a5be3346e42d5fad03d39b9b567379199cb6c3223f813c8039bf"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "e5dc766208e54dd7d0b9f9bf46eda5dc191efd7081357dee708a58283439bb8d"
-    sha256 cellar: :any,                 arm64_linux:       "e4289a7a6d2137938628a3f11a5b2f04e4818ea016f571d166ebed87c339f123"
-    sha256 cellar: :any,                 x86_64_linux:      "10645a3eaa6433e373568ef474557d1e553818d2ad1d7793aa737217e3ba121e"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "07f74fbcaa0925b52effcd610b3cf4fc221526324ac3bef6fe154a4d35dcf8ca"
   end
 
   depends_on "cmake" => :build

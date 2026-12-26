@@ -7,12 +7,8 @@ class Lsoff < Formula
   head "https://github.com/yutat23/lsoff.git", branch: "main"
 
   bottle do
-    manifest_sha256 "b5a680fb23459ca8cc748f12112fa322838541336cc09b5028877c6d56cef4b7"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "f3ffc4fac1ac3a3f82104477ca844aea5acf3682c258fcfb32873520e46cf4d8"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "9a26aae202ad95a7835d7e3f006dbbf4f78f8effd8f336231a73f50546954241"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "ee9818a6ca05594d2ee112cff981ad50ffa11150c73fc2ac19af12f5166c0758"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "a27fcfcb7a769fa949cbb54e8543c3c68d455f37bd0746b1f804f4eda42c7af1"
-    sha256 cellar: :any,                 x86_64_linux:      "e4e092744442f4c6973f6986ee3ada05f61c5f954175f5c7232b6cf246a21bcb"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "ffaec65214ca19d5c04df5bb3323e300d453418c4ad3eb4dab9dd084dbb8f251"
   end
 
   depends_on "go" => :build

@@ -11,12 +11,8 @@ class Nest < Formula
   end
 
   bottle do
-    manifest_sha256 "6f78cc9b85e9619afdea75593dcc5f7316b8fd1d1b163ec8912d0a2071029c45"
-    sha256               arm64_golden_gate: "e84c4339b7b5b68529626e58e9cf5b1dff03f7c5b1aa941a1089ea997bee9f06"
-    sha256               arm64_tahoe:       "654fa910eb82d6e8e4a74f15f4bd8885d381f5ac5451c837fc865b3b0568d688"
-    sha256               arm64_sequoia:     "957402bd9c99f99c347a1fedfb9929e4512fd45660a01ce64e96973f8dbe5817"
-    sha256               arm64_linux:       "12297f19640628b5213407cdeea5780bd4643a4071ebdf404ea8c587cf61e3ff"
-    sha256 cellar: :any, x86_64_linux:      "231867628b59294ee1b1002b3cf033c73e249bb0a072df6b30f8e7f231477b16"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 sequoia: "352a4bd8773fc688a66d56c3082cfe1c3205efbdf11a62b563bdd7ef975f27dc"
   end
 
   depends_on "cmake" => :build

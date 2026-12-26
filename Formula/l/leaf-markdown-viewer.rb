@@ -7,12 +7,8 @@ class LeafMarkdownViewer < Formula
   head "https://github.com/RivoLink/leaf.git", branch: "main"
 
   bottle do
-    manifest_sha256 "0330ee5c3b3c866979b82552107db6c102ddf1fe133bcb6fc24e74fb21b55e00"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a240125d1770e479542b97962bd044e644a0f0c97d71cb792db9500df20220a6"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "c22bebb1ffb7e30ce6b76cf07d652d85218ee63f39cb5a3a440b51916cd46a60"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "ec6c92ad2f51cea56daf374f911454253af9c5f140d6fc93e94fe51a99735777"
-    sha256 cellar: :any,                 arm64_linux:       "b2dbaecdcbdf2432ebce423052a1ae5a4b10f58cb0a4002cdc052553289ff1eb"
-    sha256 cellar: :any,                 x86_64_linux:      "0dde592b70681f9daf94504133d3253cc103dc3cbd6320908fc17573b5924805"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "312b118dce6a91501951e403a2136b0d3e4e5bf845ee05f8fe7f708a35d962b7"
   end
 
   depends_on "rust" => :build

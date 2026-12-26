@@ -8,12 +8,8 @@ class Opentofu < Formula
   head "https://github.com/opentofu/opentofu.git", branch: "main"
 
   bottle do
-    manifest_sha256 "90914e00ab825c4f95561ab9b8d0542a4b6788a26cf521b189031c9f1b878741"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "713f553f8b22e41d7113d5f5c1f7fd79f28c536c4d39548589dc43749061b92f"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "fa6dd1f28392fb195ee37862258b2190e4aae9389dde66c788c5f1f41e4f7765"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "9dd85a07a59f902ef2fe224e6074a3a088a9de3b4f8738cb88ba09e0d572b5db"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "2b32f9008cf236c0c1adfbdb6a95c9706a38e1564899d5f1573455d753198356"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "c009b5d03e29725396a5b0cd0c45471f5fd0276b57618ae7a1bebbb8d37a9f60"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "dd29c19c447c9e13ebec37bee8300ebd0bd00f29ae8832f8a07ae3284b591d3c"
   end
 
   depends_on "go" => :build

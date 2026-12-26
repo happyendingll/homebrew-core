@@ -7,12 +7,8 @@ class CargoZigbuild < Formula
   head "https://github.com/rust-cross/cargo-zigbuild.git", branch: "main"
 
   bottle do
-    manifest_sha256 "fff8bf305626101610d001af9a2a7b2d06378c63941fdc967c78d24ce2471f5a"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "5f3704ffe09edd7b4c29b274dbb0539700693d7bbf6c29dba7e9e2eff69705f5"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "4cbbc2b59ebc74d0fd8b6cc47795f7635365f3dd1b28bb2fa7121ecc83aa97ac"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "5275b8758edaeb2aee77872553b3b5756f15ee1196311d6e5526d8a41e12dcd9"
-    sha256 cellar: :any,                 arm64_linux:       "e78550a839b20c1fe5c34b7d2ff7dd2cea22a4d6ce251b039cdbcbb5b22ee3c5"
-    sha256 cellar: :any,                 x86_64_linux:      "c61d8a988cace2644bd8d98d5b03792753e44c1e4689be0e6dcac38b9142cbf7"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "3c4bcf958fdfc97292accf2ba91f22503dc6e558bffdfd53565ad242620c4cc4"
   end
 
   depends_on "rust" => :build

@@ -7,12 +7,8 @@ class SnxRs < Formula
   head "https://github.com/ancwrd1/snx-rs.git", branch: "main"
 
   bottle do
-    manifest_sha256 "1cce02196bddec469f090026d6386f4ed10a30fa72b1b0fb5f447ed6b7af0d7a"
-    sha256 cellar: :any, arm64_golden_gate: "033d73fbd0b12db27c842bacc5f1ef5e90eb3cdfe31c67b3d4426c12b8465251"
-    sha256 cellar: :any, arm64_tahoe:       "156394ef918a59b09776710eab6464d0f96f9394dabf0388a1123d17123ecbfc"
-    sha256 cellar: :any, arm64_sequoia:     "c7f71960d312edef83f892d5d06dfbd19bbb45e6b80a531c431281ddcc05b465"
-    sha256 cellar: :any, arm64_linux:       "07490f2633307f4684d07ab771ec7d1eb0d0986b888e705f1b0402b2aafbfc0f"
-    sha256 cellar: :any, x86_64_linux:      "b9833b0afeef1d9916d1ce8b0f022b5424b8169f196216e1987d453eb5cbbf13"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "f4e466d291130140b5cec50560491808fa52d4a68cd8e8a8ffefc22097305b9b"
   end
 
   depends_on "pkgconf" => :build

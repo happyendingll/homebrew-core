@@ -12,12 +12,8 @@ class EditorconfigChecker < Formula
   end
 
   bottle do
-    manifest_sha256 "641e387f1369b66376837083a2276f74ff8829d3f88ef8a6ade2a7d685a14310"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "82c45e2a69aee0c4fa569cc2d6207257837d988f0b63e4333f628feb0c09eaf0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "82c45e2a69aee0c4fa569cc2d6207257837d988f0b63e4333f628feb0c09eaf0"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "82c45e2a69aee0c4fa569cc2d6207257837d988f0b63e4333f628feb0c09eaf0"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "4804942ee2a4250806f8919d4ae262625d0d4e708745589ee25816774c78078d"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "610bbebb8f64c70fc7818aa8661bb331d1f01683f3ea8f283af16a312faa4b0b"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "2f5dcda4e6eac759dbf98f20b2c6baeb4c21a73419cfac6f98be94e886d78f98"
   end
 
   depends_on "go" => :build

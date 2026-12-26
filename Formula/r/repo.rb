@@ -10,12 +10,8 @@ class Repo < Formula
   version_scheme 1
 
   bottle do
-    manifest_sha256 "b00567a2d51fab79eb0b86aff01411529fbb29de49b400c674dfd66fe1f17712"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "bf6c8ac1a0c1ede500f8c9929a1b5478dd33bd9c47794aad1393303fcd6e9143"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "bf6c8ac1a0c1ede500f8c9929a1b5478dd33bd9c47794aad1393303fcd6e9143"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "bf6c8ac1a0c1ede500f8c9929a1b5478dd33bd9c47794aad1393303fcd6e9143"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "88929fd49eadbc5aa567fab794ce45183e84a517c487d7f5e9b2bf0a845b81c1"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "88929fd49eadbc5aa567fab794ce45183e84a517c487d7f5e9b2bf0a845b81c1"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "c18493b5b54ef067834c2269e7b5da33044d4245bf723e982a48a485b192a2c8"
   end
 
   uses_from_macos "python"

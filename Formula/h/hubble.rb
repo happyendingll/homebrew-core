@@ -15,12 +15,8 @@ class Hubble < Formula
   end
 
   bottle do
-    manifest_sha256 "5771e4431d48f31c00cdeea6ca2bf7b1cc419efda503d972ffa77ef3cd72071e"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "aab4964fcfb31dd52e3e8431a9b46d75dcd5983c9c68ba71f97a8ecc3a9ac1dc"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "d0a3eebfcca90e6030053543ed689f407932c9de866cb405e1f9beb861f9f827"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "1b3b65490a0a7c3118fa44c7bd6e711c4c7d0c4aa86a7bbc280d2e514c5de76a"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "1867e576163854e11752ffdb3583ec2e08df3c05bb1377d67d49cda4f2ca3bc0"
-    sha256 cellar: :any,                 x86_64_linux:      "3bab1369c15f036340d09f2efb597482e8be6dfc5183f6568dd520bbc6253810"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "4ee78227dd6f8e4c289c07d011951b76cbc53adcbaf9ec141b7d3c60cc6ec910"
   end
 
   depends_on "go" => :build

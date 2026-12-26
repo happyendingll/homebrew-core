@@ -11,12 +11,8 @@ class Dartsim < Formula
   end
 
   bottle do
-    manifest_sha256 "38b31926748911e97ccc023b4f157bb2f712ca7ebf38d8b04c0ded558f985306"
-    sha256               arm64_golden_gate: "2b3fa1dd6b334d11c077677a9ca84754eafea01c2b325ffccadad873aabb93ed"
-    sha256               arm64_tahoe:       "84b3f888650b8fa99550ee31060ed0966ea7543063876a133b397fbd477b0146"
-    sha256               arm64_sequoia:     "83bdb19a4415e68765ee26db4e514d6eb99634b29f551d677970f25b2b3e2ae1"
-    sha256               arm64_linux:       "ad5dd9b2c6dd80fc476314e4f380cade199322a35b0cb30582617a9401478db5"
-    sha256 cellar: :any, x86_64_linux:      "b0eb0200aa535200dbd24323bc230513a507af6b25d46b0f539369fbc057a898"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 sequoia: "5ac1b3e4b2b5de7da9bd13607707c3d8cacab312e7c06635f3b0a54db2998bd3"
   end
 
   depends_on "cmake" => [:build, :test]

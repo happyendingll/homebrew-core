@@ -7,12 +7,8 @@ class Llmfit < Formula
   head "https://github.com/AlexsJones/llmfit.git", branch: "main"
 
   bottle do
-    manifest_sha256 "58d30075ed901412112042c06a8e39763823645331245c20e9df1dc90c818304"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "dbe339c8baefe3ba5b7b4b25fe495823d072e6b2c1536e57b6087f088dd783c8"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "85a5dafc3b0d707b4a470836324e4faafcb9313b6470cb52b9c984fabc369447"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "a5ccada81acc4a4e219740921c33ecc922c34b83de53e3f7dc343c0fa2c2f4c3"
-    sha256 cellar: :any,                 arm64_linux:       "87876af5f3a92f1674cd8fc2f4cb27917f18a298fa75ed5f4ab6a9757b0b8be9"
-    sha256 cellar: :any,                 x86_64_linux:      "900c7faaf73fb3153d6bff714ba6d550470f84c0f96c7010c54f670b80c6e902"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "4538acdf89ec045af2d5659c2a2ef135f1f549d58f26f4ee8970aad37b0d7755"
   end
 
   depends_on "rust" => :build

@@ -11,12 +11,8 @@ class Scw < Formula
   end
 
   bottle do
-    manifest_sha256 "7f02f81d25c718cb4c491207aac5bf61f9f7cb4f7130d68b441edc26cd44e012"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "8790011103a70a6eca2e38658878965e95f238bd65478880f6b5d12c85675730"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "8771dbceea91f9e90fac226820d49b9151fa231cb8ef829d48894b6e79430dff"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "7c764ec2a61140290f91b4cf305c9c62691cafe3bb5bec13decfe7b1db13e0b4"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "dde8fec01ce66ffb127550020b61f013d8afcc2612fef05679b02c28a6be7688"
-    sha256 cellar: :any,                 x86_64_linux:      "70ad79ffc6fbb9403dfbce2d7a5c5391931890d1822f1f4c67377564e0f3a64f"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "dd49d34102f739017abfc99bd6e50b3c6919c4fa20297e20d954a204aca4ea44"
   end
 
   depends_on "go" => :build

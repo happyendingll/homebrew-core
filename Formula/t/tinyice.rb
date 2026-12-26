@@ -7,12 +7,8 @@ class Tinyice < Formula
   head "https://github.com/DatanoiseTV/tinyice.git", branch: "main"
 
   bottle do
-    manifest_sha256 "77107f1858dc2c6cdb24912b1526fb65804cbcdd1cc9a383cbfc2a7df688b439"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "9f405d954012ea20f1077c721e24eac42a3cb631824a28b09979f2293ace703b"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "9f405d954012ea20f1077c721e24eac42a3cb631824a28b09979f2293ace703b"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "9f405d954012ea20f1077c721e24eac42a3cb631824a28b09979f2293ace703b"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "86e3b358266761c8eaa33fd480cf810e58c0e05267104a98db986ea9e5e0545b"
-    sha256 cellar: :any,                 x86_64_linux:      "8d25f47c9028b0fc7d44cac1b6d490c511df73b535f420382847a2b33559cc0e"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "72def30980f51c8fd40432c266f8fbba309d65d7a54fbf577728d570d7ff1244"
   end
 
   depends_on "go" => :build

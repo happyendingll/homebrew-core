@@ -9,12 +9,8 @@ class Mediamtx < Formula
   head "https://github.com/bluenviron/mediamtx.git", branch: "main"
 
   bottle do
-    manifest_sha256 "71fe5e863ef1a722b941f72007ecedb7a11b48452b97015203553a082b1ea565"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "70d1364ba3687cec561dc66a559e4a715e7b2f621edec6640b8ba5480c94c15e"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "70d1364ba3687cec561dc66a559e4a715e7b2f621edec6640b8ba5480c94c15e"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "70d1364ba3687cec561dc66a559e4a715e7b2f621edec6640b8ba5480c94c15e"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "290d90c178d04ad20630c8713dded9a72d64baf8ec957b4705e36e72b4de3f7a"
-    sha256 cellar: :any,                 x86_64_linux:      "023239074b8c48aef08c6be3aa6882588d135b6ff0802e0f8556e862e2cddc9d"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "c09b33f5d8ee6060f289d4c3872da2d88ac6222e0afbc3975c47a061f17cb363"
   end
 
   depends_on "go" => :build

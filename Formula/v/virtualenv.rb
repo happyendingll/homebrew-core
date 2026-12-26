@@ -9,12 +9,8 @@ class Virtualenv < Formula
   head "https://github.com/pypa/virtualenv.git", branch: "main"
 
   bottle do
-    manifest_sha256 "24593024729e52d1d18a907fdb1468bdd1b3dea4dce79db2f5fa310340e08081"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "c7ec370d5d8bb83d88762cfc3edd433fed8bd4d0522f95abaec11e0dd2193d4d"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "c7ec370d5d8bb83d88762cfc3edd433fed8bd4d0522f95abaec11e0dd2193d4d"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "c7ec370d5d8bb83d88762cfc3edd433fed8bd4d0522f95abaec11e0dd2193d4d"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "b536840d705a41ce63c04ce6fe1dee3d7d875cf1a020083771bad6a087f0a958"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "b536840d705a41ce63c04ce6fe1dee3d7d875cf1a020083771bad6a087f0a958"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "f533701030370a144129027080525771a3031a22fa4ed7b5ba8639139d630807"
   end
 
   depends_on "rust" => :build # for filelock > python-sbom-backend > uv_build > maturin

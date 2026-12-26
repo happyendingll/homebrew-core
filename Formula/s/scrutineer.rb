@@ -7,12 +7,8 @@ class Scrutineer < Formula
   head "https://github.com/alpha-omega-security/scrutineer.git", branch: "main"
 
   bottle do
-    manifest_sha256 "e8f20f7c537b0d8f8ef56b7bacfbbda4d871791ed81ee5fbb74112c42a8a4c40"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "185f6ff682f8560f74c001de14af0008781fb546c6425c79c2bce7786436046d"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "185f6ff682f8560f74c001de14af0008781fb546c6425c79c2bce7786436046d"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "185f6ff682f8560f74c001de14af0008781fb546c6425c79c2bce7786436046d"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "f091280f27aed84eb1c9923df741e3dd1fd02d8a2253220132b028f01578277c"
-    sha256 cellar: :any,                 x86_64_linux:      "5c88ac113d8d3729b5151c5d170a34766dc1e695c52cf899bd2257aa907cfa3b"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "19b532ebcdc8eaebcc9a8929f2fdad0d24645c59ef764e74ed7d30ffb4a99400"
   end
 
   depends_on "go" => :build

@@ -8,12 +8,8 @@ class AwsElasticbeanstalk < Formula
   license "Apache-2.0"
 
   bottle do
-    manifest_sha256 "03b35ec678838bc4c4f59030dc3d4badb8fcc32117f234afe7c1df6b5c245361"
-    sha256 cellar: :any, arm64_golden_gate: "d79054ac49c991f34be15ac3ec64e34991ed24976f7abfce7d8ac4997afe8f6d"
-    sha256 cellar: :any, arm64_tahoe:       "a2b4789d0cf13c1bf79e74db144b70ea29e47b8b0d65454c0c75f8cc8a4247f9"
-    sha256 cellar: :any, arm64_sequoia:     "f47e5774fd2e4dfa8877dbaf3a317d5ec974a7dc50ea7e305cff2497ca0402d1"
-    sha256 cellar: :any, arm64_linux:       "90c15edd29c01be665a4a5165329fe2301cc570d9180e10e7a164927571101a3"
-    sha256 cellar: :any, x86_64_linux:      "f2c4fc7b4abfaea4f9bd3e1ecbb82a3793f9ee80702f2776781fcd93add40b22"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "e3cf23e05fb87f8889c783dc8a7f767d0313c0100d08589e70d9c815b6285b16"
   end
 
   # `pkgconf` and `rust` are for bcrypt

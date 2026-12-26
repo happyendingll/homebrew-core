@@ -12,12 +12,8 @@ class Libarchive < Formula
   end
 
   bottle do
-    manifest_sha256 "7e8fa8d66d8915d22783e19496d51104b6bad7e37729e12ee035cd88c8c56cc4"
-    sha256 cellar: :any, arm64_golden_gate: "69a4f22be2d029b37129a498a8495591d6f824a2d054cff916ca258b5958864a"
-    sha256 cellar: :any, arm64_tahoe:       "379d4f53bf19690086713d4cf7d84c6efddcbe2e9ec8729d0aa1d8fe50f6cf25"
-    sha256 cellar: :any, arm64_sequoia:     "59dd5c6f3b2a0db25c166150046d517b1c64ea8c7d46c7929a2f1b067ea6febb"
-    sha256 cellar: :any, arm64_linux:       "a5377c114c58c0b639188ea5d2ff25f0495d938156b5d4aba96901e8242150c8"
-    sha256 cellar: :any, x86_64_linux:      "a66c07e9d28cb955a1d91b1066ccd140202457f731dccf98fd0e61f2378b3485"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "94cb3235c647adeb96ad11343c5c918619c904c4bea5cee66a4439ebe74a0ba9"
   end
 
   keg_only :provided_by_macos

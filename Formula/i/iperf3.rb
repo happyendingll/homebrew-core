@@ -11,12 +11,8 @@ class Iperf3 < Formula
   end
 
   bottle do
-    manifest_sha256 "0cf369f913d93ed53d884922fdfbdc0b9d7b498155cf22440092aebdc4204152"
-    sha256 cellar: :any, arm64_golden_gate: "5276779a2b0ae19e6de7652c2be523ecd05c9ead94905203627106c9efe852e3"
-    sha256 cellar: :any, arm64_tahoe:       "3fe8c31397974d025b18d62736828f382fce7d96f50bcd8e03d5dcb07b9123fa"
-    sha256 cellar: :any, arm64_sequoia:     "d327764948e9f5b8313bf7e5b1b0278ae5d75c7804c6a0a68ea2deb99d23e6dc"
-    sha256 cellar: :any, arm64_linux:       "9c94e54e8720c757a8244d0e6f2d61beb04e9e34a9c68af24e379157dc0861a1"
-    sha256 cellar: :any, x86_64_linux:      "ae87d045a88c7418ff022a46856b4c105c304b0b59ed5c8921d96551dd27d586"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "06ab31b30ad2b612ac9f283086289daee541af880a4d6040a2c40ebd795b0727"
   end
 
   head do

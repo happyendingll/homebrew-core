@@ -8,12 +8,8 @@ class Pygit2 < Formula
   head "https://github.com/libgit2/pygit2.git", branch: "master"
 
   bottle do
-    manifest_sha256 "91b206181e596e58a1d0e4e656db2090b62bdeb0b85134d0b66c26a51cab7bd6"
-    sha256 cellar: :any, arm64_golden_gate: "fb44dde5203955f300c7b8d8d2ba8d2a8150015f67a17be4d0c9ed51eb546718"
-    sha256 cellar: :any, arm64_tahoe:       "6813fe41cf55a1c0e109ef7284cff809f62cecef83ebf6bccf5eba2693f7cffb"
-    sha256 cellar: :any, arm64_sequoia:     "eaaf8b7e4bc0772cd470c2aed73fbed16982b47fd65c0cd77179d7d46389dc31"
-    sha256 cellar: :any, arm64_linux:       "fb66b8358744a9187f6dc2da59828bc03b6d1a378ec6c2f15b1d4df93841ccfc"
-    sha256 cellar: :any, x86_64_linux:      "fd62aabd50a0cf086a1922d3ed0d97f02bf7cedbc3da4e4aad1d07105b3da800"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "5a2225e376ae9b2f23579672786d02a33857de05424b2f346b553cc5f556e7c3"
   end
 
   depends_on "python-setuptools" => :build

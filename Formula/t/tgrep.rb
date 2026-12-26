@@ -7,12 +7,8 @@ class Tgrep < Formula
   head "https://github.com/microsoft/tgrep.git", branch: "main"
 
   bottle do
-    manifest_sha256 "a4bd4bded05afe294f396519ad01d8da764ddbc01a45c31df33f71844d913079"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a74e99eb8305ff76c9f1dbb396ad2abfbc56eb68c2baeb50ab86cf20cb6ae762"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "9ff0c7e84e2409b9e153d026d2c6305ac6c5ab7da2274afbbafc62e6cce7f7f7"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "6e7e38569b145cb6f18ee03027d4b79314b32e8e60ccb9093e88f4d56a9ccec9"
-    sha256 cellar: :any,                 arm64_linux:       "098ef50b153ef6c88a7cd0840393ae6d8f4c369f42d038afa283cdfa2c67d1b8"
-    sha256 cellar: :any,                 x86_64_linux:      "99f440c49ef57ac86d8bb1a1c6ec0465a528717b4f3c4ed58721cb9b0827415a"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "d7611ae45ef5e247cd370e0f164c6847104fb37444a099a8defb4a10c9d241f2"
   end
 
   depends_on "rust" => :build

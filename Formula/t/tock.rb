@@ -7,12 +7,8 @@ class Tock < Formula
   head "https://github.com/kriuchkov/tock.git", branch: "master"
 
   bottle do
-    manifest_sha256 "67cfaabcb0d63d150e63ef2058eb480840926deac53f629da13b435e95248546"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "221b7a774affdeb83d48d9764682510cb263352c10b510ffd54a9362104ba4be"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "8fb4f04413e5fe7ef9dece8ec53cbdfbf417e4abfc1e594765626a3e982b26c0"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "dacf74c3cde7240790338a27a3c4b86756e926f7d8e9f5584012226d25ede002"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "3cd7eba92ef846229117c6e7d1eef685b935c90e13bc37b7a42a5d184b071ba0"
-    sha256 cellar: :any,                 x86_64_linux:      "60c13d6e0defd365e51d58ab4fd5d8db7f9f8ebaad073a1bcc8db89f584b5fe6"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "fdf840ca4902cae746d82f6a7b2d2c08847ed37e438996e11c52c20db2bd3a8c"
   end
 
   depends_on "go" => :build

@@ -12,12 +12,8 @@ class Tun2proxy < Formula
   end
 
   bottle do
-    manifest_sha256 "0c8347e2b8a4eb64b74b4e037d7ba12d845f9e110192c31fa4c7a7540da8bef1"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "fb9d7619715a1a56259c6c4113a76e4910a9d454231badc4557f3943fc437bb3"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "d0ab4c78b2bc6986475df7d8ee6872a295d60562805190f6a5254dab38281b59"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "9c815053b16e2c9c1cbad2cf303b67f86e01f8a5ebacc77b61e0bd96e340ed19"
-    sha256 cellar: :any,                 arm64_linux:       "8f7b418a3e3f55f4b976b149ea1471c2cbe12c45063b259ba4f52b7ceb7caadb"
-    sha256 cellar: :any,                 x86_64_linux:      "110d833ef8274345ce92d3c871b3a7c6157d3a792bf0a74fb69107f9d7bb5749"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "3f0995db727f9f3ce959c15f81dfad5ce770fde2cb9dba2116f1e5696ae0f100"
   end
 
   depends_on "rust" => :build

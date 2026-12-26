@@ -9,12 +9,8 @@ class Hf < Formula
   head "https://github.com/huggingface/huggingface_hub.git", branch: "main"
 
   bottle do
-    manifest_sha256 "81a9a15c25b59a393031119a5b1dda20a9bf3a131829bc6cd7b5bdb3c2ca2754"
-    sha256 cellar: :any, arm64_golden_gate: "a00dc289076b6842e3950d999b6c83043c1556405d8b1b8a8b1bd0fcefc5096d"
-    sha256 cellar: :any, arm64_tahoe:       "3d4e55c140bbc1fac51de993805902da5ddb333d37c6b36ea94aae95b48aaf2a"
-    sha256 cellar: :any, arm64_sequoia:     "926a900af98ddee0ba90f9dfd0d0596e6744efc65c6e74d3229902b7344f8533"
-    sha256 cellar: :any, arm64_linux:       "23dcea106856be5169472d57f27255d5f029ee4fab1d14793e46ad4c2169ca35"
-    sha256 cellar: :any, x86_64_linux:      "c0c9a4a46fd52fce90220754ee945de713ed02b1b79e4260e88a71186b9ba0ed"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "f057c6bd3bab9b77bba3fcca6191870148ff0614d6bc8a67fbf87c059ea89dbc"
   end
 
   depends_on "pkgconf" => :build

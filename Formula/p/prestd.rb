@@ -15,12 +15,8 @@ class Prestd < Formula
   end
 
   bottle do
-    manifest_sha256 "b33666b11b649265a646228cf220a0b7b326a7201307227c3b961af7973ae6fc"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "66ad240d0b981bd60d83059e3836386ff5ea8fd8ef72f5f95380f911ab769e56"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "77b1c6f79214b58cd6051cbba4d54228ba2c171fc4532228b89d5027f47519a7"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "ae1dd6f4cc74b41219c1dda27e94ae4980783e814645f33ef635519811b1f26b"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "5a342ad64f048e6c719ee5a04e7c46761ce14df626a2335f73a01d848701f16b"
-    sha256 cellar: :any,                 x86_64_linux:      "e128fae7f8273ed60b9273ceb0d992a73c846ea0a4212bbb19e44b2022b9d2fe"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "8f537742fc642b27d476867a41c17fe928148d765a00dc4635c9da6b4924fed2"
   end
 
   depends_on "go" => :build

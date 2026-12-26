@@ -15,12 +15,8 @@ class CargoBinstall < Formula
   end
 
   bottle do
-    manifest_sha256 "4ed4cdd52204e8e30faef56509a21c27b39cb806ff57f8848123d908a1fb4ad4"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "03a5c84e791f9cae876dcd70ef2238812345aee5d544ea04eb48da2fbd44e837"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "88409b267f8ee3b52fc4744dd59d87e992a66ca7516d885679d26b89878e2300"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "ae494eba225fecd37e8aa85e34132ca9250c5d52b1a758ebc0a4b5748373c1bb"
-    sha256 cellar: :any,                 arm64_linux:       "6d82038f161f1528ffc121d5c3c3be362a21e8e02025836bf6e9167c22488961"
-    sha256 cellar: :any,                 x86_64_linux:      "88a1b496f7aaa3d3b62276e632bb7145dd20db0f865ba5d947cbbaec888f32e2"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "69351255d5115019905e024709e3131b95558d269b6585ad477281610cfad2b4"
   end
 
   depends_on "rust" => :build

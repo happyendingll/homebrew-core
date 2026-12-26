@@ -30,12 +30,8 @@ class Ruby < Formula
   end
 
   bottle do
-    manifest_sha256 "165fff8c86b380ac8a8416fff881e2544f9829999ccceb0de1eaff1faee4ac43"
-    sha256 arm64_golden_gate: "d3faceed902033ab658e1e46ac6e389b5ce0ee348a2f808d68aab0a729d9bfcb"
-    sha256 arm64_tahoe:       "5325a1d30e750f7a9433f8cf8438ca0f215559fa747f5627db04a28d54ac0d7f"
-    sha256 arm64_sequoia:     "23646ed1af7f82d7a7ef40a6fcc7985a818ae5e7162797f3ab98e5eb93984b5f"
-    sha256 arm64_linux:       "cfa86553fb0f91a1f39ef90cd39e23cf0c35e5385feb570f14cd9312f4f407ec"
-    sha256 x86_64_linux:      "306633a7695cfde6f056425d77e04aace4c8e687419e9f92a1838056da654d18"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 sequoia: "0e6bd01f7e0b8bcf3d5df09c75793d76c4a5a30251083dc00c3df21303fd0292"
   end
 
   head do

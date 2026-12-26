@@ -12,12 +12,8 @@ class FxAgent < Formula
   end
 
   bottle do
-    manifest_sha256 "0b7158f12547d349b965e509d19af8d15f4a7e228189f2d8a570483607e5c016"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a35aa7574382ae159a49d9b0cf0fff7cfd3a5ef68964505636b5b724b825ad6b"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "42bf9a93b3a733f3240def19d9e58fedcac8d5ae6882682d86b97ad82be5f4c3"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "18c303a9bb43e7a4c75da30399e55c32438434451069bca76d9d055114e7df94"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "151938fbf34b42c935422fe2e32c912cb57a3aedff19ef5004851b8085bce22d"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "cbc7d3dff66702cdb3720d5712a89571f7971c9f80dc94136d5989dd4a115e66"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "afaf99c71127e6260d0d873a39b2ad5b8275018e2e62d6432caeba1df1b1bd54"
   end
 
   depends_on "zig" => :build

@@ -7,12 +7,8 @@ class Futhark < Formula
   head "https://github.com/diku-dk/futhark.git", branch: "master"
 
   bottle do
-    manifest_sha256 "92c7df8cd1fba09679d9d7a6daf59f18dc91f6c612f283738499b4f38a92f2b9"
-    sha256 cellar: :any, arm64_golden_gate: "31ef69f10b05a9e0bdc504da41b2460c9ecbf7634dd06d4f55446b4f000ca145"
-    sha256 cellar: :any, arm64_tahoe:       "2e132ecd3142596015a0f31da077cc43b74371c4db778f85dc0274bff55dc8f4"
-    sha256 cellar: :any, arm64_sequoia:     "7fda063e7d6a9083f83dacd224fd9d3db7a2194325b93e5a4f1b6805216f4df3"
-    sha256 cellar: :any, arm64_linux:       "c24f5c817b02949de5cf11e6db931294311da1313f3821b817ac4238e4a09633"
-    sha256 cellar: :any, x86_64_linux:      "0e8c3aadc17c0ea57f90a89922e5e46a48f6f697a665e3d941415f0fec2b49b8"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "58406807e50901cf155a464561f88195d351b9f9d232d41cde26e4cfffab08b6"
   end
 
   depends_on "cabal-install" => :build

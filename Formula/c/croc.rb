@@ -15,12 +15,8 @@ class Croc < Formula
   end
 
   bottle do
-    manifest_sha256 "69f3794f3498aa718e674ea2f2232ea5fd80d7d22584cb850e94080701a4e38a"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "13aaa62a085fef0808b52757aa68b6928c37b447b8237866864b516acade59aa"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "8e4d53b4832b770808d6c49d7ec726b47a559611b6d1c9af90db044969ad4875"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "a75a3bb2db014945dc2d3be34414c3165cf7cb5abda2c0643306c90f0a2f607c"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "4f1823c7ff9809ec6703a689f5ce5699558772d079732ef67a7a0d444e5bc803"
-    sha256 cellar: :any,                 x86_64_linux:      "1907a063c646124fb0afb863cb2198a80a534e3993a49ec033c91df82c5c278a"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "9a5ef9c8d4484355533677a275445471c75be5aed036534f3ff37ee2e52b404a"
   end
 
   depends_on "go" => :build

@@ -13,12 +13,8 @@ class VulkanTools < Formula
   end
 
   bottle do
-    manifest_sha256 "ca1dee9e37c946feba31ed43bff2309f0bf363ef5b96ecc1766f42ddc6e684e5"
-    sha256               arm64_golden_gate: "3421cffe828d8a72021bb5ae4c0fdcaabc8116eb253c0132958f46a7ea7ca46b"
-    sha256               arm64_tahoe:       "e307ae335059165e2d3641e5a84e41b2438269d039912d367c9896ad50ded4e4"
-    sha256               arm64_sequoia:     "fae4bba298933a468fb2ddebf4e1beff6c7d19b5a979dc32ea97d284339fef59"
-    sha256 cellar: :any, arm64_linux:       "f4d7a842b8968bfcedc7fbfbedee061f6b5a5386ca5dc2995bdbecbfaef51b9c"
-    sha256 cellar: :any, x86_64_linux:      "74652f0fb500b0fd1c39441540046344d70e5919970a6e8600a8cca4208437d9"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "7227b3a1bedae152737abd498d1d28dc3f7aa2275f2e527925b430eb79611757"
   end
 
   depends_on "cmake" => :build

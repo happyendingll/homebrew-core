@@ -14,12 +14,8 @@ class Cryptominisat < Formula
   end
 
   bottle do
-    manifest_sha256 "b0d7e746ad4e695855451e1ca938d86cadd983550943dd51b247e2feb07b73f0"
-    sha256 cellar: :any, arm64_golden_gate: "b5012641a19b81cfd17d92ade7502e850660215ac13734bee329f44ed8c71d1c"
-    sha256 cellar: :any, arm64_tahoe:       "bf4112c1ad008123ee8a04bf8a96734141577c79c1d7b67e5fb52e4e334cbc8a"
-    sha256 cellar: :any, arm64_sequoia:     "37c9abe3d5751be5baac196f8149ccef1bb93d18a0a4fe5438a690dfbd783302"
-    sha256 cellar: :any, arm64_linux:       "e1675344882eeb5cd42fa7b7b58d6b2c34320d0111d1890cba09d99b35443115"
-    sha256 cellar: :any, x86_64_linux:      "841b74d0c3a37916fb48adf160db50da799e7b9ba7d50964051ca9de2c560d19"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "e18ff8a7834e7fb2f2269b0b8ba615ad130499f25855bb61d4f13028a58e2159"
   end
 
   depends_on "cmake" => :build

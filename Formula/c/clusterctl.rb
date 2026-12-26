@@ -17,12 +17,8 @@ class Clusterctl < Formula
   end
 
   bottle do
-    manifest_sha256 "476cec31c7cd8dc937bd56ba1e132a786dd49152084b2dc0ddeb7948ceaca16e"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "8bbd77b863180913cfdef3e3b5802cca1e0efe6714bdd18d471042066fef3121"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "af7501284808507439cb9422c7c52fc727d5efc879299a095cc066e71f63774d"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "4ab81f256786095c43a20970c7b8a6b2fc2fceb44d995957151c6fd767be3597"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "6465880e884492a162b2bc654bc3add8e155fbc940562242ad40b7ca5904c931"
-    sha256 cellar: :any,                 x86_64_linux:      "35369250a030d2ee25550d806401e7f903d827b854f107eccc74fbbb07adca4e"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "54e9674edda6848e7bd97b2eea3789df318d7292d2cdcd595577bd3b4876e6f1"
   end
 
   depends_on "go" => :build

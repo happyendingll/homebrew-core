@@ -6,12 +6,8 @@ class Nessie < Formula
   license "Apache-2.0"
 
   bottle do
-    manifest_sha256 "9ec409776a50edffde102a1982b7b52d7d77b1b4711434bc6e72f9c297212744"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "31e23e9ae64751f18cc78dbde54e42b7422c9bf61d31382d63ffd526549ad330"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "1a79e340021cfd0b8f29c857e0d5b1068ee9a5fe8c6739e889de7ec19c29f88f"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "bcff923342d97c2644cf8ebcf1a224d48348355f6498bdbe870f0ca1e1b61f4a"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "6b4c886f3fcd3db96fff4e3aac4dc9ad47c5f5da99eb8716efef211f2b0406aa"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "a16f7d55d41594de401e0f71c25b4aee868e5a439228d5fd0bdb84f0388372c7"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "3f82195807d5f98c65cf964135a9cb30a3340da22864d065139f4870f6af1565"
   end
 
   depends_on "gradle" => :build

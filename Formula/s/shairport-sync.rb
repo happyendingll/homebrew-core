@@ -12,12 +12,8 @@ class ShairportSync < Formula
   end
 
   bottle do
-    manifest_sha256 "ebdbbd39a3cc9c5a40d2393feceb0c1b78e6750ebfc77d1a3a885c23177c6bfa"
-    sha256 arm64_golden_gate: "3415b7b8215a0ab59e831888b35e35687d20d07c6bcb8706894667eb11650c2b"
-    sha256 arm64_tahoe:       "bf272b8e63983a3e98f7bb9689257461e9f2814851f12fd3a5d50a9660011b84"
-    sha256 arm64_sequoia:     "bebcac2b15cd43e6c03f34802a152b04a8712130c986c4a17fc375d78ce83a13"
-    sha256 arm64_linux:       "1b343633d6351573759aec44cd30ceb064a97ad508ce8045f005abcaaea9032e"
-    sha256 x86_64_linux:      "ae880020c645530b18a2c0b49786291b6910969915f9d1df77b27a1abe886a61"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 sequoia: "2c3dac775f75724c6478bb22db74e7007fce46e805b31e71dc18acdd55236e30"
   end
 
   depends_on "autoconf" => :build

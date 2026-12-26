@@ -11,12 +11,8 @@ class DbxCli < Formula
   end
 
   bottle do
-    manifest_sha256 "ecbf83d7a89737f62212ac7a6ff2e2a117401ca19244f04a06386417d7f00640"
-    sha256 cellar: :any, arm64_golden_gate: "1af92c656e985962f009bc04fd6d0840ee632dc393c34a2730dc7efe4ccd4a7b"
-    sha256 cellar: :any, arm64_tahoe:       "72f07aa06ec95bb2c60f8b10452e03c98b0a3c00e350273dde2a064bf988467f"
-    sha256 cellar: :any, arm64_sequoia:     "d1b040def5f7caca4f9f577f165585b6eb9480cdae71094216004c5badb266c1"
-    sha256 cellar: :any, arm64_linux:       "608bfffa60c0af19ebff08056bee86d7b7fb06d92040d43d796df6365269a393"
-    sha256 cellar: :any, x86_64_linux:      "c1fdfa535e8df18b42123ef59c1d45d4f572766881cd885feebc14f61a5f0323"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "5b7a9b56bbf808d0c5ca5a5ed0d144503e62178188445cfe6e19f6daad67c051"
   end
 
   depends_on "pkgconf" => :build

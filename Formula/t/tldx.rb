@@ -6,12 +6,8 @@ class Tldx < Formula
   license "Apache-2.0"
 
   bottle do
-    manifest_sha256 "e590e9f7842a2f570920e9718237ad7564602c324a71fa2f2965bf84ca19abd7"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "709b32a230664d4f76db05771c89632c925a61a0262a4b4fb5caf4e2b2d91ac7"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "709b32a230664d4f76db05771c89632c925a61a0262a4b4fb5caf4e2b2d91ac7"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "709b32a230664d4f76db05771c89632c925a61a0262a4b4fb5caf4e2b2d91ac7"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "96181c3228e0c36cc367eaf9b1049bb22b71ff03cdf86a4897378679bdf8183c"
-    sha256 cellar: :any,                 x86_64_linux:      "0f3ea31eb80475358333e669ab7646ac979382088f0f01c61524e696b67775e0"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "0b00a809cc67d76c1c9924254c8eab868e23b38e52aed02877701dd7a443b981"
   end
 
   depends_on "go" => :build

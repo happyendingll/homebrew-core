@@ -7,12 +7,8 @@ class Kubeone < Formula
   head "https://github.com/kubermatic/kubeone.git", branch: "main"
 
   bottle do
-    manifest_sha256 "964bcbe39dbaf918f2c4c05943865145877186fa5c4fc6c20514918c84c48ecd"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "c878068373dea920ff2f35c19af0af0f886f9920ddc4d0bf92cad1b43418812c"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "f86d51cefef2e8fbdd4d65271c5da250cb590c55a0c44edb0594e6c42896f93d"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "a27d6e1f462ee9de1b12ad6b26e23dd79377f01335904b61fe6fb525fc03c4ae"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "479ed7705721d6eeb496e515fc5337ca78b6e46b3e52c0924b80cb8a299303e7"
-    sha256 cellar: :any,                 x86_64_linux:      "c46bd315ef30dc10a6ffe7741f41a41a9b247cd5deee02ebe27a158c5f17dddc"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "8e9bc12e7c77068154a2f93e15b5e1b88a470e740141975c52b6d4ef8d3e3fe1"
   end
 
   depends_on "go" => :build

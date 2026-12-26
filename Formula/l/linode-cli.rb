@@ -9,12 +9,8 @@ class LinodeCli < Formula
   head "https://github.com/linode/linode-cli.git", branch: "dev"
 
   bottle do
-    manifest_sha256 "7a24c83d2e9250da4216f59a38b4d7c6559540d99b13541a2cd8fdf74c412fd8"
-    sha256 cellar: :any, arm64_golden_gate: "538257ae641286cf7db55e587616c85579969a5fc9194dc3afdede497e5ffefa"
-    sha256 cellar: :any, arm64_tahoe:       "82a3c8e7c72318ceb8ef230bd873523cbff7fdb822b43cf004e56d452c2f0121"
-    sha256 cellar: :any, arm64_sequoia:     "a8c1fe7c78baf2936bdd534454abb5e3185ca7fdb22bc8422e364bb65962cf09"
-    sha256 cellar: :any, arm64_linux:       "b215269bbebb7f770b1091f6f21bf38e6f4444f341701c29d44f142bf8380bad"
-    sha256 cellar: :any, x86_64_linux:      "b55e14a8f5779c323728485bc19a346ecce0780d502c572d28d3fad055cd385d"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "5e2f3232a523b389558631d4847f2e53002e603809aa77cf85ecbf5271349613"
   end
 
   depends_on "certifi" => :no_linkage

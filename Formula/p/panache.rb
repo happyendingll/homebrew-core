@@ -7,12 +7,8 @@ class Panache < Formula
   head "https://github.com/jolars/panache.git", branch: "main"
 
   bottle do
-    manifest_sha256 "d77462312e698d05bc9f0b432a65c66036cecac692ffafaaaf799efb347738c4"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "ab5c09023a0cd3c0e42a12b9bf593e2f730142f95019bb7b13fd9fad6ec3ce50"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "337eb2a3af624d65ddb118db7de97588a2a15774e1c119b36f064a0336da9cd9"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "bd718f1b9714fd080771a7e0423710c8ee9a7ef7c5e401016387ffba0c7d4b63"
-    sha256 cellar: :any,                 arm64_linux:       "4849238b76d869cfcf7a146e230d082a89f1e7dab8d11e4c0ae59ad7bb511b2b"
-    sha256 cellar: :any,                 x86_64_linux:      "4b28fe03a1f890f451f6420eae958771ed8e9dbf73997eb467f7428c763249df"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "312e30d1088f9101edda005785e5763a7935f42f3f98bf968ddb75f479387f5f"
   end
 
   depends_on "rust" => :build

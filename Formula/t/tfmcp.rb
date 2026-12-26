@@ -7,12 +7,8 @@ class Tfmcp < Formula
   head "https://github.com/nwiizo/tfmcp.git", branch: "main"
 
   bottle do
-    manifest_sha256 "4d0e9b04f88302e52f7d2f40b3663dd07e5d3be84416b2e760216cf8ea96802b"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "40e9872ef26b293daddbc0858333a0d2167df26898378a7ed15aacb26569c8a6"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "baa8a72023a029822df4b12ecfdc470a87dd01166ddaa989ad0697e5ba9d0300"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "b1ce527e26ad4046d7c471e7ed1489d602f52469b5c9d2ac95b71a3345f793c8"
-    sha256 cellar: :any,                 arm64_linux:       "6d2bb34682be8f8fffd8e38734a04e00f36711c89104f0124f180e9cea9d7ee6"
-    sha256 cellar: :any,                 x86_64_linux:      "9922da857e06d0a03b4d9202c6509f20b830fa7be32d8e4241477c99808bb61d"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "0cc14ee9d5452724c3ba5c8ee616fe3aff2ec3c7cd6f428d51fe83a85a3f307f"
   end
 
   depends_on "rust" => :build

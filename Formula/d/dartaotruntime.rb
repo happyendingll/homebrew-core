@@ -12,12 +12,8 @@ class Dartaotruntime < Formula
   end
 
   bottle do
-    manifest_sha256 "5de2eac92fe6a19252dab8c0720309ce185fb8c27bd5015a0a1d0229b0f92d8b"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "8927bc3e1417cda30de0b1c840b99d341bf65d280b13178e2c4a3adc26195e16"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "65f767dffec5e7f37c4093b9990a2c0bd5ae398bf924e9ff10cc17addcbf1246"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "36d371d93e1810289ce5991301814187ad5b26a05235cc3219bbbe3ba0876f52"
-    sha256 cellar: :any,                 arm64_linux:       "04604f03bad4975f46b6b21e4d44aba8d9ba661cf8a90421e26c091cc6c7edb8"
-    sha256 cellar: :any,                 x86_64_linux:      "4932ecf4619013516d619937be7d714c69ae29e5f829138d5446b38e1339dbb8"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "9c36173d4baed78d14f9083b5a89cd3d6af9fa3a7dc654d7249b3a7fd465feb0"
   end
 
   depends_on "ninja" => :build
