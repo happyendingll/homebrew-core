@@ -15,12 +15,8 @@ class Pytorch < Formula
   end
 
   bottle do
-    manifest_sha256 "2a9b6e2d56c079f6534f4b73e17c5bb7653b20b850990d855b203ef1fff6f8b2"
-    sha256 cellar: :any, arm64_golden_gate: "05dd28b774a33f012467591a1e892f336b4d25844606e40324058b5ab4733f30"
-    sha256 cellar: :any, arm64_tahoe:       "15c57cae362142c9c72bf5b4665047ec355020712e43672a32e632d49b8469e4"
-    sha256 cellar: :any, arm64_sequoia:     "81d84c1ec8e86e09d368718300c11269378cb7c5375a2c3b44ca909e4423500c"
-    sha256 cellar: :any, arm64_linux:       "9e5af52e74427256eb4fb36f55d29e35762f7a2162e502e56d3ae0fb3bdc24cf"
-    sha256 cellar: :any, x86_64_linux:      "5603bb3374033628929cab0401a0b4b77d13b4fb88960510350ac259739da5d5"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "1989063c9cdd379e06c150a7b912abeb91c8fdeef756aeae44bf1f301ba1ecf8"
   end
 
   depends_on "cmake" => :build
