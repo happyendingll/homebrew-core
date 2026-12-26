@@ -8,12 +8,8 @@ class ProtobufC < Formula
   compatibility_version 1
 
   bottle do
-    manifest_sha256 "38bdd754a6b92cb2d839be8a4eaa177290da3123d2c0986f3b3a2dc4e4343f33"
-    sha256 cellar: :any, arm64_golden_gate: "298cf8bc6b10c67e297de0f425901471687667793e764f1add9a96e791afc5ae"
-    sha256 cellar: :any, arm64_tahoe:       "62b62658ee75a4de6d113dd7e40613225221071643ce438faeb33d6f99237ce3"
-    sha256 cellar: :any, arm64_sequoia:     "ceb33ee698cca4932afdd8e499d59b00d48624f7f3120394e83a816cac79a039"
-    sha256               arm64_linux:       "6384bb64140f7c175ffb19a0eedcbe8b97c95cf9a2be902bd0bfb02b4d9e33bb"
-    sha256               x86_64_linux:      "6659bd77c36288ceaa3259c4a903ef1f647f1960cb6a11f29d32bf0eabc3717a"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "5afda38648e92655079114528db1fc954663bdd661d32ffb5170a38cd152f17b"
   end
 
   head do

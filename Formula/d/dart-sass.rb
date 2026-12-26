@@ -13,12 +13,8 @@ class DartSass < Formula
   end
 
   bottle do
-    manifest_sha256 "38f17309b13a5972c4db8d811f945246054f17628ef6ba78da48f85e135ca69d"
-    sha256 cellar: :any,                 arm64_golden_gate: "70de26e2faed0fa837c46766716074544b4c785fea40cfe579fadf9e34886e44"
-    sha256 cellar: :any,                 arm64_tahoe:       "3adc7f34c488d78395e7969064f61bf47ba80fcfbb724c364688857886b27751"
-    sha256 cellar: :any,                 arm64_sequoia:     "373d40e2efc328d44f31b2081975057b70536b28a185aa9f33c981e1b5ccee17"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "0f6f377e9f5d572fde64fc04681e625f3abd54ff4f4ee715454fc828ecd86841"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "06588c5a2bfcd24a41f0fdcd381695efe28ecf419f9d5aa81542e789f8569495"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "65689fc41abe8ffdb722b82121ffab6ab56ccf031e6d481136be593c691ede0a"
   end
 
   depends_on "buf" => :build

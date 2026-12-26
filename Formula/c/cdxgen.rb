@@ -6,12 +6,8 @@ class Cdxgen < Formula
   license "Apache-2.0"
 
   bottle do
-    manifest_sha256 "a3607765f2fec3f3aae9e64a8f2354af11d76711a449b56b5b8d9f596ff6b0dc"
-    sha256               arm64_golden_gate: "bb230cb70168dfa17fb2f697c84712088e68b5e671f77829ea12db962b17ed39"
-    sha256               arm64_tahoe:       "af77acc9fb706876617fdbd6de626acc34bb7df3700cee5e442ea88ff67cc82d"
-    sha256               arm64_sequoia:     "997cb37b440099130c892a90e95e0a020340bf04b613ea31d9efad02815ed6c5"
-    sha256 cellar: :any, arm64_linux:       "baa7ad7c41dd4b134e6d74e38cd5f4524582111a3c95f6d7dd29e829065c19f0"
-    sha256 cellar: :any, x86_64_linux:      "1a70471b0e8e3bd20cab618c2a27608d27301def4cfd5fb41da583e38d2fa8be"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "8dc8c54da309b09f717a3f9b9b0a56d0a9b652ab5454db09299dde9e3523d6e7"
   end
 
   depends_on "dotnet" # for dosai

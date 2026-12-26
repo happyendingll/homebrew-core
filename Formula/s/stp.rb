@@ -14,12 +14,8 @@ class Stp < Formula
   end
 
   bottle do
-    manifest_sha256 "fc18f6adf6e295fe38efac380f727609e44193b9a55d982bd534ccee2df38251"
-    sha256 cellar: :any, arm64_golden_gate: "b46e932bc0cb8d47313521d5d7f124c4895aa36f049ced3420c95040f973d387"
-    sha256 cellar: :any, arm64_tahoe:       "42fba605353833fcaf8d0b42901eb6c654a8fca49659c1cbc441563506f417a7"
-    sha256 cellar: :any, arm64_sequoia:     "62529f08124c79ca30f1f62ff114cf2143382fa3445be5f38070ef88bec24eca"
-    sha256 cellar: :any, arm64_linux:       "70b18543ccdf7611b3a8ff8e8777acaec85f2b3a0a7078240e4b1aaed2af996d"
-    sha256 cellar: :any, x86_64_linux:      "a73da09555ea745e91dc862af9f42763225e05c4aa702f8a26c3748e89094d09"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "8323e234468700041cc7ef308ed07312b30ffc6870cb6e5cdad26ded4ae98cd9"
   end
 
   # stp refuses to build with system bison and flex

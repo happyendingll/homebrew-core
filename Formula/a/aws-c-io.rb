@@ -7,12 +7,8 @@ class AwsCIo < Formula
   compatibility_version 3
 
   bottle do
-    manifest_sha256 "5e4275747f7f6939627bf6bf072dc25cd375843ddbbdcc265e308456a6e9cda2"
-    sha256 cellar: :any, arm64_golden_gate: "5aa9cf15477df07d6f4fe8cfd68cca0bcfc491b5be08bfeba49258389470de77"
-    sha256 cellar: :any, arm64_tahoe:       "13a24f94200b8bf86be735314881cf2245f83cfc1f5f42e74539018e5cd5ecab"
-    sha256 cellar: :any, arm64_sequoia:     "597b20bc5b6b83823ce625b4ca29321d1c7a9ec2c457dca18dd4370dc649a35f"
-    sha256 cellar: :any, arm64_linux:       "0f2962726f3b6e7e06e4d8c10efc755022576262e3e8ff03bfb6f83fc86d9c85"
-    sha256 cellar: :any, x86_64_linux:      "9b43d9bdb0dc7a65750e21c66ac2f1ef9c908d74f97a4c55a5e7a4c9b8c7a3ad"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "29ea329a650c256276e76b6873afb016f62bc6c0e6eef49eb4a917ee4bafecb4"
   end
 
   depends_on "cmake" => :build
