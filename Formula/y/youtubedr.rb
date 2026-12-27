@@ -1,13 +1,17 @@
 class Youtubedr < Formula
   desc "Download Youtube Video in Golang"
   homepage "https://github.com/kkdai/youtube"
-  url "https://github.com/kkdai/youtube/archive/refs/tags/v2.10.8.tar.gz"
-  sha256 "14ea78ee215a017e8cffa85b3de34f69063c9619ae13eb0154229a67362b03ab"
+  url "https://github.com/kkdai/youtube/archive/refs/tags/v2.11.1.tar.gz"
+  sha256 "07cc036234d684a7906e579394fc6d2c7ea690bc5c567421bf68cd91cfac6d61"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-5"
-    sha256 cellar: :any_skip_relocation, sequoia: "6c8b23771f98be5e113dca26ce1545aed5709435d6eab48c99cb86616de06955"
+    manifest_sha256 "799abb8445b655f1185853ca8d0634e24dacc7c460f0328ecfbfb1578496d1ab"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "df54ef6041343546323a2203bfe2a74b12d102429ce3ae0ac41ae3bb34e4a132"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "df54ef6041343546323a2203bfe2a74b12d102429ce3ae0ac41ae3bb34e4a132"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "df54ef6041343546323a2203bfe2a74b12d102429ce3ae0ac41ae3bb34e4a132"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "56d187c021c3d3d03cf7c5ab3b5942ce1e140bab8a4500fffc83554e24a21247"
+    sha256 cellar: :any,                 x86_64_linux:      "859c6b7f7b903f6de0875ae5d600438697161fe505ef96b443e73b0a3c7d2b03"
   end
 
   depends_on "go" => :build

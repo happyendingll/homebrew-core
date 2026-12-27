@@ -1,8 +1,8 @@
 class SagittariusScheme < Formula
   desc "Free Scheme implementation supporting R6RS and R7RS"
   homepage "https://github.com/ktakashi/sagittarius-scheme"
-  url "https://github.com/ktakashi/sagittarius-scheme/releases/download/v0.9.15/sagittarius-0.9.15.tar.gz"
-  sha256 "945f1cf4b4bba4973e996f460e3ade9844314772ce9dc0b29ca51abc5bdaa1b1"
+  url "https://github.com/ktakashi/sagittarius-scheme/releases/download/v0.9.16/sagittarius-0.9.16.tar.gz"
+  sha256 "8c434ae522bf36446b263a6c3020264df3cfe0a1cdea4301d8268e00d4202fa1"
   license "BSD-2-Clause"
 
   livecheck do
@@ -11,8 +11,12 @@ class SagittariusScheme < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-2"
-    sha256 cellar: :any, sequoia: "f93b428b9b93bd7fb1e27c5c21aae65171b49fa2ddc67a18c991e4e2495e03b0"
+    manifest_sha256 "2bf373e87947c68e11d76bf66d64473a3697915754119bcf54f5370815516c8b"
+    sha256 cellar: :any, arm64_golden_gate: "156ff132ec3c4affba29f402d75979a06a7c9113cc323b0d676581297a4201ed"
+    sha256 cellar: :any, arm64_tahoe:       "a1e78190d3b248eae9256cdd7b64125907df34a669cb886fb3be3770ffb0d37e"
+    sha256 cellar: :any, arm64_sequoia:     "446c5fcfb697e1e33b7406e7d207eb8c55b27bb2f16d0534564a7c3982d31a11"
+    sha256 cellar: :any, arm64_linux:       "84c0388e32b1970868f36e8682546c5ae62191e912a1242156f4a56839508378"
+    sha256 cellar: :any, x86_64_linux:      "9594793f0e763006e1492bc74e79dc4027a0608c2282404df4c963e592029e94"
   end
 
   depends_on "cmake" => :build

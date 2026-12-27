@@ -1,14 +1,18 @@
 class Evernote2md < Formula
   desc "Convert Evernote .enex file to Markdown"
   homepage "https://github.com/wormi4ok/evernote2md"
-  url "https://github.com/wormi4ok/evernote2md/archive/refs/tags/v0.23.1.tar.gz"
-  sha256 "803313cf37aaec8adcbd714128ffb9242796173b849de7a51ded3e6220ff895c"
+  url "https://github.com/wormi4ok/evernote2md/archive/refs/tags/v0.23.2.tar.gz"
+  sha256 "beb01b825880d24acc7726fb9d1ae1d6fd2a413b077cd83782572b02ae41b950"
   license "MIT"
   head "https://github.com/wormi4ok/evernote2md.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
-    sha256 cellar: :any_skip_relocation, sequoia: "40c0acbe4df632caf92f026a7913cf14554567cc403a1dbd3a01873a1f0b2de2"
+    manifest_sha256 "84c2d28eb3de9d0a77af24d1db62bdb7957c020ca4014b7be31fe1f33e30a15b"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "75ead9d51e037a44a17707242f819fa1ec592712b949866b33d1fe06358fd1ee"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "75ead9d51e037a44a17707242f819fa1ec592712b949866b33d1fe06358fd1ee"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "75ead9d51e037a44a17707242f819fa1ec592712b949866b33d1fe06358fd1ee"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "089dca0985b5536ec66fdc47179c396101f9358a6f014bf33f7bfb25ebfe6a01"
+    sha256 cellar: :any,                 x86_64_linux:      "d893e5340d9ce3411b5868e9c01f3ef8b05bee9ff0460dec7b5567bd256f53b5"
   end
 
   depends_on "go" => :build

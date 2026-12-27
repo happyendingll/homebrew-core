@@ -1,14 +1,24 @@
 class Fallow < Formula
   desc "Codebase intelligence for TypeScript and JavaScript"
   homepage "https://docs.fallow.tools"
-  url "https://github.com/fallow-rs/fallow/archive/refs/tags/v3.59.1.tar.gz"
-  sha256 "858a28c4c336ea085891d8f3a5d61cc850f4bd2ff00a865b608a674bb6fbb753"
+  url "https://github.com/fallow-rs/fallow/archive/refs/tags/v4.0.1.tar.gz"
+  sha256 "ba2f126d78aea6fd586eaa247d6e0b27ecafd950012e20874891dcb265ac469c"
   license "MIT"
   head "https://github.com/fallow-rs/fallow.git", branch: "main"
 
+  # Upstream also pushes floating major version tags (e.g. `v4`).
+  livecheck do
+    url :stable
+    regex(/^v?(\d+(?:\.\d+)+)$/i)
+  end
+
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
-    sha256 cellar: :any_skip_relocation, sequoia: "c23248c3891fe851e7367dbf515f4a1b2c22581cb1942a91ba6dbd4acaabfedd"
+    manifest_sha256 "cdd1de952a269ddae300bea0ded0a179eb3ee9de7195696dd3ea47159f4d7476"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "cb485057880123c533754783bce43f4567264565c0475322a8d44af938b8315c"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "b82dab15d7af49ba43ada9a1c7fb8bbfd5c0f121886ccf602bf5515a932cc38b"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "f9933634eb6af4b4292ab52e9362078ec6ad9e8aae4945d349a7adbeaa492435"
+    sha256 cellar: :any,                 arm64_linux:       "e29e381cf76edcedf4765f556c725e38dcb7f43dc839089bf100356a42486645"
+    sha256 cellar: :any,                 x86_64_linux:      "b5b9ac37122397ead34fb7ca52ffbe34e7905af422e700234d8b4403542dc56a"
   end
 
   depends_on "rust" => :build
@@ -47,9 +57,9 @@ class Fallow < Formula
 
     system "git", "init", "-q"
 
-    output = JSON.parse(shell_output("#{bin}/fallow --format json --quiet --no-cache"))
-    assert_equal 1, output.dig("check", "summary", "unused_files")
-    assert_kind_of Hash, output.fetch("dupes")
+    output = JSON.parse(shell_output("#{bin}/fallow --format json --quiet --no-cache", 1))
+    assert_equal 1, output.dig("dead_code", "summary", "unused_files")
+    assert_kind_of Hash, output.fetch("duplication")
     assert_kind_of Numeric, output.dig("health", "vital_signs", "dead_file_pct")
     assert_match version.to_s, shell_output("#{bin}/fallow --version")
 

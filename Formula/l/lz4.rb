@@ -1,10 +1,10 @@
 class Lz4 < Formula
   desc "Extremely Fast Compression algorithm"
   homepage "https://lz4.github.io/lz4/"
-  url "https://github.com/lz4/lz4/archive/refs/tags/v1.11.1.tar.gz"
-  mirror "http://fresh-center.net/linux/misc/lz4-1.11.1.tar.gz"
-  mirror "http://fresh-center.net/linux/misc/legacy/lz4-1.11.1.tar.gz"
-  sha256 "683fed08a844ad012196381e40badf80c0bbe4962959761416d41c9e67d77ec7"
+  url "https://github.com/lz4/lz4/archive/refs/tags/v1.12.0.tar.gz"
+  mirror "http://fresh-center.net/linux/misc/lz4-1.12.0.tar.gz"
+  mirror "http://fresh-center.net/linux/misc/legacy/lz4-1.12.0.tar.gz"
+  sha256 "90da509d3f0e5d4c6457ab1046a32c986a8e0785ab899086df1cffbcc2220954"
   license "BSD-2-Clause"
   compatibility_version 1
   head "https://github.com/lz4/lz4.git", branch: "dev"
@@ -15,8 +15,12 @@ class Lz4 < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-5"
-    sha256 cellar: :any, sequoia: "61fd55fe974e1d83b53032a92715d5ccd7d7eb5dce6bb98f7b082aa51fc9a63f"
+    manifest_sha256 "2a269d8a51916b85dddee53d18310b7576d8757156e936197386a04263e22579"
+    sha256 cellar: :any, arm64_golden_gate: "bdeb8fe76add1adc73400a7616a6394baa2e7eb071f6b38c03cfd26ebb631044"
+    sha256 cellar: :any, arm64_tahoe:       "39c5a14a9a3b9254faffac6a3a7dc282860a02cd13660975506c7421278e56bb"
+    sha256 cellar: :any, arm64_sequoia:     "e2405182df5da832736e4540e80eea06b9494a8bd6befe6729b8d9c9e7d3b701"
+    sha256 cellar: :any, arm64_linux:       "9042434674b5044870d3000d53c9fa78936784b59f94da5f609ad47762e17174"
+    sha256 cellar: :any, x86_64_linux:      "5b7ca6470ff304fffb1050ad0e898fed930655740b94bbc4f25051217b70d1da"
   end
 
   depends_on "cmake" => :build

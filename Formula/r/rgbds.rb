@@ -1,8 +1,8 @@
 class Rgbds < Formula
   desc "Rednex GameBoy Development System"
   homepage "https://rgbds.gbdev.io"
-  url "https://github.com/gbdev/rgbds/archive/refs/tags/v1.0.4.tar.gz"
-  sha256 "8608aa597bed638f37af6d1cc0752d5e1e02c549f28e3c887fb3e7326cc06351"
+  url "https://github.com/gbdev/rgbds/archive/refs/tags/v1.0.5.tar.gz"
+  sha256 "740a67aa89c127f5c282b80f38fcc047cdcd3c43142f50793b431e33984652c4"
   license "MIT"
   head "https://github.com/gbdev/rgbds.git", branch: "master"
 
@@ -12,8 +12,12 @@ class Rgbds < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-2"
-    sha256 cellar: :any, sequoia: "efd3c6d0357bfc30aad151c788e88c54eb99b71c68e396a0ff284b4b36fd7db3"
+    manifest_sha256 "a70e885fc9feb2c2ef9ebf8c6b71b97b44d050eb180a22d3f1f4afedf047da50"
+    sha256 cellar: :any, arm64_golden_gate: "2ffa00ba5de5928bb72da0496a46e5149ae98e2bc8c74df3561a974344d7f6cb"
+    sha256 cellar: :any, arm64_tahoe:       "94b61e2cb2834f1a4b7e3e774214746ab90dcca1f2378d975741ff2f28b0dbec"
+    sha256 cellar: :any, arm64_sequoia:     "4441b5b129782e7731364590b81f09ac77944bf3df3991c9039d9832976986fb"
+    sha256 cellar: :any, arm64_linux:       "2d2bccd8f96b162cd9b4ac5c29437f56146102397d7f5d2edef53958390c4bc1"
+    sha256 cellar: :any, x86_64_linux:      "c4f2b7a3abc6f54d26d32184fc6b98a65621542f415cf818e81d16202e4e02f2"
   end
 
   depends_on "bison" => :build

@@ -21,7 +21,6 @@ class GambitScheme < Formula
     depends_on "gcc"
   end
 
-  conflicts_with "ghostscript", because: "both install `gsc` binary"
   conflicts_with "gerbil-scheme", because: "both install `gsc` binary"
   conflicts_with "scheme48", because: "both install `scheme-r5rs` binaries"
 

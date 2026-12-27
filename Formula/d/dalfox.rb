@@ -1,14 +1,18 @@
 class Dalfox < Formula
   desc "XSS scanner and utility focused on automation"
   homepage "https://dalfox.hahwul.com"
-  url "https://github.com/hahwul/dalfox/archive/refs/tags/v3.3.0.tar.gz"
-  sha256 "9613d8266b7fa7348829590caed0af567ba7cd0137075add913d8037066dd9dd"
+  url "https://github.com/hahwul/dalfox/archive/refs/tags/v3.4.0.tar.gz"
+  sha256 "52403695812c933e4f266e18fe41a76ff587ad8d432a5d893abbd8d8242d8fcd"
   license "MIT"
   head "https://github.com/hahwul/dalfox.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-5"
-    sha256 cellar: :any_skip_relocation, sequoia: "98e913fbb4f1a62977d9e6ad8c57b24273384dd85451cc5d9094fc939d2dd0f7"
+    manifest_sha256 "b19a7ca89ee8bbfaebf5831eefae161ccb9a17c7b07dc29fe44ab8c7f620b015"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "5845f538a60c48c5ff45c5e414cda832add3faec56da408445b1556c57a53546"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "e6dfa4ad2d88bc201fb43adfa899c1fd451f568cef2dc5019be8d176d84f14ac"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "f5235ee374bac00cad1d1aaa8f054e2e2aa357fdad3901166049202a043cdec7"
+    sha256 cellar: :any,                 arm64_linux:       "25c83e82f0dea411abaa449650d4d1ce3890c5d4bdab14b23d10b7c4f2d035b7"
+    sha256 cellar: :any,                 x86_64_linux:      "aa5f659ead14a403694b49ed362a8f7060a24e1982af81bd134c665c53481090"
   end
 
   depends_on "rust" => :build

@@ -1,25 +1,25 @@
 class Memex < Formula
   desc "Index and search local agent conversation history"
   homepage "https://github.com/nicosuave/memex"
-  url "https://github.com/nicosuave/memex/archive/refs/tags/v0.41.1.tar.gz"
-  sha256 "7068df1a8f83a563ce6471a14cacfd7addc2f6097bb8f80d4d58ba61f86ec402"
+  url "https://github.com/nicosuave/memex/archive/refs/tags/v0.43.5.tar.gz"
+  sha256 "4efe21f49b919126a72914313106e9c2c44352337ff6e77ce4e0b84adb1dabc6"
   license "MIT"
   head "https://github.com/nicosuave/memex.git", branch: "main"
 
   bottle do
-    manifest_sha256 "47c1bd1ee60a62e4f5e66e7a122a3ce7aee07b4533784778753eef6e57e3858d"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "783e04e3760440c5b34e27225dd953abfd675622624b162c0bcce26b9a3d66b6"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "d54bf508e3d73aab26d6b82c0dd80c87acfe98917ea4b19ea2ccceb6d7cd1e3f"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "86c09ea4d6df5a5734ddabca9589f9ffcac87622c6f3d005dcad440e4d6e901c"
-    sha256 cellar: :any,                 arm64_linux:       "d20490b32f9509d5feb078bb2926e8a1b85f3de3664f544e02ab7a5ad81ce800"
-    sha256 cellar: :any,                 x86_64_linux:      "17060a97ad5ec70b40b2ba8b50639d4c6b9869789180bcfb070a8b1a33320a2e"
+    manifest_sha256 "0e9f63a2ed8652b796474f64bc8e8e784f50280b96729b963be77345e07bbd2c"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "761e6886b091b5f1758135321e629f144df950ff5f3e98d8d55bd4d15748b8fe"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "19307cac75566e218b9c4d241a28775878ef2ed44b7361318771249801873958"
+    sha256 cellar: :any,                 arm64_sequoia:     "35fa4a5fbd59447ab7b1cf636145d2756445480789770069c59ae0b383b6892a"
+    sha256 cellar: :any,                 arm64_linux:       "b7c5dd0993070e569a2cb61a9cd8bfe29c61820f785c27a4bec66e30d5b725ab"
+    sha256 cellar: :any,                 x86_64_linux:      "2cc29fea0e2f042b5dac5a9176a1bc811652c6fe0d4af58570c0a4b6844a3540"
   end
 
   depends_on "pkgconf" => :build
   depends_on "rust" => :build
   depends_on "onnxruntime"
 
-  uses_from_macos "sqlite"
+  uses_from_macos "sqlite", since: :tahoe # requires sqlite3_set_clientdata
 
   on_linux do
     depends_on "openssl@4"

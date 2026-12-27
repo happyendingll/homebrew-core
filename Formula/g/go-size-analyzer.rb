@@ -1,8 +1,8 @@
 class GoSizeAnalyzer < Formula
   desc "Analyzing the dependencies in compiled Golang binaries"
   homepage "https://gsa.zxilly.dev/"
-  url "https://github.com/Zxilly/go-size-analyzer/archive/refs/tags/v1.15.0.tar.gz"
-  sha256 "6a1f942df8d6f320cd0ed39467a5a2b1975e18eb55b882ce55f0edeb28b88fa1"
+  url "https://github.com/Zxilly/go-size-analyzer/archive/refs/tags/v1.16.0.tar.gz"
+  sha256 "c0f52b96f5cafa4c0b4c34e3fafb805add14ef00a568d65392cd8d1fb6e5e019"
   license "AGPL-3.0-only"
   head "https://github.com/Zxilly/go-size-analyzer.git", branch: "master"
 
@@ -12,8 +12,12 @@ class GoSizeAnalyzer < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
-    sha256 cellar: :any_skip_relocation, sequoia: "24e07e337ffd6a0379deb0dbf3125701e5ca2abf5ce4277d61e3a1f766512d77"
+    manifest_sha256 "4af3f6a336b41971cc6ae277504ffcdc07508cf4713053a0e7009183623e5476"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "0372ebc5832bd6ed097aa67e6dd526df4f59e52146efda7a0c2b617fd1ae3b48"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "3314bfa25a07f078dae8174f3ce7f34c991ef876b565a5747170c6668ae77b01"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "962a23863d24648dadcf720656e216a002d2c6e271e4bb1422bebe1049ca3643"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "ed4ca7d86e7c1e54c75181b99437448f74e4838a1ada0bc6fa0f13cbcc167319"
+    sha256 cellar: :any,                 x86_64_linux:      "e30ef7fe0d0829e17ab24d2a450ab61315c5765991d56ad03c06b4d1795e746f"
   end
 
   depends_on "go" => [:build, :test]

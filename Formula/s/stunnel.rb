@@ -1,8 +1,8 @@
 class Stunnel < Formula
   desc "SSL tunneling program"
   homepage "https://www.stunnel.org/"
-  url "https://www.stunnel.org/downloads/stunnel-5.82.tar.gz"
-  sha256 "8e7438ccd6b3a2ab05182d0846e112a56a7f557ecdee40de07bf67820008bef7"
+  url "https://www.stunnel.org/downloads/stunnel-5.83.tar.gz"
+  sha256 "986a39247ba6531a2c5c460cd2f74beb15160e8f3ce452c37ba3622444701ff2"
   license "GPL-2.0-or-later"
 
   livecheck do
@@ -11,8 +11,12 @@ class Stunnel < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-2"
-    sha256 cellar: :any, sequoia: "2a417e4601a73e707f9d79df2d3f90af07cf86f26cf52d5005355f2f3c2319a6"
+    manifest_sha256 "aba8308df53c5e3db101b771a01d556cbce41d414f54881ddc1a593074297492"
+    sha256 cellar: :any, arm64_golden_gate: "da881f54a0cc2d19e40588c903af610bad24b242f948b47ec44e01a0f172c948"
+    sha256 cellar: :any, arm64_tahoe:       "c9c07a8cb75d2ec67ae6049186d7cde1e5f2049b48b797e5d760112a66b7e3c2"
+    sha256 cellar: :any, arm64_sequoia:     "0f78f0903041df92f07562c23800d8e6f5eef2c5e6b33eee7918cb3850f4f79a"
+    sha256 cellar: :any, arm64_linux:       "c77da62847ce87eeb232d506f1d9e0f54f957eab7cbe0c2c6563367339407b94"
+    sha256 cellar: :any, x86_64_linux:      "58d6c8c216fa04f27544531909867a5de700846327dd700f502d518dee4cecc7"
   end
 
   depends_on "openssl@4"

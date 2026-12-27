@@ -2,8 +2,8 @@ class PowermanDockerize < Formula
   desc "Utility to simplify running applications in docker containers"
   homepage "https://github.com/powerman/dockerize"
   url "https://github.com/powerman/dockerize.git",
-      tag:      "v0.25.4",
-      revision: "c10dc89747f004c236f869f34ee371f527d68b8e"
+      tag:      "v0.25.6",
+      revision: "d1d669b1eb1d46d3af97b53b329fe3463aa9b9d2"
   license "MIT"
 
   # There can be a notable gap between when a version is tagged and a
@@ -15,8 +15,12 @@ class PowermanDockerize < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-2"
-    sha256 cellar: :any_skip_relocation, sequoia: "e08eb2e12e6d7632126585251c747e3e309ea35eca613a3e9b8511270ba3a730"
+    manifest_sha256 "9da6dda492b3bca14d99abaa88daf352eca7373ae3679adbd5fba17e51476410"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "4172ee6d6c0a9b2939eb38cd67a964a805fdc1e3a1ae6663e2ba3ba480518eca"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "4172ee6d6c0a9b2939eb38cd67a964a805fdc1e3a1ae6663e2ba3ba480518eca"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "4172ee6d6c0a9b2939eb38cd67a964a805fdc1e3a1ae6663e2ba3ba480518eca"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "38e51a96e35879ee4e6fb39a51ab2f61d82231fc04c624b0a006920c756c8db3"
+    sha256 cellar: :any,                 x86_64_linux:      "af25724dad1a6dcce7cc058dd4c384d786aa14bcd6733bb8e39155b82f3257c6"
   end
 
   depends_on "go" => :build

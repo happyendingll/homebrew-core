@@ -1,8 +1,8 @@
 class ImagemagickFull < Formula
   desc "Tools and libraries to manipulate images in many formats"
   homepage "https://imagemagick.org"
-  url "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-38/ImageMagick-7.1.2-38.tar.xz"
-  sha256 "5e0a1e8bee1cf891e543e79c14e2f5debd44a40fe6badf6ae4471fdb20581038"
+  url "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-39/ImageMagick-7.1.2-39.tar.xz"
+  sha256 "d768bbb8f7ff49a9c02fdeae4e04e5497073c4b81ade2c1101044701b32f9c77"
   license "ImageMagick"
   head "https://github.com/ImageMagick/ImageMagick.git", branch: "main"
 
@@ -13,8 +13,12 @@ class ImagemagickFull < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
-    sha256 sequoia: "ab28df6f37f6f855603db059ed07c22f7d2a8adf777948504d8bd9329c3cd398"
+    manifest_sha256 "1567accb43343a6687bf7b89c9fc6b0243e0d33fb546b534fcb146119611097e"
+    sha256 arm64_golden_gate: "27a36a5d0c99c77188cc06f21362aa2c327c8795b03c701ff2e74cdccd60d87a"
+    sha256 arm64_tahoe:       "59c517c340e21dcb48fd24c791e54ee9085399df3726efa8b4e36a68100bfe38"
+    sha256 arm64_sequoia:     "42b61537669dc5a63a0c28f356241f25b5de5e610f97b38f7f363ad7685866aa"
+    sha256 arm64_linux:       "8950b0f241a737d94cedd510fc089df7c180c5ffeb03973d7a3066560965b494"
+    sha256 x86_64_linux:      "bed0a58647f12db8badacf2c9eb8e3b6c3f45ecd12d7e9bb3c5e8c1b7ec53784"
   end
 
   keg_only :versioned_formula

@@ -1,13 +1,17 @@
 class AtomicQueue < Formula
   desc "C++14 lock-free queues"
   homepage "https://max0x7ba.github.io/atomic_queue/html/benchmarks.html"
-  url "https://github.com/max0x7ba/atomic_queue/archive/refs/tags/v1.9.4.tar.gz"
-  sha256 "fecfa9ca12fc203e40fd967c2bfa8033f77d0bde0e3b21c8ca5f5f9eeeabe022"
+  url "https://github.com/max0x7ba/atomic_queue/archive/refs/tags/v1.9.5.tar.gz"
+  sha256 "8844504a72c8c11ff645a12f0696a8d3bc47202f5f06b555195355f4ca0e429a"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-2"
-    sha256 cellar: :any_skip_relocation, sequoia: "2e677fcb8005291766f2359863d64e21916f9cc7dfc775584ab015fa1ee50673"
+    manifest_sha256 "86674d03fb807895ca8c936abe64b1d557a306c23b6aa214fa94ab0c241456f9"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "eee17444a6d51864fe6e096b79f0f48161f540588234bf4f3df0df88a6f0e7f9"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "eee17444a6d51864fe6e096b79f0f48161f540588234bf4f3df0df88a6f0e7f9"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "eee17444a6d51864fe6e096b79f0f48161f540588234bf4f3df0df88a6f0e7f9"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "fee904f04fca9ca01d8e008d8ceaa0cffae03bbadb75529234557d5c5eb25918"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "fee904f04fca9ca01d8e008d8ceaa0cffae03bbadb75529234557d5c5eb25918"
   end
 
   depends_on "meson" => :build

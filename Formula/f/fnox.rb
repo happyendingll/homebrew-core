@@ -1,14 +1,19 @@
 class Fnox < Formula
   desc "Fort Knox for your secrets - flexible secret management tool"
   homepage "https://fnox.jdx.dev/"
-  url "https://github.com/jdx/fnox/archive/refs/tags/v1.54.0.tar.gz"
-  sha256 "1a06460eab9f7fae8306dc0cbe526e7699b81302a78f9e06c44934cffce1af9f"
+  url "https://github.com/jdx/fnox/archive/refs/tags/v1.55.0.tar.gz"
+  sha256 "85096848a651303cbbb2ce224068607575e190f876e6928b0492bb3a3efd1c7d"
   license "MIT"
+  revision 1
   head "https://github.com/jdx/fnox.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
-    sha256 cellar: :any, sequoia: "6372be6bcf95c028433754bb22e38c650dc7f8e8e2f8408e56794bcaf975b97f"
+    manifest_sha256 "d2e06a5835487842e6836ae2dea9b76f5993433aae085083c59b53b4b7ec9203"
+    sha256 cellar: :any, arm64_golden_gate: "47827252a3725345284589ee437a13c846113c615707eb3283c2b72b6b9b38df"
+    sha256 cellar: :any, arm64_tahoe:       "9398f20d4cf5f163b152d48054ff8d85738a8d6a1a77f5d23f7f76f290aa5404"
+    sha256 cellar: :any, arm64_sequoia:     "417757e7c30383dfe74baa4a83a18d283fd8aff02899f85c83a64dfe64b8a248"
+    sha256 cellar: :any, arm64_linux:       "dd51772221a56433dc3036db245cbf7c5859e8e91d932abe9de401b1c2459fb0"
+    sha256 cellar: :any, x86_64_linux:      "6225aff5ac4db6dd6a83e8d332ccdca533824a4e306764d0c0a45e337e2bdc78"
   end
 
   depends_on "pkgconf" => :build
@@ -34,10 +39,14 @@ class Fnox < Formula
   end
 
   def install
-    ENV["AWS_LC_SYS_USE_SYSTEM"] = "1" if OS.linux?
     ENV["LIBSQLITE3_SYS_USE_PKG_CONFIG"] = "1"
     ENV["OPENSSL_NO_VENDOR"] = "1"
-    ENV["OPENSSL_DIR"] = dep("openssl").opt_prefix if OS.mac?
+    ENV["OPENSSL_DIR"] = dep("openssl").opt_prefix
+    if OS.linux?
+      ENV["AWS_LC_SYS_SYSTEM_DIR"] = dep("aws-lc").opt_prefix
+      # Avoid linking OpenSSL as its symbols conflict with `aws-lc`
+      ENV["OPENSSL_LIBS"] = ""
+    end
 
     system "cargo", "install", *std_cargo_args
 
@@ -63,5 +72,11 @@ class Fnox < Formula
     system bin/"fnox", "set", "TEST_SECRET", "test-secret-value", "--provider", "age"
     assert_match "TEST_SECRET", shell_output("#{bin}/fnox list")
     assert_match "test-secret-value", shell_output("#{bin}/fnox get TEST_SECRET")
+
+    if OS.linux?
+      require "utils/linkage"
+      libcrypto = dep("openssl").opt_lib/shared_library("libcrypto")
+      refute Utils.binary_linked_to_library?(bin/"fnox", libcrypto), "Unwanted linkage to OpenSSL!"
+    end
   end
 end

@@ -1,8 +1,8 @@
 class Par2 < Formula
   desc "Parchive: Parity Archive Volume Set for data recovery"
   homepage "https://parchive.github.io"
-  url "https://github.com/Parchive/par2cmdline/releases/download/v2.0.0/par2cmdline-2.0.0.tar.bz2"
-  sha256 "93b8403d6304bcfbfe5bc5a619099496bfe3510c48b73dae6c26127eeaa91cbb"
+  url "https://github.com/Parchive/par2cmdline/releases/download/v2.1.0/par2cmdline-2.1.0.tar.bz2"
+  sha256 "da77176599501ab889d9609488872e51e998634186803212679eb6c6b281b360"
   license "GPL-2.0-or-later"
   head "https://github.com/Parchive/par2cmdline.git", branch: "master"
 
@@ -12,8 +12,12 @@ class Par2 < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "456be4ad9182f156275a5c8bc800a9767c9ab2605b5b62412c54038cbc0eb47b"
+    manifest_sha256 "56faf315d69d6e870dc37040cdbe5c42a9c96186fa13c8859cbd9791a6000020"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "38ed0d1ca3c8e2eedd3e2086706249c003d10e6d49e446f8b8efd264f8a78631"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "eeaa9ddf6163782ef28b8614889e7035fe6d059dd1a8ff1b8d62c10d1cd90737"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "3088d4a217f8e8ada6fd812e3c407d9cf3f7a44f90ebbc1fe8671848df9a1628"
+    sha256 cellar: :any,                 arm64_linux:       "a434051c3b3b8ebc39875e9f677cd285191625294a32f6e9896e5b6f373d6a63"
+    sha256 cellar: :any,                 x86_64_linux:      "6eb4ecfea7cd43ab561dc2d2cfa0f69e3a683f750d298f30a006f45cbd5caa9b"
   end
 
   depends_on "cmake" => :build

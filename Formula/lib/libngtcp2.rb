@@ -1,16 +1,20 @@
 class Libngtcp2 < Formula
   desc "IETF QUIC protocol implementation"
   homepage "https://nghttp2.org/ngtcp2/"
-  url "https://github.com/ngtcp2/ngtcp2/releases/download/v1.27.0/ngtcp2-1.27.0.tar.xz"
-  mirror "http://fresh-center.net/linux/www/ngtcp2-1.27.0.tar.xz"
-  sha256 "47a45831928b84f6829834326820b25ecc5728a4971dd1b0cbd7dd4aed99c4d7"
+  url "https://github.com/ngtcp2/ngtcp2/releases/download/v1.27.1/ngtcp2-1.27.1.tar.xz"
+  mirror "http://fresh-center.net/linux/www/ngtcp2-1.27.1.tar.xz"
+  sha256 "efca0b48921a3228f09d902680779654e3b0f96d8bd171f3d38107936d6067b4"
   license "MIT"
   compatibility_version 1
   head "https://github.com/ngtcp2/ngtcp2.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
-    sha256 cellar: :any, sequoia: "8691781f8019b141b72bfd54d41da196b628126d1b136ddbb69c8ba3c0f20ac7"
+    manifest_sha256 "da9b730b005aa9a4cf86687486ceb4653ae2892f30ee8f5a8d7d024f57833f50"
+    sha256 cellar: :any, arm64_golden_gate: "4f604e88761296f05eae5e861d5b47946a0da3037e03652729d7b4f1c5624b60"
+    sha256 cellar: :any, arm64_tahoe:       "2983546475c89ca41ce6521f6c46c1909b6b471c85145a911016db810f314b5d"
+    sha256 cellar: :any, arm64_sequoia:     "f6a452c0ed41b40e49985f7c86601d84753070237881b61afd7c4d6d77c9f795"
+    sha256 cellar: :any, arm64_linux:       "1c7db952b9a20af80907d5ff91a642caf0246d8f788fb25c80e73caaa911d875"
+    sha256 cellar: :any, x86_64_linux:      "5f3ea43280721e26b20f4918333dc5dc8d13884da3c8afec20a7cecb8910bc47"
   end
 
   depends_on "pkgconf" => :build

@@ -1,14 +1,17 @@
 class Crystalline < Formula
   desc "Language Server Protocol implementation for Crystal"
   homepage "https://github.com/elbywan/crystalline"
-  url "https://github.com/elbywan/crystalline/archive/refs/tags/v0.20.0.tar.gz"
-  sha256 "8693e91c0f2afa9afa66885aa2bbdc971e539ff95e3d89b2f5d499d07acad02d"
+  url "https://github.com/elbywan/crystalline/archive/refs/tags/v0.22.0.tar.gz"
+  sha256 "901981270aa6b93698bf5d4a93b1c02e8fec822065158f3e8882efd3a2d573af"
   license "MIT"
-  revision 1
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles"
-    sha256 sequoia: "c2064d76b96d0b4faca8a70ee8b3e8692dc787718c40e7a9d9308f5bb6567939"
+    manifest_sha256 "30e17870e409f068505b723982bc0279253e7af90a8ad62f2010142037d7b758"
+    sha256 arm64_golden_gate: "fc26389c1f93369aa442553d9f5d45cdcc0194895960df336dbe16312a11c768"
+    sha256 arm64_tahoe:       "11cbbdd12e910763127926275ac9668320d438cc3350f335007e52ef49c5ee53"
+    sha256 arm64_sequoia:     "5d51091f7217d0b50d52d5d02475361651bec54a6ebc77c49a97feeef7e48fef"
+    sha256 arm64_linux:       "84efa970f3537458dd4178bd44edf5d10c69dc12b0e1738bc6f42733d3c2abe3"
+    sha256 x86_64_linux:      "123420b9b341c010be8a4deaf6a86ab6b931e73cc182798bafb15a14430830c1"
   end
 
   depends_on "bdw-gc"
@@ -24,13 +27,6 @@ class Crystalline < Formula
   end
 
   def install
-    # Exit at the end of input instead of retrying forever
-    # Remove when crystalline uses an `lsp` shard release with this fix
-    inreplace "lib/lsp/src/server.cr" do |s|
-      s.gsub! "content_length = uninitialized Int32", "content_length : Int32? = nil"
-      s.gsub! "break if (header = io.gets).nil?", "raise IO::EOFError.new if (header = io.gets).nil?"
-    end
-
     system "crystal", "build", "./src/crystalline.cr",
       "--release", "--no-debug",
       "-Dpreview_mt",

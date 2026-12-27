@@ -28,6 +28,7 @@ class Nut < Formula
   depends_on "libtool" => :build
   depends_on "pkgconf" => :build
   depends_on "libusb"
+  depends_on "net-snmp"
   depends_on "openssl@4"
 
   on_linux do
@@ -55,6 +56,7 @@ class Nut < Formula
       --with-systemdtmpfilesdir=#{pkgshare}
       --with-openssl
       --with-serial
+      --with-snmp
       --with-usb
       --without-avahi
       --without-cgi
@@ -67,7 +69,6 @@ class Nut < Formula
       --without-nut_monitor
       --without-powerman
       --without-pynut
-      --without-snmp
       --without-wrap
     ]
     if OS.mac?
@@ -95,5 +96,7 @@ class Nut < Formula
 
   test do
     system bin/"dummy-ups", "-L"
+    mappings = shell_output("#{bin}/snmp-ups -F -s test -x port=localhost -x mibs=--list")
+    assert_match(/\bietf\b/, mappings)
   end
 end

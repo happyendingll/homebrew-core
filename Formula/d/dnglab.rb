@@ -1,13 +1,17 @@
 class Dnglab < Formula
   desc "Camera RAW to DNG file format converter"
   homepage "https://github.com/dnglab/dnglab"
-  url "https://github.com/dnglab/dnglab/archive/refs/tags/v0.8.0.tar.gz"
-  sha256 "432b8ac8f553289e06c0d78b37ae6f9546e80b736ef879f2ee66b66345590c4d"
+  url "https://github.com/dnglab/dnglab/archive/refs/tags/v0.9.0.tar.gz"
+  sha256 "b538d1d31448f06560923fbd42e661aa13d9b607885f24c5819cf8198bc84c21"
   license "LGPL-2.1-only"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-2"
-    sha256 cellar: :any_skip_relocation, sequoia: "22156c0cc88ea9cbc721a9a1db5e50291a3c26298e4be430266e633c86b17fda"
+    manifest_sha256 "cc8525dddbdf7a9f2e7cba3a25af890516be21d3f0fe7392461c980ab6305ff7"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "c81f79a8523e243837512cd994a91d6cf48f9a7df9a504d65d7f53714f3c5dcf"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "1d9bb107166a0d657db79abfd7381b61883b999a681224313865eec7078f426f"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "59db23247b07ccdbaf8731684d69a2e925fe3cd360bd3dfa8051be2c9ae835eb"
+    sha256 cellar: :any,                 arm64_linux:       "2a868803f89807e961c273f500c7fbc0d4344101ef35c2864c239df91dcc1705"
+    sha256 cellar: :any,                 x86_64_linux:      "8f0801b3cef656c5ab59372a937aadbf97def685f54204b7cfacb29404e14f01"
   end
 
   depends_on "rust" => :build
@@ -21,11 +25,11 @@ class Dnglab < Formula
   def install
     system "cargo", "install", *std_cargo_args(path: "bin/dnglab")
 
-    bash_completion.install "bin/dnglab/completions/dnglab.bash"
-    fish_completion.install "bin/dnglab/completions/dnglab.fish"
-    zsh_completion.install "bin/dnglab/completions/_dnglab"
+    generate_completions_from_executable(bin/"dnglab", "completions")
 
-    man1.install Dir["bin/dnglab/manpages/*.1"]
+    system "cargo", "run", "--jobs", ENV.make_jobs.to_s, "--locked", "--release",
+           "--package", "dnglab-mangen", "--", "manpages"
+    man1.install Dir["manpages/*.1"]
   end
 
   test do

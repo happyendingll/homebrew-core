@@ -3,18 +3,18 @@ class Blint < Formula
 
   desc "Security linter and SBOM generator for binaries"
   homepage "https://github.com/owasp-dep-scan/blint"
-  url "https://files.pythonhosted.org/packages/b8/a1/eb996a957e8eb97a3bf76f7a6a3b47861b9026454eb057b8feb9bf2de01f/blint-4.2.0.tar.gz"
-  sha256 "8a3c4042399fc3f3ce096ae43ffadfbb10dec73f17b4281a43ce8ffc0fd97c1e"
+  url "https://files.pythonhosted.org/packages/2a/e6/3a4584d6fafc14d2a5e483e5d68d753b2446854eb869c9f6b5f49a3e516d/blint-4.2.2.tar.gz"
+  sha256 "003484cdd14842d221ed50db71893bd056a68e883d14a53940e0c024c371357c"
   license "MIT"
   head "https://github.com/owasp-dep-scan/blint.git", branch: "main"
 
   bottle do
-    manifest_sha256 "07c10b433aa26a15c9edb51716315195c3f6639337411d4142cf10864973e67e"
-    sha256 cellar: :any, arm64_golden_gate: "0b7eaaa8a7e62d96c89007c981f30b97e18b49f6d01988f282c391ab83895cbd"
-    sha256 cellar: :any, arm64_tahoe:       "25d48e397db976ac87971cce4cb57d3001e3d35021c67adbf821509ee78ee4ca"
-    sha256 cellar: :any, arm64_sequoia:     "88ae66099a069247487fda1aff8fe38778247c9ebee3120704d33313b998f211"
-    sha256 cellar: :any, arm64_linux:       "d05660164b15df68cbb17f28db1a4afc5728e8588d99bec0e193d650516c2466"
-    sha256 cellar: :any, x86_64_linux:      "5d3afe387d990c7ea692e2320fe981d5e413701a8d3d4595d76efc72e17f9525"
+    manifest_sha256 "c7b8a2c8c8c3848354423f13d0028114dada61b65ba9bdf0b4739fe6e2ce0458"
+    sha256 cellar: :any, arm64_golden_gate: "62a54141005bfbf264d8134058894de86d48ef75704d21e745688c45b6f98248"
+    sha256 cellar: :any, arm64_tahoe:       "d533c41895e1cc89aa2eba1b76f1342d8a5343b6121df0002b2fb1509b0faf20"
+    sha256 cellar: :any, arm64_sequoia:     "703d8b4b622f210968a8507fe5893612b4f22d7e71d4274d558282670632ac6e"
+    sha256 cellar: :any, arm64_linux:       "0c3b96eabd3cbe1ec0e9c0299b6523ca610ffd9d66bb691953729ae051c8b0ce"
+    sha256 cellar: :any, x86_64_linux:      "2cd0c0d8a4eeb86fda4a206ac6f40918dd6b06ad534cb8bbdafc587214f8ecf5"
   end
 
   depends_on "cmake" => :build # for lief
@@ -157,8 +157,8 @@ class Blint < Formula
   end
 
   resource "pygments" do
-    url "https://files.pythonhosted.org/packages/49/2e/ced460408999b33da6b31b0021b0f37d329e202d4169aeb164493778f25b/pygments-2.21.0.tar.gz"
-    sha256 "610ca751c9bc2492b38eb9a38a7fbc93edbbb2d7182edaf34e66ae493dee5c8c"
+    url "https://files.pythonhosted.org/packages/79/ed/5d12f19e8ad5e6a2ba0e1e10cdb1de6ee77a266065dc893645412aeb82bc/pygments-2.21.1.tar.gz"
+    sha256 "53c6f74de0141a082ac434e208b3f467b4698804b75b40e5e1570f331b04243d"
   end
 
   resource "pyyaml" do

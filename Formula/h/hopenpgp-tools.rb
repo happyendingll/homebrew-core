@@ -1,18 +1,18 @@
 class HopenpgpTools < Formula
   desc "Command-line tools for OpenPGP-related operations"
   homepage "https://hackage.haskell.org/package/hopenpgp-tools"
-  url "https://hackage.haskell.org/package/hopenpgp-tools-0.27.0/hopenpgp-tools-0.27.0.tar.gz"
-  sha256 "35fea1d6f53f5d01efaf6884b6abae829b92c43055cc54e6e194ec55fbba920a"
+  url "https://hackage.haskell.org/package/hopenpgp-tools-0.27.2/hopenpgp-tools-0.27.2.tar.gz"
+  sha256 "2a770456584209586ed5a1937a5f9abb7f403e7ef6fca804a25332307b4ee3f6"
   license "AGPL-3.0-or-later"
   head "https://salsa.debian.org/clint/hOpenPGP.git", branch: "main"
 
   bottle do
-    manifest_sha256 "16ec1174c826475f7eadeacd32fbbbe1775dc082e24b0f3917a6aa1a0c600d97"
-    sha256 cellar: :any, arm64_golden_gate: "407ac1aebe28a17f1667a5d0a52a42558096a6a7f8770d9a54655859a57bf2f1"
-    sha256 cellar: :any, arm64_tahoe:       "cf78d69919ff3e87caadd8a246462dea1b16e984a8b464e2a928e20f1967a7a1"
-    sha256 cellar: :any, arm64_sequoia:     "0fff3fe97d547fa211751fe0836e5ca1dbb0d9255233c6f94c881cb0cc58db2b"
-    sha256 cellar: :any, arm64_linux:       "9d34221e5e56ae5d42dde3b294a69854ab0f289b51e6d88bf6b03b4caf49207a"
-    sha256 cellar: :any, x86_64_linux:      "4b22c7c4b0ab0d323a1326180accce25a7e6abfb263475477d966fad12a2138d"
+    manifest_sha256 "62f3e59c87cb7c8977510481802c8b89b14053947443d48c0100f902e7fe8b54"
+    sha256 cellar: :any, arm64_golden_gate: "4e0ec7d1cef50b8efbe554d6ec6c07b1b0d436313d7d8402b5d0cbc2601205ae"
+    sha256 cellar: :any, arm64_tahoe:       "88d7ff4d43dac7d6d78667a7740a0c74fbefad8d7a5cedfd8c66501c33a99d45"
+    sha256 cellar: :any, arm64_sequoia:     "cf0ed6556b9e06193715cb36406323592e94e61e70d4d17b70f9f4f3592fd1f5"
+    sha256 cellar: :any, arm64_linux:       "2d4b3a68c9511bd54b55a0e01e2a66718f171a7191cc9d36e972b4c508f73b7d"
+    sha256 cellar: :any, x86_64_linux:      "41903ca58691fa7612623f2539bbdb3e0ef0677a635a1fcdb968f2acd9664cae"
   end
 
   depends_on "cabal-install" => :build

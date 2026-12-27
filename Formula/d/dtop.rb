@@ -1,14 +1,18 @@
 class Dtop < Formula
   desc "Terminal dashboard for Docker monitoring across multiple hosts"
   homepage "https://dtop.dev/"
-  url "https://github.com/amir20/dtop/archive/refs/tags/v0.11.4.tar.gz"
-  sha256 "88bdc359149367a2037dfe5dc13ce9881358ae45d03036a27946fff3753d6720"
+  url "https://github.com/amir20/dtop/archive/refs/tags/v0.11.5.tar.gz"
+  sha256 "470d78be16f1573f35b843a818084f73aecf96b95d15d4e0abf0187eb844059b"
   license "MIT"
   head "https://github.com/amir20/dtop.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "741941ea29a8cec73ad72e1e1361a4d0758a66347e13cbd205905548aba08aad"
+    manifest_sha256 "9e519533240176c7b0392a1e363d57dc981cf8b49345418109e48e3c0f536930"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "888f3f65dce2e006e0c042fa0f383c7101ece87a57d5f9d39bf608789f1ea7bd"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "e01a60eea8cb29d614c6148c07a20880b9d9762755dbb691d723f3c94f5f742f"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "b5fafe65b5c583dd943aff27739794cdb4b84b297e700b62920b884541d022cf"
+    sha256 cellar: :any,                 arm64_linux:       "3cd03803776054b09749fe172abbe4fe74c9a4a08426372430d419af3e0613e6"
+    sha256 cellar: :any,                 x86_64_linux:      "bc176ecc0889bc09bc877fb04338c86b28586fbd95cc660ab355078bf9e7953b"
   end
 
   depends_on "rust" => :build

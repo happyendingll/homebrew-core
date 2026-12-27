@@ -1,8 +1,8 @@
 class Libupnp < Formula
   desc "Portable UPnP development kit"
   homepage "https://pupnp.sourceforge.io/"
-  url "https://github.com/pupnp/pupnp/releases/download/release-22.4.1/libupnp-22.4.1.tar.bz2"
-  sha256 "32fa209831eebe09f0bc8ae1fb710c213cc5e63068c706a5f70948f486967070"
+  url "https://github.com/pupnp/pupnp/releases/download/release-22.5.0/libupnp-22.5.0.tar.bz2"
+  sha256 "da5276d2677dc4e55e19a7860099595dfc123aa89a3d279f9dcc87b0e2b3343b"
   license "BSD-3-Clause"
 
   livecheck do
@@ -11,8 +11,12 @@ class Libupnp < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any, sequoia: "a8b80432859ae1c9b86ff4d55143bc9ba19f1e0c33d5fe5fc1795bd511c6f063"
+    manifest_sha256 "e37b87fe43a3cb1d8a27ed4f68515ae59719aa066ff0229472c0b71da5b28f2d"
+    sha256 cellar: :any, arm64_golden_gate: "eb6361af6464dd163c71f9af9f41b22580075607c129980c1ff8c55e7082f291"
+    sha256 cellar: :any, arm64_tahoe:       "592c80bd6c74400a4c365cc5d8741199a60a69a6880ee7921dd13b8eea36e75b"
+    sha256 cellar: :any, arm64_sequoia:     "1d8e4863249fb811301469484773f147427dcef965ffeabd13337910a0917c0d"
+    sha256 cellar: :any, arm64_linux:       "7cd30d0d4e26cb9bd138b4dc06a3642d1bec5c2f080b09e408f6488042750d9c"
+    sha256 cellar: :any, x86_64_linux:      "746e4b0ca90553a7865bf252c5787fd7fd798ce4656ed8fbc66fd7e80072aaaa"
   end
 
   depends_on "cmake" => :build

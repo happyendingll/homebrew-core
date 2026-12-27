@@ -1,14 +1,18 @@
 class Getparty < Formula
   desc "Multi-part HTTP download manager"
   homepage "https://github.com/vbauerster/getparty"
-  url "https://github.com/vbauerster/getparty/archive/refs/tags/v1.29.3.tar.gz"
-  sha256 "7e210c639810d3fd983bbd7382374636940de37b8dd9473e239e2ae30b0e8001"
+  url "https://github.com/vbauerster/getparty/archive/refs/tags/v1.29.4.tar.gz"
+  sha256 "0ffd40c0fd425a1cac3b8988da1bbd18eba8e4961d93a1c4814922ec341108f3"
   license "BSD-3-Clause"
   head "https://github.com/vbauerster/getparty.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any_skip_relocation, sequoia: "6293dcf595c848ddafffca1a5a325373e9c547029a068e25078e04ce6f0b5e34"
+    manifest_sha256 "2c174d0c0df28f073a0b3ad0eca4ade8fc242a62633d9fbeecef5f19ae6168e4"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "6b9d40febd930a7ccea5d03d2ffbe1f66b89d19081f2cd03bf6eebcdd18cbbae"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "6b9d40febd930a7ccea5d03d2ffbe1f66b89d19081f2cd03bf6eebcdd18cbbae"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "6b9d40febd930a7ccea5d03d2ffbe1f66b89d19081f2cd03bf6eebcdd18cbbae"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "fa96db51d69b7b58f6a39a4cfade93f2c62ff4a2168e1e12c20439fbf29c1859"
+    sha256 cellar: :any,                 x86_64_linux:      "d932b5b7e8cb838bb007b11b0a7aeff5f8942f93794a6178117877187ae45b66"
   end
 
   depends_on "go" => :build

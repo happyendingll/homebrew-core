@@ -1,8 +1,8 @@
 class Soplex < Formula
   desc "Optimization package for solving linear programming problems (LPs)"
   homepage "https://soplex.zib.de/", browsed: "2026-09-18"
-  url "https://soplex.zib.de/download/release/soplex-8.1.0.tgz"
-  sha256 "e7daa1725d9cf01ea1f0a548fa396e7dcc945c1e81af626c2c98503b0c4e5990"
+  url "https://soplex.zib.de/download/release/soplex-8.1.1.tgz"
+  sha256 "22312b76bb076cd4371fe1f788514e14590c8d2627fc218fb904263245091e58"
   license "Apache-2.0"
   compatibility_version 1
 
@@ -12,8 +12,12 @@ class Soplex < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles"
-    sha256 cellar: :any, sequoia: "16396c37a8dc8d20ef5475a4b4054c03dc5a27ebdc90e3e4f85a07a9f52f18e6"
+    manifest_sha256 "441228cb72b96cbfbf1caa8399ebedc8e9af5feaa3556b4bcd12aa21a2f8bc8d"
+    sha256 cellar: :any, arm64_golden_gate: "e172fa76e5f0c6034f246b280de22731ac6a45604f44ccc0ce53c69f657c2532"
+    sha256 cellar: :any, arm64_tahoe:       "77c8c3f71771b671c0bcdf9e9ba97002b652c05462b0aab95e96d3bfe449f353"
+    sha256 cellar: :any, arm64_sequoia:     "8303baa01e0974374455ea9fd50c6982c47ec862335434cdc35e261b0a8711e6"
+    sha256 cellar: :any, arm64_linux:       "6406cd79d0ffb480e3554b9dc085efeb9a8668f9404cbcaa8a550233b3b0d9ba"
+    sha256 cellar: :any, x86_64_linux:      "78457792a6fd98bde26158ae46437d5f9c93106244989ab185cd2e0a45de84fb"
   end
 
   depends_on "cmake" => :build

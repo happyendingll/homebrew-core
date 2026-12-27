@@ -1,13 +1,17 @@
 class Libhttpserver < Formula
   desc "C++ library of embedded Rest HTTP server"
   homepage "https://github.com/etr/libhttpserver"
-  url "https://github.com/etr/libhttpserver/releases/download/2.0.1/libhttpserver-2.0.1.tar.gz"
-  sha256 "767716a689b5078a9e6ad4e6dc5c2708a50c79f195fce599dd80e35566c8f64a"
+  url "https://github.com/etr/libhttpserver/releases/download/2.0.2/libhttpserver-2.0.2.tar.gz"
+  sha256 "6313938f21c9d7d3e3d60488a4da7f2dd524777abd8665678a8228240400df4c"
   license "LGPL-2.1-or-later"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
-    sha256 cellar: :any, sequoia: "32ef4327707446a9fb9e13d9ca6005f0615987870ac7cf28f78f6e98e177e265"
+    manifest_sha256 "66796991b9590263746a3317deef118707de7b13d31253f76279d4b40d795f6e"
+    sha256 cellar: :any, arm64_golden_gate: "2dfd5e3b2e08fe6b99659c0505c8390a24dbb75f9d43688e1f33d86530b2d8e1"
+    sha256 cellar: :any, arm64_tahoe:       "36de6ce377358ac90422c34c7801f3d23688c1bfa205c7a71a46667c7a06f499"
+    sha256 cellar: :any, arm64_sequoia:     "025d3bef00e449735e15fd437e1a864c078dcb8d0d1ba8e319645f4a78c35eb4"
+    sha256 cellar: :any, arm64_linux:       "145857f7adec0745cb850fa1c27bea809f4f665802edd495f53d9b0f5fc69b5c"
+    sha256 cellar: :any, x86_64_linux:      "7794ee56998c86ddb52fc35f2591f46952096bae601cf2e1a122e9d53adab2f4"
   end
 
   head do
