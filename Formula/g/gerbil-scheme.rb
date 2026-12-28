@@ -1,8 +1,9 @@
 class GerbilScheme < Formula
   desc "Opinionated dialect of Scheme designed for Systems Programming"
   homepage "https://cons.io"
-  url "https://github.com/mighty-gerbils/gerbil/archive/refs/tags/v0.18.2.tar.gz"
-  sha256 "8e4cdefea8d75feea4d5df33cc90b37dc5e8d6ab03b7b4b7eb749ae7d9ff739e"
+  # The GitHub tag archive omits the patched Gambit submodule needed to build.
+  url "https://github.com/mighty-gerbils/gerbil/releases/download/v0.19/gerbil-v0.19.tar.gz"
+  sha256 "be3a05dca0c354d45171256ae23c87b23911a350b17f1ee8fe0cca1e74a592de"
   license any_of: ["LGPL-2.1-or-later", "Apache-2.0"]
 
   livecheck do
@@ -11,8 +12,12 @@ class GerbilScheme < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-3"
-    sha256 sequoia: "548dd0143a0893b95f1023e9aef1901bc0cbd42e5f0ab6c1546b1cdd3cebfb57"
+    manifest_sha256 "328eb2febf1929743a5ae06a056f26f5ec979b5fe5c908185217533dac10b72e"
+    sha256 arm64_golden_gate: "f8a4b5a660a2a29d27f8fd95cfb13c32bf818e67150eb1bf18fa04a1992da1fa"
+    sha256 arm64_tahoe:       "8adeb64e1adcb443212220c2231b7fdcf8754edf445774509af32ceb0908dd7d"
+    sha256 arm64_sequoia:     "59bf3ba552e407dabb5f88dc861f1d9c79be6ce8dfbbcdba61075fd78ec6f70e"
+    sha256 arm64_linux:       "128509e912d56828a6cba8ad2bea60854ca85367e5c7033d5e4314173c3bb722"
+    sha256 x86_64_linux:      "47a24a4b77035058d557390c3ec637eafdd485f301b9eb43350e54a746300114"
   end
 
   depends_on "pkgconf" => :build
@@ -37,8 +42,7 @@ class GerbilScheme < Formula
   deny_network_access!
 
   def install
-    ENV["GERBIL_VERSION"] = "v#{version}"
-    system "./configure", "--prefix=#{prefix}", "--enable-march="
+    system "./configure", "--prefix=#{prefix}", "--version-string=v#{version}", "--enable-march="
     ENV.deparallelize
     system "make"
     system "make", "install"

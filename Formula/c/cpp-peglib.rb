@@ -1,13 +1,17 @@
 class CppPeglib < Formula
   desc "Header-only PEG (Parsing Expression Grammars) library for C++"
   homepage "https://yhirose.github.io/cpp-peglib/"
-  url "https://github.com/yhirose/cpp-peglib/archive/refs/tags/v1.31.0.tar.gz"
-  sha256 "78cf9fc9110af3775c967592f5269563e6f8ee21024eb3d81a572bc0866fcb91"
+  url "https://github.com/yhirose/cpp-peglib/archive/refs/tags/v1.32.0.tar.gz"
+  sha256 "071f48f8b5ad2c97257ed747f5aecd6a9f672a91d2d66c0e6923e3008bbfa653"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-5"
-    sha256 cellar: :any_skip_relocation, sequoia: "807e2b45cdfca4248d5e7b9229060048765b6dcd874c414ea5a7aa0792a33276"
+    manifest_sha256 "3fdf712cccbc3587b48950b069d8a6e9ca7be38fb99a3e14384f7f754f38b847"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "5a37c29bd7ea12e11a224846d1d56def01cbe021a741bd8504b62c744b8b5b5e"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "cee95537c8f93df3771a3d074c1ab442811998388d090b3e3c747019b42a18d0"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "803d72728d26c27913acc46ebf4396042076fde8cebdebe99e03dc03642ca807"
+    sha256 cellar: :any,                 arm64_linux:       "8f477a7e1e5216a353ba2234202aa0a02a508e3179375adcdde1ace9331bd938"
+    sha256 cellar: :any,                 x86_64_linux:      "50dfbcb6cf62a6b94bcc15a8bb99886cfc35258a0c0bcf18fe8756df914b6340"
   end
 
   depends_on "cmake" => :build

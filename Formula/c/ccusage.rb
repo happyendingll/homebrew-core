@@ -1,21 +1,25 @@
 class Ccusage < Formula
   desc "CLI tool for analyzing Claude Code usage from local JSONL files"
   homepage "https://github.com/ccusage/ccusage"
-  url "https://github.com/ccusage/ccusage/archive/refs/tags/v20.1.4.tar.gz"
-  sha256 "411449c971e80ab38d4c012c2b5c59cab002b170ce9265e131a58f6486fe85d5"
+  url "https://github.com/ccusage/ccusage/archive/refs/tags/v20.1.5.tar.gz"
+  sha256 "92fd4256c2296a9f00451ff96d49cd9354d1baf02bb06b5f57686f3235814177"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
-    sha256 cellar: :any_skip_relocation, sequoia: "3f57419b1fddf26bf527a9c22e17c37ca1d3f9415a315a986760b01b51f1da85"
+    manifest_sha256 "93cb648dcc0aae80aa9d5c38d5a09a718524110467d98da7c2e6895cbb70dfa8"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "c9a257c5f145abc5d4ae94ee3275005db78112b411652f5cd1a77ee53fb553dc"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "8f1138dccb2780ff64b3ede417a65b232e006da78fa275b00276ec4dc828e428"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "f74d5e106c41914413f310999815a2ab3fd009069c87582783b87a98f7cbe984"
+    sha256 cellar: :any,                 arm64_linux:       "20abe40730625193c1c417fbd18374d1eb971a308f2ab3441ef75c7a55a8031a"
+    sha256 cellar: :any,                 x86_64_linux:      "cb0cf5bb0a5c3c3a11989dd4043fa7c8bbc0eb7b8f342181ea725c0ed1441a4f"
   end
 
   depends_on "rust" => :build
 
   resource "litellm-pricing-json" do
-    url "https://raw.githubusercontent.com/BerriAI/litellm/4245250aea426c9f27b39a3f75bb611a036eeb1d/model_prices_and_context_window.json"
-    version "4245250aea426c9f27b39a3f75bb611a036eeb1d"
-    sha256 "5c57274b8b388e6c5e94a22fd1b608b52363c5faebf915a6a7c05f09ce057d56"
+    url "https://raw.githubusercontent.com/BerriAI/litellm/5b900033d152cd3c83fde3456e0c31a213fdc5ce/model_prices_and_context_window.json"
+    version "5b900033d152cd3c83fde3456e0c31a213fdc5ce"
+    sha256 "9c27b486e3aef9dc5ae4b6a37a022c3573d5e07d821c362e14fe7a9af5d997b6"
 
     # Fetch the latest available resource
     livecheck do

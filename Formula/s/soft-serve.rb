@@ -11,6 +11,9 @@ class SoftServe < Formula
     sha256 cellar: :any_skip_relocation, sequoia: "123af319c563ff988a5af4c63c64440488a366e921d7c209682e93ce0e8545c8"
   end
 
+  deprecate! date: "2026-12-27", because: :repo_archived
+  disable! date: "2027-12-27", because: :repo_archived
+
   depends_on "go" => :build
 
   allow_network_access! :test

@@ -1,10 +1,10 @@
 class Openssh < Formula
   desc "OpenBSD freely-licensed SSH connectivity tools"
   homepage "https://www.openssh.com/"
-  url "https://cdn.openbsd.org/pub/OpenBSD/OpenSSH/portable/openssh-10.6p2.tar.gz"
-  mirror "https://cloudflare.cdn.openbsd.org/pub/OpenBSD/OpenSSH/portable/openssh-10.6p2.tar.gz"
-  version "10.6p2"
-  sha256 "9ae44872090cf2f06b3cf9ff147e7f16f309671340763ed2f99248398ae29d5b"
+  url "https://cdn.openbsd.org/pub/OpenBSD/OpenSSH/portable/openssh-10.7p1.tar.gz"
+  mirror "https://cloudflare.cdn.openbsd.org/pub/OpenBSD/OpenSSH/portable/openssh-10.7p1.tar.gz"
+  version "10.7p1"
+  sha256 "16f91007ae0b9730bafaa2d5f2ecf085e03e815d2c4283c325b4bfbb20d12460"
   license "SSH-OpenSSH"
   compatibility_version 1
 
@@ -14,8 +14,12 @@ class Openssh < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-5"
-    sha256 sequoia: "68067a351f21c95125d89635c56f0de303b961baf96b73667d8c623e7f1d9bf7"
+    manifest_sha256 "2fa91b707b9aea97138e87164d1e0bcfd66cf5e197845c2a95996d01c8b8c3f4"
+    sha256 arm64_golden_gate: "f3945bc2112f5b90bedd36b370786c6f0f816979513473015c1a86743f6b1c83"
+    sha256 arm64_tahoe:       "ca95d15caa02ef64e500534ded3923286d92b962c817ca7b28bf5293ea4e8833"
+    sha256 arm64_sequoia:     "9da69f838d3e3e1a04dfaf393b07b979c0a60ad3ef5537535494db1d1b6d52a3"
+    sha256 arm64_linux:       "e42e5042c88bcf92835eb23294564dcde4a611f7fac94b16b0291a07f411ddb1"
+    sha256 x86_64_linux:      "7f5d35a746bf4297632bc9a1b2a2b3163e5082d5e5f9eabdab81cca45202c9a3"
   end
 
   head do

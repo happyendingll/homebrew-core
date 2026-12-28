@@ -8,6 +8,7 @@ class Qtimageformats < Formula
     { any_of: ["LGPL-3.0-only", "GPL-2.0-only", "GPL-3.0-only"] },
     "BSD-3-Clause", # *.cmake
   ]
+  revision 1
   compatibility_version 1
   head "https://code.qt.io/qt/qtimageformats.git", branch: "dev"
 
@@ -16,8 +17,12 @@ class Qtimageformats < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any, sequoia: "113ffa2e59bc357c67674c0dad3a97518f507c64d718178b34aa6e8e7e895ac0"
+    manifest_sha256 "864bb8888a7cd041faf5fa508a829911c9a7300d66f73532ea432586d53e9a36"
+    sha256 cellar: :any, arm64_golden_gate: "f4c2bd744536ac1c689d26549698563dc02b70c2d535f7a8a45d9c35af52921a"
+    sha256 cellar: :any, arm64_tahoe:       "c703f8290da70f0dc40b439653c57c46b7960890240df462fe14a24deff51d54"
+    sha256 cellar: :any, arm64_sequoia:     "609b92c60f2259be5b458fc0d7a2fabeacfa2790c31dc74d9c7073b4cbf36be9"
+    sha256 cellar: :any, arm64_linux:       "97db44131999603b178da203fc25fd9f14a23cdfe2608f6123015a60a1a0d939"
+    sha256 cellar: :any, x86_64_linux:      "6241e0a9303c05edc415f99551f4afff8d666b3c1b43427a404f1999e0f041d3"
   end
 
   depends_on "cmake" => [:build, :test]
@@ -30,6 +35,7 @@ class Qtimageformats < Formula
 
   on_linux do
     depends_on "jasper"
+    depends_on "libglvnd"
   end
 
   deny_network_access!

@@ -1,15 +1,19 @@
 class Zrok < Formula
   desc "Geo-scale, next-generation sharing platform built on top of OpenZiti"
   homepage "https://zrok.io"
-  url "https://github.com/openziti/zrok/releases/download/v2.0.12/source-v2.0.12.tar.gz"
-  sha256 "764ea725f5d9e0e6d4f408b6f979c4946f4f39c91cd1b7ed7168e341eb323cda"
+  url "https://github.com/openziti/zrok/releases/download/v2.0.13/source-v2.0.13.tar.gz"
+  sha256 "15b4725821a7e8b78a673766dcc8b13ef4179d2255418d855fcd151345abaac0"
   # The main license is Apache-2.0. ACKNOWLEDGEMENTS.md lists licenses for parts of code
   license all_of: ["Apache-2.0", "BSD-3-Clause", "MIT"]
   head "https://github.com/openziti/zrok.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any_skip_relocation, sequoia: "9baf1dcb387c241d6cbf6843e072a3768a6805464d1569a185e0a0c9aad391f9"
+    manifest_sha256 "069548e71f7e6e408282551dd26ddf4c342bb4e3955735e23fd5a8e818024002"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "b5977b1a966b215263d2af9dfa55220c2b9ad2e8153531d4a0d5ce62975a1ff7"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "5df490e5e4ae681b216e0a9a983c5a0a4b8cccb82e7dfb527709c97e711a0669"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "ebff266bd10d0332dcae695e1de0f88357cc331801e864934621c64c5b3ce656"
+    sha256 cellar: :any,                 arm64_linux:       "ed15598f44b997ce45f6bfac66eb6d27472bd93b09794586b51ee06a3775bd5f"
+    sha256 cellar: :any,                 x86_64_linux:      "9519d8f0496b18b5e88c1d4cca16a2238234121a01c746c93a6f6bb8e2e68a65"
   end
 
   depends_on "go" => :build

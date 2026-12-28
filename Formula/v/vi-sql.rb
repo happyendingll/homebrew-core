@@ -22,6 +22,7 @@ class ViSql < Formula
 
   def install
     system "go", "build", *std_go_args(ldflags: "-X github.com/kopecmaciej/vi-sql/internal/build.Version=#{version}")
+    generate_completions_from_executable(bin/"vi-sql", shell_parameter_format: :cobra)
   end
 
   test do

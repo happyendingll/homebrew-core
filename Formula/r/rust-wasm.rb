@@ -1,8 +1,8 @@
 class RustWasm < Formula
   desc "Rust standard library and sysroot for WebAssembly targets"
   homepage "https://www.rust-lang.org/"
-  url "https://static.rust-lang.org/dist/rustc-1.100.1-src.tar.gz"
-  sha256 "67a6e519b177b5f62cb3685a200527fc0fc685df40a33ca2017f14bafd6bf710"
+  url "https://static.rust-lang.org/dist/rustc-1.101.0-src.tar.gz"
+  sha256 "83da4a5bfe2f4e7982e03cf7ba803006a6e7d288a1c7b6d8a98ebcb2eb5a0edf"
   license any_of: ["Apache-2.0", "MIT"]
   compatibility_version 1
 
@@ -11,8 +11,12 @@ class RustWasm < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "cbbad21059b2d31dcfc6749885fca4d410f09b4cd0c9fb88f44b3e836e0bf5c8"
+    manifest_sha256 "cf7c19023723a5de9890b7b2e9a91e3548d18a373df0df3ec5e3a3e4d63d17a7"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "662e33e9fe2b9af94b6faf1796e0de47f2b69baa19b6599ace3f70d52f904967"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "662e33e9fe2b9af94b6faf1796e0de47f2b69baa19b6599ace3f70d52f904967"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "662e33e9fe2b9af94b6faf1796e0de47f2b69baa19b6599ace3f70d52f904967"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "a30850509ca090744136882fdba5f58fae55dc6b9bb1a234ea5afe5868e8e653"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "7b084829a81303eaf72d58a1473e62d629634879b3f93e06ffd7421f13fc5928"
   end
 
   depends_on "wasmtime" => :test

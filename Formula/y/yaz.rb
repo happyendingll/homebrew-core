@@ -1,8 +1,8 @@
 class Yaz < Formula
   desc "Toolkit for Z39.50/SRW/SRU clients/servers"
   homepage "https://www.indexdata.com/resources/software/yaz/"
-  url "https://ftp.indexdata.com/pub/yaz/yaz-5.39.0.tar.gz"
-  sha256 "d87cc0e44d1bdbecc7c21105cc566a8477655a5eeeff79cbf58302c2d8c9426f"
+  url "https://ftp.indexdata.com/pub/yaz/yaz-5.39.1.tar.gz"
+  sha256 "f6d4a426caa02bb35a4fc5ecda3890f9d1fc70c58dc777446ef2353387fe49e4"
   license "BSD-3-Clause"
   compatibility_version 1
 
@@ -14,8 +14,12 @@ class Yaz < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 sequoia: "2e51e6899adf9bbd8a5fa84b5d6c87231df5e9a6012f4a41953e5ff91627be82"
+    manifest_sha256 "a2f343e3941a5563431215cff829c3fd0164c8a763630fc3ce669e6c5f693445"
+    sha256 cellar: :any, arm64_golden_gate: "cc63cbd8d0d094263830638ee64c3880b81ae8f7afcf5c9f0da72604bc1b0c32"
+    sha256 cellar: :any, arm64_tahoe:       "e7eaa0e86a30c93671baca143b1e505eaffced11bca0b8ccfa0b7cca3efadab9"
+    sha256 cellar: :any, arm64_sequoia:     "c72880766c37f573775b5099caf93626444e878f1ebb6cdbb29803877e619525"
+    sha256 cellar: :any, arm64_linux:       "5b41ba41e712f697943b46a3957fec1d0885701c0503ffb87ef34a128ecb6ec9"
+    sha256 cellar: :any, x86_64_linux:      "ff5f5ab77d945653cef548f6fad1210a2967c87475d876ff19baa18a39cfe8a8"
   end
 
   head do
@@ -38,7 +42,7 @@ class Yaz < Formula
   uses_from_macos "libxslt"
 
   on_linux do
-    depends_on "readline" # Possible opportunistic linkage. TODO: Check if this can be removed.
+    depends_on "readline"
   end
 
   deny_network_access!

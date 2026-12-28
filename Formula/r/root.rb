@@ -4,6 +4,7 @@ class Root < Formula
   url "https://github.com/root-project/root/releases/download/v6-42-00/root_v6.42.00.source.tar.gz"
   sha256 "9649ad16d5773bd05199eb5e3cca1580847a30c959e3e68c3717b471c154c4b2"
   license "LGPL-2.1-or-later"
+  revision 1
   head "https://github.com/root-project/root.git", branch: "master"
 
   livecheck do
@@ -15,8 +16,12 @@ class Root < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 sequoia: "5296aaa8389da9e4e05c78d051f61d09f738752cb8edba8a57b092397a63fc90"
+    manifest_sha256 "528dcb392db7aeb0e87d31625f3ea2ba0f7e75c89e3dfebfba0c6423c9c08448"
+    sha256 arm64_golden_gate: "1f7c04a6a20a7b8ad8ac5e85bb06db8cdcf0fa978882e4c6cce4c4262c6f5a45"
+    sha256 arm64_tahoe:       "653251f2a2c8855a272c470715d1872d059176b4c76b85d75bffc85cfd323210"
+    sha256 arm64_sequoia:     "9b06977133ec74bdc484139eb355fc06b6648c3776fa379af0a0523fcab6f1fe"
+    sha256 arm64_linux:       "eff5ac67ec6be45ea4bd44f7150244504af1718cb26d24c695827bfed5ebf421"
+    sha256 x86_64_linux:      "093be58089cd3b15ba965fdc04ec6cc51078da5b430466cbb205c01c95756c57"
   end
 
   depends_on "cmake" => :build

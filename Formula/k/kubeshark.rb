@@ -1,8 +1,8 @@
 class Kubeshark < Formula
   desc "API Traffic Analyzer providing real-time visibility into Kubernetes network"
   homepage "https://kubeshark.com"
-  url "https://github.com/kubeshark/kubeshark/archive/refs/tags/v53.6.0.tar.gz"
-  sha256 "b613c35a7c955b681e8517d9608c5ef28f429f72632020a4241df1428c7444c8"
+  url "https://github.com/kubeshark/kubeshark/archive/refs/tags/v53.7.0.tar.gz"
+  sha256 "546133e2eb0b0e4063e4f8cc8e30bd62b08f8a4fbd769b24c714e47c0cd54116"
   license "Apache-2.0"
   head "https://github.com/kubeshark/kubeshark.git", branch: "master"
 
@@ -15,8 +15,12 @@ class Kubeshark < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-3"
-    sha256 cellar: :any_skip_relocation, sequoia: "a567421ebce839d8f3eb1873fad94252186ef1f270479f438be263c5c4a33df0"
+    manifest_sha256 "5e0d8d6a8be49b25c075ef2a7b6a6616ed90de584f0521b0f722305881cd7eb2"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "88681156cd89efee88cd4dfbe4faeffac937ec33e602e6f47e82f5ff85a0b9e1"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "7040043136055b76fca5de1783b6a07ad9e173ae8101315f31cd3a67104c3e1f"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "65b1ca8b80a5ddb44c56337e4790b15a69c1da0c2687227bd77c2ead1b49aedb"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "6b5b076c352e410e1119271765a381a1e6858bc8b99c90ce3dada66733cbfa65"
+    sha256 cellar: :any,                 x86_64_linux:      "0486a7ef24de77a6256ff7b6b803e62bee3bbe61346b0d23078883914b4cb945"
   end
 
   depends_on "go" => :build

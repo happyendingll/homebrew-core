@@ -1,14 +1,18 @@
 class Lsoff < Formula
   desc "List listening TCP and UDP ports"
   homepage "https://github.com/yutat23/lsoff"
-  url "https://github.com/yutat23/lsoff/archive/refs/tags/v0.1.7.tar.gz"
-  sha256 "13357a333afe2b5da2ee676d9cb5197d5fc7706d36e2a70f6fbc95dbfde2c514"
+  url "https://github.com/yutat23/lsoff/archive/refs/tags/v0.1.8.tar.gz"
+  sha256 "1d82823b8767ea5a996cb1cacb57fc8c327a934ef4fd33ec7e8e993986da1da9"
   license "MIT"
   head "https://github.com/yutat23/lsoff.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
-    sha256 cellar: :any_skip_relocation, sequoia: "ffaec65214ca19d5c04df5bb3323e300d453418c4ad3eb4dab9dd084dbb8f251"
+    manifest_sha256 "3fbffd59019614ec440aabf503bb8d581d22fefae92996e7401fdabb1a41035e"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "35a177bbc0a62c3b9a89bbc48bb394d3a7bf6bb65dc0ced146a87140a16d132f"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "f58227dd0ff95d1e46aa00dcd7a4969c4dd90ebd16b96d2647030d7d5031f4d7"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "b8349a15632b6feab793b56a326eacfb49a8387d0b9b7ad70179ad01e12386cd"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "f0e0b0d7f84bcf7b5913cfa5a674dd6ed90cbaa6cda2e731668f127b8066d79e"
+    sha256 cellar: :any,                 x86_64_linux:      "f36c34ff14eefc05d2e984690da81f0bc6f36a49782a690737da629590d5b96b"
   end
 
   depends_on "go" => :build

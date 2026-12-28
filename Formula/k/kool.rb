@@ -1,14 +1,18 @@
 class Kool < Formula
   desc "Web apps development with containers made easy"
   homepage "https://kool.dev"
-  url "https://github.com/kool-dev/kool/archive/refs/tags/3.12.0.tar.gz"
-  sha256 "8947120f6efb84becf8463713ddaf24f17faa6f1def11c40a8f463e830d0c13a"
+  url "https://github.com/kool-dev/kool/archive/refs/tags/3.13.0.tar.gz"
+  sha256 "8049ddbb9115f569b19eeee2e545d0534a523a19e61642cbc1d06c773f15d286"
   license "MIT"
   head "https://github.com/kool-dev/kool.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
-    sha256 cellar: :any_skip_relocation, sequoia: "7bf483b8c83d2905bd020726693914f8eda8335dc9e93469cebec38b2c0854bf"
+    manifest_sha256 "d2f44d90662c3942681b7c48401096c2167f83befba5925ce1d52ef9b3818221"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "9828b8d12c576f9fab8c2219fdd5d7414fe0f6d8a90ae1ea0865dadc67962a8c"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "9828b8d12c576f9fab8c2219fdd5d7414fe0f6d8a90ae1ea0865dadc67962a8c"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "9828b8d12c576f9fab8c2219fdd5d7414fe0f6d8a90ae1ea0865dadc67962a8c"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "d10d12e03883f5432ddebdb9132cf818ecec8247445db6b60592d5be98e8084f"
+    sha256 cellar: :any,                 x86_64_linux:      "67759f38ad0e597b3907e6e86653d75298bf645f87e0790f1c48446be68b4a91"
   end
 
   depends_on "go" => :build

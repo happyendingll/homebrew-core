@@ -1,9 +1,9 @@
 class Exim < Formula
   desc "Complete replacement for sendmail"
   homepage "https://exim.org"
-  url "https://ftp.exim.org/pub/exim/exim4/exim-4.100.3.tar.xz"
-  mirror "https://ftp.exim.org/pub/exim/exim4/old/exim-4.100.3.tar.xz"
-  sha256 "7eb66eb6b66bbf521e4bc3e30df6e4d8d7773447853916c0e0b4f290ad2a8086"
+  url "https://ftp.exim.org/pub/exim/exim4/exim-4.100.4.tar.xz"
+  mirror "https://ftp.exim.org/pub/exim/exim4/old/exim-4.100.4.tar.xz"
+  sha256 "2caedc7838a307ed46cf3d3ccecae1a3988bb212ae13ba1d354bad8c3bf8e4ab"
   license "GPL-2.0-or-later"
 
   # Maintenance releases are kept in a `fixes` subdirectory, so it's necessary
@@ -30,8 +30,12 @@ class Exim < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 sequoia: "fa4bdf119b07fcfce6aea83949bd918a0445d0bcfa5e3c1a0ff42d199baab33d"
+    manifest_sha256 "1cfb518334b727aec6de69a5d9ae4fccd5f78ec17fd43341466fc4567f6a6619"
+    sha256 arm64_golden_gate: "481fa4ff3e53ee90e4ed0c52f60081a7ff28a287f06307c3cd1f337e8c4280b3"
+    sha256 arm64_tahoe:       "cf274c750bd7e754bb0c35049aee2af296725f1c0f0f027a7366aeac5cbbda8f"
+    sha256 arm64_sequoia:     "daa8d0d5de0a3025858454d16ffafe8cf5c0c2defc26d02b0730d6b7f2123c3d"
+    sha256 arm64_linux:       "eccd09ec55516a956181fe5dc81e22dfc1f1899323364927a1b53b0fa9a7d334"
+    sha256 x86_64_linux:      "54acdba532e1d20895ae011f6ef2d58e4904b053a46569742b0b4296d38b9178"
   end
 
   depends_on "openssl@4"

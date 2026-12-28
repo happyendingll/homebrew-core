@@ -1,16 +1,15 @@
 class Fcft < Formula
   desc "Simple library for font loading and glyph rasterization"
   homepage "https://codeberg.org/dnkl/fcft"
-  url "https://codeberg.org/dnkl/fcft/releases/download/3.3.3/fcft-3.3.3.tar.gz"
-  sha256 "bb298772d625e7d917373d541456f34f1957a9e22b16f17f64158b2c3816563c"
+  url "https://codeberg.org/dnkl/fcft/releases/download/3.4.1/fcft-3.4.1.tar.gz"
+  sha256 "710b72975778fdeeb4103eff2413f4487fc68938d370f63f2fd39aa914743203"
   license "MIT"
   compatibility_version 1
 
   bottle do
-    rebuild 1
-    manifest_sha256 "3e58dfd6c5b33b4cb9cb1508c1b2770c08e97378ebae6d6a0b8726fcaa4c5573"
-    sha256 arm64_linux:  "422fc6622e50b8938d35ef4c65ea4c712425925eaa7e53eda599de004fd239f5"
-    sha256 x86_64_linux: "686fdf37a1c72b3078e5b2ff4ffabfb44c0d963034f5dc6d4fa54702dc4e0144"
+    manifest_sha256 "a8224516d890e64cb24a7f82a44278298b9cd95953b05aba78b34ebf7f9b88b0"
+    sha256 cellar: :any, arm64_linux:  "f3883850c1c0121bc3b07e632354000a4df77d760613e27b2295a26be771dcb0"
+    sha256 cellar: :any, x86_64_linux: "15dbc1e7af576d85327c43bbf0acd6b9cbabc7c7f73602ea03ceed07517b17a3"
   end
 
   depends_on "meson" => :build
@@ -24,6 +23,7 @@ class Fcft < Formula
   depends_on "harfbuzz"
   depends_on :linux
   depends_on "pixman"
+  depends_on "resvg"
   depends_on "utf8proc"
 
   deny_network_access!
@@ -62,6 +62,6 @@ class Fcft < Formula
     ]
 
     system ENV.cc, "test.c", "-o", "test", *flags
-    assert_equal "7", shell_output("./test")
+    assert_equal "15", shell_output("./test")
   end
 end

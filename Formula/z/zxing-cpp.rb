@@ -1,8 +1,8 @@
 class ZxingCpp < Formula
   desc "Multi-format barcode image processing library written in C++"
   homepage "https://github.com/zxing-cpp/zxing-cpp"
-  url "https://github.com/zxing-cpp/zxing-cpp/releases/download/v3.2.2/zxing-cpp-3.2.2.tar.gz"
-  sha256 "b862b3207e482f9259be0f9bde70c009e632969d0caf35807143c80153182dfb"
+  url "https://github.com/zxing-cpp/zxing-cpp/releases/download/v3.2.3/zxing-cpp-3.2.3.tar.gz"
+  sha256 "9942cf0a8fafe2c706017cd7a98eaf861852cc51c7d6fc813a15c7ea07265e69"
   license "Apache-2.0"
   head "https://github.com/zxing-cpp/zxing-cpp.git", branch: "master"
 
@@ -12,22 +12,27 @@ class ZxingCpp < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any, sequoia: "c341f79dc853a408c121dfe504b76f4f5916d087492d6e34e973a8adb171a268"
+    rebuild 1
+    manifest_sha256 "2c79658b3d99ca3523f2a91f9f0f69589cb58ae37ec92b72f08a248ac64e7223"
+    sha256 cellar: :any, arm64_golden_gate: "349d695230719df6614ba670242e072c3617eded0776af3e76839fd2bf7dc434"
+    sha256 cellar: :any, arm64_tahoe:       "f52052bef82b2db9d4087df58b4798891e3aef0d25a1aa3da3068dad9569b01e"
+    sha256 cellar: :any, arm64_sequoia:     "8904d99a6bdb1c4f99b98c576312879600de2ea01bb72dbd0738305fa6695d97"
+    sha256 cellar: :any, arm64_linux:       "3ac7f45be5a7930d836c65ce1c1554eb26b7f9a108a3bed0076cdd8550d48cac"
+    sha256 cellar: :any, x86_64_linux:      "7184ce3c537f68d738961071baabf20d77952cbcc5be17837dab23a36ba08e80"
   end
 
   depends_on "cmake" => :build
 
   resource "stb_image" do
-    url "https://raw.githubusercontent.com/nothings/stb/013ac3beddff3dbffafd5177e7972067cd2b5083/stb_image.h"
-    version "2.30"
-    sha256 "594c2fe35d49488b4382dbfaec8f98366defca819d916ac95becf3e75f4200b3"
+    url "https://raw.githubusercontent.com/nothings/stb/1da9ade1e66195252114f5da497f244704a6c58d/stb_image.h"
+    version "2.34"
+    sha256 "dfc2aadda6295f67f677587773f25e5bf8c8ad427ed0db7c518525c91e72e020"
   end
 
   resource "stb_image_write" do
-    url "https://raw.githubusercontent.com/nothings/stb/1ee679ca2ef753a528db5ba6801e1067b40481b8/stb_image_write.h"
-    version "1.16"
-    sha256 "cbd5f0ad7a9cf4468affb36354a1d2338034f2c12473cf1a8e32053cb6914a05"
+    url "https://raw.githubusercontent.com/nothings/stb/6b5799bae8a1fe3792691ef4b72ae26434c3e799/stb_image_write.h"
+    version "1.19"
+    sha256 "5d89edc8bffd848f3e138b2a1dbec67aadbed591894bde16ade7c83dc233af9b"
   end
 
   deny_network_access!

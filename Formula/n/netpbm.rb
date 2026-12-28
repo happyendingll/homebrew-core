@@ -5,13 +5,18 @@ class Netpbm < Formula
   url "https://downloads.sourceforge.net/project/netpbm/super_stable/10.86.51/netpbm-10.86.51.tgz"
   sha256 "17d41387e7343da10925690b813ba91c6bd901b417e51500ba4272556a4e5302"
   license "GPL-3.0-or-later"
+  revision 1
   version_scheme 2
   compatibility_version 2
   head "https://svn.code.sf.net/p/netpbm/code/trunk"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-3"
-    sha256 sequoia: "922965a35391bde7f61a2cfab3fad623669f1fc6e337b1e75165fcd8f41cbd9f"
+    manifest_sha256 "19bda1e1a7914bdb0ad90e8491ead99c343aafe8f13a8f469e37c6f971d69e78"
+    sha256 arm64_golden_gate: "881af3148ad0736d47ddbf19a70f9b59d0ce3dc1018fd77726f63df0b33b8114"
+    sha256 arm64_tahoe:       "8d981218ac2490da898ff0e85d87296a01900e0e04eeae04a0b39f74940f4e70"
+    sha256 arm64_sequoia:     "59e2b50c2193718d945574959f54906e47045cef70f7a57b58728da60eeae19a"
+    sha256 arm64_linux:       "12e100b6f2db9141edb4fcaae55dee86834c45e8b55933bf52cf33656f21a104"
+    sha256 x86_64_linux:      "ec7ccd3635db4c179d4fd6ab590947cad545d2c2fec72e459de744ff9007f01e"
   end
 
   depends_on "pkgconf" => :build

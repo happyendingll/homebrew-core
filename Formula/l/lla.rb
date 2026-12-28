@@ -1,16 +1,19 @@
 class Lla < Formula
   desc "High-performance, extensible alternative to ls"
   homepage "https://github.com/chaqchase/lla"
-  url "https://github.com/chaqchase/lla/archive/refs/tags/v0.9.3.tar.gz"
-  sha256 "2347660783f1d64068e7f1be7257173f5cd80e8a507d9db26fe9e907b9d39751"
+  url "https://github.com/chaqchase/lla/archive/refs/tags/v0.9.4.tar.gz"
+  sha256 "8eba7d654a04effc6bd47b809047f7153e2d428d7f800812f30b6cad8fa6ce09"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
-    sha256 cellar: :any, sequoia: "a9f68b0194bd8e8727a01100fd09baefe01be2ad746cd6bb51a46a234f66c8ce"
+    manifest_sha256 "a8756907d93f9938b01eb2111f8d0f5881d08c193e6af056ab998b8b170bb573"
+    sha256 cellar: :any, arm64_golden_gate: "ff873f74fe82ee8bf70445c8115647226d320cf50b460fbb10e4209a3b110500"
+    sha256 cellar: :any, arm64_tahoe:       "91a05d2983fb31ac4f93ce897b32779cdafe3fe1618a0bc83a13d516283f6805"
+    sha256 cellar: :any, arm64_sequoia:     "82d9daba44a8b6b6e2d91cd118b3300875750add8f849cdf446e1b5c6597d84c"
+    sha256 cellar: :any, arm64_linux:       "391c087ecd982d201b2ee19ab30db6224995cd6a862e09ca480821857c324782"
+    sha256 cellar: :any, x86_64_linux:      "8786e5dc156d01e465ea731d7f6228875b3b9c7dbfc1578b8bdd3c421c12deec"
   end
 
-  depends_on "protobuf" => :build
   depends_on "rust" => :build
 
   deny_network_access!
@@ -50,15 +53,14 @@ class Lla < Formula
     system bin/"lla", "init", "--default"
 
     output = shell_output("#{bin}/lla config")
-    assert_match "Config file: #{test_config}", output
+    assert_match test_config.to_s, output
 
     system bin/"lla"
 
     # test lla plugins
     system bin/"lla", "config", "--set", "plugins_dir", opt_lib
 
-    system bin/"lla", "--enable-plugin", "git_status", "categorizer"
-    system bin/"lla"
+    system bin/"lla", "--enable-plugin", "git_status", "--enable-plugin", "categorizer"
 
     assert_match "lla #{version}", shell_output("#{bin}/lla --version")
   end

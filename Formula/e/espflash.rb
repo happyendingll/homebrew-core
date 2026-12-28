@@ -17,10 +17,6 @@ class Espflash < Formula
     depends_on "libuv" => :build
   end
 
-  on_linux do
-    depends_on "systemd" # for libudev
-  end
-
   deny_network_access!
 
   def fetch

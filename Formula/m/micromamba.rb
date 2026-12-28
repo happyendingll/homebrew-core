@@ -4,7 +4,7 @@ class Micromamba < Formula
   url "https://github.com/mamba-org/mamba/archive/refs/tags/2.10.0.tar.gz"
   sha256 "396cf6c08f16ecbc0a98b45a3f14469911aa2f6dda9c3b4ca98d010cea017835"
   license "BSD-3-Clause"
-  revision 6
+  revision 7
   compatibility_version 1
   head "https://github.com/mamba-org/mamba.git", branch: "main"
 
@@ -16,8 +16,12 @@ class Micromamba < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
-    sha256 cellar: :any, sequoia: "0fb2bd2ad90d9e9f3fd74c7b1e6ce9c890aa4c14a5274d2da55eceabe692ae17"
+    manifest_sha256 "f45ff0ca2f77070f96e13cb4a2b8aa3be649fb7290c4234829ad76a62468ce82"
+    sha256 cellar: :any, arm64_golden_gate: "0484fe4771359f4ab336b8dcc3b5c093cd349f9a476c7d0ee282b3ff5caa6c45"
+    sha256 cellar: :any, arm64_tahoe:       "33b1c3300bdbd8bc1ac7c11d1a04641df263dda2c2f77da1382cd40b4c486d9c"
+    sha256 cellar: :any, arm64_sequoia:     "5996dcb505f467464647bbe830c51a9319b190e4550909aef552bdc82c30c482"
+    sha256 cellar: :any, arm64_linux:       "78575e3c67ce4e8f8edf337fe01d17aea6be88d64f653d584341b750e19a0d5a"
+    sha256 cellar: :any, x86_64_linux:      "9009569a452759694926b55b8ccf294ca171cb5fbd4ce25f107b357830079f7b"
   end
 
   depends_on "cli11" => :build

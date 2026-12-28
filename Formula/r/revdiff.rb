@@ -1,14 +1,18 @@
 class Revdiff < Formula
   desc "TUI for reviewing diffs, files, and documents with inline annotations"
   homepage "https://revdiff.com"
-  url "https://github.com/umputun/revdiff/archive/refs/tags/v1.15.0.tar.gz"
-  sha256 "a323592873d1e177fdae12b4f8750dacc5242dc4b584ec46580bc1bd1681f531"
+  url "https://github.com/umputun/revdiff/archive/refs/tags/v1.16.0.tar.gz"
+  sha256 "129cdc6630785e499d917e2e91c80b87a0b72c538f65cd539ce29ad90069f210"
   license "MIT"
   head "https://github.com/umputun/revdiff.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
-    sha256 cellar: :any_skip_relocation, sequoia: "1e8484902a5cefc0218d12b5c277ceb8c15dca7c97cc7c81d1a4ad5dcf603359"
+    manifest_sha256 "268e8fa89d3e0d4e4772534f9b09ff285e4e715997c904045502956d37729b62"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "61675160a395de11c31b5f801959a4fb1866feec37f9b8561411a3265e1ee420"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "61675160a395de11c31b5f801959a4fb1866feec37f9b8561411a3265e1ee420"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "61675160a395de11c31b5f801959a4fb1866feec37f9b8561411a3265e1ee420"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "04d126948f5a3e3d2997cca09c95673057923f4f4d74500bd079f687093e6a9c"
+    sha256 cellar: :any,                 x86_64_linux:      "2e49928fd5f610c2d73ce382f6d2e5afba6b658d2e964dd7fb9eaeed1613456b"
   end
 
   depends_on "go" => :build

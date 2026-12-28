@@ -1,8 +1,8 @@
 class Kyua < Formula
   desc "Testing framework for infrastructure software"
   homepage "https://github.com/freebsd/kyua"
-  url "https://github.com/freebsd/kyua/releases/download/kyua-0.16.0/kyua-0.16.0.tar.gz"
-  sha256 "5f9ba0f070cd357dbc4371585c3b7533bd95da4a7a2436fd1e09f6d15ce19bf1"
+  url "https://github.com/freebsd/kyua/releases/download/kyua-0.16.1/kyua-0.16.1.tar.gz"
+  sha256 "d2a38b6d74619b622556a89f4d2a716172e26e9eaef8dbaee1ef878d5d6c1851"
   license "BSD-3-Clause"
   head "https://github.com/freebsd/kyua.git", branch: "master"
 
@@ -12,8 +12,12 @@ class Kyua < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
-    sha256 sequoia: "6a5b46833ccaa9c38b18edee9047af122a085bc19a5d1f2fdbb0f15a7c5f66a4"
+    manifest_sha256 "612dfc0b6e9dd17b12dd8e3454917da60cf82133db2476351a0aba99b3c8d85b"
+    sha256 arm64_golden_gate: "e8f80158da610f16870888ba4931046752f4557962150ddbcf67fb6cfadc2dd7"
+    sha256 arm64_tahoe:       "b97185348b6b9642556038772ddf0e0c9d706570a49a985360cf8a79b639e26a"
+    sha256 arm64_sequoia:     "4b1d4c96b5f215c5051105fe4ac85d376172aa07b515765b36448c009d73078c"
+    sha256 arm64_linux:       "c0205714a18c61dcadbf0f0e3b2875709534a6fdc942fe6a8a0b6913f88a4ac7"
+    sha256 x86_64_linux:      "72739ed5376f1c87dd7f06c53c0e01adc9b091217649d2278da5bcdda4a212b5"
   end
 
   depends_on "pkgconf" => [:build, :test]

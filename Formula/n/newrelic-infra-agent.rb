@@ -2,8 +2,8 @@ class NewrelicInfraAgent < Formula
   desc "New Relic infrastructure agent"
   homepage "https://github.com/newrelic/infrastructure-agent"
   url "https://github.com/newrelic/infrastructure-agent.git",
-      tag:      "2.3.0",
-      revision: "8dd62ef65b155eabc2ac7d73a7442ef5731ee732"
+      tag:      "2.3.1",
+      revision: "5261c261842299d1ea547b62082579a0830d39cf"
   license "Apache-2.0"
   head "https://github.com/newrelic/infrastructure-agent.git", branch: "master"
 
@@ -15,8 +15,12 @@ class NewrelicInfraAgent < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
-    sha256 cellar: :any_skip_relocation, sequoia: "ca17245c33b9035b00e358baef83b28517fa3b01858e3c46b448eeb9ee443cae"
+    manifest_sha256 "fc8d26a1a196faf23d583ddb87a8b53baa52407af7099506653a3ca48dabf638"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "023da8680611cab3f9c69d3ecadc61ec59f15c557fc84ab107a264fb66e6a37d"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "59865003e1c88cf47b2a424ab15a2c1f8756d5f33ac25c8d2920a9d3193ee101"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "659075cc1cb155f0e9cdf3f67e0bf9462494bd2e36376c63c93cf3c13843ec4f"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "1eb0930d8e39f2aca5ec512d893bca250e6e5125d8b69d7b96f4527df12b8030"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "dd5a54ffc3d57488de1bc331e87f389dfb63658692a8749c2c77bd6786b8edad"
   end
 
   depends_on "go" => :build

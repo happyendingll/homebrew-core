@@ -1,8 +1,8 @@
 class XorgServer < Formula
   desc "X Window System display server"
   homepage "https://www.x.org"
-  url "https://www.x.org/releases/individual/xserver/xorg-server-21.1.26.tar.xz"
-  sha256 "c8609f9cdafde14de7ec7cb406dac9507add1d536df8d3c3e3d3d9c1cd864066"
+  url "https://www.x.org/releases/individual/xserver/xorg-server-26.1.0.tar.xz"
+  sha256 "c6733ccc95bef576112c8df23ad76284352e339fefbdf60758376522db835f1c"
   license all_of: ["MIT", "APSL-2.0"]
   compatibility_version 1
 
@@ -12,8 +12,12 @@ class XorgServer < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 sequoia: "2e5cb16c9f100fa10faa463ed4339992d80d67a0ef5f6c06263fa6b4fbd8801d"
+    manifest_sha256 "4279da753aa3f542dbc693652bdef06d53ca8d3eff85b5dec7e4ba90dfee4d80"
+    sha256 arm64_golden_gate: "6d39181d3923420f00e68d5482a6fc7b62ce00b44f30c68a0712b603f0d91d56"
+    sha256 arm64_tahoe:       "e4854377787048a18dd34ecd407789bc16341362bc0fe64291c77f638e266367"
+    sha256 arm64_sequoia:     "ebb2a824b30315eca1990f1707022d9eb537d18869d89544eb2f28e5c2822f9f"
+    sha256 arm64_linux:       "0ed5ff765838b5ade6047062278f5b81064e7c8bb192956c41046f4845995bcf"
+    sha256 x86_64_linux:      "caa3eb32962ae889ecbd6d758647b601d0692359e7429db2c647fc5e491ca302"
   end
 
   depends_on "font-util"   => :build
@@ -48,6 +52,19 @@ class XorgServer < Formula
 
     # Case-insensitive filesystem conflict
     conflicts_with "x-cli", because: "both provide an `x` binary"
+
+    # Xquartz needs applewmproto >= 1.5.0, which is not in an xorgproto release yet
+    # TODO: Remove in the next xorgproto release
+    # https://gitlab.freedesktop.org/xorg/proto/xorgproto/-/work_items/59
+    resource "xorgproto" do
+      url "https://gitlab.freedesktop.org/xorg/proto/xorgproto/-/archive/cf372ed67f95eefd607c5648cbee8bd3f053246c/xorgproto-cf372ed67f95eefd607c5648cbee8bd3f053246c.tar.gz"
+      version "cf372ed67f95eefd607c5648cbee8bd3f053246c"
+      sha256 "89a1e1c001bdb9e37a0b66111098f4557875bbc9c152037c9c91474e6bd71c6f"
+
+      livecheck do
+        skip "Pinned until the next xorgproto release"
+      end
+    end
   end
 
   on_linux do
@@ -55,7 +72,6 @@ class XorgServer < Formula
     depends_on "libdrm"
     depends_on "libepoxy"
     depends_on "libpciaccess"
-    depends_on "libtirpc"
     depends_on "libxcvt"
     depends_on "libxshmfence"
     depends_on "openssl@4"
@@ -75,8 +91,6 @@ class XorgServer < Formula
   allow_network_access! :test
 
   def install
-    # ChangeLog contains some non relocatable strings
-    rm "ChangeLog"
     bundle_id_prefix = Formula["xinit"].plist_name.chomp ".startx"
     meson_args = std_meson_args(prefix: HOMEBREW_PREFIX) + %W[
       -Dxephyr=true
@@ -88,10 +102,10 @@ class XorgServer < Formula
       -Dbuilder_string=#{tap.name}
     ]
     meson_args += if OS.mac?
-      # macOS doesn't provide `authdes_cred` so `secure-rpc=false`
+      (buildpath/"subprojects/xorgproto").install resource("xorgproto")
       # glamor needs GLX with `libepoxy` on macOS
       %w[
-        -Dsecure-rpc=false
+        --force-fallback-for=xorgproto
         -Dapple-applications-dir=libexec
       ]
     else
@@ -103,7 +117,7 @@ class XorgServer < Formula
     destdir = buildpath/"dest"
     system "meson", "setup", *meson_args, "build"
     system "meson", "compile", "-C", "build"
-    system "meson", "install", "-C", "build", "--destdir", destdir
+    system "meson", "install", "-C", "build", "--skip-subprojects", "--destdir", destdir
     prefix.install Dir["#{destdir}#{HOMEBREW_PREFIX}/*"]
     # follow https://github.com/XQuartz/XQuartz/blob/main/compile.sh#L955
     bin.install_symlink bin/"Xquartz" => "X" if OS.mac?
