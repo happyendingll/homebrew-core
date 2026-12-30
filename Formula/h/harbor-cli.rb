@@ -7,12 +7,8 @@ class HarborCli < Formula
   head "https://github.com/goharbor/harbor-cli.git", branch: "main"
 
   bottle do
-    manifest_sha256 "03ebce230a66face609af63d4b33f00f897de31c0d58209a3a11a1f064ba94a8"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "2363fac4f0190c0cb3e9270a398eb8c5c00785e0bcf2a2c135b881e8d9682a69"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "1ae2c8e1de0a1d9f28d5c90a8662cdfee553a5ac42c69d3aa58a3b6b295c2d7c"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "0d1a86c87ff988dfad231c5f7c1fac10568843a94973fd78b453088b6d4f083f"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "44139ef64a51241215e5c37e3976a9b39b9ed5e4830591448d0b734106886f32"
-    sha256 cellar: :any,                 x86_64_linux:      "1f955dfaec0eaeabdd4dce5a8d7850ed59f19ec7ed7e4b7fed6e29953b053764"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "89feb0db195d8876f711353b94488ee090697e455966672fe1ddd4afde117d07"
   end
 
   depends_on "go" => :build

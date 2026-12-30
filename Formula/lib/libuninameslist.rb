@@ -13,12 +13,8 @@ class Libuninameslist < Formula
   end
 
   bottle do
-    manifest_sha256 "abe86c2a9d2fd22ad91058bd95cc1168c43ce62cf36e2337c9cbfc5b9f84c31d"
-    sha256 cellar: :any, arm64_golden_gate: "ee0083dfa4b308c4d273d15274f7f595acacaabe5c0c07bb6f3f6e3480c95887"
-    sha256 cellar: :any, arm64_tahoe:       "fc3bb86385695331eacc17bbcdc3d877c26bba6bdcb248840c86f1c71fd05d73"
-    sha256 cellar: :any, arm64_sequoia:     "05b74daf15a5a95321520a046fd02c487363b7c9c5a2b3a7ffa972e61831b9f6"
-    sha256 cellar: :any, arm64_linux:       "f7c3a96ec8b8fcc6aba09fd508887459befc470a17ed35606d7b360169886499"
-    sha256 cellar: :any, x86_64_linux:      "1bf051ad966253cd30944d8cd6a7cca31edfe5d99aab01ef8558ec816f5bfdbc"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "4518d3806526ff7280c8ac7d9d8d22c81c3f00d62dae5d63d9b3972e1aff715a"
   end
 
   head do

@@ -13,12 +13,8 @@ class Astgen < Formula
   end
 
   bottle do
-    manifest_sha256 "afd2398f2306c56cc23d00cd6e7a04be48f4ebecd7e44c5abf8325df2c19b063"
-    sha256 arm64_golden_gate: "7fc73abb20d6fb1281f7f23be67dbdaab5ee131c323891a13646fbb82bd9f76b"
-    sha256 arm64_tahoe:       "97693535a1d692edc0529afb78d5ae88e9d6c7436c5e291e06aa1333ffaf1b82"
-    sha256 arm64_sequoia:     "51dc7995a3a41d61c0a1b1666ee68e97dac77d9fa6bf195d36ad684f6ca70b3b"
-    sha256 arm64_linux:       "ef672c8b7c852a14e3268baabfc8b9fee81fb6eabd2e97e11a89dbb0fc085101"
-    sha256 x86_64_linux:      "2cacd221e25bcd8ffe3f88e067ddeae2526971fd116e1b30961829dd918e3d8c"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "25b2a862908ddce00e5e65ca81e7599539d473dfc6b322d65a0057733a36a2ca"
   end
 
   depends_on "bun" => :build

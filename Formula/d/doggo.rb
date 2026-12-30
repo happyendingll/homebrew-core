@@ -7,12 +7,8 @@ class Doggo < Formula
   head "https://github.com/mr-karan/doggo.git", branch: "main"
 
   bottle do
-    manifest_sha256 "13a9d734b2718b9cf3c59522f644bc91065f25adc94fb7b1754a7e099d236760"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "387c8f4239e97341180dd31a8733ce9a498da487afef45873a41a469876c28f5"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "387c8f4239e97341180dd31a8733ce9a498da487afef45873a41a469876c28f5"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "387c8f4239e97341180dd31a8733ce9a498da487afef45873a41a469876c28f5"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "5d1c5b0fbcb1fc13b02db2b23798862e3e8858bf6eb89ab3baf26243a40107f7"
-    sha256 cellar: :any,                 x86_64_linux:      "0381d0b0f9b10fd2534008241a1787b8ee192af5e89efe2f7b1b66fe7ea3e22b"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "06d6eb06705af594e45d7eceb4737c0881391d8657e37dd6c69e4a1a04e547cd"
   end
 
   depends_on "go" => :build

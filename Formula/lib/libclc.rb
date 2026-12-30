@@ -12,12 +12,8 @@ class Libclc < Formula
   end
 
   bottle do
-    manifest_sha256 "20d11e3bdc5bc87fe5b72dae4b0f9c6bad22bc0ec068870e4865a4753eacc5f3"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "0378e6f578174ca6025c41e04b15961aafe01e3a5f3669ccfb9be91c114050ae"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "0378e6f578174ca6025c41e04b15961aafe01e3a5f3669ccfb9be91c114050ae"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "64386e1408fd33a9aa5d4e01d0ea79d31d109efcff04e0a3561f4ca78b64c23e"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "87cc66eb5a75bc3723554adbca8d4bf93d70744f102e74cfe670b80d0f339040"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "664e82f71ec9ba42247f19e290a7139a52d270562fc7784e1cc16f7b22bf187f"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "3f7bf5be6ee1a65a7feefecd036d5432beffa34b06c0dbd749a744b6c31ff6e8"
   end
 
   depends_on "cmake" => :build

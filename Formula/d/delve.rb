@@ -7,12 +7,8 @@ class Delve < Formula
   head "https://github.com/go-delve/delve.git", branch: "master"
 
   bottle do
-    manifest_sha256 "b9b595b0c5455d414d6f4a8547afb569c89c9aafcb4a0abbb5d41e398d09c187"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "979dab83ba77f0d09faf4ed93a8ffaf36c99a7ac347df31acae73a012403f586"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "979dab83ba77f0d09faf4ed93a8ffaf36c99a7ac347df31acae73a012403f586"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "979dab83ba77f0d09faf4ed93a8ffaf36c99a7ac347df31acae73a012403f586"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "b343f8989e05094c030efddbebe46aedeecf278d351f1bd89804eecb930ab4eb"
-    sha256 cellar: :any,                 x86_64_linux:      "8fba395f3f5571af08cd8c787b6960bde7e56c187bfdc2c31628b034e1766610"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "c5cab2af68794300e8c84f7a590550ca10e5050893033ec630ed865e3a31d5d0"
   end
 
   depends_on "go" => :build

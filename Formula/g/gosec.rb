@@ -8,12 +8,8 @@ class Gosec < Formula
   head "https://github.com/securego/gosec.git", branch: "master"
 
   bottle do
-    manifest_sha256 "827bcbc1bd817a306d6f874e199983ede66e0c6672f94d023a24e51c873033af"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "0df1158613bd133622b29725d3d5d580de490e8048d0b2d1d4649a4af8ef79ac"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "0df1158613bd133622b29725d3d5d580de490e8048d0b2d1d4649a4af8ef79ac"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "0df1158613bd133622b29725d3d5d580de490e8048d0b2d1d4649a4af8ef79ac"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "598e6c5c9ca328540d607c7acfb6a171c9aa13da81f58b4e56182525eb54fb5b"
-    sha256 cellar: :any,                 x86_64_linux:      "24c2bfcabd0ec83e22cf710e482002a2697248154d94563c965ce4d36d806f69"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "2c606a25c9a7e42d994351d54f30768198d1fad7ac41cb7acae7af52096b252e"
   end
 
   depends_on "go"

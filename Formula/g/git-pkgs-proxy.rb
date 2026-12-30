@@ -7,12 +7,8 @@ class GitPkgsProxy < Formula
   head "https://github.com/git-pkgs/proxy.git", branch: "main"
 
   bottle do
-    manifest_sha256 "2b8e02fe064254531fbd6018774f91faee9b62d336ee2d9eb395f5f9eee14c36"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "03d9ff2620ca11a70ef81bf134c96c09a3f2a921283dc88c21f0007ea257a72d"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "05f47df368a3a489157e862eadfd05ad2fe85f9d54760857c08fceb141f35e52"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "b73c13f87c290224c461213b567cf6caf77026420ea34878a2e96fb2583760fd"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "8049dbc5d3d1ba03640bb0ae7c2a326517f4f11de53ec404395034e30cecac6b"
-    sha256 cellar: :any,                 x86_64_linux:      "83113bd5378a0b8b27065863c6d8f6e1dc61eb8ea0aff534679f64d759a1503f"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "2c5ea3d44ddd300bfff828ba1685e437b28cc7e71b93455d6dd52dfa6bc9a668"
   end
 
   depends_on "go" => :build

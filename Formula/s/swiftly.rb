@@ -14,12 +14,8 @@ class Swiftly < Formula
   end
 
   bottle do
-    manifest_sha256 "eb9d3b7f3d11a90738fd41405830455337eb1213cfff31f9ea3662f00c65906e"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "09ece07976ecbceee230ad2471b0848d57ca98bbb4265539a175b838a4018636"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "5e09894c9e9173ccc97101c91b802f048abf1dd2fb66b7e3ab65868fc9f8e827"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "eb782b765678c5403708142c483e2b270c41a4c18147682c9955b977b41b09f7"
-    sha256                               arm64_linux:       "f980153090d9412e1855bcba30869670f72792faeec0ed385487a6457ca81806"
-    sha256                               x86_64_linux:      "f26c4f4b61622dc2d7e6f78bc8e061aec62d1c290dbedf1e6f951e214d267d79"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "6007885b35f7dd6997e9fbdbbdc86160216ca85ca956a2ea7c90132ec01a4fad"
   end
 
   uses_from_macos "swift" => :build, since: :sequoia # swift 6.2+

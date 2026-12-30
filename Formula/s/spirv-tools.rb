@@ -14,12 +14,8 @@ class SpirvTools < Formula
   end
 
   bottle do
-    manifest_sha256 "0f2bb50f856f3c9436e8a5868d6f253a1cca73287c4d0af3f5da8d32f83a108d"
-    sha256 cellar: :any, arm64_golden_gate: "4307d253d7645408a3694cf0609bec605edf13225702f30db227c141479df77c"
-    sha256 cellar: :any, arm64_tahoe:       "a2043c527c13c8de21da81c96a67202b364dc3c938c15aa54d0cfc64b4af94ef"
-    sha256 cellar: :any, arm64_sequoia:     "0e75973d0d4c58585e857ebd2038889a65e09719eaef4a0e18e6a7ceb79728a1"
-    sha256 cellar: :any, arm64_linux:       "5c2851e52277d99e59cf1c7f981678187536d18d7eb63724ad70cf0f57f65295"
-    sha256 cellar: :any, x86_64_linux:      "313db6681da70c5a45b4627f38f01ac6117a1dad3d34fe54c09f29bac0e79c6c"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "01169fc45f41204d87e8fd3bc49bf4c715d552f4dcf53f16f4173369c521ca37"
   end
 
   depends_on "cmake" => :build

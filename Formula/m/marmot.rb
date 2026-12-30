@@ -12,12 +12,8 @@ class Marmot < Formula
   end
 
   bottle do
-    manifest_sha256 "922cf9cb90dad1e32511177d262fed581652befdd7d55e27ce296442af5ac4ab"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "9532c1596d224190999b901a7b342ed4bfea3ed28b9e1548e96196631b477480"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "9532c1596d224190999b901a7b342ed4bfea3ed28b9e1548e96196631b477480"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "9532c1596d224190999b901a7b342ed4bfea3ed28b9e1548e96196631b477480"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "2203980b9a629d4787b4a8c693c761e13d20e2353cb34b7e6da7686b4183ee26"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "01c3e6634f627dcb7585529284a360cbc525f0ed2e7897c3b091360b3b4c8635"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "dce84ff46905585462376e108ee4dc78b025571c3c335d683c149e22962c7746"
   end
 
   depends_on "go" => :build

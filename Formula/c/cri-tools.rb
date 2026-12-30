@@ -7,12 +7,8 @@ class CriTools < Formula
   head "https://github.com/kubernetes-sigs/cri-tools.git", branch: "master"
 
   bottle do
-    manifest_sha256 "d1c86d6313740012184139d5537d359195c30f7921a591106bbe8ad603c52f29"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "767367cf44a6313392b4f411ed8d9169992f5376422c64fd6651c956b06ab4e5"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "767367cf44a6313392b4f411ed8d9169992f5376422c64fd6651c956b06ab4e5"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "767367cf44a6313392b4f411ed8d9169992f5376422c64fd6651c956b06ab4e5"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "1023f1f39f59f37595148138ad560014976455e754f437120016ff8d2fba54d1"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "4c9bb01d315e3f1f176bd20ffb6bbc31995613d2cf51450062744a7948cd2c15"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "9cccff703fa841e6392ec4228046ba9b9f1bcfc4bc51901c77af4acaa59822a1"
   end
 
   depends_on "go" => :build

@@ -7,12 +7,8 @@ class GitTown < Formula
   head "https://github.com/git-town/git-town.git", branch: "main"
 
   bottle do
-    manifest_sha256 "87b119596e63861e79c85592a60480c75e87a2657dec61075a4c146fd8fa2088"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "d11fe3a2936aa9a1c250be25c084199ce1b14dbfdac6c98d693956bd5fa6b1c6"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "d11fe3a2936aa9a1c250be25c084199ce1b14dbfdac6c98d693956bd5fa6b1c6"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "d11fe3a2936aa9a1c250be25c084199ce1b14dbfdac6c98d693956bd5fa6b1c6"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "20df70b14a3ea860a593c9ca03e753da12f98481b2ccddb9ba060c9c2549bea0"
-    sha256 cellar: :any,                 x86_64_linux:      "103e66c6e83ed9f692c114f17c10dd98ba74a82eabccff3715ddd8c410a42bd2"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "9cbe8c31751ff2a7ec167e413765c87048f77665d41f097ad29364f6ecabf7d8"
   end
 
   depends_on "go" => :build

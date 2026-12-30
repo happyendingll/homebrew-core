@@ -7,12 +7,8 @@ class Hebcal < Formula
   head "https://github.com/hebcal/hebcal.git", branch: "main"
 
   bottle do
-    manifest_sha256 "f237620c6cdc40c4e016aa990b1f33bfa33c56776e080cf49eed789cd04666ce"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "f35bf9264b8ee9d1f678413f19ae523773f56002476c9463ca3c921ff15e3323"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "f35bf9264b8ee9d1f678413f19ae523773f56002476c9463ca3c921ff15e3323"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "f35bf9264b8ee9d1f678413f19ae523773f56002476c9463ca3c921ff15e3323"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "c8cc01d1f15641e433816e02e64c049b6465f4bda3ff835b488259f79181bc79"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "0f3736360ffc99afebd5db464d5349a85acfbe424f2c985348dd4b80b600bf6d"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "7f6c48c6dae5e00d2133de5965aec5e0c0986924712f6b5cd7834aefad08126a"
   end
 
   depends_on "go" => :build

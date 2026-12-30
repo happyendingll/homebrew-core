@@ -8,12 +8,8 @@ class Salmon < Formula
   head "https://github.com/COMBINE-lab/salmon.git", branch: "master"
 
   bottle do
-    manifest_sha256 "9a5c57a47d4efd8c260c61d65bcbbffa42b4cabe4fe30358cb12973d5fa27776"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "bb8dc6793b6846f57b81e965dae58aeec02fe123a121db0932173963303f6dce"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "150d723e2883072f777948884c7894055a8b7998c7107d8c2e96b38213bd6a45"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "81e7ef21338fd8806dc735367b177c5e4fb88ead92192ae1ffa3f1ef8cb1d900"
-    sha256 cellar: :any,                 arm64_linux:       "70120f65a70fcd238433ac5dd229780921d587a81438b15e5c89678225a9e433"
-    sha256 cellar: :any,                 x86_64_linux:      "39c6f1bc35741ad3b5f8623a701f0ecf86b9d7fc0c8bcbed87ba7f40edd74443"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "e4546fd43a6dcacd34321a60c46047ab9e1344a9a237e8fb001d7e5a08472fa5"
   end
 
   depends_on "rust" => :build

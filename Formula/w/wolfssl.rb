@@ -17,12 +17,8 @@ class Wolfssl < Formula
   end
 
   bottle do
-    manifest_sha256 "3fcda2ff9246d64cb40a4ebeb82e2fa2d36435881169d60ae55eaac417a35ac5"
-    sha256 cellar: :any, arm64_golden_gate: "b87b4f1750199d6a43529679be7ab308a63849ef8a77bfc3b9fd2b85ca645e04"
-    sha256 cellar: :any, arm64_tahoe:       "f2c9378cec18eb6972ad790710cb7d8306f853ecb3419d62e0fe51f667ff03fb"
-    sha256 cellar: :any, arm64_sequoia:     "8d1f631f5bfee27b53bcc521edc8b13f3169fdf43d443d1ea5291417d4f2546a"
-    sha256 cellar: :any, arm64_linux:       "513a5d4bab6df1005cfc87f2235069fa0f5bed01a6373b93f8db54b95444cdfd"
-    sha256 cellar: :any, x86_64_linux:      "1b418479bcd18fb93210d92079b19d1a8ca553d10b5ad087e0ff6f32dcad90f0"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "66ba100815bf46e0c377a28392821f04a999d0c8cd002519a9132466c58a9dc2"
   end
 
   depends_on "autoconf" => :build

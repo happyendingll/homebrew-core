@@ -12,12 +12,8 @@ class Traefik < Formula
   end
 
   bottle do
-    manifest_sha256 "83cdc86fd2320922c8cb23a6f6a677862dc9180b559883dd884adad5ec8f5528"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "0aa6ccdea2b12f31927ee84b06b4f4fd4076350b4004333b09144bc365aadf0f"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "8e82d81d9efb26c9e3cbd356d426d51dd9ae957b69bb50ea6add35a3aee2cce4"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "40966f6430e06cf66fa6c15409394b26fda9711c33eac60916328317c019b8f5"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "bd1d73da2e8b2d76c7817a84dad0d326a592700e69fdd192c51185d8e0741545"
-    sha256 cellar: :any,                 x86_64_linux:      "117bceb7895c8468e40b0ebf3fdbfbbda183e3d66eae99cdc7d8f2a7a146c557"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "60eeab41ac231e6a970c927f36c4c8c55d949f8e0e44c4b4ef378f49511f52b4"
   end
 
   depends_on "corepack" => :build

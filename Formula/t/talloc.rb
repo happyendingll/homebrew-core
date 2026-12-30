@@ -12,12 +12,8 @@ class Talloc < Formula
   end
 
   bottle do
-    manifest_sha256 "8d5205b3c5e7fa83ba9f46262f1c84bfd396840c17ba4354681220854393cadf"
-    sha256 cellar: :any, arm64_golden_gate: "8a937c7c30fde6c7998d14713ad0f4b25feb014aca884b881b68bce23208bac2"
-    sha256 cellar: :any, arm64_tahoe:       "a9a507905c42973fa77900d48074b2b19e82d945b3782c10a8965fb657a3b9c7"
-    sha256 cellar: :any, arm64_sequoia:     "b556469c6f25352c811f65e1a12d39a592fd3f53da2b77370e1b7744eeb384a1"
-    sha256 cellar: :any, arm64_linux:       "36a5e0db51e2b52f2dfb0dfc9660309314c4f148d058d127e8199d44adf23443"
-    sha256 cellar: :any, x86_64_linux:      "29e6da9b8519eef0ca3deee64b226ae423571310c39836aae299afde051f2769"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "10b57099aceed6bd145c22cc36f99ce9a5eee84d44e0305f2fcaee3897cb9664"
   end
 
   uses_from_macos "python" => :build

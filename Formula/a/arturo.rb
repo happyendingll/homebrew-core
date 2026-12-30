@@ -11,12 +11,8 @@ class Arturo < Formula
   end
 
   bottle do
-    manifest_sha256 "2f55e91d36e26e765e19ed15155a72b1fe9ae3f0aa7eadb25f6530c12d10f97d"
-    sha256 cellar: :any, arm64_golden_gate: "a1ac9de1d0ba1effdc3365abb0cce7810ad63d31a3f626b369996aff62e55e9a"
-    sha256 cellar: :any, arm64_tahoe:       "4a497056b15217c8f5fc1c14be400927ddb4d05b40f2fd8196bf92db32a3b7b4"
-    sha256 cellar: :any, arm64_sequoia:     "316d298f30dd792a64da33b69e1397cad03802ec4b4007531f18fc2d7c04eb4a"
-    sha256 cellar: :any, arm64_linux:       "8c0eda019d4319aa71a6ddaf0110d27c2ea023a0dbcd959249f4559096da5c01"
-    sha256 cellar: :any, x86_64_linux:      "20c7b50fd0c6a13ddc5fe89c9a3d2d44e42c8c448dd21176c2d251a575eb9db4"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "3dcfb9390e7c7da6970be58be239d7533cefedfe90c08dd51ab2d7e2101d92ed"
   end
 
   depends_on "nim" => :build

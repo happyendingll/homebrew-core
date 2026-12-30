@@ -12,12 +12,8 @@ class Nak < Formula
   end
 
   bottle do
-    manifest_sha256 "15238b957ef286b49fbc4c8cff7e23c9e238ddb13062b9e189e525f4a8114855"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a6f0344ca719cd91434972fbf757ce9685db7a99c174547f0bdf1f8328112866"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "a6f0344ca719cd91434972fbf757ce9685db7a99c174547f0bdf1f8328112866"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "a6f0344ca719cd91434972fbf757ce9685db7a99c174547f0bdf1f8328112866"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "e739fdac2ced20365aff2f0112074d859d90b01b9f27993bbbb7ee71da311bb2"
-    sha256 cellar: :any,                 x86_64_linux:      "0a334dca70fa7ef984648ee3d737211cb7d5e06c5aa2c618e27722efee7d3a09"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "04f99815547deb144a586f94f98d8bff1814b646f6db6c91d8a750378aaa6de6"
   end
 
   depends_on "go" => :build
