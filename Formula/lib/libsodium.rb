@@ -12,12 +12,8 @@ class Libsodium < Formula
   end
 
   bottle do
-    manifest_sha256 "41338677b89a55700e7ba8aaf0b2b6d46efd003e51192b616146090d65f622c1"
-    sha256 cellar: :any, arm64_golden_gate: "515f465e7137dc54b0d3b6dd3784c7410cfe0870d68b7e51def0cb762472b7e5"
-    sha256 cellar: :any, arm64_tahoe:       "8fa68db733f22c1c6893ac9a066cf44757f7b1f6ede54ffc0addf3611aaac80e"
-    sha256 cellar: :any, arm64_sequoia:     "ce52f643febb24f169cbeccaaa66bee6020e1133a342bd15ef33b8064a6a4777"
-    sha256 cellar: :any, arm64_linux:       "6a2b9b8899c9fde3f1615a687b1d2828e774e5f83b9de8340dbd674179b358f1"
-    sha256 cellar: :any, x86_64_linux:      "8bb2c368a4f622b5034a1f1f3f97bc690609dcbf613f690456ac1a97234f3afd"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "485d13e88305967f1bbbe5c376b8d2943e87d2ac24b01ab5e4c8ea13ca018112"
   end
 
   head do

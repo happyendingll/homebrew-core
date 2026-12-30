@@ -14,13 +14,8 @@ class Libogg < Formula
   end
 
   bottle do
-    rebuild 1
-    manifest_sha256 "ac9e5fcbcb74f3c3860a4a10928de09b9e29addd1ccbace8fba2e20a9fc0da7b"
-    sha256 cellar: :any, arm64_golden_gate: "e54e465f4a74cd53288d4ae2dd0cbea3187580011560383d0ddf9e5c2303f6eb"
-    sha256 cellar: :any, arm64_tahoe:       "c746f8d5e2c007ddd6464ac805141bdcbd6cf34601391093514510cf20b59a1a"
-    sha256 cellar: :any, arm64_sequoia:     "8faeaaa84bf05b3112a89d12b1537681bc1ee814173cd683884612fd0ba4246a"
-    sha256 cellar: :any, arm64_linux:       "ed3250750306bccb1b0914b708334aac3f59088afc2e34bb798b7e5ffd84deb8"
-    sha256 cellar: :any, x86_64_linux:      "4eda3b8566d9e7dc559d0cabd714167c1e0b8d3f17e191f67aab21db859d46af"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "342094ecce8fb89d1ff1f54c61062e56e002b4d6d488e39da642dd945514313b"
   end
 
   depends_on "cmake" => :build

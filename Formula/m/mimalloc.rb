@@ -12,12 +12,8 @@ class Mimalloc < Formula
   end
 
   bottle do
-    manifest_sha256 "9ee4d290cf46df450878438877e3b7f1a740d74668dedfb1903efa1ee41ee399"
-    sha256 cellar: :any, arm64_golden_gate: "46fdf24f80cba5ca3fffadb557bfe70e2665186bccce2894aabc0b652d989ba1"
-    sha256 cellar: :any, arm64_tahoe:       "e03e70e095d0868876e3acf86be22f9735d80dd05c08e3f64bdc1c889fd3e9af"
-    sha256 cellar: :any, arm64_sequoia:     "a120fafff60727731702a7a0e209cbb14d94530439d3fdc10d48eb75ad2d505a"
-    sha256 cellar: :any, arm64_linux:       "4e9b54837e8330191003b576c924db70361d431aec703a0370d791d6ddb25c01"
-    sha256 cellar: :any, x86_64_linux:      "154b7453987e72550f8a45cb9f85d36b645a784164591fff2d6ee03c19076890"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "76191255f4742c319cb1267ae0296388cce519f1a2cdba9dec45ca637ace31f0"
   end
 
   depends_on "cmake" => :build

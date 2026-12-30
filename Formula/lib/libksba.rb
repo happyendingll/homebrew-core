@@ -12,12 +12,8 @@ class Libksba < Formula
   end
 
   bottle do
-    manifest_sha256 "a6542bc85797434f573992a029c4574a15a3f3fe46bc11fac98149ea540fa6af"
-    sha256 cellar: :any, arm64_golden_gate: "15c6ff7f140094b7f2148ac7800957806b0eb693e33ff3585b7d3ef8597f6b2e"
-    sha256 cellar: :any, arm64_tahoe:       "11ce2bdac8665e8390d49c93bbe0b68eeb631a69221b6a3ac7cfd35eb12b279e"
-    sha256 cellar: :any, arm64_sequoia:     "dfa42a27796133e89acaba4cd37d0ef387d512db23dc1b57f374314d7677de28"
-    sha256 cellar: :any, arm64_linux:       "5214c550ab0c2529bddab947e2352d7c04c5d7db4062e8c8e50acfc2129badc2"
-    sha256 cellar: :any, x86_64_linux:      "243de635e0bcb9e04feb7373883d2eb4690eeb67ce2c88f2169d4b49c5ef9b50"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "7fc6340d23b2561eafc89f0ae265937ce13f1a9839552b6df73224ff97c873cf"
   end
 
   depends_on "libgpg-error"

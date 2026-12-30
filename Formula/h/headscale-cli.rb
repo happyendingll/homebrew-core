@@ -11,12 +11,8 @@ class HeadscaleCli < Formula
   end
 
   bottle do
-    manifest_sha256 "e2a40eb5795a3cbb593a9e7120fca2840c6b77316c9593e6bd142579b6b71674"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "5f97a0cb1bfae61e9f42319191da0583973f4be47f56fa988043ab83fd54c61e"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "e8b2817c4d1f4c23bb750d8377e37dc5883105ced141299f3e64ec4738eef526"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "ab5ad35485c0801535bf5bcd9c97d82ce75f2c66ee801dad07be990f0dc79ce5"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "8f7ad41310475ee8bfa01943a9d3cce53d5343ab420d0c891bf9f0cf4bac206f"
-    sha256 cellar: :any,                 x86_64_linux:      "b06670e07a22a7f6644d48baf0fdf660cddc931ff9a4a87c2f1b8edfd91e374b"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "3b0f9ff0a63812a4448a8a4500b531358477e13d3675c8839c32e0523351e5e3"
   end
 
   depends_on "go" => :build

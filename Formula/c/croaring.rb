@@ -8,12 +8,8 @@ class Croaring < Formula
   head "https://github.com/RoaringBitmap/CRoaring.git", branch: "master"
 
   bottle do
-    manifest_sha256 "824a109a4a4c97d610ddca46d9e77cf96c928829189ada4dad55d22fe37e7790"
-    sha256 cellar: :any, arm64_golden_gate: "27ebb5009c11206f16397898b9b5a8595c4f55ae828e56723c29d8ad426f8adf"
-    sha256 cellar: :any, arm64_tahoe:       "4d3a8f3b11bed5ccfd0861089b58715b1f78e7ce7a56fb5c592d417b2442e00c"
-    sha256 cellar: :any, arm64_sequoia:     "e73dc7fe68e38a38160436a8a4aa2d18bfe87edaa3eb178a7b8564cc10ec6573"
-    sha256 cellar: :any, arm64_linux:       "d5813fe6a0a0f3350f23ecddf3c07c140147b1553bb104f7d7d35bdfc90c2959"
-    sha256 cellar: :any, x86_64_linux:      "4ad181ca9d999e3cd72a02af2b7e1aa47f44079c74c7878c3b3126f6eb062ab8"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "187156156a770fa60a868f45860484fb299d65c1c7d1b91fc3bd265dbbe8ab03"
   end
 
   depends_on "cmake" => :build

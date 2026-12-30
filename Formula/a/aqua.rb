@@ -15,12 +15,8 @@ class Aqua < Formula
   end
 
   bottle do
-    manifest_sha256 "ab8c14d90a28d1e478e8e2fbfb971c474c63cbad5ba610ed7bcb6c9866c61746"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "7b521473dcc6d9ae757b2dcfe545303da4cb8612ff7ff523b581f05d9befd279"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "7b521473dcc6d9ae757b2dcfe545303da4cb8612ff7ff523b581f05d9befd279"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "7b521473dcc6d9ae757b2dcfe545303da4cb8612ff7ff523b581f05d9befd279"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "b1ec776ef4f5e844d1a9c897455e86dde1fc47fdc5dea96262a36611dd62c3a0"
-    sha256 cellar: :any,                 x86_64_linux:      "049615643e5b762677b17c81494dd9f82b55ff57e8b08a5c1ae853203d3d621c"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "53c96fc9b5f92daeb4ed1d81851fed5f4487e7ebfbcc8c65d0a0178ae8337291"
   end
 
   depends_on "go" => :build

@@ -7,12 +7,8 @@ class Mihomo < Formula
   head "https://github.com/MetaCubeX/mihomo.git", branch: "main"
 
   bottle do
-    manifest_sha256 "cf3b5fdf6210cc848b6384c803f1ca56decc37c8314e88081ae36710e54da69d"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "f50b19cb24dca0cd8de36679417f74176f5cc075a29aaf9b6edc83382d509b96"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "b51f255eacb364eb3a8c914d3f20fc1a92417ba96722c94dcfc44c561e559049"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "8cf97363e8e55bb497b8fcb1ce592cc4653df349b6ec6a9ba4a4cc414bb18c6e"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "3d7c38707812ea55fabd0d79d9707a5767430fccf1e4d954d2b5683feb69b5ea"
-    sha256 cellar: :any,                 x86_64_linux:      "c78b8ea683ab0d74d98b8693695a5e955722a61fb95f1d6eb4178a7e8105bd6f"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "1a20ac86f0e50321368caeb7415a389d69ffd86764243ab8b7895f91cf13d78f"
   end
 
   depends_on "go" => :build

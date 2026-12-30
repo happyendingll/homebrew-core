@@ -12,12 +12,8 @@ class LibtorrentRakshasa < Formula
   end
 
   bottle do
-    manifest_sha256 "f2a507ce0c8e4d0b4b4d8c92ca38886305b20a7677dd8d8566fb2afea1311d4c"
-    sha256 cellar: :any, arm64_golden_gate: "1612b86a87307e9ef8b68393b94329a091de2d7c2b020bf59a2b6d2eb2a1adf1"
-    sha256 cellar: :any, arm64_tahoe:       "c2409bd72b0b7ae34921eec2d564f78c30ecbf75d3567e68dbe59951d95ec8ff"
-    sha256 cellar: :any, arm64_sequoia:     "d24e62217dafaa257b24636a3a02c1c1cefbd9596dbef9548f9c49988f00b81b"
-    sha256 cellar: :any, arm64_linux:       "71d07cb85cc0fe9848b522c8b945a090394ee5f14b5b0dda24ad57d8bc472391"
-    sha256 cellar: :any, x86_64_linux:      "775b71ce2f355d8520d3fd74d576f2cd5a949c129ef841fca370705044905666"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "c751b8490e72e760f67852651b5dbae06d2d322411fcb23921afa179c919898e"
   end
 
   depends_on "autoconf" => :build

@@ -14,12 +14,8 @@ class Dolt < Formula
   end
 
   bottle do
-    manifest_sha256 "f4c574441574bf3a344c654505db193fd506b975ad1f2679fb6dfbe8c1815f4c"
-    sha256 cellar: :any, arm64_golden_gate: "3cf1e17d0a9303f5ebd6e6f4752e0cf31acac308f5ead9774c3ed9364086ca91"
-    sha256 cellar: :any, arm64_tahoe:       "342ac090c3ad707e78e782ed69beee5631e49455e3dfe7a205de9b170967f1dc"
-    sha256 cellar: :any, arm64_sequoia:     "fb63aa4958d13eb8802aa28b886487f9d1c43cc84a56517aa4c86db404cfc43d"
-    sha256 cellar: :any, arm64_linux:       "594469170afd3b1e37f30935cf2b393768e8f5c41f88515fec88638a4c09e8a6"
-    sha256 cellar: :any, x86_64_linux:      "76780c78f91fdf71f0c8c8c84f30d7b674656cd6403643feca55097760bcc406"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "6f137451da4c5a95b0724acc3121c2d0d7913817a8232a48b1705f7f488f7d71"
   end
 
   depends_on "go" => :build

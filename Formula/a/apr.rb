@@ -8,13 +8,8 @@ class Apr < Formula
   compatibility_version 1
 
   bottle do
-    rebuild 1
-    manifest_sha256 "e42fc3edd63690cfccaa6a2dda7a0063529f3303d74580ab1e10ddefbe308841"
-    sha256 cellar: :any, arm64_golden_gate: "1798244782c9b06ca10d721a4af77f5cc496ae552ea1c4501d6fa3be57e1821c"
-    sha256 cellar: :any, arm64_tahoe:       "4bab13afe969b21c0287bb7711e4c2b56e31fee8b614ad3d4777a45616d1735f"
-    sha256 cellar: :any, arm64_sequoia:     "b479efae64d8daabe5d0fc7788fb578f2ddb413e90254fb64a3858795fd6bab9"
-    sha256 cellar: :any, arm64_linux:       "bceaa96dc7554eb738b90bdf0d65eb5e96880f2e2e1606ea04c36c7cf1617b1e"
-    sha256 cellar: :any, x86_64_linux:      "e1f0bb5153fc2f45e03e350e9bb18a0f23657776f33a28392fa7f02fbe703583"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "f48c2a716ef07e1b3b7dff284425c85935ad7ea6a7b50287b660e8bfd24628f5"
   end
 
   keg_only :provided_by_macos, "Apple's CLT provides apr"

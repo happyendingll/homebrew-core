@@ -8,12 +8,8 @@ class Mtools < Formula
   compatibility_version 1
 
   bottle do
-    manifest_sha256 "a97cabcb56e9e9033aebe2cb8bb3c8b184582a1b592870b05c5991bf15f3901b"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "b0044682a5c8393c805681021c0ddb57b315f2017f8efecffa21a733fda673f0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "295c8b94a223fe208e81aaad018938fe0fad842caa7e72a0ed929ad7ecc850b2"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "41676c27d10361c19bc6d436c7fb1c8ca5cc4a3469970117ae4140ade3080fd4"
-    sha256 cellar: :any,                 arm64_linux:       "0805daa122958f87d5272f1bc0386ee94af9dc6267c5fe4927491ba2e4e1c913"
-    sha256 cellar: :any,                 x86_64_linux:      "487bdb17898182d2ee904fd12c6e47c3ba4de418ad0b7abf347e624c358bd014"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "82299f1442a797af08be8078fc75a90cf991b0197e6877646cae3e3448e98e6e"
   end
 
   conflicts_with "mcat", because: "both install `mcat` binaries"

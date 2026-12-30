@@ -11,12 +11,8 @@ class BareosClient < Formula
   end
 
   bottle do
-    manifest_sha256 "1b91fb543a2133a8f6d8f93b586b75d7a9ea2c95c86cad42b7f5657dadde1e1c"
-    sha256 arm64_golden_gate: "106bd0aba1e18bb692e45a98b6af749036d733cd4a867a8a68c129287a3ad31e"
-    sha256 arm64_tahoe:       "bdfa963d82d0b728aba547ec355458e547b2b39c2af2f67fa34907ed59dc9c12"
-    sha256 arm64_sequoia:     "68f5a2b4eb46c8b6b4404897274c365164e3466023a8e2b66d045391eedb0405"
-    sha256 arm64_linux:       "0f0b9330a23d7962a12f686e959497019bcc29beea52145d57409c385c2d4d3f"
-    sha256 x86_64_linux:      "9c1ab6446fa868701888c28dd75c75f63da11292fbf4df486fddf85219fe1cfc"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 sequoia: "9c0f0120fdceae3607023cc3cc80811fe210cedf7960180697ec795e403171c1"
   end
 
   depends_on "cli11" => :build

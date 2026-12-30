@@ -25,12 +25,8 @@ class Bind < Formula
   end
 
   bottle do
-    manifest_sha256 "601c457567602f10a82a9b45a91adb521972bb1323e19db97289026e8dc30c94"
-    sha256 arm64_golden_gate: "662e77f5a9c5adad5fbc2adde6e6ab99c10ba22996ab5827fd6d8fd9d3f3b93c"
-    sha256 arm64_tahoe:       "d1f47fbe030908443c6ab77f87a2d581390eb18023c5fd9cd3a17f13df62aa21"
-    sha256 arm64_sequoia:     "25c7fa5a94ac67fcebfc4b16ca9066297097f465cc9f9979bfa0dad1aacd6758"
-    sha256 arm64_linux:       "0903de71346b4a5332b63664fc7f1273b466eb44017b0692172c8cf2ccd85b80"
-    sha256 x86_64_linux:      "f6ff99b32c39119fb0da7690b74439b3e1a8ec8a41f02ce733e1ea7ae5cf682b"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 sequoia: "a093be6611314b6f23410ea83058a1e2a8c739d3d7e03a76341b3e1e8cd4427a"
   end
 
   head do

@@ -11,12 +11,8 @@ class Debianutils < Formula
   end
 
   bottle do
-    manifest_sha256 "1cc74b36859d5753d340d34a0643aff9ed2435fae53102f65b98f5de4671b271"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "7a06881169d775d737c4251167e0ab15f7536c927347f714b296e25424e37312"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "19e7ff70cf9a1930056b086d8dc37fa6ecc37f3e1175ded1645f111c7058f548"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "e55aa415f7f8fc71e3fbec3ee6765f42748abd8c04e9f16003facddd785e8a95"
-    sha256 cellar: :any,                 arm64_linux:       "54317c97b15392df8ad4f923b91bba1e534bd240afaee82ac3c4e227ceaf2a19"
-    sha256 cellar: :any,                 x86_64_linux:      "762e1691feff155df903f404ae94401fd0bfeef7194d25b5ed9f12fa5987f0a8"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "9fe8c1cdbe9847c228696eecd2a15fd5d65bfb47629b0ba92ad6f74e4718d29b"
   end
 
   depends_on "autoconf" => :build

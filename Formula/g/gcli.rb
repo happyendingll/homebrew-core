@@ -7,12 +7,8 @@ class Gcli < Formula
   head "https://github.com/herrhotzenplotz/gcli.git", branch: "trunk"
 
   bottle do
-    manifest_sha256 "89bf0c7e263e2ee61ddd929e0949b320d84e920e0c1fcb0bcba73093ad88d1bd"
-    sha256 cellar: :any, arm64_golden_gate: "053815b58929ff4b47770c8251a64ee00585f08e8a0d45b8e00711af8143761e"
-    sha256 cellar: :any, arm64_tahoe:       "1af95e26f52e9d59ee8bfcc893f45e8a872010b195397f1dcb3be2ad29523924"
-    sha256 cellar: :any, arm64_sequoia:     "0f291071ec6d81c8d4474e8bc0c1972510f32d09b9b4bd702a2ed14f67708b52"
-    sha256 cellar: :any, arm64_linux:       "c41a0ec1b428277bd61050f1842a8d354d5d4e01e79561f2bb3dcd7f502b2845"
-    sha256 cellar: :any, x86_64_linux:      "1b1ecf5c5411e53a9af8fbfc70579534b0e4546228c0baafc3db08d3069411bd"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "0851006db1094c2fdf7daf9a5668eb534504e2eedef5d9851bfe13c1bb41d7ac"
   end
 
   depends_on "pkgconf" => :build

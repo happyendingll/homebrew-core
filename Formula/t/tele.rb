@@ -6,12 +6,8 @@ class Tele < Formula
   license "GPL-3.0-only"
 
   bottle do
-    manifest_sha256 "4a4a7da526c2db210e75f5f46ae4d91606275ad6f7e23b97935572b644a053ea"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "e5ee4e7e814ae6fb538cbd590d8bd79fb659ca277b11909ce910e16d74fff30f"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "d683dcfbe900e083c0c42a8d39da0bdb563de259f61b77a0a3255bd1c4456e87"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "3bb3c5f8155fb830f3c04534b7111460c0868dc1ef547219fbdc800be0484ba9"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "5a7c38fa53a0463f6bdcd95a62aae2325643992f879889eaf1fdf244e505e61a"
-    sha256 cellar: :any,                 x86_64_linux:      "5c84473426b8ae6d30b81c1412d0dd9d8142d045d7a0762f68116aa004cc0e6c"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "2903236f7b9760e4ddac9e7d815c7cc92e5b6176f68ce20853a863cfae967b8e"
   end
 
   depends_on "go" => :build

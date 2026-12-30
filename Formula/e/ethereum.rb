@@ -12,12 +12,8 @@ class Ethereum < Formula
   end
 
   bottle do
-    manifest_sha256 "9c33e6f8db0c1a6bcb6d97340aa7cc3fa85fdd8e59710ba2d53133c695f6fa57"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "36899221d05a12e35ffb37433f7737a28f53ed09d2a43693eea122f8bb0b5c5d"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "40ed37bf7e5ae62c6ff48f4e93915200ddaf02763bca9c254065ac9eff090705"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "1db1c2bfdec8858c6f18bfead60e8a68af0b7b867693d1d074e8dc711d0122e5"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "dac7f9ef417c6b464f7e97da399bdc724f67394d437e0ddfd3cc514b5ac4fd98"
-    sha256 cellar: :any,                 x86_64_linux:      "62bb461f0ec496163602a38ef8a0efaaf13eb892d70e02f817b865bb36ecabad"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "1c19b5ff0dc09519e050d8129829e215814248399a008863cacf5639015fcc12"
   end
 
   depends_on "go" => :build

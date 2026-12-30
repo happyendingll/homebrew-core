@@ -8,12 +8,8 @@ class AutoconfArchive < Formula
   compatibility_version 1
 
   bottle do
-    manifest_sha256 "644c9498d3ff6fa81f8d363e93c54ba1369eca6004feaf2407503b965b8f832c"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "0c55c0e1433521a2ba70595f9003989181b3463cf6feb54bf2a5ebfd93ae4b58"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "0c55c0e1433521a2ba70595f9003989181b3463cf6feb54bf2a5ebfd93ae4b58"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "0c55c0e1433521a2ba70595f9003989181b3463cf6feb54bf2a5ebfd93ae4b58"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "6a87acf3411a984becf99dda21a17ba2174439c03a271bd8111a72b30ecd9ae2"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "6a87acf3411a984becf99dda21a17ba2174439c03a271bd8111a72b30ecd9ae2"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "0675313fcff013913f940bb121ea520e4660811358aaf740121b4c198dbc0019"
   end
 
   depends_on "texinfo" => :build

@@ -12,12 +12,8 @@ class Jasper < Formula
   end
 
   bottle do
-    manifest_sha256 "d3b0c7e270bc75796820b7669a813d32ef20d8c27a950836f11730ea57b09347"
-    sha256 cellar: :any, arm64_golden_gate: "3e5b142ffec9bd0ae37b48adbbf6a6e955047d451f1f9095bfcbbf9817851539"
-    sha256 cellar: :any, arm64_tahoe:       "f60c5a56011967e6bc96896a6f432357ea6b9c4fce4a49e7b563d02d0e4b8468"
-    sha256 cellar: :any, arm64_sequoia:     "8a8255a7467d044946206419356303e09d4139f26fd3434f0add10fdad89f4c0"
-    sha256 cellar: :any, arm64_linux:       "abde09855d4e79672ec4a0a27e6092a9dd5cedae661ef0329595eb0f43e12dd6"
-    sha256 cellar: :any, x86_64_linux:      "7dafa899c70ceca6437f3dfe06f11c08719746c98a27ab7d9cd7c1b3c4d4fa5c"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "5fbb9fc604cc53ec5365cbda1bf9ad1349156659ebc977f8115b87af5294e07f"
   end
 
   depends_on "cmake" => :build

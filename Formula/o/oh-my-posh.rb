@@ -15,12 +15,8 @@ class OhMyPosh < Formula
   end
 
   bottle do
-    manifest_sha256 "331e209237071a2900d7856ec0528763c07c58fce68222c76601189b11625bb6"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "7dbe7a6a9fb1cb4439039cf18f7b70402611836a99ece28ad96d3091f86a10c9"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "6b99f3026aab680307df97f5967e76ad92fd1ece30238339454d4fc913f4f7e8"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "24e82a2e1416ec1058599f592857c9de60fa357c1f14a0e7a2b89afd97c34a35"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "5a8699d245934d4bda20c00dbf841d1da60d43f4655f33b83b196fca9590628d"
-    sha256 cellar: :any,                 x86_64_linux:      "5ec3d5aaa6e73840fefbb0b099cab5c97e831ecd0799004cd3a1cc7ae92f2bca"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "98df3b19d7cd9925ceae8e2a9a62e6afeb5d3626d54aac905f407e91a21aba3a"
   end
 
   depends_on "go" => :build

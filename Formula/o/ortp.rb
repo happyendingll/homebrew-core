@@ -7,12 +7,8 @@ class Ortp < Formula
   head "https://gitlab.linphone.org/BC/public/linphone-sdk.git", branch: "master"
 
   bottle do
-    manifest_sha256 "8e937f207d38b2fe3a14517c74c93a764b250f1defe0ea235be2548dfe9a010a"
-    sha256 cellar: :any, arm64_golden_gate: "e65863ecdcd21c2b09e364630f307760c66da88db2b8d5fd3a024a2a7b354c14"
-    sha256 cellar: :any, arm64_tahoe:       "d0076243e9765671f7344e118241024e78c84b7ac6a1cbc5ed24a8a138d16c76"
-    sha256 cellar: :any, arm64_sequoia:     "0274c77d27d82a2f4598c94db7417630e32db6b150d7594ecbdfd292eced1760"
-    sha256 cellar: :any, arm64_linux:       "39de47c3ca798732bcab4ec9f86f652b6c82b244bc644eeabf9ba6957e91102a"
-    sha256 cellar: :any, x86_64_linux:      "67d2511aa7657b4e479f2a24b14d9ed63061adf731142f332923092e6d889a5c"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "b87db9249e2fa681520b7d95120b2665553c43b7be2b61d98200fa70070a3c96"
   end
 
   depends_on "cmake" => :build

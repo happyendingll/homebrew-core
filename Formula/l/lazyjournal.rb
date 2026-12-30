@@ -7,12 +7,8 @@ class Lazyjournal < Formula
   head "https://github.com/Lifailon/lazyjournal.git", branch: "main"
 
   bottle do
-    manifest_sha256 "1b28d96bf1300166033e495df67933fcbdceb4d25659b07cc1357527a44c5d0f"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "f780c35fbccc98d8d33f3a3677b458088108e765602c3a9643c711050a171f7d"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "f780c35fbccc98d8d33f3a3677b458088108e765602c3a9643c711050a171f7d"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "f780c35fbccc98d8d33f3a3677b458088108e765602c3a9643c711050a171f7d"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "c1b5a1a1c2284bda014bc6e1374f17f5745293a9c5fcc81621ec1506081a050a"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "7178f9f5dc245341dd2635bf78019d06d08d866f0ac7ba90f6c7275f211b4fde"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "d7d13403e1ad1d8dc219ca6a0a5327e78fd01e0954324445ab9a2d4cdcfe9971"
   end
 
   depends_on "go" => :build

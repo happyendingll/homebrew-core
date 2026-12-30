@@ -7,12 +7,8 @@ class Yeet < Formula
   head "https://github.com/TecharoHQ/yeet.git", branch: "main"
 
   bottle do
-    manifest_sha256 "e45b730f520a69eab2dcb65d5c0ef98033e498aa42ba4aa57c1dd2824738f54f"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "269010542555aee142c669a8230051b845a6b39b8fecece0f5676e138e84a19c"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "269010542555aee142c669a8230051b845a6b39b8fecece0f5676e138e84a19c"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "269010542555aee142c669a8230051b845a6b39b8fecece0f5676e138e84a19c"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "33dd98476ff9203f53e7775a5b6140458183f79236a2c8c1e2764e1c6a97ed71"
-    sha256 cellar: :any,                 x86_64_linux:      "7dfe7f06cea20eb53ee17b01b83461e30173b44fad6c8a242ee2263fc28bd428"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "8bce93988a265475f18cfa8f5520ef41cdb0b7427ae175c241560e25dd0f553b"
   end
 
   depends_on "go" => :build

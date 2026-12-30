@@ -12,12 +12,8 @@ class Azcopy < Formula
   end
 
   bottle do
-    manifest_sha256 "3aad3a1f885512cc50eb727bb73f739e70690225133eecf111829b31baa80723"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "0489faa8d79eb3200eecdf0de164cd8587315ab0d0e051f8c617fde58777d900"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "cdf3b0af8d55ef263ec1b7ee8c165526f90a829efd01647cdc9c4f071e131719"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "e73e633d8468c14fe7d23711aca0a9e6ab8c3c088e3dc128c1303f8a9c8c025d"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "cba477c861279610ea7e265418488d38010916c753e5148908d557272f4f15c0"
-    sha256 cellar: :any,                 x86_64_linux:      "54178f1a7560366a34eb3e944125454e552319821849a5237204dac93e858680"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "1efc707198e8318e1f0edec6d2962e92c58d88b6e00bdcbde88b33dc394e8e03"
   end
 
   depends_on "go" => :build

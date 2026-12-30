@@ -12,13 +12,8 @@ class Cadical < Formula
   end
 
   bottle do
-    rebuild 1
-    manifest_sha256 "2c1853cff1d22acb7daf3a3003af883c94086e5dd3168a6973a9ebec61c6acde"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "37ea413e56ffe908617865fba093b886e3c0db5436ddfa08269f7944ee7afdaa"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "a4a304903370944954b9fb2111f85cb7c33cd0fbbf375187f57a5a5eb9fc005c"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "dc5f7bd80d2fd481761ba73c6be426143f18a2aeb8a1b579a7c9b037961c053c"
-    sha256 cellar: :any,                 arm64_linux:       "57e1390843c5210f577511c6d3e30339376c16a35de2535893eef1b01972597d"
-    sha256 cellar: :any,                 x86_64_linux:      "d8b750284e272f0d181d3e68e1ede8a2275dbcb938aece7deee190576793afeb"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "bcae1264b673405d2107b39bb07dfd952e86c4d3c606c85541f20bc7891328ea"
   end
 
   deny_network_access!

@@ -12,12 +12,8 @@ class Cozypkg < Formula
   end
 
   bottle do
-    manifest_sha256 "1193274fa09d5d36530b69509513ccfcc4e67fbc381af3fc8527a5091c2321ae"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "386a4e5d7fe05f7581823b8fbae97a6034eea231b88ac5b87a982be6ec94cd93"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "db332fd35b5509519785331fe610157491757af6b8ea2ddc59a2ad9a94142b41"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "fb8fdf0e4ca0c800dae47aaf94ed79c52355e74c0a5f8af301e7920aa8c4e922"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "93e9adc85cc88c1e8965d27ebca70732ad81e6523ddae675c05ea24b13232b5a"
-    sha256 cellar: :any,                 x86_64_linux:      "4970f70d6394bbc2dcd65135d45d224ef77988ef226782e4df8af8baf5a9a490"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "fd475a89b0093796af77e901040275d590f1e723ef763bdfef08e295897e78aa"
   end
 
   depends_on "go" => :build

@@ -7,12 +7,8 @@ class ChiselTunnel < Formula
   head "https://github.com/jpillora/chisel.git", branch: "master"
 
   bottle do
-    manifest_sha256 "6d4c525c5cac950943808109c33e5926514045bc981616aba914878eff4d9fc9"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "924c0cb4a82923d6b3055cb307ee110870b8b23de5d48c48c4095878eac416e8"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "924c0cb4a82923d6b3055cb307ee110870b8b23de5d48c48c4095878eac416e8"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "924c0cb4a82923d6b3055cb307ee110870b8b23de5d48c48c4095878eac416e8"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "5258df780db4be2f01bf066e57313044ff5a2b25d02ca72150a25119eaabd641"
-    sha256 cellar: :any,                 x86_64_linux:      "d52d272eed9efc6c7a134279664f90fe180fbfdd57ac8b08f56b7d37968349dc"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "a84246683fbcd5ef1fb029bec416507ba483df5d305cab1d65f635ebb40530fe"
   end
 
   depends_on "go" => :build

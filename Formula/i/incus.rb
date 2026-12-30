@@ -14,12 +14,8 @@ class Incus < Formula
   no_autobump! because: :bumped_by_upstream
 
   bottle do
-    manifest_sha256 "973f39b892cd1c2d9ce66bde6bdacf7338d5549c7dacc2cadd4faaf6f070b2d8"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "2bf7e38286d948fe1daadafed32d4a7ce3941a5a13fd6ec1b57150bf736d2573"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "2bf7e38286d948fe1daadafed32d4a7ce3941a5a13fd6ec1b57150bf736d2573"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "2bf7e38286d948fe1daadafed32d4a7ce3941a5a13fd6ec1b57150bf736d2573"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "b9d00e5ab6cac9e214c317987b1b59eddd17c2fb6b718784003ef58a54011b78"
-    sha256 cellar: :any,                 x86_64_linux:      "ef9bc6edd624aeb63be818272bee1785b785057bf7bb42ee7f0d3c6f036309b0"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "ea44f0e474d185d4dc6a95238041980d2ef28f3795d9bafcea07ff61bcf386d6"
   end
 
   depends_on "go" => :build

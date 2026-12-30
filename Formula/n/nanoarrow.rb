@@ -7,12 +7,8 @@ class Nanoarrow < Formula
   compatibility_version 1
 
   bottle do
-    manifest_sha256 "85ca0f1c0ba471a11479d7ad166168af787307f0f83daeb971de24be3b8805ad"
-    sha256 cellar: :any, arm64_golden_gate: "780e164ada52675657303da051d33a1df0376aa6e04879fb65ce05a4105407a1"
-    sha256 cellar: :any, arm64_tahoe:       "c6941d855930c72dc89ce89906c362fde7694fbc58ced76613ec680b329b2f49"
-    sha256 cellar: :any, arm64_sequoia:     "678e8cc59c8832fa9043e6e3520fb5287d445f9b6a7fbd2dc8f522603fefd2bf"
-    sha256 cellar: :any, arm64_linux:       "86eec646ea439b8941e8b69de16174015faddf13d7479b610d9cfe327ddbfcc3"
-    sha256 cellar: :any, x86_64_linux:      "d58bb6915aa56011b44d9bd4f64292eeb6fcdaaeb71ec83f23d8ce81442b8a13"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "30ae64f1084fafb1b2fa4e4971d10ee95aae3a05382ca76e9963cbe851e55b7e"
   end
 
   depends_on "cmake" => :build
