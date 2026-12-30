@@ -8,12 +8,8 @@ class Wolfmqtt < Formula
   head "https://github.com/wolfSSL/wolfMQTT.git", branch: "master"
 
   bottle do
-    manifest_sha256 "81c4b7a84b39cede7cd0f8102119c6b70feec2a7f3ca148bd75c1bdfed342270"
-    sha256 cellar: :any, arm64_golden_gate: "e552e30726ca7705fbeea1c8de207e4ab340ac03c775ada0e3c6b6c43c7eff3a"
-    sha256 cellar: :any, arm64_tahoe:       "2e7763234b7f3ad02ca959217f5014992e776b70da72cac7382a19c3af302f56"
-    sha256 cellar: :any, arm64_sequoia:     "fc70a981df2f921110a92bcc1a24718a143da00f81700b712d52a239cb4074a4"
-    sha256 cellar: :any, arm64_linux:       "aab833ff5200b97d07f9afd369e99ecab673039efdcb68c2cb5d265b8088f3d3"
-    sha256 cellar: :any, x86_64_linux:      "e7f270cc725284f5e36f445ce4345f62761748ab301d0e62bb5370db3b3311f1"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "6dfc887405f7744cf27b8efe91126260e85ef292214fc9a621344fbdd6bd4716"
   end
 
   depends_on "autoconf" => :build

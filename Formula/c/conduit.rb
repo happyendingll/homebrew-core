@@ -12,12 +12,8 @@ class Conduit < Formula
   end
 
   bottle do
-    manifest_sha256 "ad6ddf10e3719af2dce8c877bfb46d8d1adf97d70ac285bf945c18f54a20b2e0"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "0f7fea15849245679d0e53adb496de171981079706cc32f770accf552a633f6b"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "dd323311d9a560370986fb6bd45c600289dae221715e7eb957f9259d9dcf66de"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "7b99c975c514c13e53cce7f56882e377e2845dd1ea53e026280d66f527cdf0ab"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "533a096f16ed41e4df716b963d85ee74f630884af1ee7eb02703a11666c7e685"
-    sha256 cellar: :any,                 x86_64_linux:      "38be876cac50e8b8b2ff79f306a3b3686ec49aacf77285bd14654c86e2f89963"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "f2d12d721f195b71499b9dd7d2106924392738b4d71c14ed9c20cae2e903907b"
   end
 
   depends_on "go" => :build

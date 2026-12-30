@@ -16,12 +16,8 @@ class Glooctl < Formula
   end
 
   bottle do
-    manifest_sha256 "f4cfe07af9fbc63cedced9d41980b47449a9376cb23f6b724fd6ddbe8e83b91a"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "56ead759a9e8e5e74144b624738c2b5156dd8636ace17a00795e4678097ceef6"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "0e6dea3c00f790603edc9aa11683d49e0b98f37c891531fd2d81fa6259f026a0"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "69add6f923c472cbbbc8c6ef5137559d9755c38c7253101a37c8be719b4a510e"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "f4b0a1d41c1f931fdbc73db18f897e75ea67293a13c21a06f1e7f29f8cffbd60"
-    sha256 cellar: :any,                 x86_64_linux:      "be0876d63d61a7fbadfd03a472dfbcb19744b1601f390c7ac4f7ac196c6e1f95"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "8bf9782a91aca115da7df476c2a94cbad226ddf6e5abcbf36b85f2b13ee88b6d"
   end
 
   deprecate! date: "2026-12-31", because: :deprecated_upstream

@@ -7,12 +7,8 @@ class Grype < Formula
   head "https://github.com/anchore/grype.git", branch: "main"
 
   bottle do
-    manifest_sha256 "2e8a397f3a662550fb8c64b966d72f8e5c1d12e7675f5ab7fb7451163a65db0b"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "16bc17b3f428c9e574e842ec076fbe5628cf38ca298e2b0135898a04f03aa7a3"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "8f24a114d880ebb149166531c0bc47d891f2378aea26ffc81c112cc51dc7c815"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "b76cae65731ba29e17dbae8aeda86f7f6a3d65286bbaf84682b756aa97e62290"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "be19347672ecfc9210f277231e60b57dddd9f84de49ca607441b7485b1507fd2"
-    sha256 cellar: :any,                 x86_64_linux:      "5ab6be91abfebff35e04b18acb14b8283a2d15512a3be88c9a8a3c5f6d19e4ed"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "521a19423a8980b78ae599d3af196c526ef06958f1bb220a4d96fb6d1b84fb6a"
   end
 
   depends_on "go" => :build
