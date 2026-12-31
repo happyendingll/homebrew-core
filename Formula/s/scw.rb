@@ -1,8 +1,8 @@
 class Scw < Formula
   desc "Command-line Interface for Scaleway"
   homepage "https://www.scaleway.com/en/cli/"
-  url "https://github.com/scaleway/scaleway-cli/archive/refs/tags/v2.69.0.tar.gz"
-  sha256 "d20cc210488603147f7b1c1f5aec79e6ae56ef7533df88330d774f249c995f34"
+  url "https://github.com/scaleway/scaleway-cli/archive/refs/tags/v2.70.0.tar.gz"
+  sha256 "d9b8b0925a0018fd1ef1f377d3a2641d2216150bdc5ac02adf1dd2cfdb783569"
   license "Apache-2.0"
 
   livecheck do
@@ -11,8 +11,12 @@ class Scw < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
-    sha256 cellar: :any_skip_relocation, sequoia: "dd49d34102f739017abfc99bd6e50b3c6919c4fa20297e20d954a204aca4ea44"
+    manifest_sha256 "07438e4db2a82a394df7e94289652e48da154f1072fbfb4061d9c5039fe15a44"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "36a77b4eb46e83d1488ca6b059bf1aaed5a5c5e823c458e850600117528d6c0f"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "36a77b4eb46e83d1488ca6b059bf1aaed5a5c5e823c458e850600117528d6c0f"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "36a77b4eb46e83d1488ca6b059bf1aaed5a5c5e823c458e850600117528d6c0f"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "e5810dd1ea4244b7be2db01abbdb8a717439d08f4d1856b9f0729b4a8299d3e6"
+    sha256 cellar: :any,                 x86_64_linux:      "fd1bd9c1458f517a062c60e839da1bd05465b638bfebeb1525edfe0645132e8f"
   end
 
   depends_on "go" => :build

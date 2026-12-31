@@ -1,14 +1,18 @@
 class Infisical < Formula
   desc "CLI for Infisical"
   homepage "https://infisical.com/docs/cli/overview"
-  url "https://github.com/Infisical/cli/archive/refs/tags/v0.46.4.tar.gz"
-  sha256 "f641e35860b71de96f39aaa212d478d35844869b51d43a1dd2b30e9e8265bc95"
+  url "https://github.com/Infisical/cli/archive/refs/tags/v0.46.5.tar.gz"
+  sha256 "20b7e168329bc88658e2167f33fc3257a394fe3c70d621c2a82c2f5efdc60992"
   license "MIT"
   head "https://github.com/Infisical/cli.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
-    sha256 cellar: :any_skip_relocation, sequoia: "1da8afb4f836f05a0d4d722f7b2cbe986034158c4408e474ddf764503df8566f"
+    manifest_sha256 "9cd406b8706c1e646b45eb78211e5d714aeaeaa9d047ecd4ae3a713e9b8fb03e"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "feb7a4c0231b7f76b2ace238b5b69f0a28a3554e16a1d3d3252f406e8c1a8bc3"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "feb7a4c0231b7f76b2ace238b5b69f0a28a3554e16a1d3d3252f406e8c1a8bc3"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "feb7a4c0231b7f76b2ace238b5b69f0a28a3554e16a1d3d3252f406e8c1a8bc3"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "9d42b698d2f16ce2e2f9f71953bdfab245a170e032c092cb286efafa3785b02b"
+    sha256 cellar: :any,                 x86_64_linux:      "18df024389d480c32416e6bf2ec1e9f3e4425ddad7b3c1b952bf2e9de5f4f466"
   end
 
   depends_on "go" => :build

@@ -2,14 +2,18 @@ class Ejdb < Formula
   desc "Embeddable JSON Database engine C11 library"
   homepage "https://ejdb.org"
   url "https://github.com/Softmotions/ejdb.git",
-      tag:      "v2.102",
-      revision: "5f261b70f6b7f96b4ff207d05f44c7f150d47876"
+      tag:      "v2.103",
+      revision: "9e3bff6dc92a530c8eee16732a72edfa46d1d1b9"
   license "MIT"
   head "https://github.com/Softmotions/ejdb.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any, sequoia: "b4a465f85906fcb8012099cc695c3d9f12e4542c59bba27079a794e739ff14cf"
+    manifest_sha256 "46049735184be6d306b5c8c10d141766208903c0f3202494beb636ed3ff31656"
+    sha256 cellar: :any, arm64_golden_gate: "647c44795e7d9120c20f5cb7d129716b57bf7adc957c286749ea473bfc7cd287"
+    sha256 cellar: :any, arm64_tahoe:       "68ed845b1c94a0c7ef08b5195008a3bad0edb1ddec1fc0536f59e02f655b00e2"
+    sha256 cellar: :any, arm64_sequoia:     "6114aacc4c31ea36c3a3dabe11f57fee5b4f0bbc09277be3b6bad2994effff78"
+    sha256 cellar: :any, arm64_linux:       "85ad3b32ed661e75c3ac0d7da41904b798fbd11aa399553607609d7d018be778"
+    sha256 cellar: :any, x86_64_linux:      "670dc864cd62fe7a89a7e9b6de973593c2ebd0291d1276d194d2c5dc69fd4403"
   end
 
   depends_on "pkgconf" => :build
@@ -23,8 +27,8 @@ class Ejdb < Formula
   end
 
   resource "iwnet" do
-    url "https://github.com/Softmotions/iwnet/archive/refs/tags/v1.8.0.tar.gz"
-    sha256 "f24d94a10542ef1a8cdf6780fca75c3376398321f041698d2a33b33627b2f4fc"
+    url "https://github.com/Softmotions/iwnet/archive/refs/tags/v1.8.2.tar.gz"
+    sha256 "279be0e9f08fd77b52b797b25e51f320dbaea9aeebb29183a4f1b3149f8e8cad"
 
     livecheck do
       url "https://raw.githubusercontent.com/Softmotions/ejdb/refs/tags/v#{LATEST_VERSION}/Autark"
@@ -34,8 +38,8 @@ class Ejdb < Formula
 
   # iowow is pinned by iwnet rather than ejdb, so follow iwnet's default branch
   resource "iowow" do
-    url "https://github.com/Softmotions/iowow/archive/refs/tags/v1.7.3.tar.gz"
-    sha256 "ede6541dcad267801482c169f484afc7128a0ca899943af001fab76c1ffb2583"
+    url "https://github.com/Softmotions/iowow/archive/refs/tags/v1.7.4.tar.gz"
+    sha256 "169c7b78508819483999627a60f8d73e0cdee8facef883e46908c9a2ef039fed"
 
     livecheck do
       url "https://raw.githubusercontent.com/Softmotions/iwnet/refs/heads/master/iowow.autark"

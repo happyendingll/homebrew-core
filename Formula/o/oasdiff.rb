@@ -1,8 +1,8 @@
 class Oasdiff < Formula
   desc "OpenAPI Diff and Breaking Changes"
   homepage "https://www.oasdiff.com/"
-  url "https://github.com/oasdiff/oasdiff/archive/refs/tags/v1.46.0.tar.gz"
-  sha256 "2fc28f728da8984cad4deb89d0a7a153417f99afa18db11cbd5c77342dacf46b"
+  url "https://github.com/oasdiff/oasdiff/archive/refs/tags/v1.47.0.tar.gz"
+  sha256 "4a0bb0b992c9e3bd77948d505d9fbfdac9368aacf2a836f9d6098aa1b4cdab58"
   license "Apache-2.0"
   head "https://github.com/oasdiff/oasdiff.git", branch: "main"
 
@@ -13,8 +13,12 @@ class Oasdiff < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
-    sha256 cellar: :any_skip_relocation, sequoia: "77fad7f115027faa7eeacc68ed4487560c312114cdb592512d8b481683d81e1a"
+    manifest_sha256 "15917d9193e5910a50b935d3607fc5af4019ca4b9a1791fb42342bf080e6532e"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "c9acb433a893ffcbc774723647a77ac374b938c815e54dc2dfe4978b2ec3af12"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "c9acb433a893ffcbc774723647a77ac374b938c815e54dc2dfe4978b2ec3af12"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "c9acb433a893ffcbc774723647a77ac374b938c815e54dc2dfe4978b2ec3af12"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "5e937b317d4d9ee21308341f3fe6988f50f5c87d1cccf081f0111ebd343e8202"
+    sha256 cellar: :any,                 x86_64_linux:      "5a24d2635ccf3364f8095effe206aa87e9b5c1a0f2a6036f23609d4cd9488850"
   end
 
   depends_on "go" => :build

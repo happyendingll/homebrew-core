@@ -1,14 +1,18 @@
 class Seqkit < Formula
   desc "Cross-platform and ultrafast toolkit for FASTA/Q file manipulation in Golang"
   homepage "https://bioinf.shenwei.me/seqkit"
-  url "https://github.com/shenwei356/seqkit/archive/refs/tags/v2.14.0.tar.gz"
-  sha256 "7df95904ce438c1a1a7b1fc06f20479a169e69209ac59abae8e80c60a1e65d60"
+  url "https://github.com/shenwei356/seqkit/archive/refs/tags/v2.15.0.tar.gz"
+  sha256 "a4f9535f6629cc690659f52818a2789a018a17043fed09332ba12a81589292d8"
   license "MIT"
   head "https://github.com/shenwei356/seqkit.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-2"
-    sha256 cellar: :any_skip_relocation, sequoia: "4827b87e1b50635dfc9af59a15cbb86f2eb59098b05f75f35b96ecf759f9b24a"
+    manifest_sha256 "648aae851330ba530a798339a8581bd603d19863a5fd5ce194edcb0748ad1ccd"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "7c01da9ba63b0dec4be0958d113c50d9443c833bdc8d9631593b41ca22a5cfb7"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "7c01da9ba63b0dec4be0958d113c50d9443c833bdc8d9631593b41ca22a5cfb7"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "7c01da9ba63b0dec4be0958d113c50d9443c833bdc8d9631593b41ca22a5cfb7"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "38ed9a3df52093c0b2834be97d2ec4286ea3afa968f333a327d673b8689241f8"
+    sha256 cellar: :any,                 x86_64_linux:      "c8e42cf1c8c34b86455948bcdd97bea1ef510951221d2d8bc548b81a2a2176bc"
   end
 
   depends_on "go" => :build

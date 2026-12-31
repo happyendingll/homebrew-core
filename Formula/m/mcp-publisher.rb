@@ -1,8 +1,8 @@
 class McpPublisher < Formula
   desc "Publisher CLI tool for the Official Model Context Protocol (MCP) Registry"
   homepage "https://github.com/modelcontextprotocol/registry"
-  url "https://github.com/modelcontextprotocol/registry/archive/refs/tags/v1.8.59.tar.gz"
-  sha256 "bc7af2a555dc0c48ba8a23eeff028ac334ab6e1c616f6872417cd441464bc3ed"
+  url "https://github.com/modelcontextprotocol/registry/archive/refs/tags/v1.8.63.tar.gz"
+  sha256 "f9e4d80f5aa28e5da1e21eb0f8a7b7be3db0557f0af70769903602eb7dfe819f"
   license "MIT"
   head "https://github.com/modelcontextprotocol/registry.git", branch: "main"
 
@@ -11,8 +11,12 @@ class McpPublisher < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
-    sha256 cellar: :any_skip_relocation, sequoia: "bc63818311d3c85cb409f48ed46ec7679989494f8472b0010350f2dd734c68e2"
+    manifest_sha256 "0a63ed58c06a5d1abb5b3b1ceff47fb40ca2f7ce81d4f74f67fb67fb45802d21"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "719f287aec5a8f605c13344cd48aadc9f78a32ce774d0ce5cfda329e0631433a"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "719f287aec5a8f605c13344cd48aadc9f78a32ce774d0ce5cfda329e0631433a"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "719f287aec5a8f605c13344cd48aadc9f78a32ce774d0ce5cfda329e0631433a"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "96362e67bb78a66480c159721b8225b9c211a9abe2013d87c7e3238584b23f73"
+    sha256 cellar: :any,                 x86_64_linux:      "eeb51611d219ee1193f4adaa75669fd345e27e344452b8082ba2f07b6e239c18"
   end
 
   depends_on "go" => :build

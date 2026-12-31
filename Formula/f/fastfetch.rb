@@ -1,8 +1,8 @@
 class Fastfetch < Formula
   desc "Like neofetch, but much faster because written mostly in C"
   homepage "https://github.com/fastfetch-cli/fastfetch"
-  url "https://github.com/fastfetch-cli/fastfetch/archive/refs/tags/2.73.1.tar.gz"
-  sha256 "56c00419319b5d5ea33c927da7977c08fcbf52e4a330d83cbd146d653482d71e"
+  url "https://github.com/fastfetch-cli/fastfetch/archive/refs/tags/2.74.0.tar.gz"
+  sha256 "a76d0c15d394115c313d00bc42a3ff4bb30dd3a8752230e348fd8b276c4263a0"
   license "MIT"
   head "https://github.com/fastfetch-cli/fastfetch.git", branch: "dev"
 
@@ -12,8 +12,12 @@ class Fastfetch < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
-    sha256 cellar: :any, sequoia: "08612f48df642146d736ec27d9e12b422e7e94f76575169d69811fa563f81e29"
+    manifest_sha256 "7c06ebeaeab625336930b3374908b98652ee4cd2754922e0b41020ba710d76ea"
+    sha256 arm64_golden_gate: "9c982842a6628af9536e91eeec1a76e5e4403ee2039e60e0bf1fb59f328f9602"
+    sha256 arm64_tahoe:       "4931ceb1e76e605c13183dc63abf4cfea3ad11185e2192db839c309bbd63b3d0"
+    sha256 arm64_sequoia:     "28edcf7895cc4aa4475f35559e0139c4fea6a01f1532c488255f0e1ce7d9e45a"
+    sha256 arm64_linux:       "c673d07c8b6b0c4839a7ae03be5ad9123c6fb69bf194eb79c78dcb076944b82d"
+    sha256 x86_64_linux:      "19e3d94999c84df951ba18f8bdea15ef5ef8b27fa4b9d669d33d9014af157262"
   end
 
   depends_on "chafa" => :build

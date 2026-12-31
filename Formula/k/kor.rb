@@ -1,14 +1,18 @@
 class Kor < Formula
   desc "CLI tool to discover unused Kubernetes resources"
   homepage "https://github.com/yonahd/kor"
-  url "https://github.com/yonahd/kor/archive/refs/tags/v0.8.2.tar.gz"
-  sha256 "d8ae1c0da6c8fb34f7f7675a5188f436c835bfd35633966669fb9760fe29b3a6"
+  url "https://github.com/yonahd/kor/archive/refs/tags/v0.8.3.tar.gz"
+  sha256 "3eb5d1e91595a9eff2224114628d826b1ef5aa9ac82978c10f434396c3638851"
   license "MIT"
   head "https://github.com/yonahd/kor.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
-    sha256 cellar: :any_skip_relocation, sequoia: "3731b646b74c9492918e8b5da4ea20da6401c5e1c1f3bf0403f840c17a2147e8"
+    manifest_sha256 "722801fc440938c97d7b8f3976e242d715271bc99cd8a79d0b259dfaface28f2"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "d949d2015f4473d2b371383aef48fcca006de1a48a5fb5cca442ac605627bd7d"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "76fb56d00319ecd5dccdf036dfa8f57515e1afeadeeefa863e914055681ed21c"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "5500dd2df89959d80b0b330ea5fadeab502269bd96348c4c16f780e36291b3d8"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "1bcc7f3f43e86637442745b843170b6f2b6784e71a3c4a5f7cf39476cc28a617"
+    sha256 cellar: :any,                 x86_64_linux:      "28fa8561d06e844600358148a13dd31db750fe6c78ed35b4a554f68b9f73637e"
   end
 
   depends_on "go" => :build

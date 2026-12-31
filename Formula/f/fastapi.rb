@@ -3,17 +3,17 @@ class Fastapi < Formula
 
   desc "CLI for FastAPI framework"
   homepage "https://fastapi.tiangolo.com/"
-  url "https://files.pythonhosted.org/packages/94/91/a3fd65972b31254ee279dc4c1c42d58444ea38deee46c0a23fc7caf108ef/fastapi-0.170.3.tar.gz"
-  sha256 "cf1487c3dd14e500d41cf15b3ffe0f926f31a167954941ebd3f4406f2a5c22c0"
+  url "https://files.pythonhosted.org/packages/8c/26/7bcf60315d9705340d4313565f3ca730a41fa5aef322602f92137eeb46e3/fastapi-0.170.6.tar.gz"
+  sha256 "4e13cb03347e26fa480586cc5c88c7f5af56ac2bf0191246c589750b8d01309a"
   license "MIT"
 
   bottle do
-    manifest_sha256 "1280b603eb43929ddabb831ade58f4498c736638d29ffab2b706a18d00c9ca60"
-    sha256 cellar: :any, arm64_golden_gate: "12772910566b6a97c2732175a9acb3cbf8cc86248e3c0d9386454933a8ec8fcb"
-    sha256 cellar: :any, arm64_tahoe:       "3c98bc61f0de2d25c60efcd3db4507f02a6f25f797be4f0f80db0148f0442343"
-    sha256 cellar: :any, arm64_sequoia:     "bb31f992cef0b14b816f11e19f700be97cb9c3a3f8ce4970cfc9df1e73e6e3f1"
-    sha256 cellar: :any, arm64_linux:       "7b02b63e17ac38e43f7c1d7974b11c550100415ec35a8b52b88b088fa6d91429"
-    sha256 cellar: :any, x86_64_linux:      "3416d24f4e86a7e2a5d5b20811c546644825b0703a50118c60abeb4eb10a1823"
+    manifest_sha256 "1b45f7ace362c44dade40712eaabd6b5e12c0d8a943fc968a482cc63f5f8cd47"
+    sha256 cellar: :any, arm64_golden_gate: "e38d17c0000d03ead3d3b28ba72fe867f4be5c52af2f47368df5c5e95553bd32"
+    sha256 cellar: :any, arm64_tahoe:       "406eb8b734e79566140705629239e45036c0ec4f911826049380e5d3bfb96235"
+    sha256 cellar: :any, arm64_sequoia:     "b3d6e4bf790189cfd725f35fa5af7ceb0175a86578174ba13dce9b61d466c68a"
+    sha256 cellar: :any, arm64_linux:       "e5d0cc91484f48003b381e48ec6cda0b24658cc1cf75fc7572831adaaf3da997"
+    sha256 cellar: :any, x86_64_linux:      "cbd068432c75925ec598fda664c6c778b9c3506825b238818d78cdd6e65f371d"
   end
 
   depends_on "rust" => :build # for annotated-doc
@@ -36,8 +36,8 @@ class Fastapi < Formula
   end
 
   resource "anyio" do
-    url "https://files.pythonhosted.org/packages/a1/98/7e457a3b014976887a050561955c0b76e1e7e2d6e27b78ecef2ef80518f2/anyio-4.16.0.tar.gz"
-    sha256 "59bb03251907983d1603d27c3087ddb1e93299ea2163adcdba37899a4fb12ffb"
+    url "https://files.pythonhosted.org/packages/ce/19/fa55962e25ecd5e897310590262162001f34e4e3b2f411864d1da59e66e1/anyio-4.17.0.tar.gz"
+    sha256 "2515199c94f945303809de7ec0437b677bee5d6e3900542e3b2d3c437aa39a87"
   end
 
   resource "charset-normalizer" do
@@ -256,8 +256,8 @@ class Fastapi < Formula
   end
 
   resource "typer" do
-    url "https://files.pythonhosted.org/packages/38/03/30a93a44bdb210960b829f15dc72d0d1bfc0622f714836c72cedc5f517ad/typer-0.31.0.tar.gz"
-    sha256 "5ed6a7257c9486c9e0cbb9336550c675588d2c8f10e87283b86ec81f9eb84804"
+    url "https://files.pythonhosted.org/packages/6a/eb/6d22c1ff20748ec08bc77d92c6b02307448ca382d32c53f11cf898dce6c9/typer-0.33.0.tar.gz"
+    sha256 "efef0de082a72f37737f68075b41218c9445c7271b79be0f177a7195e7ffc37b"
   end
 
   resource "urllib3" do

@@ -1,8 +1,8 @@
 class Yutu < Formula
   desc "CLI, MCP server, and AI agent to automate YouTube workflows"
   homepage "https://yutu.ifor.dev"
-  url "https://github.com/eat-pray-ai/yutu/archive/refs/tags/v0.11.2.tar.gz"
-  sha256 "2c1088514bc5944ad7803a8bdc92734a85c493daddc9e5d4986954e0768de80e"
+  url "https://github.com/eat-pray-ai/yutu/archive/refs/tags/v0.11.3.tar.gz"
+  sha256 "5054b7d882cb48a89aaddc7e796eb5aad07d26c0b99c893114ac90d693694ec5"
   license "Apache-2.0"
   head "https://github.com/eat-pray-ai/yutu.git", branch: "main"
 
@@ -12,8 +12,12 @@ class Yutu < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any_skip_relocation, sequoia: "45cd04fa5056836850b61cb549ff89976b4860bc5c5fb453bd1557cf0cf289d7"
+    manifest_sha256 "55460b2f07f9cb769c1473d64275e07690d2a45dbe9f8f792dfb406c32d99d2c"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "535fafe929d24cd26e6ec1fb77d347f128db69086dfb065cd36758efce27b6d1"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "535fafe929d24cd26e6ec1fb77d347f128db69086dfb065cd36758efce27b6d1"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "535fafe929d24cd26e6ec1fb77d347f128db69086dfb065cd36758efce27b6d1"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "ce02eab960ff434c20951b36af93bcbf062b9cde5971463cd467ab76aff2f259"
+    sha256 cellar: :any,                 x86_64_linux:      "61fb14189b3aa71a2f19add88f377b6a98db40631643b3dcaffc7d4b87a910a9"
   end
 
   depends_on "go" => :build
@@ -42,6 +46,6 @@ class Yutu < Formula
   test do
     assert_match version.to_s, shell_output("#{bin}/yutu version 2>&1")
 
-    assert_match "failed to parse client secret", shell_output("#{bin}/yutu auth 2>&1", 1)
+    assert_match "Error: read client secret: file does not exist", shell_output("#{bin}/yutu auth login 2>&1", 1)
   end
 end
