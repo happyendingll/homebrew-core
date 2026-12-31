@@ -16,12 +16,8 @@ class Proftpd < Formula
   end
 
   bottle do
-    manifest_sha256 "37e06fdea4525526dc13b8d85eed459e3b1f51d76c447be76e8bdbdb43aa58bb"
-    sha256 arm64_golden_gate: "8a5f3c49788eaa32a307796af75abced13683af1fe586586769f59b84f5c66d4"
-    sha256 arm64_tahoe:       "ce3d21607f70ab02c3eadc8691853aefe82d6bd21d953651121a11580e811941"
-    sha256 arm64_sequoia:     "ad1bfdeddb0371d22dd4a0b112db7204ae254601e362328875b4e7a9cc2dc263"
-    sha256 arm64_linux:       "3a70bd2b3a670991e7c1739cf6da7b6eb79c1d1043568a5bad9c1427bd5e8033"
-    sha256 x86_64_linux:      "3ee765d2f6b9805db82a9291973b4d285796975a3c4820a8a2e6870ece058bd0"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 sequoia: "865f558d948842da32b8d43d2fb3a7e00601b74a0f4c9366555a83c42f7313c5"
   end
 
   depends_on "inetutils" => :test

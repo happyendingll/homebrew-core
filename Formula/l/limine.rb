@@ -11,12 +11,8 @@ class Limine < Formula
   end
 
   bottle do
-    manifest_sha256 "bad3c3e771a189a5b6e0f0fc03181210c11022ee894f983e0b05335e37584f7a"
-    sha256 arm64_golden_gate: "33164afb998239bf50704c3cc98725901bd6898d0fecd65af697543eeb9f0a3e"
-    sha256 arm64_tahoe:       "db656839f17890b1d87ec5ccb0e34057d251e178b0f24b0b6b3cc71985b2b3d6"
-    sha256 arm64_sequoia:     "5e9c0af74afe969cd6532946a01a9875b92c5f1cfd6c9a67bbaeda00d869ef2d"
-    sha256 arm64_linux:       "d9ded6695d89779075f91313be75f34cfcb5085b84bfbef0362ff433248c5312"
-    sha256 x86_64_linux:      "5fb6e7d89cd940e8086039f4aec9f9d3111db9ddd935fcc76b8fc3ddc006bdbc"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 sequoia: "0af168c6c9c1482d1c8ce62e3a22478cca0999cab922c856e8d00a7c4bbff446"
   end
 
   # The reason to have LLVM and LLD as dependencies here is because building the

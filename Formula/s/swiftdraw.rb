@@ -7,12 +7,8 @@ class Swiftdraw < Formula
   head "https://github.com/swhitty/SwiftDraw.git", branch: "main"
 
   bottle do
-    manifest_sha256 "de66022786f6b9095e6144d8e15fd179f73b653ad8f7ade335357c32530bdb1d"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "7dd3fea325a7db10ba1386992c116a58babf932b74f78c1ef5b4446531d699b9"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "215f5b37cdb1e68c4657a19cef780a522fddc7b9a0a38754fc4694412e03d382"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "34afadfce33c540d3bde09516a5b6a1aeca986c6f1c75120e61393937e0871a5"
-    sha256 cellar: :any,                 arm64_linux:       "019b749cd7315b55bf7365986eb072ac679caed38cfc9af431004b9d50f53db5"
-    sha256 cellar: :any,                 x86_64_linux:      "3ae5d67fcae519213fdeb50c06e2cdbf4de3c48a0bd56592bf2f9b6c036c326f"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "7f5e3a4e2f84934cb3239555da802463174ffbccc182184eea6e4b047c854f66"
   end
 
   uses_from_macos "swift" => :build
