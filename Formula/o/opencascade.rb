@@ -20,12 +20,8 @@ class Opencascade < Formula
   end
 
   bottle do
-    manifest_sha256 "2f2be272e29d3b1eee1de93b24f1fc9fe545a6b770d865ab96c95890adab3fc2"
-    sha256 cellar: :any, arm64_golden_gate: "c61199347b0ed05240c47d567de71155f2f328ce596d4c2c80dbda9135d96daf"
-    sha256 cellar: :any, arm64_tahoe:       "4b60bc448ae6929579db7ee1cd510dfa536699da041c7a18edd998a8d77b88b9"
-    sha256 cellar: :any, arm64_sequoia:     "67b981cf20b1c50ce81c9f7f229dba99ac6997afc5601f32794d08742a449589"
-    sha256 cellar: :any, arm64_linux:       "19e85b9def3c432442b32ff9a36293d7e72dbd833953d687f97cd900051d605d"
-    sha256 cellar: :any, x86_64_linux:      "b2299fbce1fc70578ef4a4bc0696f171001dab5e26708e344d9b48e417ac6826"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "265246cb1475d00326dd5ec1294d288881b30f7c7a402ca7b0ec7361f522e3c2"
   end
 
   depends_on "cmake" => [:build, :test]

@@ -6,12 +6,8 @@ class Tmuxai < Formula
   license "Apache-2.0"
 
   bottle do
-    manifest_sha256 "d5be7713323ba35a20626e144093a0096a140b971b2137008e5bd16f44a7f287"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "7193bbf1c67880c30960ed9278c2ce869684712c7fa732086a5d5b66bb553802"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "7193bbf1c67880c30960ed9278c2ce869684712c7fa732086a5d5b66bb553802"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "7193bbf1c67880c30960ed9278c2ce869684712c7fa732086a5d5b66bb553802"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "1f2a6f6fee6b29ba9cc47d17fd9237509009de8b32bb11253c726a564592957b"
-    sha256 cellar: :any,                 x86_64_linux:      "96133f8fd273ec8537c194ad64b3c7c2ac631cdf5f3297c8b9f6e4cec1465663"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "4dd1f2e09f57b7f5ef23201306bbd152d1a3830ceaa1a724121558787fc547f0"
   end
 
   depends_on "go" => :build

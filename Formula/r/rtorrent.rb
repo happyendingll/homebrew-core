@@ -6,12 +6,8 @@ class Rtorrent < Formula
   license "GPL-2.0-or-later"
 
   bottle do
-    manifest_sha256 "31a2d676981e8790a17d535b4c55b37036fb55baaa49ab0df2399d3c1ea48864"
-    sha256 cellar: :any, arm64_golden_gate: "a18144d3af26e45f745ee83c5a11d45e90908230a7c4f73f09b97631ded86c41"
-    sha256 cellar: :any, arm64_tahoe:       "eb3f2ee697cd57b22d6cfa971ba99e36555aebf8c2792657c39a1b474ae5c137"
-    sha256 cellar: :any, arm64_sequoia:     "a26aff6cf5c22d15b7e55f7a1b5c00bd9981323c348ccdceda9ccab6749b6b3d"
-    sha256 cellar: :any, arm64_linux:       "cbfa9ba031961b65fa393511d5e9b532d3056ddf4cbc05580d81382a0ff414a7"
-    sha256 cellar: :any, x86_64_linux:      "f36eb6ef2b2b2481263b2c880942e20b26f72b4d2c37e113289d9d5b9e0dc612"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "1370c3f0979c9b5cc7b5bde717852209d8b7de3c51a3e2bd93fa7bdf0d039abb"
   end
 
   depends_on "autoconf" => :build

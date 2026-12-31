@@ -27,12 +27,8 @@ class Lammps < Formula
   no_autobump! because: :incompatible_version_format
 
   bottle do
-    manifest_sha256 "38e21f3c651dc910dec0c473df541512e6fce7ff6a317b50bcc6010e67ed575f"
-    sha256 cellar: :any, arm64_golden_gate: "303dc29a6ea9ada297e33f7760d2f1d95aa02e72bb54ee70fcfc8c81fe839b18"
-    sha256 cellar: :any, arm64_tahoe:       "14576c2d12226f02d4e08105adac8026ad5df99925d8a67adbd193d56fcbbad9"
-    sha256 cellar: :any, arm64_sequoia:     "cc162d032cf4e070a15b6faff1e9d2d6a396d82b364bc1cbe90c786861e3453f"
-    sha256 cellar: :any, arm64_linux:       "6967cd6ed7a60610e2efc144faa99fd7618eb457c166a548d941c1ca41004085"
-    sha256 cellar: :any, x86_64_linux:      "afb051e0ce00fcf44b4dae2e468f1416a1d736c9fa3a78e76677b5dd0737893a"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "3299dd1a4d2999f19ea7e3dc4d83fd8e8114cd027e4c10048f1f95b524b60d45"
   end
 
   depends_on "cmake" => :build

@@ -11,12 +11,8 @@ class Zebra < Formula
   end
 
   bottle do
-    manifest_sha256 "f2fd03283077b5aed93bc0a827978e9b276120c0a9331672fbc5e33ad0259917"
-    sha256 arm64_golden_gate: "78bc632a5509cf5d90faf1d473edf36da637f603adc644118db444b1b8350c60"
-    sha256 arm64_tahoe:       "9c521418ed90e07b3ab233d80f69ad34af645c509301ca2f3ecfa7a07ca61492"
-    sha256 arm64_sequoia:     "122389071fa439770b6aec842727622f64ef6f4850774769924276111df2cdce"
-    sha256 arm64_linux:       "1c11da24d603f6a48d68aa88e9cb46c332458ad65cde71e44895a11d71733851"
-    sha256 x86_64_linux:      "6c7a1b874cdb5c6a7449b4bab4c31491d207ed9c55d9483840a8ba55568fdaab"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 sequoia: "85b8c5c4ef40b57e14b88aaf332e11f78a05766a12080999ae759ccee30ed2c1"
   end
 
   depends_on "pkgconf" => :build

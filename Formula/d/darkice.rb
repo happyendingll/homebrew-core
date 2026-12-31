@@ -11,12 +11,8 @@ class Darkice < Formula
   end
 
   bottle do
-    manifest_sha256 "9114cad4d7b7e45d782a1f5c5ce0369655ef0f0277da2635d1c8701062e575cd"
-    sha256 cellar: :any, arm64_golden_gate: "84627e82f8093800763fa2e162c74eff02dbf9282df242ede6280e655634a7e8"
-    sha256 cellar: :any, arm64_tahoe:       "21f7b16cbf4fbca01acc9bd5e34effbe1b21efddaedaf1e3b67ec09d66139e44"
-    sha256 cellar: :any, arm64_sequoia:     "f36aa6435e60cdc4019d0660b93e82dc50e2da4801d2b02b179cd3544d0109fe"
-    sha256 cellar: :any, arm64_linux:       "15717d2f85ecdd823260e756a5c066ac7f6731e693ed2b8c464ab6f0e944e1d9"
-    sha256 cellar: :any, x86_64_linux:      "6935aa704fb69dfda621d7f7368f0597a7a772e2fa4c6c642af8a5919f568007"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "bcdd9aee2d8878805fb3cae5636af2cccb1ccc94de9f82753b8037758d0d24a2"
   end
 
   depends_on "pkgconf" => :build

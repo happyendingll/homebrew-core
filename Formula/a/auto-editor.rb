@@ -7,12 +7,8 @@ class AutoEditor < Formula
   head "https://github.com/WyattBlue/auto-editor.git", branch: "master"
 
   bottle do
-    manifest_sha256 "bcbbf681d695231a16fbf1bd379aeb9204f8501704787ae0b64af9194273c9d6"
-    sha256 cellar: :any, arm64_golden_gate: "618ee5ea54f66d0e45e103351de2f9c1cf98b9ab8b86bc049572d8d3cb0113fc"
-    sha256 cellar: :any, arm64_tahoe:       "e0e69b1532916cb4dc25d21d18583e01dadcbb2857145da5a6d07f848200362f"
-    sha256 cellar: :any, arm64_sequoia:     "73db7b4f99f8e44fa4bca1fd6d36500bfcab0f2ef687350b4f19a0fb2f32e7af"
-    sha256 cellar: :any, arm64_linux:       "20e0ec3b0bea84a301d4a01d310d91d7bc1331c18d4ebed1249868587ab24ae0"
-    sha256 cellar: :any, x86_64_linux:      "4708d6a5076ecd3983f1a65a00dd890c3a0b8a888e635401df780ecbc69e0a04"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "da8379deeee00c89d1ea7f91ad60f01731201d242f2669d8b59d60d6beda4790"
   end
 
   depends_on "nim" => :build

@@ -7,12 +7,8 @@ class Gosu < Formula
   head "https://github.com/gosu-lang/gosu-lang.git", branch: "main"
 
   bottle do
-    manifest_sha256 "8e23873ad07da1fe117d2338a187e1c27fd3949a683d5c4eeb181ce776d5630c"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "508cc472336abef107f7ceff0f11522ca46ec04087b3cfd4de61a9f9a97247e0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "5b369fec616ec6939cad79dfcdbf64703c69b84227d519314ee7f26b92e478eb"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "4c28a91fe4e99471e1f723d2be2a5a92b78746cd3b20239707902d53a7f5d0a6"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "b0f2e84f2520769c20c970d7924c3658e215b922ba550c19fd68c0fc1f0bf718"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "38e80bd93ef79463c49ed7803a5b1793a379bd2422b24972d7198fd517408f73"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "770ba7baa346838a8d07d91283bed75c63bfce7ebfa136a7bd3d4332e82b6768"
   end
 
   depends_on "maven" => :build

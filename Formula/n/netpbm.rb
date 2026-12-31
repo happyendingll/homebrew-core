@@ -10,12 +10,8 @@ class Netpbm < Formula
   head "https://svn.code.sf.net/p/netpbm/code/trunk"
 
   bottle do
-    manifest_sha256 "a53c420b386d96e933ef9eb84fb87c293edda7107141fe9ef46f777f619c7e3f"
-    sha256 arm64_golden_gate: "dd17c9e3bc6b2e22e2cd3afd1a07478c8970c326b160820bb6f2d0b54ffc73e2"
-    sha256 arm64_tahoe:       "a876703e55cf4b70101a02bd5bdffd52ae6bebf96c0337717b315174e2eccd31"
-    sha256 arm64_sequoia:     "ec36f4929b3e3374ccaf9b08fafaf6dcc98d7b1a04f2545c2715103fee4ffb60"
-    sha256 arm64_linux:       "a0a7d963e0e781dcc77c8fae0d0a39f50fdb1b960379647d0c9f4dd9d9da2a7b"
-    sha256 x86_64_linux:      "53e82732fe375e030bcaa36f4663f826e40b4a59dc46566654fe7c2dc3e4148a"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 sequoia: "103046440d5ecda6de725d65ab3da8dd9cea2423252a8591d1ff5e3780dbd884"
   end
 
   depends_on "pkgconf" => :build

@@ -36,12 +36,8 @@ class Manticoresearch < Formula
   end
 
   bottle do
-    manifest_sha256 "a89d58f35704d137f7ec8f6d92acac8037fd3915c010a8d0f221c6ed24dd8317"
-    sha256 arm64_golden_gate: "caee5fd817ae2d46542a4e0e17faba7c29e9a0684478cda294d6b7d91f93deba"
-    sha256 arm64_tahoe:       "8e612d2f47966f5dc790c7a97468a9abab4c87cb5be48de4c68e6a0a9ff1e2e7"
-    sha256 arm64_sequoia:     "072f3c7a5d2708c167fe0637312b3f387b9d762e8955eacf79316560c02d27b8"
-    sha256 arm64_linux:       "b64acd9f75e4a1f511089fcbfa42418f0435a2f11ce64377a4ee3a2f783f2ab8"
-    sha256 x86_64_linux:      "55c143e0b33d611d2f06a00b592f37ac40357efebbca893bd656d3ed21efea4d"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 sequoia: "a49311648932f41dd4fccdb896acc6ad31b271a73dcc35b9d85ae1412f1c70cd"
   end
 
   depends_on "cmake" => :build
