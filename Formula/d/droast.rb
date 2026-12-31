@@ -1,17 +1,17 @@
 class Droast < Formula
   desc "Opinionated Dockerfile linter"
-  homepage "https://ewry.net/droast-dockerfile-linter/"
-  url "https://github.com/immanuwell/dockerfile-roast/archive/refs/tags/1.10.0.tar.gz"
-  sha256 "78e6128f029542e5609796d1539f1a451f9ccf39fb8a5023ccc0990f91407d79"
+  homepage "https://github.com/immanuwell/dockerfile-roast"
+  url "https://github.com/immanuwell/dockerfile-roast/archive/refs/tags/1.12.0.tar.gz"
+  sha256 "7af2e2d8c926201f10a45eddc7bab55639e8ecfc7586be0b9eacffb9f93fc8cf"
   license "MIT"
 
   bottle do
-    manifest_sha256 "b1c2b0ed9aa9b1141ad09ba505b255cfc8b4d293bc249489abed5db4e9e0bd8d"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "966ea41d503db1aba1b42ac45e88d85e204b8156500fbae163236e6e75b715bc"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "1c7c3abeebd7f0f2a52af89929f3538605523e5645cb3fc9918ca4b1323bd746"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "aba667c0ea38bf19acc98f0e72ef3221b214379ef4d126deb9a46d55833c45d4"
-    sha256 cellar: :any,                 arm64_linux:       "964d64cf5490cba6b7f9ff5b1e5706fb3bbd153fb0789844bb183961a38e5e72"
-    sha256 cellar: :any,                 x86_64_linux:      "11b5af87c241a5c571fbd3b383664dc9b2b60ffd8a6063c1447aad08df1752ba"
+    manifest_sha256 "f473b916d540c92220453f49928e0d7c03f8e0c185cb3e3976f7eaf5c7584f95"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "2a3fac66194cc406bfac059f3ff8313de7647ef97188becb92a9cebd3cdd2f73"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "0f272e06cebed3f3c9eeadff22e54f6fd7148f301504868350e7af7efd28e7b4"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "4edc7ec0911c300fa2f056ae46c39fbd67c127f93204dff1965ef0effd1c5a05"
+    sha256 cellar: :any,                 arm64_linux:       "9d47d987bd92b2a958d4e9c9d02bae7cb890918d73d5182d12477b4cfc7cb1a3"
+    sha256 cellar: :any,                 x86_64_linux:      "dd5068bbb3132a4981716c98177f667f9285ac2347c8a8d7bc164d207b797551"
   end
 
   depends_on "rust" => :build

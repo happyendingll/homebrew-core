@@ -1,13 +1,17 @@
 class Nco < Formula
   desc "Command-line operators for netCDF and HDF files"
   homepage "https://nco.sourceforge.net/"
-  url "https://github.com/nco/nco/archive/refs/tags/5.4.2.tar.gz"
-  sha256 "082a483ec08a8afe91a645cc2fcabae01c2070ae0cec9218c4ad43760dae4e5c"
+  url "https://github.com/nco/nco/archive/refs/tags/5.4.3.tar.gz"
+  sha256 "0b10cd8aca283765b657442020304fd356002b1170139895ceb672b58a976448"
   license "BSD-3-Clause"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-5"
-    sha256 cellar: :any, sequoia: "bc85cd2fe68ccc55ff6e18739eb3b332b36f30581791f40a2220bea47bfef747"
+    manifest_sha256 "c88b7c55224a9a5958b456db17b461631be274818962e28855298f012053da79"
+    sha256 cellar: :any, arm64_golden_gate: "ee0b6d3028b957168ece3aa8417ca6d6b73877bef929bbc5667ee263f2a02b98"
+    sha256 cellar: :any, arm64_tahoe:       "b5a1568cdc432666ba1a566f70430f8cf02ef940514f3d83b959582968a56172"
+    sha256 cellar: :any, arm64_sequoia:     "97901d602ad5bc37ec552643ddbd48a2f089b419282e8a5ed8f9249a705774c1"
+    sha256 cellar: :any, arm64_linux:       "8f44d0d70af0baf63b5b076359a59e217bfb4554f63b6162d4b4d9a050f825b8"
+    sha256 cellar: :any, x86_64_linux:      "af14f92b86c83edb4c18d26fd37bdcf96339775babf233596463ed5d5e0c0d1c"
   end
 
   head do

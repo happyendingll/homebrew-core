@@ -1,18 +1,18 @@
 class Mbpoll < Formula
   desc "Command-line utility to communicate with ModBus slave (RTU or TCP)"
   homepage "https://epsilonrt.fr"
-  url "https://github.com/epsilonrt/mbpoll/archive/refs/tags/v1.5.6.tar.gz"
-  sha256 "ee2565a7036eff3f18bf69a5494548e6f1c98aff5811965487c6985009e8f61d"
+  url "https://github.com/epsilonrt/mbpoll/archive/refs/tags/v1.5.9.tar.gz"
+  sha256 "728893fcad85654a546e47abecfc9fff5c4a52802e1ce34e214396c652b33da5"
   license "GPL-3.0-only"
   head "https://github.com/epsilonrt/mbpoll.git", branch: "master"
 
   bottle do
-    manifest_sha256 "f0a0032b99ba2873c6c3d3d622a66c3b0a6235575dece549f4974bdfb55926a0"
-    sha256 cellar: :any, arm64_golden_gate: "cceb7e5e50061565ff1cd2815959fcc3adcc7a424cd489ced9bbdd64270cd1cb"
-    sha256 cellar: :any, arm64_tahoe:       "a4fd859e717503a75270bdf9fe6993dcaa30be1f3d98acf895b45f980d47421e"
-    sha256 cellar: :any, arm64_sequoia:     "97e0c8427ed0d21843dff7b29bd07c6e6bce508e9433ca922c60bcffc49a6271"
-    sha256 cellar: :any, arm64_linux:       "d252543b01f72123585ac21044876e0add1511635aba9b2d614fec53dd8e5381"
-    sha256 cellar: :any, x86_64_linux:      "e61766b90417b31ad3b9eac1d4d056294938e7d6dc4b286c55540d8247b70aaf"
+    manifest_sha256 "840f808dfc9ebcf9338f99c43e05898d02ebbaf8823689f345ac83497432f5a5"
+    sha256 cellar: :any, arm64_golden_gate: "b0d62088198628b00be2376ba9bf5dd64609f725aa39d9cb41405dd37c78cb3e"
+    sha256 cellar: :any, arm64_tahoe:       "d0ef659fd50bf4cb7cb2b1602257154f98536a40b3304146da8c56264382f433"
+    sha256 cellar: :any, arm64_sequoia:     "411f8b44577a5d3656e9d1c02fd0695d329806d2639214c33ff54a7a6a6bb762"
+    sha256 cellar: :any, arm64_linux:       "af5b2303881263cdf1231a95b8d48e2a7e80e7ae66ad4b7f973179f67d6dedec"
+    sha256 cellar: :any, x86_64_linux:      "f11bf61806dacd9c4b51710247842801736a835187f23921c249747eefb3c70a"
   end
 
   depends_on "cmake" => :build
@@ -28,9 +28,7 @@ class Mbpoll < Formula
   end
 
   test do
-    # NOTE: using "1.0-0" and not "1.5.2"
-    # upstream fix pr: https://github.com/epsilonrt/mbpoll/pull/58
-    assert_match "1.0-0", shell_output("#{bin}/mbpoll -V")
+    assert_match version.to_s, shell_output("#{bin}/mbpoll -V").tr("-", ".")
 
     assert_match "Connection failed", shell_output("#{bin}/mbpoll -1 -o 0.01 -q -m tcp invalid.host 2>&1", 1)
   end

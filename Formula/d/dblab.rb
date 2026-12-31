@@ -1,14 +1,18 @@
 class Dblab < Formula
   desc "Database client every command-line junkie deserves"
   homepage "https://dblab.app/"
-  url "https://github.com/danvergara/dblab/archive/refs/tags/v0.55.3.tar.gz"
-  sha256 "525bbfa80bf3a19584bb3850ba1cbd6ab13c89a3e893b3f760e04b9e5ee385ba"
+  url "https://github.com/danvergara/dblab/archive/refs/tags/v0.57.0.tar.gz"
+  sha256 "a934ec859c2015a8a984d73c074c604fe170bf446a5ea3f252e556caa0f8bda3"
   license "MIT"
   head "https://github.com/danvergara/dblab.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any_skip_relocation, sequoia: "42993a0551ea66485bf929aa81a87a1ac566cac39ff63912817048ecc76781c3"
+    manifest_sha256 "35a3fb85f6cc536fd36e1dd784a46e285a686bef699eb67828eac863f401c5ee"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "2134209fd30621866bcc25a3d2bb1a3b287d7f166c2c4568618074150dbb98bd"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "2134209fd30621866bcc25a3d2bb1a3b287d7f166c2c4568618074150dbb98bd"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "2134209fd30621866bcc25a3d2bb1a3b287d7f166c2c4568618074150dbb98bd"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "18c80a039c25f99743b6bd3ea9e8f185409516058502f6601f5bd5159900428a"
+    sha256 cellar: :any,                 x86_64_linux:      "b8ee99fb26a08c3fb88264bc992be30a21659c2ca78e769422f20e3ce213e0ca"
   end
 
   depends_on "go" => :build

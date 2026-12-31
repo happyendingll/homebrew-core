@@ -3,13 +3,17 @@ class Gersemi < Formula
 
   desc "Formatter to make your CMake code the real treasure"
   homepage "https://github.com/BlankSpruce/gersemi"
-  url "https://files.pythonhosted.org/packages/53/28/0197d74d3a353171bf3b0bb1bf445f89109180266e07b34d49d2c5711a89/gersemi-0.30.0.tar.gz"
-  sha256 "394524b29533061bb5e85ca568027a15565262c7b8512d6af7330d2d77f036c2"
+  url "https://files.pythonhosted.org/packages/53/a9/da700bc5f9c3fe01c7d10f259642295f79bf208f35fd66f068c30fe38abf/gersemi-0.30.2.tar.gz"
+  sha256 "37a58f677e2dbade11fb8a3bea9c78f30e930b28db03ff93702caed2ded3cb21"
   license "MPL-2.0"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
-    sha256 cellar: :any, sequoia: "9244e9eac1e827cb9051f3024fa3410f30234ffb08b7e55f434e6a13547ca4b0"
+    manifest_sha256 "efecb6fd94246889e20c61b80859075f3a8a469b6ff660704e2fa4ebec74bec8"
+    sha256 cellar: :any, arm64_golden_gate: "08555c18d41d7bfab0143ea6a76aa0b7865acd3ba7609503eed1ae46c85150e5"
+    sha256 cellar: :any, arm64_tahoe:       "565330815289116f839ffd67bb231edba3fdf552de18ff78b77095b770494694"
+    sha256 cellar: :any, arm64_sequoia:     "23dd673a5f73c27a5d070fa78852d7c64a826e651aa1811743c3c4b75658bde8"
+    sha256 cellar: :any, arm64_linux:       "dc4e8157314b2a5fda495c3c1e16332527a589391dacd6f2511a2a10774589a6"
+    sha256 cellar: :any, x86_64_linux:      "0149f2d33f8a56a46d937c1566979358baae5a05eaae36c72ffcc0fc32ebe8c6"
   end
 
   depends_on "rust" => :build
@@ -17,8 +21,8 @@ class Gersemi < Formula
   depends_on "python@3.15"
 
   resource "pyyaml" do
-    url "https://files.pythonhosted.org/packages/76/b8/c0b780928e2fb1c87e9e375818c6f121da2398b071012d1747be300b83f4/pyyaml-6.0.4.tar.gz"
-    sha256 "e24bf71af8a432d7808fabff134d38dfe16d3cbb41f2873bb4b1e42422de0a1a"
+    url "https://files.pythonhosted.org/packages/e8/84/61687654a726c5a28b92f74c70745ee9bf769167e0222135399fe183abbe/pyyaml-6.0.5.tar.gz"
+    sha256 "0a4ff1cc504d5eb9d6b29df2b701379809d9a98a6d30c09a0ae135feb9b3b5f4"
   end
 
   allow_network_access! :build

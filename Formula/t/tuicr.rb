@@ -4,16 +4,29 @@ class Tuicr < Formula
   url "https://github.com/agavra/tuicr/archive/refs/tags/v0.31.0.tar.gz"
   sha256 "5f0e9873d950d749ef6e5ac01a64736f81642d1fbd36a2c4d40941885a5621e0"
   license "MIT"
+  revision 1
   head "https://github.com/agavra/tuicr.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any, sequoia: "3f7b54268d6ace20a3d3bc3ff11107c7227e7e38571bb8f4afb819b1a2c201f0"
+    manifest_sha256 "8c403afe80655919f2deb3403db1a80cf49d8f76979ef38194eab2022510b875"
+    sha256 cellar: :any, arm64_golden_gate: "90f61e0cb9702aa54d74b100dde15966a650b941e04f908ff436890df337aa9c"
+    sha256 cellar: :any, arm64_tahoe:       "59aafd4164bcb85ff3eef17c3e5a16e6748be84658f1a2e39141efdc66355cd5"
+    sha256 cellar: :any, arm64_sequoia:     "1ffd7c2339177aece1b55d65dee583486e3827c98c1eb1ee0adb5e78fe1be9fd"
+    sha256 cellar: :any, arm64_linux:       "c7ff4cfcbae20d59f6ad6ac5d8cd62296fb8525d6591f1dadef2e76b4417ca74"
+    sha256 cellar: :any, x86_64_linux:      "1a38e211f4ea9d65598a1d2042e5a5dcdb468bbb9120d55af3cc718f1331b01f"
   end
 
   depends_on "pkgconf" => :build
   depends_on "rust" => :build
   depends_on "libgit2"
+
+  # Support libgit2 2.0
+  patch do
+    url "https://github.com/agavra/tuicr/commit/80dab2f9c296bd56db2ce38a537f31f9662adda8.patch?full_index=1"
+    sha256 "77c0dbc8fe8fb78a15ceb6ef475d55811cf48d7a44ef25fc55c80514527c3830"
+    type :unofficial
+    resolves "https://github.com/agavra/tuicr/pull/1121"
+  end
 
   deny_network_access!
 

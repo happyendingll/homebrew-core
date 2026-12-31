@@ -1,13 +1,17 @@
 class Lmod < Formula
   desc "Lua-based environment modules system to modify PATH variable"
   homepage "https://lmod.readthedocs.io"
-  url "https://github.com/TACC/Lmod/archive/refs/tags/9.5.1.tar.gz"
-  sha256 "cbbadec6ac27c2de37550297c7532027f22f6ebcf4692766b8a26239ecaa5a72"
+  url "https://github.com/TACC/Lmod/archive/refs/tags/9.5.3.tar.gz"
+  sha256 "ec0479e5e3d04934443b5e1b1b143825ed73f9c647e619e89ec279ffbd4db2de"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any, sequoia: "2c2bb1d11ea04698af29d5635712663db8c02be1856c5717d33c9bd08e8a87c2"
+    manifest_sha256 "4dfacdaebc5d65930fc9ca220eb28115099b91beb4113dbd834e21d0d5c7b33f"
+    sha256 cellar: :any, arm64_golden_gate: "a0cda5a4042c056466a108d31eb05b141e87aebad568b32eca10d0d3b8181900"
+    sha256 cellar: :any, arm64_tahoe:       "6264c4a218091c1684c3aa6ab3872c2fc3c8071b5f9576fa5721d184aeddd70b"
+    sha256 cellar: :any, arm64_sequoia:     "f4b4ec5fa3295c6c9fbb05bba82442209eb3a5c280e918439243c40ce00938e3"
+    sha256 cellar: :any, arm64_linux:       "993d943db736c57be89b8b76cf0e6e20a167b66a2687fe92cbb6254fa6f146f2"
+    sha256 cellar: :any, x86_64_linux:      "b9cf9bd16768c3a480a44b1b09cd87438bbafe61e07de7c5b26f0448b00f07ea"
   end
 
   depends_on "luarocks" => :build

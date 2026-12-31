@@ -4,10 +4,15 @@ class Bashly < Formula
   url "https://github.com/bashly-framework/bashly/archive/refs/tags/v2.0.0.tar.gz"
   sha256 "952d4c49e7c55c967a05701075b44d31edbafda23098aabc93d235f3aae92110"
   license "MIT"
+  revision 1
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-2"
-    sha256 cellar: :any, sequoia: "133a4186ebbc1de35df2dee338665cc4983100568782f5cb87fe01fa6e148ce5"
+    manifest_sha256 "33e9272421d56b0b2767bc10a3de264319d6ebc83900b3be9587486f94575c2a"
+    sha256 cellar: :any, arm64_golden_gate: "4c03237611ae0e28f0821606c2a12d714b94e88ebca6f17cfaf401668c185a0b"
+    sha256 cellar: :any, arm64_tahoe:       "3f0dc3313fae5618515b1a1beee312db3770cb988d726821af3d9b98d0d75932"
+    sha256 cellar: :any, arm64_sequoia:     "42b7a8a3823ba28001d5e7ede97425c6bd89a75a8079b2ffd72f41ceaed2ef89"
+    sha256 cellar: :any, arm64_linux:       "28d7cd20c706232971b1ef072fe4a7c4acf8b989ea9277a003c37cc9d139cad2"
+    sha256 cellar: :any, x86_64_linux:      "688fad40b4a876377d2a501e38fa1d5e0650888d50f7d315beae0bed28f8ce44"
   end
 
   depends_on "ruby"

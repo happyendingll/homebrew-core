@@ -4,7 +4,7 @@ class Aqbanking < Formula
   url "https://www.aquamaniac.de/rdm/attachments/download/654/aqbanking-6.9.2.tar.gz"
   sha256 "244b5f7a139f829928f5cdc3f5f7488517b3e8aa63625a92741c3efc1892bb3f"
   license "GPL-2.0-or-later"
-  revision 3
+  revision 4
 
   livecheck do
     url "https://www.aquamaniac.de/rdm/projects/aqbanking/files"
@@ -14,8 +14,12 @@ class Aqbanking < Formula
   no_autobump! because: :incompatible_version_format
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-4"
-    sha256 sequoia: "adb4b7671bebd7290005e8ff3796023f48b65cb88e4c1eb2b8ca4a67ddaa3e35"
+    manifest_sha256 "e0df21abf84a9831dbfc56a4ee5cc06c728b091226cbe808a9c50b66c38ed72f"
+    sha256 arm64_golden_gate: "06cfbde378a5ee4352c069c06c527e71c201f4767a78e3bc21eda9b7d9ae118f"
+    sha256 arm64_tahoe:       "777f8209b00abbdb77d66f5f56ad68bac8ec5b5acdc4656e6edc2a75d157bc1c"
+    sha256 arm64_sequoia:     "be4c757e2474aa88fd185c62e016e7e841c082cff56c2261833e7266a3c551ed"
+    sha256 arm64_linux:       "95d69436c7ca3d05fe63a752da44a36d18aabfe86c51f0c3f11f2136627dbf49"
+    sha256 x86_64_linux:      "07790c431996493c05b6a41cd850d1ae5ad76bd2c983f52eaf3c92964573f0de"
   end
 
   depends_on "gmp"

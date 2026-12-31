@@ -6,15 +6,21 @@ class Licensee < Formula
       tag:      "v10.1.0",
       revision: "fb924e7b69b81488092ddbc183afa5ebe45abf1a"
   license "MIT"
+  revision 1
   head "https://github.com/licensee/licensee.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
-    sha256 cellar: :any, sequoia: "6bdf1891c90673613167255ff4158928da2a9c845039c5a6234f14f3e8d3e6c1"
+    rebuild 1
+    manifest_sha256 "66def1d5ce8fc720803a74d0ff9d421d32a3415e49ebee60e9edb75f373c3da8"
+    sha256 cellar: :any, arm64_golden_gate: "08036253200ab02fdf14bfa23d672dc577bde0408dd28ba1c9ad999d47d75ce2"
+    sha256 cellar: :any, arm64_tahoe:       "8e7d023a57847a6b948dd9adecd68b724bd6717f1a215b5290a92a14c628a1a4"
+    sha256 cellar: :any, arm64_sequoia:     "4271d197cf8be6ff71a1ab3f174b5a278f3e00d45647efd5231c8cb00990b316"
+    sha256 cellar: :any, arm64_linux:       "af4f3517be7ebd4743592b8912f3c3d41022514ba38885859717333f1b6c239e"
+    sha256 cellar: :any, x86_64_linux:      "c62699d2259ef1694ceedc1a1c78c2e0db6655fce54b96bb112be01a3cc09d7d"
   end
 
   depends_on "pkgconf" => :build
-  depends_on "libgit2"
+  depends_on "libgit2@1.9" # TODO: migrate to `libgit2`, https://github.com/libgit2/rugged/issues/1019
   depends_on "ruby"
 
   uses_from_macos "libxml2"

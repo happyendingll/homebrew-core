@@ -1,8 +1,8 @@
 class AnycableGo < Formula
   desc "WebSocket server with action cable protocol"
   homepage "https://anycable.io"
-  url "https://github.com/anycable/anycable/archive/refs/tags/v1.6.23.tar.gz"
-  sha256 "35de0b0f73398c62466bcfd9d13d0c1c931d77eb7fae3ac8559f7c80d17a2d21"
+  url "https://github.com/anycable/anycable/archive/refs/tags/v1.6.24.tar.gz"
+  sha256 "8be04a1363b7db51b348956e5ec2d895ccdd9e68474a575c64bcf8e95d7f378d"
   license "MIT"
   head "https://github.com/anycable/anycable.git", branch: "main"
 
@@ -12,8 +12,12 @@ class AnycableGo < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any_skip_relocation, sequoia: "388f1220a08874498b9dae0b52de21d0a221118452d849fa38c11733eed3e1c0"
+    manifest_sha256 "888d50277abf6cd4cf0f3f442b2904cf945545a93eb011d055b7d2fbe66f9619"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "e93cefc57c9c1dc91a7953e4ca1b0c0716333fafabd4607b0e20e804135d64f1"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "e93cefc57c9c1dc91a7953e4ca1b0c0716333fafabd4607b0e20e804135d64f1"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "e93cefc57c9c1dc91a7953e4ca1b0c0716333fafabd4607b0e20e804135d64f1"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "cb3bee9261342956c66cd677ee9f91e94e7d2a44aa3d353376e3a746940ce403"
+    sha256 cellar: :any,                 x86_64_linux:      "386a3cc76e3c9a7cefa396127c52ad9a623321a20b029790de69b98ce19ec195"
   end
 
   depends_on "go" => :build

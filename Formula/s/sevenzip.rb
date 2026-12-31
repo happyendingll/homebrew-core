@@ -1,16 +1,19 @@
 class Sevenzip < Formula
   desc "7-Zip is a file archiver with a high compression ratio"
   homepage "https://7-zip.org"
-  url "https://github.com/ip7z/7zip/archive/refs/tags/26.06.tar.gz"
-  sha256 "63bbf0ede83e4286ec8a2905ed732a12acc36dd4771984d870b054240ce761fa"
+  url "https://github.com/ip7z/7zip/archive/refs/tags/26.07.tar.gz"
+  sha256 "6e0abc1da308f547ffeb832d349de41b37c4f853e516d6fb19e7d6b5d368fa25"
   license all_of: ["LGPL-2.1-or-later", "BSD-3-Clause", "BSD-2-Clause", :public_domain]
-  revision 1
   compatibility_version 2
   head "https://github.com/ip7z/7zip.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any, sequoia: "fccb9212e292d18a74cff2ac2c0cfb1563010faa301e10dd67c2abbbd5564425"
+    manifest_sha256 "10308f6f25336ef755e3952c7cc3767873b9b5666995d04bae16d3cc081b8cc4"
+    sha256 cellar: :any, arm64_golden_gate: "708b75bf7f2c877ad731e6e0a2400a7cbe116d2f6021b29174b1f8820c1fa7ed"
+    sha256 cellar: :any, arm64_tahoe:       "e7759001740afe1189ab03e5d9aea6ac639dd88307bf196f8c0aa35faa07dc20"
+    sha256 cellar: :any, arm64_sequoia:     "3a2a15637dae1f174a5c843e573dc2205b376937e89d112d5475c39aa16f6d0c"
+    sha256 cellar: :any, arm64_linux:       "df94496b1f88b70c2bbbf2c5a760277e372f5bda9a4630c6d4b37e32b7c33512"
+    sha256 cellar: :any, x86_64_linux:      "caf6fa546aa9f654151dbed690bbeab1b79ea5bdfaa1f8ad5b9dc2d7237bcbca"
   end
 
   # TODO: remove after p7zip is replaced by sevenzip

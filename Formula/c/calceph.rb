@@ -1,8 +1,8 @@
 class Calceph < Formula
   desc "C library to access the binary planetary ephemeris files"
   homepage "https://calceph.imcce.fr"
-  url "https://www.imcce.fr/content/medias/recherche/equipes/asd/calceph/calceph-5.0.1.tar.gz"
-  sha256 "923d5db2fca10636b64e5529552edf1de8bd3da1da3cc7ac963ae6c3895a31ae"
+  url "https://www.imcce.fr/content/medias/recherche/equipes/asd/calceph/calceph-5.0.2.tar.gz"
+  sha256 "0a47d5789176841124592f6b61b52eed01cb5eb156c9e1ffe4f5b498278654a0"
   license "GPL-2.0-or-later"
 
   livecheck do
@@ -11,8 +11,12 @@ class Calceph < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-2"
-    sha256 cellar: :any, sequoia: "6a82ba275a947514f7c5dc42657313fbdec960ce7e31c90ea2085bcfdd5d063e"
+    manifest_sha256 "6efff68151f4b5f05c730f359026c62ab181c2f8c0c8b916a3f3c9b46ea9fd18"
+    sha256 cellar: :any, arm64_golden_gate: "db14b451c326ef77a3efc4aff552ac8d549f19e8132c57e8bfeff6ea3e38da6d"
+    sha256 cellar: :any, arm64_tahoe:       "6f772186a9a0a091aed456dea139c933075ff74134877f72590fa8a6fdb51dfa"
+    sha256 cellar: :any, arm64_sequoia:     "09ff19edd996e9d7552d79bc0fa85443e9cb8e1f047238bba3bd84fe076a8088"
+    sha256 cellar: :any, arm64_linux:       "86798e6eef15024def2628f59dc51ce1ad39b34185a50c74fec3ca3480773113"
+    sha256 cellar: :any, x86_64_linux:      "1a079ff0c9511fdd20a9a7f1a95173c4a3dc2504a3b27ec7b8d925e86a2d3468"
   end
 
   depends_on "cmake" => :build

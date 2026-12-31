@@ -2,6 +2,7 @@ class Rust < Formula
   desc "Safe, concurrent, practical language"
   homepage "https://www.rust-lang.org/"
   license any_of: ["Apache-2.0", "MIT"]
+  revision 1
   compatibility_version 1
   head "https://github.com/rust-lang/rust.git", branch: "main"
 
@@ -84,11 +85,15 @@ class Rust < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
-    sha256 cellar: :any, sequoia: "0e937b1125d4b299535b6ede6d2644084c28c0865f0727053e8a7a25408eae5f"
+    manifest_sha256 "81de348a8cbe21a73044eabad52efa7eede007949d6bfa67d7c8583cd1f21a05"
+    sha256 cellar: :any, arm64_golden_gate: "5997f8919df23dfc35031e4fdef9a370aa4c4e840ef27626da446f3c93e72761"
+    sha256 cellar: :any, arm64_tahoe:       "8e98b48a26224c0e455ce3e224e5ddb8b05623833d59da13d1a91dcff153f55a"
+    sha256 cellar: :any, arm64_sequoia:     "856765eee357f7f2ba8f7926702a6bb3f3f008ea6fd7500684a2e53711abe628"
+    sha256 cellar: :any, arm64_linux:       "58b1954f469268fe8f0ae816fd6cfbec6368877cbc80bff7e5bc459ed803404f"
+    sha256 cellar: :any, x86_64_linux:      "c5893721adef6a4bc77d78915dc5805990030f0ea48162cd3c0bec677690eb60"
   end
 
-  depends_on "libgit2"
+  depends_on "libgit2@1.9" # TODO: migrate to `libgit2`, https://github.com/rust-lang/rust/issues/167894
   depends_on "libssh2"
   depends_on "llvm"
   depends_on "openssl@4"
@@ -271,8 +276,8 @@ class Rust < Formula
     # We only check the tools' linkage here. No need to check rustc.
     expected_linkage = {
       bin/"cargo" => [
-        formula_opt_lib("libgit2")/shared_library("libgit2"),
         formula_opt_lib("libssh2")/shared_library("libssh2"),
+        dep("libgit2").opt_lib/shared_library("libgit2"),
         dep("openssl").opt_lib/shared_library("libssl"),
       ],
     }

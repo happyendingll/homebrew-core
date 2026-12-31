@@ -4,11 +4,16 @@ class Weechat < Formula
   url "https://weechat.org/files/src/weechat-4.10.6.tar.xz"
   sha256 "914263792e669252e0c0be0f4d671a182934efc2be4ab71576e5ad753cbc4a09"
   license "GPL-3.0-or-later"
+  revision 1
   head "https://github.com/weechat/weechat.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
-    sha256 sequoia: "f3d60cd4aab74e7bc6eb9277679f147aae2fa2ba5adeb8469c4910f48a82207f"
+    manifest_sha256 "13df3c15d985739874aeea6dfa029f1f23440a20be2c4d92dba050e3007547a5"
+    sha256 arm64_golden_gate: "135375e61742daf43bbeb5e086af4baf1f091dd49624483cb0eb8ba5ef357ca1"
+    sha256 arm64_tahoe:       "2c793ff76d3c5f53cc36b2700ab4bfb43bd4a7e69e6a9bffef649bccaba07233"
+    sha256 arm64_sequoia:     "703395df2b50efa823633a7e671ecf0d89318b04e7e897b86a6668e73cebb081"
+    sha256 arm64_linux:       "ff01f9edf5c8c725c57b0a2f9edfdd0e103f199d21155838f9e3a7c62e9d55e5"
+    sha256 x86_64_linux:      "4c2848a9688a7e3eaf92a34b37f305a985f8d0df46f957336b55dfa32bc1974f"
   end
 
   depends_on "asciidoctor" => :build

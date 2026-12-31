@@ -4,17 +4,21 @@ class Mailcatcher < Formula
   url "https://github.com/sj26/mailcatcher/archive/refs/tags/v0.11.0.tar.gz"
   sha256 "d8b704a7699bca68ac89f99ca40234120099683d58eb0646d1ab16bf06c7c593"
   license "MIT"
-  revision 1
+  revision 2
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-2"
-    sha256 cellar: :any, sequoia: "c48aa1ba99cb2c645836cc839634fa4054970a09560c08cc74d11e0026262749"
+    manifest_sha256 "a4579f87cda41446d0e09791cc5d0392525d77d75ef069b120b7531b69348468"
+    sha256 cellar: :any, arm64_golden_gate: "d8497bdfa294edf98b84b97420c876899c06148addd610561914856fb04beb57"
+    sha256 cellar: :any, arm64_tahoe:       "10ce2a3af5eb13b69f31b248287960fd194ac35d2933f4eabf83b3f84d869690"
+    sha256 cellar: :any, arm64_sequoia:     "851329c07bc54b6742a7f4ea366fc93924f776f4de4791df8e8655dce7274f20"
+    sha256 cellar: :any, arm64_linux:       "8d5db865bb6250abb750c61db9a2bd95077cc803cc7ae240a88643d8f470de8d"
+    sha256 cellar: :any, x86_64_linux:      "2ad35deacb88e42324ae4f20609b3015515594824788862cb38256c2c3e58f51"
   end
 
   depends_on "pkgconf" => :build
   depends_on "libyaml"
   depends_on "openssl@4"
-  depends_on "ruby"
+  depends_on "ruby@4.0" # eventmachine does not build with Ruby 4.1
 
   uses_from_macos "libedit"
   uses_from_macos "libffi"

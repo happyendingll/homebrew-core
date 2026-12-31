@@ -1,33 +1,17 @@
 class Envv < Formula
   desc "Shell-independent handling of environment variables"
   homepage "https://github.com/jakewendt/envv"
-  url "https://github.com/jakewendt/envv/archive/refs/tags/v1.7.tar.gz"
-  sha256 "1db05b46904e0cc4d777edf3ea14665f6157ade0567359e28663b5b00f6fa59a"
+  url "https://github.com/jakewendt/envv/archive/refs/tags/v1.9.tar.gz"
+  sha256 "45c975b7f1a41cb2052046cb96aef9c8982026b647830348c3740134a1d87e6a"
   license "MIT"
 
   bottle do
-    manifest_sha256 "3fb9443d4ecc539eb1cf44e0434c5d1c4ea61129f9468a210f6973c4005aa77a"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "89915f13ddec864dc1dd35493dd36fa40cfcab83eeff3c9d32c892b12da25440"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "bdca25cfb60091dd430d3c09400d5d1498f03cb5a761c60750371643a2bb5ef2"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "2110b9d05836da02e31062ad025810c86e863d23c8a585dcb227da34c20e3376"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma:      "58710a70856d6c30fbb8615800486e82d73abd17eb31e557ecd4b9aa41bfda7d"
-    sha256 cellar: :any_skip_relocation, arm64_ventura:     "e2d47b445c7d02827f54b9cfd3341e2646d10f0156a9dcf27d7745988b1e4497"
-    sha256 cellar: :any_skip_relocation, arm64_monterey:    "023e55714270ba7a388b290d867a4fd334a962b33f4bd9d0ed8de513ad7c034b"
-    sha256 cellar: :any_skip_relocation, arm64_big_sur:     "21e6f6e3c94dd0f14178ba1d5a53317bf1a6bf269762b5b79d9f93eff1ae3f00"
-    sha256 cellar: :any_skip_relocation, sonoma:            "35236b4deea1db94e696c3c4457ea500a027b315df28092d6a4269c9cfdb8065"
-    sha256 cellar: :any_skip_relocation, ventura:           "ab99488e9001da3147d116a80bc6f7235b60f6ca348587e573b92d20f88149aa"
-    sha256 cellar: :any_skip_relocation, monterey:          "f58b94b534868176986117c6f3f2eb470388cc439c98308de6b2e99db8990c0a"
-    sha256 cellar: :any_skip_relocation, big_sur:           "39f8b46cce79836ebbc2281f1836a30eb2440e5af70bdc251469c0cca36f7828"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "1a4f95cc571b62d3b42a9e96261ad3c1a79a0c22c9b2f09e1773f59748ca3e86"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "9cb0c8481042567e17ff04b7d5dd3cc46fccbc0e321203770791588fc51d11b7"
-  end
-
-  # Fix missing header includes
-  patch do
-    url "https://github.com/jakewendt/envv/commit/0445a7e4ada9067b3817d1b03edfb91ba59a8962.patch?full_index=1"
-    sha256 "7c778b4ab19f53feefaef65003249e9dbd09ac80fb4a7c0828bb357422eb8683"
-    type :backport
-    resolves "https://github.com/jakewendt/envv/pull/4"
+    manifest_sha256 "2e33967875cc5e1229fed4ca60ccd712d3963b2d616f7e13d37112ca2461e708"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "afc0115ed4754e553bd30c2821ec3189d46c528c64d46abeef2ee0d5c9e0098b"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "ca938a7b4bdd2c078622efa8e6f82c03dc316e474d5147b0e0016c768b9d7158"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "55e0a12746e3917eb4ac837adf9d2a117e3ead0b6bce6ef08e1c632390e0cc4a"
+    sha256 cellar: :any,                 arm64_linux:       "e03259cfce87a6beca35974941b50cb6178a7868c4696df19ce55d71188cddad"
+    sha256 cellar: :any,                 x86_64_linux:      "1cbab83e446924986fbca059afc2f6c634db75d15ccdab4d6c365e5b296ae7bd"
   end
 
   deny_network_access!

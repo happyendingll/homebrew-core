@@ -4,10 +4,15 @@ class Krane < Formula
   url "https://rubygems.org/downloads/krane-3.9.2.gem"
   sha256 "64da5d6b80b25e401e1b9a9c4966f2045002948ca56b567df3b2ceb7a237d4d1"
   license "MIT"
+  revision 1
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
-    sha256 cellar: :any, sequoia: "fa320c314b39f45b41d4b7cf34c6a4090e635222062ae97e78b578f9ed7bac88"
+    manifest_sha256 "ac5f6ca492d488901736b2d377f127d9d90331f6f981ee27280daa6e8a62930c"
+    sha256 cellar: :any, arm64_golden_gate: "6e072d5c936d354622ae7eea2ffe1760746fc7c90e40489a6a8c91c295d6bbef"
+    sha256 cellar: :any, arm64_tahoe:       "97e667b992b738877e7cc821ff21f928e06329e04a3b41d444362f914e50ed70"
+    sha256 cellar: :any, arm64_sequoia:     "313205403a022530a6da0d019ee56ac3c13061183a125febb2b2fcf24f74fb73"
+    sha256 cellar: :any, arm64_linux:       "68d448ba670629a51033d705c03232d87057cf6164a24f34fceaa057a1d09502"
+    sha256 cellar: :any, x86_64_linux:      "ca47de0d572537690e8bd12aee2ed437a800172e542bdf4818aac0e0924e1068"
   end
 
   depends_on "ejson"

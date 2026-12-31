@@ -2,13 +2,11 @@ class Ruby < Formula
   desc "Powerful, clean, object-oriented scripting language"
   homepage "https://www.ruby-lang.org/"
   license "Ruby"
-  revision 1
-  compatibility_version 1
+  compatibility_version 2
 
   stable do
-    # TODO: enable default_user_install when updating to Ruby 4.1
-    url "https://cache.ruby-lang.org/pub/ruby/4.0/ruby-4.0.10.tar.gz"
-    sha256 "b53eef3371fa5d3e3b74340edcd015f06d5d8853968d4e539a5264fce41ed9f1"
+    url "https://cache.ruby-lang.org/pub/ruby/4.1/ruby-4.1.0.tar.gz"
+    sha256 "26d71377347b7d8c608b562684ebdcd052737586da1b0891c4766ec65a6be2d3"
 
     # Should be updated only when Ruby is updated (if an update is available).
     # The exception is Rubygem security fixes, which mandate updating this
@@ -30,8 +28,13 @@ class Ruby < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
-    sha256 sequoia: "0e6bd01f7e0b8bcf3d5df09c75793d76c4a5a30251083dc00c3df21303fd0292"
+    rebuild 1
+    manifest_sha256 "c640abf7a2878f2106898eb49d3335c797c416e81a4ddd7ce00f9ed706623444"
+    sha256 arm64_golden_gate: "3800b0d59143225aa48916078777ce72b5ac3c35be28c7ca330db3854073b89e"
+    sha256 arm64_tahoe:       "b5f4c81c85d4abdf0e889f3a3cf6b631342744f52e457530cbac222c06d59e3a"
+    sha256 arm64_sequoia:     "e25884ac0dbdeb3a4f3b52fe97e3f9f94c921c245ffaaf86d9ee0e1aff0b57ae"
+    sha256 arm64_linux:       "9e314d0bc2c18252090e251172d21120495dec824fabdc1e786d85b99d1f1220"
+    sha256 x86_64_linux:      "4c56524e7e6620fe16eb809a6749aaca430c0728d0e1265e31cb24fd8ed27a32"
   end
 
   head do
@@ -51,9 +54,6 @@ class Ruby < Formula
   on_linux do
     depends_on "zlib-ng-compat"
   end
-
-  # TODO: remove when enabling default_user_install
-  link_overwrite "bin/bundle", "bin/bundler"
 
   # Test installs gems from rubygems.org
   allow_network_access! :test
@@ -155,7 +155,7 @@ class Ruby < Formula
       end
     end
 
-    # Customize rubygems to look/install in the global gem directory
+    # Customize rubygems to look for shared gems in the global gem directory
     # instead of in the Cellar, making gems last across reinstalls
     config_file = lib/"ruby/#{api_version}/rubygems/defaults/operating_system.rb"
     config_file.write <<~RUBY
@@ -166,15 +166,12 @@ class Ruby < Formula
           alias :old_default_bindir :default_bindir
           alias :old_ruby :ruby
           alias :old_default_specifications_dir :default_specifications_dir
+          alias :old_default_user_install :default_user_install
         end
 
-        # TODO: enable this with Ruby 4.1
-        #
-        # def self.default_user_install
-        #   return true unless ENV.key?("GEM_HOME")
-        #
-        #   false
-        # end
+        def self.default_user_install
+          !ENV.key?("GEM_HOME")
+        end
 
         def self.default_dir
           path = [
@@ -238,12 +235,7 @@ class Ruby < Formula
     RUBY
   end
 
-  # Since Gem ships Bundle we want to provide that full/expected installation
-  # but to do so we need to handle the case where someone has previously
-  # installed bundle manually via `gem install`.
-  # TODO: remove the `remove` step when enabling default_user_install
   post_install_steps do
-    remove "{{HOMEBREW_PREFIX}}/lib/ruby/gems/{{version.major_minor}}.0/gems/bundler-*", recursive: true
     on_macos do
       if_path_exists "opt/ruby@{{version.major_minor}}/lib/libruby.{{version.major_minor}}.dylib",
                      base: :homebrew_prefix do
@@ -256,12 +248,13 @@ class Ruby < Formula
   end
 
   def caveats
-    # TODO: update path when enabling `Gem.default_user_install`
     <<~EOS
-      By default, binaries installed by gem will be placed into:
-        #{rubygems_bindir}
+      Binaries installed by `gem` are placed in your user gem directory.
+      To add it to your PATH, run:
+        export PATH="$(#{opt_bin}/ruby -e 'print Gem.user_dir')/bin:$PATH"
 
-      You may want to add this to your PATH.
+      Binaries installed by `bundle` are placed by default into:
+        #{rubygems_bindir}
     EOS
   end
 
@@ -270,6 +263,12 @@ class Ruby < Formula
     assert_equal "hello\n", hello_text
 
     assert_equal api_version, determine_api_version
+
+    ENV.delete("GEM_HOME")
+    user_bin = Pathname(shell_output("#{bin}/ruby -e 'print Gem.user_dir'"))/"bin"
+    system bin/"gem", "install", "rake", "--no-document"
+    (testpath/"Rakefile").write 'task(:default) { puts "hello" }'
+    assert_equal "hello\n", shell_output(user_bin/"rake")
 
     ENV["GEM_HOME"] = testpath
     system bin/"gem", "install", "json"

@@ -1,18 +1,22 @@
 class McpPublisher < Formula
   desc "Publisher CLI tool for the Official Model Context Protocol (MCP) Registry"
   homepage "https://github.com/modelcontextprotocol/registry"
-  url "https://github.com/modelcontextprotocol/registry/archive/refs/tags/v1.8.47.tar.gz"
-  sha256 "f505f3015a12d978a4ba3d4b9e9c703e0f8dbf701a52bee0d229e3aa29bccd21"
+  url "https://github.com/modelcontextprotocol/registry/archive/refs/tags/v1.8.59.tar.gz"
+  sha256 "bc7af2a555dc0c48ba8a23eeff028ac334ab6e1c616f6872417cd441464bc3ed"
   license "MIT"
   head "https://github.com/modelcontextprotocol/registry.git", branch: "main"
 
+  livecheck do
+    throttle days: 1
+  end
+
   bottle do
-    manifest_sha256 "548ae658e181dfd12a333136a96038590da6ee13c2d4702f467419e7cc60d53d"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a4787273b0a1e9a616a0cd3097f76dbce195f6809f6127a093c1bdc6c5e95ac0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "a4787273b0a1e9a616a0cd3097f76dbce195f6809f6127a093c1bdc6c5e95ac0"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "a4787273b0a1e9a616a0cd3097f76dbce195f6809f6127a093c1bdc6c5e95ac0"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "732b793aa12d947dacbc6f253d00746c744b33add24ee9c07cc169520701fb0a"
-    sha256 cellar: :any,                 x86_64_linux:      "20150bdc3ada006459c73648a124d990d97af8fa1a5f4516351ce3698dd7531e"
+    manifest_sha256 "4ab8271c0cab6df31cb9ba3452744ee1b99313739854596d46962d305e0e0747"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "cfdcb681a7d6251a670709b4753dd25d2e8339c2bf7dd84ca1ce32c3af173720"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "cfdcb681a7d6251a670709b4753dd25d2e8339c2bf7dd84ca1ce32c3af173720"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "cfdcb681a7d6251a670709b4753dd25d2e8339c2bf7dd84ca1ce32c3af173720"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "b824157d628ad1e2c9309b8692afff5f72f4eb2169b0136530ca8b207957c50e"
+    sha256 cellar: :any,                 x86_64_linux:      "bc2e77b173e4d2eda2e4509f100833b6b5cad86012015cd8933bbd38145473e1"
   end
 
   depends_on "go" => :build

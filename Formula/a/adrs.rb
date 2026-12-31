@@ -1,14 +1,18 @@
 class Adrs < Formula
   desc "Architectural Decision Record tool in Rust"
   homepage "https://joshrotenberg.com/adrs/"
-  url "https://github.com/joshrotenberg/adrs/archive/refs/tags/v0.15.0.tar.gz"
-  sha256 "b7ff69f896bc7673c902555003a8dce2b230e5dad2522ef195ab052b7dbaaa8f"
+  url "https://github.com/joshrotenberg/adrs/archive/refs/tags/v0.15.1.tar.gz"
+  sha256 "588de1ccec7eccc77f4a5ae0a2786eb3b02e899a3338aedcb34019c6ec7a3484"
   license any_of: ["MIT", "Apache-2.0"]
   head "https://github.com/joshrotenberg/adrs.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
-    sha256 cellar: :any_skip_relocation, sequoia: "e5082c740b35a0ec2dd5a5738890abf3da3916a44cfc57d5913eb6873ebb8fbc"
+    manifest_sha256 "1723d872753d7174b17315965ed3e49717f4b3de6191584c0a6c980f5839615b"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "3f63c5b15b9f080a5ffec57446e70437451774e1df285b3bc68457a26136e1ab"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "9036cc073e87dd6ffc0dd9dbad9fe2a4a2d13c80acb9067e1562d0ce71cc3be8"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "b1d3dd6c55accb99438974132dccf1785e8ad1c1513f40229ee5d79a5959aaf9"
+    sha256 cellar: :any,                 arm64_linux:       "50001c3b140b213d2361f2c386992eaccfbea34d670ff0a0857e177b2a7e52f5"
+    sha256 cellar: :any,                 x86_64_linux:      "0ec91df6ebb55a76b227482ea935299544bb1fa70c1f2b7fd47a73a4a5c14d93"
   end
 
   depends_on "rust" => :build

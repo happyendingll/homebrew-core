@@ -1,14 +1,18 @@
 class Enchant < Formula
   desc "Spellchecker wrapping library"
   homepage "https://rrthomas.github.io/enchant/"
-  url "https://github.com/rrthomas/enchant/releases/download/v2.8.22/enchant-2.8.22.tar.gz"
-  sha256 "f3e79415f72d9a164093fda774f38744549ce7ce8203e644e3034d858204b32d"
+  url "https://github.com/rrthomas/enchant/releases/download/v2.8.23/enchant-2.8.23.tar.gz"
+  sha256 "aa9a4947d0eba335424ac8ea8710c233dd72de0c4c8bceaec59de2a12389e7fc"
   license "LGPL-2.1-or-later"
   compatibility_version 1
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 sequoia: "35387965ee37a4f8bd4010ade5a95ba5c8c1e00d070acc793ffd3c0fb8ece3d3"
+    manifest_sha256 "c72f284fce27f905e38820f9fa7bd5784e446281fcad671c14c5fccf95d11242"
+    sha256 arm64_golden_gate: "d92daef7f9274ce0adee895a9c7720026fe1d518ce4a5969f873ad64e568f56a"
+    sha256 arm64_tahoe:       "d7291be0657b5d829b01faf372bde315d0bf53be148f605d3b991ee00cc5e9d6"
+    sha256 arm64_sequoia:     "50460134e00ee621bc6b204b21d6a93990d9490369ae792fc72b154a0984cb67"
+    sha256 arm64_linux:       "c24e0c0f32cd6d75672de2b4e37293977eb3396fe47ce1d1bde296314f615cdb"
+    sha256 x86_64_linux:      "46bbd293ae398a080ca477932c42baf09f026dfe969db855b037b59c81d22ebf"
   end
 
   depends_on "pkgconf" => :build

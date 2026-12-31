@@ -1,9 +1,9 @@
 class Mac < Formula
   desc "Monkey's Audio lossless codec"
   homepage "https://www.monkeysaudio.com"
-  url "https://monkeysaudio.com/files/MAC_1373_SDK.zip"
-  version "13.73"
-  sha256 "5d63001d69690e5f9459d319efe294ad53c8e3c51ab4352483d5e2cf3b500e65"
+  url "https://monkeysaudio.com/files/MAC_1374_SDK.zip"
+  version "13.74"
+  sha256 "f58a62e82105ce6488d95d9beb53e8f6dd89e51a94e573bb759641a175445ad1"
   license "BSD-3-Clause"
 
   livecheck do
@@ -14,8 +14,12 @@ class Mac < Formula
   no_autobump! because: :incompatible_version_format
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
-    sha256 cellar: :any, sequoia: "4d6362fa9f9c599156969dbda8b03231b7fe462ef7b3e70aaa0f85dc51a30aa9"
+    manifest_sha256 "3f16e2dd23392b3d4bd3bf98f1ba289eb4abbdc3141a7266432276b3fa4ebf2c"
+    sha256 cellar: :any, arm64_golden_gate: "ed91f38473441fe4dce337cd364f9f3fc61de991d62c8428c637a30594be09ff"
+    sha256 cellar: :any, arm64_tahoe:       "68f4d9b1e104563db9f46f3552be4390a2f18c9f088ee784c1fb332e118735f3"
+    sha256 cellar: :any, arm64_sequoia:     "65e9fc21c43225805508bd70b998ecd61dec0ceeaa58fd60ef57fb7069d9abea"
+    sha256 cellar: :any, arm64_linux:       "bbf870861af74dcca407750af7c3889817f095342becfcbaeb2cfc4984759a88"
+    sha256 cellar: :any, x86_64_linux:      "ac06c0499404fe6b9862578fa5347c5ace3eac37c2615adc008b96b4d8a0c2b5"
   end
 
   depends_on "cmake" => :build

@@ -1,10 +1,10 @@
 class Sbcl < Formula
   desc "Steel Bank Common Lisp system"
   homepage "https://www.sbcl.org/"
-  url "https://downloads.sourceforge.net/project/sbcl/sbcl/2.6.11/sbcl-2.6.11-source.tar.bz2"
-  sha256 "198009fd584aa45e4a580d3f73957d50f549c4e9d98f51b08709d407ebbe634f"
+  url "https://downloads.sourceforge.net/project/sbcl/sbcl/2.7.0/sbcl-2.7.0-source.tar.bz2"
+  sha256 "e53a19dae911fd4071368b68701766cda4891c013fcbc1cc6ae0e72bc75a0d88"
   license all_of: [:public_domain, "MIT", "Xerox", "BSD-3-Clause"]
-  compatibility_version 10
+  compatibility_version 11
   head "https://git.code.sf.net/p/sbcl/sbcl.git", branch: "master"
 
   livecheck do
@@ -12,8 +12,12 @@ class Sbcl < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any, sequoia: "c92f36067ddc60005e2c2e8bc6b7f51735dfc6b08cbc98c4d78912bbea4af42f"
+    manifest_sha256 "55193a077bb675f887c1669eccda2ae772e406eb5ccf1d75910fd9c66779ebc3"
+    sha256 cellar: :any, arm64_golden_gate: "6c184a3e20a5311d57bcbd3e8a0f297d2eef1cfc1b10c0a12bd37f3a1913c9c3"
+    sha256 cellar: :any, arm64_tahoe:       "71db9c275c9a604aa3278f44ae7606569bbed4e814dfb76528c9ac219e567e7e"
+    sha256 cellar: :any, arm64_sequoia:     "3d4fd7b26b397ca842d9a66f1995d1b48e8265e26dd8ac05f3a72c3666de7589"
+    sha256 cellar: :any, arm64_linux:       "ef47dec09b47559bdec7cf471d951a20151f2dced233f958945357ecb590c704"
+    sha256 cellar: :any, x86_64_linux:      "f0207cbd137bc2277b1d43b9400a3a4fe30aaf318dd4ba313fdc29372d6d72b3"
   end
 
   depends_on "ecl" => :build

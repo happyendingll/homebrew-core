@@ -58,12 +58,12 @@ class Qtbase < Formula
     depends_on "gdk-pixbuf"
     depends_on "gtk+3"
     depends_on "libdrm"
+    depends_on "libglvnd"
     depends_on "libice"
     depends_on "libsm"
     depends_on "libx11"
     depends_on "libxcb"
     depends_on "libxkbcommon"
-    depends_on "mesa"
     depends_on "pango"
     depends_on "systemd"
     depends_on "wayland"
@@ -73,9 +73,6 @@ class Qtbase < Formula
     depends_on "xcb-util-renderutil"
     depends_on "xcb-util-wm"
     depends_on "zlib-ng-compat"
-
-    # https://github.com/orgs/Homebrew/discussions/6468#discussioncomment-14687372
-    pour_bottle? only_if: :default_prefix
   end
 
   conflicts_with "qt@5", because: "both link conflicting binaries"

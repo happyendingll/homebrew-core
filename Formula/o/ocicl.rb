@@ -4,11 +4,15 @@ class Ocicl < Formula
   url "https://github.com/ocicl/ocicl/archive/refs/tags/v2.21.0.tar.gz"
   sha256 "4ed3f547768d412f7910e3ce2d1067f8fb426a4de65094ed748078b7e59375a5"
   license "MIT"
-  revision 1
+  revision 2
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "45523c10dd5d7c77142981ed7897e48af8afb61dbb8a9964d75499f1443d5f1b"
+    manifest_sha256 "e6c5a6324846e2d5a9219064f11d89dee0964e4a9ec118d667d4a7e2cdbfc805"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "ee1a7d079b9ec1da72834adb94258b6da586d69c30fcbc2d5e8baf6efb44f905"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "d942a1a7911ada28691d3c6ea51846892f51aa8384f4d41dd5a2194cc7408bc1"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "8f92284babf898547ca39bb36d482f69b81a9954618123b22567d02c8f5f2d6a"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "7eda784fc8fd08ff6ea8676461b037662944f3b149d4e9e177a8ddf49a9b1918"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "07a12e1ce34e2d6b1a44bec32d7440c8a3a5d973cebe0931dd0f9ee90a3f4ad2"
   end
 
   depends_on "sbcl"

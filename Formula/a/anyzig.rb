@@ -1,8 +1,8 @@
 class Anyzig < Formula
   desc "Universal zig executable that runs any version of zig"
   homepage "https://github.com/marler8997/anyzig"
-  url "https://github.com/marler8997/anyzig/archive/refs/tags/v2026_11_12.tar.gz"
-  sha256 "5403be7549905990e98f036f920536cbf5948008a818cfb1587e408029333133"
+  url "https://github.com/marler8997/anyzig/archive/refs/tags/v2026_12_29.tar.gz"
+  sha256 "796b721992e418a61679b116eb2a4e3d26fed51a9e87fb25a320a138a20d76f7"
   license "MIT"
 
   livecheck do
@@ -14,8 +14,12 @@ class Anyzig < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 cellar: :any_skip_relocation, sequoia: "456cf0176ac59ab9d277c26426455d0b18a1077b6802e7a420855526e32d2dc5"
+    manifest_sha256 "87d6443c56565f39ae1d48dcb9eb176f0b852d64f2bb9ba52907ab7e921e18de"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a20407d2264df6aea63351cdef0abe80071203b4994e14a0415f97b64f88ccc5"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "99dc344358e61da748bee33f3ad0f1b2f9e6cff02cef9c169b84ec5126227798"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "ca28f8dfa4400640ed1b286311e0264284f41137955e6e34b8cfe571cb569138"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "2fccd873be1687fbf1101c407dd69f3d0f8255d16a3feba39a8a185d1d7b2e76"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "c6a43df1feec40c0ffbf8dc8feb0141f36b76977cb0c52119549077f435df0a2"
   end
 
   keg_only "it conflicts with zig"

@@ -23,13 +23,11 @@ class Fwupd < Formula
 
   depends_on "glib"
   depends_on "gnutls"
-  depends_on "libcbor"
-  depends_on "libjcat"
   depends_on "libusb"
   depends_on "libxmlb"
   depends_on "readline"
   depends_on "sqlite"
-  depends_on "usb.ids"
+  depends_on "usb.ids" => :no_linkage
   depends_on "xz"
 
   uses_from_macos "curl"
@@ -39,7 +37,7 @@ class Fwupd < Formula
   end
 
   on_linux do
-    depends_on "util-linux"
+    depends_on "libblkid"
     depends_on "zlib-ng-compat"
   end
 

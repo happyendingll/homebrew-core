@@ -5,6 +5,7 @@ class Julia < Formula
   url "https://github.com/JuliaLang/julia/releases/download/v1.13.5/julia-1.13.5-full.tar.gz"
   sha256 "bb3b574b1641c2889600863ee0182c31d2888eec27901471725090f08b1fd98e"
   license all_of: ["MIT", "BSD-3-Clause", "Apache-2.0", "BSL-1.0"]
+  revision 1
   compatibility_version 1
   head "https://github.com/JuliaLang/julia.git", branch: "master"
 
@@ -18,8 +19,12 @@ class Julia < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any, sequoia: "bf3eb50230103422c748b5fcf41bc702d106570184213036a362abcfe58f470e"
+    manifest_sha256 "54707484072ac8a46b9b92e8914a18eb92b47345b9bc1fe24d0b35a1b4a71e28"
+    sha256 cellar: :any, arm64_golden_gate: "c02b3bad6afb643869160a5f50b558f27866be192489b9b78f0088980401c51c"
+    sha256 cellar: :any, arm64_tahoe:       "f177f50ded6c842e67e194be5fa614c22a26c88914f271c19911eef2de425de6"
+    sha256 cellar: :any, arm64_sequoia:     "1d417736e996d8a31d84d5312655c0b62e15a4b22294081be9eb8b5b30bc26ac"
+    sha256 cellar: :any, arm64_linux:       "ccb6dcdd7ccb7b4675812d32d6b8fb37c0996277dc842884c8616e177bcf22e9"
+    sha256 cellar: :any, x86_64_linux:      "8e6011f34f68194ec0ec148b204d8d7615afcc41ab8bb6ac95c1adc6fffa9e3e"
   end
 
   depends_on "cmake" => :build # Needed to build LLVM
@@ -29,7 +34,7 @@ class Julia < Formula
   depends_on "gcc" # for gfortran
   depends_on "gmp" => :no_linkage
   depends_on "libblastrampoline" => :no_linkage
-  depends_on "libgit2"
+  depends_on "libgit2@1.9" # TODO: migrate to `libgit2`, https://github.com/JuliaLang/julia/issues/66210
   depends_on "libnghttp2" => :no_linkage
   depends_on "libssh2" => :no_linkage
   depends_on "mpfr" => :no_linkage

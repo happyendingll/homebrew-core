@@ -1,13 +1,17 @@
 class MailtrapLocal < Formula
   desc "Local email sandbox with SMTP server, web UI, and JSON API"
   homepage "https://github.com/mailtrap/mailtrap-local"
-  url "https://github.com/mailtrap/mailtrap-local/archive/refs/tags/v0.5.1.tar.gz"
-  sha256 "15fc6a2ef722fd3d97bebd36dee91d72ea2c9e2d54b04f580d276c0ae15ebe90"
+  url "https://github.com/mailtrap/mailtrap-local/archive/refs/tags/v0.5.2.tar.gz"
+  sha256 "aff423fc82349d7fa92b0a50a77a20edfe7bbc650743855bb8c06344a298e9b0"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 cellar: :any_skip_relocation, sequoia: "41bcd804a59cc777492459151c38b15d6889282c3bbcad583848e38d68d7ddd6"
+    manifest_sha256 "4fbc44857bafa3f5ab2b51395684c70cfe1d4d89036a3ef7f8aeb8b197724b5f"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "9f99e75cf07981d5b6ef78a0dcd119e1986cdbb65a605f025f9d57cfc8c85f89"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "9f99e75cf07981d5b6ef78a0dcd119e1986cdbb65a605f025f9d57cfc8c85f89"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "9f99e75cf07981d5b6ef78a0dcd119e1986cdbb65a605f025f9d57cfc8c85f89"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "0627cda8a54efbeecc90b6880eca14f75d37cb65746df91f94f5dc3e233ef59d"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "b0d61f7acbc76e5aa12648e49b86aa45e0f307a9df16d14ca46f3ebb22dd7f89"
   end
 
   depends_on "go" => :build
