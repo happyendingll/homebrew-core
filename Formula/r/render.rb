@@ -7,13 +7,8 @@ class Render < Formula
   head "https://github.com/render-oss/cli.git", branch: "main"
 
   bottle do
-    rebuild 1
-    manifest_sha256 "cba1f4959d241bac78b2a0c6c7d978277f27776987892a0f9b58e5af11734f23"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "89a98e8df4d38a68474e761baa78df3282e43b34a3c7ea531af81c41d45aef33"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "89a98e8df4d38a68474e761baa78df3282e43b34a3c7ea531af81c41d45aef33"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "89a98e8df4d38a68474e761baa78df3282e43b34a3c7ea531af81c41d45aef33"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "eff526fc8c22835afb72ea980198dd1b1a400ba654cd008a87137adba8937e68"
-    sha256 cellar: :any,                 x86_64_linux:      "504866944a141e04de06d2a16e9ad6bfbe58fd0854beab9d0b858606e0b9602e"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "c8934e3e52e9104cfb345381a36225c2056c673fed7fdd6694d8c210ad4da5cb"
   end
 
   depends_on "go" => :build

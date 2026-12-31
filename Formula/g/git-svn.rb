@@ -11,12 +11,8 @@ class GitSvn < Formula
   end
 
   bottle do
-    manifest_sha256 "83bae62a16c407b428a71cf88d9adfe07143101eb2bc667bccd1de01702a02fa"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "e6b3350c077b2b3efdc37c2f6635ac4679dba6635c51047daa9679eeceb76954"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "e6b3350c077b2b3efdc37c2f6635ac4679dba6635c51047daa9679eeceb76954"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "e6b3350c077b2b3efdc37c2f6635ac4679dba6635c51047daa9679eeceb76954"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "25b296a5204cd2f32aee0c9a2b2a92604af55998af89709c7747ca226bce2af8"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "f0418474267a91fe1aae764a98c2f91754e4b0204169d25bbe2dc85e1d50d8b7"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "a1ed63a9715ee23e8987963c120d2f179dd8292719f2426739777c683e9c721f"
   end
 
   depends_on "git"

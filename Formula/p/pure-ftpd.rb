@@ -11,12 +11,8 @@ class PureFtpd < Formula
   end
 
   bottle do
-    manifest_sha256 "e483a013322606f6d7dc17a6b6361ace146ef1e8383c9333cbe03b849d401a7c"
-    sha256 cellar: :any, arm64_golden_gate: "fa0a43f3c1faef6e336299cf440df5e5f728dd98b1d96b419d736f4d75f1daaa"
-    sha256 cellar: :any, arm64_tahoe:       "c327899e249be556fd36ffe14da08a8e10060d6b7718f4bc1c3bd3226088d0f0"
-    sha256 cellar: :any, arm64_sequoia:     "5b5c188fe9fdf9c28693ee4d4129e64e523aece982c576d9b256f545fb2b92e1"
-    sha256 cellar: :any, arm64_linux:       "5f7f68d95d6db0f0d06713de190b4a2d784c614a716a8bdaa1bfa3dee6fa57d9"
-    sha256 cellar: :any, x86_64_linux:      "4fd252e23fb16e8a3464bbe82fa91cb08f48643cc4261799e1b95b6fac86cd31"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "b0e2fe69718eb3b6e737c5b3d9080bc8b6e5abeda85ca226c98bec694b294aff"
   end
 
   depends_on "libsodium"

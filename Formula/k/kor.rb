@@ -7,12 +7,8 @@ class Kor < Formula
   head "https://github.com/yonahd/kor.git", branch: "main"
 
   bottle do
-    manifest_sha256 "8020ce1aab20d9ff66df8fdbc76eb29284add675553bde7d6ce2b51feea6a2ba"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "badf909ef16b34b4810c0b7cff8cc18c1a734b25760dcbf65187fbf036c240c1"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "cd1b182bb1366faca6f0aa5b9696935a215dbdfd1793a4888b4bd4c75540a7ae"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "f7c5f9bba5ddee14d65588f25173f531ba8c4cfec957cccc362540d178e834c6"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "878ba26318c79977ebc3d5f00f18f5e6ae4ad5673bf6d68a20eafd1d3ddce52b"
-    sha256 cellar: :any,                 x86_64_linux:      "e4de31dd433b03341a3545d0fcd9ced785150538631799f74037400fafc7e298"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "3731b646b74c9492918e8b5da4ea20da6401c5e1c1f3bf0403f840c17a2147e8"
   end
 
   depends_on "go" => :build

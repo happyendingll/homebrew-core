@@ -12,12 +12,8 @@ class Gomplate < Formula
   end
 
   bottle do
-    manifest_sha256 "afd2989e463ec9a20764132b8312f32514de0438e32a273a2283f8f8b6538f55"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "9c744cdd41bb3ba1d7c1586cfcc78524293619a99e13568f28e82fa165b4de23"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "b38cb707699aa84578c69799e1a9eb807f232bce3992c9c33c8acde767084f83"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "c1b8b28c2f270bb0fe80c56610f204bf6a52e38601373a1c7b3a201588f8fb86"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "456ebd88dce079c07de41b4e344fe61504da768137a3094bd9dbed89eeaa041e"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "93ed925d24af45c8cda82f9abb4d3fd8ff4a4acb2f10dcab33fb71b20fca77b3"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "b60d0428cdff9e042ec8c3923b22111457123985d75eaab9cba2a0ccffc52bab"
   end
 
   depends_on "go" => :build

@@ -7,12 +7,8 @@ class XmlrpcC < Formula
   compatibility_version 1
 
   bottle do
-    manifest_sha256 "13a01b762dae2da1a4b31183437f6165a263d1ac6fd56dbbf108054aec9fddf9"
-    sha256 cellar: :any, arm64_golden_gate: "5b72789d8779800112813febc9ed283e114f19e18ffdca297e80be8292f5f07d"
-    sha256 cellar: :any, arm64_tahoe:       "0929b9cb8e6d495d9a8ab189ba9b1238ef195de50d44c1e34fb75f97145f7aca"
-    sha256 cellar: :any, arm64_sequoia:     "83a575f110721ad360a3baf2b2c0ad3551b80b9615604410440c0db548b39d01"
-    sha256 cellar: :any, arm64_linux:       "48fdb131a8d56840624c564757401defded8bfccd8345f8e43d60e942d22b506"
-    sha256 cellar: :any, x86_64_linux:      "d707c780b20766cb0b5f94018d78231f42a4ca19bb3ac51ba43e5d8071ef2715"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "dbee241f52a937cdad04ce7cdb5b94e869e08717fe3d98d9592941015b74b28b"
   end
 
   depends_on "pkgconf" => :build

@@ -7,10 +7,8 @@ class Xcresultparser < Formula
   head "https://github.com/a7ex/xcresultparser.git", branch: "main"
 
   bottle do
-    manifest_sha256 "83c6e17f3ec12e4a7428bff3f133d416f95ca8b870980d02db43d3c2eae08325"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "bcf887cc53ce66049e3d2f8091f187d40fba9b48f63912501e671e196194d96a"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "0e21d7045459f714539deaa90362ac0ededd7dbaa00b6bf254b97426682048fb"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "f93391ba19ae6e1bd6a377f756ee8beca6d6b6a05a529603a64745320da97269"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "ccb5c18ddbde7edf7b62153ffdf1b99d89d07d6ec1fde7223a14c0a30711f5b8"
   end
 
   depends_on xcode: ["15.0", :build]

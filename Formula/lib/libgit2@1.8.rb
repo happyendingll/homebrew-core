@@ -11,12 +11,8 @@ class Libgit2AT18 < Formula
   end
 
   bottle do
-    manifest_sha256 "ad5595935bbde67bcf229a9758c3543ef29c416695f5532b48cbb0dfaba99041"
-    sha256 cellar: :any, arm64_golden_gate: "2e8a1012c6b9263de4cdc3a4eeae2d307428b7e02e2cf7ca895e7fe17cde0c3b"
-    sha256 cellar: :any, arm64_tahoe:       "7d7d7a8fc4119a2a8d024885d97aa1daa39dcea1354ecfb9689e82c2105f3295"
-    sha256 cellar: :any, arm64_sequoia:     "b36384aa79c34333cff0d23f0fb2284785edffc8b931795dda5a5fa11034bd4a"
-    sha256 cellar: :any, arm64_linux:       "bce9bbd31a69d84f00d6049cc4c39746167f450c37f2c275e6326a945eb4801b"
-    sha256 cellar: :any, x86_64_linux:      "620444c8645debc173cf4a81c00d6cffb5d607b6c66759002f93a392d87e0024"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "27732c76d63ada1868f2cd66f08d52579fe6329a2d1f26e606c03c4c31d75f1a"
   end
 
   keg_only :versioned_formula

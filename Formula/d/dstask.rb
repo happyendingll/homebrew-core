@@ -7,12 +7,8 @@ class Dstask < Formula
   head "https://github.com/naggie/dstask.git", branch: "master"
 
   bottle do
-    manifest_sha256 "ec316d961889eb0bca51ef9ea7ee51fe5e40a79cef9d23e5a28803b17bd50ef4"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "fc796550eb87b2d07127ac5beb43f853b6ed2ede1781e9cacb20f8db91ab7bfb"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "fc796550eb87b2d07127ac5beb43f853b6ed2ede1781e9cacb20f8db91ab7bfb"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "fc796550eb87b2d07127ac5beb43f853b6ed2ede1781e9cacb20f8db91ab7bfb"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "52cb9789a6f8066f34face3d5df810e51bbbb34212fdcb864a25feaa0d816e1c"
-    sha256 cellar: :any,                 x86_64_linux:      "5aed7477ff16726f34f0a6a30038df86019e46204910c824a03f7c2e8716a528"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "1917b92f3bde3fefe6d3dfdfb22dace333df6ecc3e0dcce643e842167c0fc934"
   end
 
   depends_on "go" => :build

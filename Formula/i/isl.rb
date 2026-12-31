@@ -18,12 +18,8 @@ class Isl < Formula
   end
 
   bottle do
-    manifest_sha256 "6dd8f15cd2336237391f844cb8005138581f1fec54c83149183b810d6cb9c2f6"
-    sha256 cellar: :any, arm64_golden_gate: "70fd853b184e13b5d0aba7906d7ec595ddc8edb5e01bde116f5045cd942d61ab"
-    sha256 cellar: :any, arm64_tahoe:       "5f2d85384333cd98ecf676a428fea5288f3b421d2670e523209496cd3a8770d5"
-    sha256 cellar: :any, arm64_sequoia:     "443e5d1e018e20c6a98ddeb6cc4146ced9b552f269f99352b8f5c598426a2d3a"
-    sha256 cellar: :any, arm64_linux:       "153130856a74a93365054fa42954623a97914d48b8e848fa78cceb3658d9dcec"
-    sha256 cellar: :any, x86_64_linux:      "06ae0a1b450a0411001e5a629a81bd551f32e2cb5c214e0584c0c86f1f17256d"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "b420d3f83b444b0807f829b7724200ef98ab563ffe32ba927ede81ea795f44fd"
   end
 
   head do

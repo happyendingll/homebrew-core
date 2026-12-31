@@ -7,12 +7,8 @@ class Protolint < Formula
   head "https://github.com/yoheimuta/protolint.git", branch: "master"
 
   bottle do
-    manifest_sha256 "8f009b98d8ed4b5f038e88d14423ee497be2ee65390e036dad19280fe5b96e95"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "57c835a13dd9ba35bd56ae0b09b2ad6fe43e4038a16e60f553c0d16954d9f575"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "57c835a13dd9ba35bd56ae0b09b2ad6fe43e4038a16e60f553c0d16954d9f575"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "57c835a13dd9ba35bd56ae0b09b2ad6fe43e4038a16e60f553c0d16954d9f575"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "9172e097364589d7817de10632719c77d3de0cdf006818aed46e6c025309cbb7"
-    sha256 cellar: :any,                 x86_64_linux:      "5176f8e4f6b5b2eb04d9ae39c1b41c4977f7030cc967e02e7ad4064e12521b07"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "5b38c44178ade2ef231c87f06c04287f847408b05362e10a180433a8feea15e9"
   end
 
   depends_on "go" => :build

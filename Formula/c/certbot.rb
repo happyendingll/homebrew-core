@@ -9,12 +9,8 @@ class Certbot < Formula
   head "https://github.com/certbot/certbot.git", branch: "main"
 
   bottle do
-    manifest_sha256 "3b1a11c63c07eae5375efc7d6385e8036b6edffe9aecf7809da0116ef8e2d39b"
-    sha256 cellar: :any, arm64_golden_gate: "8a95cbe5c7cd46a0c73b0ae2cfcd1ac41dbb7ce8c2461f2b5774359a756aef54"
-    sha256 cellar: :any, arm64_tahoe:       "1d5c42e321b00773b878cfd66683b258f5d5d77f4649f89fff4dcc47c2a617e8"
-    sha256 cellar: :any, arm64_sequoia:     "b837a60e91a756708b4394cd77adc6fb157405efc88712a33b214d0676437b0e"
-    sha256 cellar: :any, arm64_linux:       "3f47fb3be6d3b51d3256590142f0badbde198cfdeb0e2c8169b0e73f7f4c2ca9"
-    sha256 cellar: :any, x86_64_linux:      "5330199a7d9555248c3b213cfa1f726de7f74bb92386d49f3cc1dd8648914648"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "c3c38d215a974fe0bf676361c038ff61e78065a7372797dd34b805b473477b17"
   end
 
   depends_on "augeas"

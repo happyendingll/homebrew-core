@@ -17,12 +17,8 @@ class Pythia < Formula
   no_autobump! because: :incompatible_version_format
 
   bottle do
-    manifest_sha256 "693948bef30826a48efa9b0055a201637ee4dba47f21e19bc09c96763a25d29c"
-    sha256 arm64_golden_gate: "a8e75e27f511671416c58ee922aac2d882214767bda50a7b47bb713a3ec0e7dd"
-    sha256 arm64_tahoe:       "9050c37f189498b941cb3accd3f09807e448d310bd287afad6342dd80789e2c0"
-    sha256 arm64_sequoia:     "2d8dbe871c3acd8f44bdce38b77ca9fd80a6e113bb7408a2bc4c63cb84c1d379"
-    sha256 arm64_linux:       "525f602e989d350b14c851d7c77413c3b34f58595344b4898ef3bb4cdfea1b8c"
-    sha256 x86_64_linux:      "a62f1fb05e7e9a7af9280eb76a48a37dffe136a9ee4e69d7565ca9b4850cae90"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 sequoia: "f49f1ebbf74378964f898fd1aad8d05e4ef198a41c97b227346d52f43d2bcfc3"
   end
 
   uses_from_macos "rsync" => :build

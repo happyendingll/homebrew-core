@@ -8,13 +8,8 @@ class Xrootd < Formula
   head "https://github.com/xrootd/xrootd.git", branch: "master"
 
   bottle do
-    rebuild 1
-    manifest_sha256 "01605871738641c1f42138ac440e63593365066ee9b34510a6ba9f1391925aae"
-    sha256 cellar: :any, arm64_golden_gate: "725cedc583543ecf406fbf13b99cdef80e32ca944ce8d7a83b970352e8f69023"
-    sha256 cellar: :any, arm64_tahoe:       "8d076938766a7a0ae9effb0f14f11dd0ee308d6b04f33f0730a03a21c0bdeb41"
-    sha256 cellar: :any, arm64_sequoia:     "d3a6e37343015045cf1e35f0fce09daa004df00b31b6b8546bd5e8103c055584"
-    sha256 cellar: :any, arm64_linux:       "3ef1304164ce65661908f4c7918829de989453a594ba5749f5d63055194cd262"
-    sha256 cellar: :any, x86_64_linux:      "262834ab4e830be232fbd3fe916c485e83a79bef1dda3a4734709c83119b3947"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "79c8f7347f586670834c691bda765b2068a94c0c55d60f9ac61b7f14318533bb"
   end
 
   depends_on "cmake" => :build

@@ -21,13 +21,8 @@ class Fontconfig < Formula
   end
 
   bottle do
-    rebuild 1
-    manifest_sha256 "3d230254db604e311612c624a169192a720b1b003d719cc49b3225b97ebe95b2"
-    sha256 arm64_golden_gate: "bfc5035207cdc8a5bbae89cad5916f60e7ddf639df58c74979d7069a909ac764"
-    sha256 arm64_tahoe:       "30769fca6914a41cc1d2803e098da07b39c605613965567e6c262c79bada128f"
-    sha256 arm64_sequoia:     "083daa6aa2c348f4c1267b298175b0c97254a1fce34d081a8652ecc1a215c20e"
-    sha256 arm64_linux:       "c741981cc1f22d0a1acc09599199a2312cd3c5a5beda2be53d34a572ea299f55"
-    sha256 x86_64_linux:      "9a1af738d2a20c690f7e0412b729da10b9427f16a653cda1846783951d5bca44"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 sequoia: "e21a4bc9bcac76e687e5c6edcd75ab311c1f8dc91a1940a10e6726a4348efb8c"
   end
 
   depends_on "gettext" => :build

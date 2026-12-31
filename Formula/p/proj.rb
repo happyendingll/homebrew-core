@@ -14,12 +14,8 @@ class Proj < Formula
   end
 
   bottle do
-    manifest_sha256 "9068d33eb5219b3bfa4e906c49e1c7d822318d1017610838b39d618896bdce81"
-    sha256 arm64_golden_gate: "7cee244920611713cdb937f547278474ade6746d0e16c6c275a19c845a5d0c76"
-    sha256 arm64_tahoe:       "cfe584ae867076b7339a28d73e1d1aa17382076fdd65d0641d2ad38ae63cb88c"
-    sha256 arm64_sequoia:     "48a113925ce4d4a4b712f998685fced78cb4868c479560ad937587b0ba37dbad"
-    sha256 arm64_linux:       "f9f15166b41f43e2115e3125965301ebda830ba3709d633427a2e3b3a935297f"
-    sha256 x86_64_linux:      "a4860e6a584ec0e327665e72255dd08c1db88759d695fc7280c2cb882217b046"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 sequoia: "6d17390cb09ff8e7e1778b6dc7bb73cbe0d5082e9b016a8022167abeafc9a39b"
   end
 
   depends_on "cmake" => :build

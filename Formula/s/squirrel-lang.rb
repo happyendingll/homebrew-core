@@ -52,12 +52,8 @@ class SquirrelLang < Formula
   no_autobump! because: :incompatible_version_format
 
   bottle do
-    manifest_sha256 "adeb0cccb631e4115a832c224022d33382da0ab3adc583471ee9923145afaa70"
-    sha256 cellar: :any, arm64_golden_gate: "ab0e960bce4b062c823f45f23c3a5f4d0c58be2207b1f8c850a73d2f8aabf040"
-    sha256 cellar: :any, arm64_tahoe:       "789be6aa005a4ccdcb420b2922b9d80e8928ab41fa73be80d5714185bd69cfb7"
-    sha256 cellar: :any, arm64_sequoia:     "81038ce933afbd0b6d69b380e25e3fa7d2df5738adccf2cfbe20ccffb7962ec8"
-    sha256 cellar: :any, arm64_linux:       "ec9df2afa65828d205bbd98ce307b080ef7d11cb42a86e1837ebdce199753684"
-    sha256 cellar: :any, x86_64_linux:      "bdc259279cd67b53dc0827818f36bd0f209acd938fd99d4dfd1bee5933082931"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "337e26f3082fcdd6e4f8384d8e8427c3c4c4a5406ec86b97523141ebdbdef6b6"
   end
 
   depends_on "cmake" => :build

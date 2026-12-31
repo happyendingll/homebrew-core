@@ -13,12 +13,8 @@ class Ldapvi < Formula
   end
 
   bottle do
-    manifest_sha256 "4cc480afb6838106ca5645ff8de0b87b7bfcd0fccb02a34fd4774690e91ff1d4"
-    sha256 cellar: :any, arm64_golden_gate: "6f503bf387e0cc1a93d049600c1788d283e70f5bf79950ae406481d6dfa87a61"
-    sha256 cellar: :any, arm64_tahoe:       "fc5c99b9fb76e57bc14bd679af097025143daf3f5175d2477181b034e85c413a"
-    sha256 cellar: :any, arm64_sequoia:     "b7a54ed59bfb079d3540cee0bf57a2de1a071a7c9f0f9e3eaae98ff7e7758a6e"
-    sha256 cellar: :any, arm64_linux:       "912d25670ea0885f197531a4abc28ac588c3a88ff59d0f0333d3396e7a30481c"
-    sha256 cellar: :any, x86_64_linux:      "1904948940716892b080b2c723abbdb8f5259fc102e835e98b836ad0f86401ee"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "71e8910ed5d44eaa06bdac07705b5d2ff0b1070544ebf46fb72b0a0e75d7f063"
   end
 
   depends_on "pkgconf" => :build

@@ -12,12 +12,8 @@ class Lldb < Formula
   end
 
   bottle do
-    manifest_sha256 "13ae9a17f0745a1ba32893b91d75219c4010966f11cd7eb7fd748c097e5bcdda"
-    sha256 arm64_golden_gate: "3c97158ce06350f480037f81ec24de9f4a39a1cd899feb9bab9ef5697224aed2"
-    sha256 arm64_tahoe:       "585fda0012f32d7efd72a1cf4c8fbb5d074ae1b247ec022f170aa04df9a6247e"
-    sha256 arm64_sequoia:     "f1a225453393a1a3a1fef537f9d34963767225043c6956ea30f0736062b8d2a9"
-    sha256 arm64_linux:       "c48bb9ea6d6f6ce6dc35319a981da1185e9948a79f92585f1fc39c5cd4f6821c"
-    sha256 x86_64_linux:      "9d8c3c84819a7333af28f3b012a85db9c86547b1f69b79bcfc943f166777bc0d"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "b25b22a865caf8969401800a5081a1d1b1d7311b257938e70f26f7c428a7c2dd"
   end
 
   keg_only :provided_by_macos

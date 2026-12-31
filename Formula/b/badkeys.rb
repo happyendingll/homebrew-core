@@ -9,12 +9,8 @@ class Badkeys < Formula
   head "https://github.com/badkeys/badkeys.git", branch: "main"
 
   bottle do
-    manifest_sha256 "8ceae200245bbfb470dc95b34a0c9339c1e927f21d9a60c5bda122cbbc7631e0"
-    sha256 cellar: :any, arm64_golden_gate: "910d660a25c605eced5f6416148e3ec94b5b4e0fa885e265c3a36301c1a785b6"
-    sha256 cellar: :any, arm64_tahoe:       "c8018e1bc0a298cc8ea6ed10f07503079686b1a8e4f47a99ecb2baf8027c77a0"
-    sha256 cellar: :any, arm64_sequoia:     "7b6c7604300f8010430c938fa34cb8cf88d7b9054362c25e894227ba8ed28df3"
-    sha256 cellar: :any, arm64_linux:       "9d2eb6bdb71a565ad11903ef1da9c92651cd127744a4f4dcaf4c6d38f0169bd8"
-    sha256 cellar: :any, x86_64_linux:      "4f56e7a8e3c45b164efd9fd4e86657655b512e7891682af2598e722de26b2dfd"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "3cf4739b07e59b5f128e92d642dc8fc37417a5e22a89feb33f5a929e0da726e6"
   end
 
   depends_on "cryptography" => :no_linkage

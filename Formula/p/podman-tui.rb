@@ -9,12 +9,8 @@ class PodmanTui < Formula
   no_autobump! because: :bumped_by_upstream
 
   bottle do
-    manifest_sha256 "2b6b12016432da410ccbcec16ba3b15ec4592fa9d2c0acafe4331ac44e696f7c"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "28b4b45049a6d58ec2c46130c7bcd9f6ad9277bbdf2f517506295609ad1f9ba4"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "28b4b45049a6d58ec2c46130c7bcd9f6ad9277bbdf2f517506295609ad1f9ba4"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "28b4b45049a6d58ec2c46130c7bcd9f6ad9277bbdf2f517506295609ad1f9ba4"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "7028ea24dffe15b7f4d11e3a9ae8277c4fbcb25ff0e12f4c06c92c6a2c6092f2"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "ba9f5a7865d50936091153e1ad060472fe7cd5db40cef510d18ad69bab494c7e"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "4e97bf50250ada6e20c8ace9046aace3fd1e5dd9c52ce4c4407918c040dbc302"
   end
 
   depends_on "go" => :build

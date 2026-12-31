@@ -9,12 +9,8 @@ class Aerleon < Formula
   head "https://github.com/aerleon/aerleon.git", branch: "main"
 
   bottle do
-    manifest_sha256 "9624cf803618e7c4092d2b34b5b519ea96386ea220db88f6b88a1a4191a33322"
-    sha256 cellar: :any, arm64_golden_gate: "c2f3bb06bd8392cfffe5f0f91da71938f1a6ddcd66c5859e55d8d477b0132aa2"
-    sha256 cellar: :any, arm64_tahoe:       "77370b8b4f780d5df692e401316d7f14eb6175db6c9b5f54fa4251fd1c795dc8"
-    sha256 cellar: :any, arm64_sequoia:     "30fabf2e4b7562520f7c0b948c9219c83f97ea20840b62a6acf1f495165b0b83"
-    sha256 cellar: :any, arm64_linux:       "bedcb1dff0b3d77467ea1b51770e8db391da7058ec0f531c43962f3b482284e7"
-    sha256 cellar: :any, x86_64_linux:      "69524321a316a79859fdf695abe1f974c73ff2e84c058753756148f1f0071b42"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "9fb5da4953a40626605aceaad741571267f8be475c3f3dc814031942a65b827b"
   end
 
   depends_on "libyaml"

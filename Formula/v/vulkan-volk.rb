@@ -12,12 +12,8 @@ class VulkanVolk < Formula
   end
 
   bottle do
-    manifest_sha256 "8798d3e1c00442e1a5a888547eff71c7a92835d056ffff66001c394a66f6298a"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "5e5e3eabfc11689ffdd48db3a0fd7484f932a286fa80ff1be1cf316e7e813c04"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "50490fad08d878f50680caa99edeed91e03c7cc496b0d83f2b83c549827cf42d"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "cdaaa83056288c58a6942af2b1e52ef03525dfa86555e537fd0a58c866aa1c9f"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "0488f6e613338bae7c7f20af25d6f7d55a291c67b12097f7674247851c338c52"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "4d45e281829f06c4f33b82dc772d3053d31bfcc6ad3ab21c3f3b7c8279e08db5"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "0bdff82874eb11aab7fa5d25423276ef7b6feccb2a7bda941c1100eab3576300"
   end
 
   depends_on "cmake" => :build

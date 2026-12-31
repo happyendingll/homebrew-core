@@ -8,12 +8,8 @@ class Screen < Formula
   head "https://git.savannah.gnu.org/git/screen.git", branch: "master"
 
   bottle do
-    manifest_sha256 "8d2681f799bb31ebcba9ce6ea48f8210cece5f8fe65063b054195f46c16423cc"
-    sha256 arm64_golden_gate: "265111c415ca1d3a7b313b1c241013a17d46ee04ad571fb030ea8ae21476969a"
-    sha256 arm64_tahoe:       "13a8c32d6a2139247f5f0d94eb7ed00279bee19b3049cf61e1130c5dfb36a915"
-    sha256 arm64_sequoia:     "6010d7398a86308e700f9aaea20b07b3aa196365453f9fa0de45a9d7f8dfb104"
-    sha256 arm64_linux:       "296608965d42bbee036082d4ffd9f8091bae03c4c1521191ca697f9a0a547aaa"
-    sha256 x86_64_linux:      "81c312c2c46697352e8860ef0799e0b89e4b613a7df611ff1e19c0d9652f21f5"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 sequoia: "08d3b2c6050b9bc6b836196bed2d7f38754b2831e9fac201c88f6702b7ffcf6d"
   end
 
   depends_on "autoconf" => :build

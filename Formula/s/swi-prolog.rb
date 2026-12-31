@@ -12,12 +12,8 @@ class SwiProlog < Formula
   end
 
   bottle do
-    manifest_sha256 "6d6ffae40ebe87dcebb3b73a601dc621fc5dc49843b6f5f98b0b78a9d8d8f2ac"
-    sha256 arm64_golden_gate: "25d640fa6b5b07b61f920b1906791eb9d55830f0b66431a687fd0cb24287e87d"
-    sha256 arm64_tahoe:       "92231d5d3de8b3f1153a88a9ba83ae59cffad662add08e3a552a1ed00fa7fe2e"
-    sha256 arm64_sequoia:     "6a9833590c32f62767e8f305683a3bbd985d1d0532a7079026622f6b86560abf"
-    sha256 arm64_linux:       "c3f1da620494a53c582d5e3fe2d1783cc2de5ee5ab3961f1b0fadf964c808351"
-    sha256 x86_64_linux:      "9f45038f89b4da176ac4712f0a6ef948d6cdb0e01e14a201729236ac51fab540"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 sequoia: "e49d780d3e50966be2d3f9317ad7f66e5f1bcce203487945085297cd238c36c4"
   end
 
   depends_on "cmake" => :build

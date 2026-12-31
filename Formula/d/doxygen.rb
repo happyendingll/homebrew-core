@@ -14,12 +14,8 @@ class Doxygen < Formula
   end
 
   bottle do
-    manifest_sha256 "ec545287b3216f4174c1ac6a17c65c67cd2f941eb4a05fed4158ffa3a6bcd4c0"
-    sha256 cellar: :any, arm64_golden_gate: "d1eb178d1d0b2dbf8d256befe5ba871c61c128220577b81408d49ddfed46b9b2"
-    sha256 cellar: :any, arm64_tahoe:       "f40563e27c075889e1c598ba4be5187c3e60862db1519fd1c07a261749f9f5b6"
-    sha256 cellar: :any, arm64_sequoia:     "33e0e93ebbb38ea18b5aaa038bb80646b5ce2fa2cdd5ee34cc25afb249d91c6f"
-    sha256 cellar: :any, arm64_linux:       "1de3b012446bc3ae33e4ea9624092da6fb9981109059734e84dee1f1a4d1ca0f"
-    sha256 cellar: :any, x86_64_linux:      "ef4da68abbf647f879351c6edbf885590ec97f9d9753b6c44aadad88fe6c3272"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "dc21e03940785ef0d6f01a623f01117522fa5ecaf9c829e70b19e48cfc833c6a"
   end
 
   depends_on "bison" => :build

@@ -8,12 +8,8 @@ class Dolphie < Formula
   license "GPL-3.0-or-later"
 
   bottle do
-    manifest_sha256 "f35e9b8590614e5c554f35e76eb8aa195f3614bdc69f24fb8a889c842fe9a032"
-    sha256 cellar: :any, arm64_golden_gate: "74d01cd9cec969a56346bbec06b17050fcc71a2906762a7e76a214a72803dea1"
-    sha256 cellar: :any, arm64_tahoe:       "588be0e876ad8b7e1e78b5aa9ab69be68b2f02217b9cb02a00011e099e95c4d7"
-    sha256 cellar: :any, arm64_sequoia:     "d8a1a6858154eb722976b1ee5a14b910240645163a0156667f408037e71935a2"
-    sha256 cellar: :any, arm64_linux:       "18cf474f7f15385c93ba9d2e5d4f51ce48334c9d932967582922c9bd0db308c4"
-    sha256 cellar: :any, x86_64_linux:      "94550a1f53135dd0086f3a138f0647ee12542b699ecba6a9bda59b443edc353c"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "a6d17ae2774db5b7d29ae341ce471210d34b025603d41ad7006ef740e1378ee3"
   end
 
   depends_on "certifi" => :no_linkage

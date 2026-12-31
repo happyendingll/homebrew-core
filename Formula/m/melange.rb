@@ -12,12 +12,8 @@ class Melange < Formula
   end
 
   bottle do
-    manifest_sha256 "9a4a086f683534a1945e394fa0c6a4b2886c0916e41870d89b46a42e8e07cf44"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "7b6709b29eba81383b55494daddf9e6989864215e73f5629203efcf2414985e7"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "5a39bcd907fab022f6423451719d9ab2fce5830e344f7fe98a562fc390636b6c"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "7ce1b90067745946d04776a850bf9bda86e9b3628d76c2d71f01d685050e6308"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "86f033672b08b9e15092c231e73fe6eef76641e0f79735e67fb55b4be38b46a7"
-    sha256 cellar: :any,                 x86_64_linux:      "cf469bcf455bba9f6f03aff42ae82094c6e30087bd31993a92863a23a0d2e8b8"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "959b798471e290a2603f1b68821adcbf11d245dc79e1515878dc2325b97bd725"
   end
 
   depends_on "go" => :build

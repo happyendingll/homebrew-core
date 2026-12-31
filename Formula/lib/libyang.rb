@@ -6,12 +6,8 @@ class Libyang < Formula
   license "BSD-3-Clause"
 
   bottle do
-    manifest_sha256 "d752109065d469cf83f566b7964b74d610e66f74e8b0bb398d1bc5afae18bb13"
-    sha256 arm64_golden_gate: "282c50f788bc2a69d2b0dcb188ff746ca54946f5b940936c6c0c698d2cb0f518"
-    sha256 arm64_tahoe:       "6ea9ecded195f519a8856afbe41e38535b69e86edc2d34ceac0108c79934acc3"
-    sha256 arm64_sequoia:     "a146894e30ff6d3861b9fd5593b96be5269f024326e73da1e810e9e90a5239c4"
-    sha256 arm64_linux:       "b6be58a58606f3f7a5ffca9d9bcb3a0478bc65f102101329a3bcb381071c97f0"
-    sha256 x86_64_linux:      "1887cc4ed88f4174bf01c1c04303830aea37ae57e053bb65f68d0c212dabf652"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 sequoia: "f410fe508f69bfe968af195c4cb1058721a3f05a6f827e59de0bd4530d213425"
   end
 
   depends_on "cmake" => :build

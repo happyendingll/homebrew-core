@@ -8,13 +8,8 @@ class Tracy < Formula
   license "BSD-3-Clause"
 
   bottle do
-    rebuild 1
-    manifest_sha256 "472c5aa6bca75d3ef2e04f49b6a96cc9549518a84170d83a76f695e850d29e0e"
-    sha256 cellar: :any, arm64_golden_gate: "2e9a2ece124aed4bb1f38cfb4132290cdd7f25a22f01ae88a2f3db5f87c1345c"
-    sha256 cellar: :any, arm64_tahoe:       "8ba592579dec770f53fbbddc93e68bb46f34e5664aa97354b9eb4c013ba8cac9"
-    sha256 cellar: :any, arm64_sequoia:     "7e26a750300c69f320bf61c911cdeff7420825381b13f5602a7a3d00ecda10a4"
-    sha256 cellar: :any, arm64_linux:       "cb591b4f05cc4bef1233e547041ab7b869638882afe6e3714a6788c1f0746ebc"
-    sha256 cellar: :any, x86_64_linux:      "15dfd377f81cf36c5adda1f724f7382c93e423f869dbf2d9d1aacd1d4a643eb6"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "d02988763c395a55b4250602281891bbc7e76487675f548b27dfb6f320476d13"
   end
 
   depends_on "cmake" => :build

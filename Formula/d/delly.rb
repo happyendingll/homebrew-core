@@ -7,12 +7,8 @@ class Delly < Formula
   head "https://github.com/dellytools/delly.git", branch: "main"
 
   bottle do
-    manifest_sha256 "485b6b35087e0cb7aeac4700e508d548c3b6776c2f302f8efdf1f6cb1046cddd"
-    sha256 cellar: :any, arm64_golden_gate: "e66601569bc26eeaf4714a81e654dbc6a156354e55f88dcdbecdcea1c1ef38d9"
-    sha256 cellar: :any, arm64_tahoe:       "1c9de1620c13c8737e9abf42f4a82053fa5957a53d2871e412a174581c0ee08b"
-    sha256 cellar: :any, arm64_sequoia:     "769da9cd9ca408755e14d8f1df1c544f3172ed536429e81d57ea56714b2a34dd"
-    sha256 cellar: :any, arm64_linux:       "6c41f4fe82c4a13159c0155ee0f4d1b6f6b03a6983ada0a5abb80aa2690be9b1"
-    sha256 cellar: :any, x86_64_linux:      "f68ab47a66b4bd77445cc4f232faedd05af1d8d25cc21ddd699d1f3033aed654"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "3cbbd187e35aae5f8340af875a90a877d27dd6e1a268929a2e12bfbf61b30c18"
   end
 
   depends_on "boost"

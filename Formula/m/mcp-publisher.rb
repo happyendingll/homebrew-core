@@ -11,12 +11,8 @@ class McpPublisher < Formula
   end
 
   bottle do
-    manifest_sha256 "4ab8271c0cab6df31cb9ba3452744ee1b99313739854596d46962d305e0e0747"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "cfdcb681a7d6251a670709b4753dd25d2e8339c2bf7dd84ca1ce32c3af173720"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "cfdcb681a7d6251a670709b4753dd25d2e8339c2bf7dd84ca1ce32c3af173720"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "cfdcb681a7d6251a670709b4753dd25d2e8339c2bf7dd84ca1ce32c3af173720"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "b824157d628ad1e2c9309b8692afff5f72f4eb2169b0136530ca8b207957c50e"
-    sha256 cellar: :any,                 x86_64_linux:      "bc2e77b173e4d2eda2e4509f100833b6b5cad86012015cd8933bbd38145473e1"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "bc63818311d3c85cb409f48ed46ec7679989494f8472b0010350f2dd734c68e2"
   end
 
   depends_on "go" => :build

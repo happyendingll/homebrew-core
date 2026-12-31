@@ -7,12 +7,8 @@ class Ldcli < Formula
   head "https://github.com/launchdarkly/ldcli.git", branch: "main"
 
   bottle do
-    manifest_sha256 "f5641a609182e11dc62d21e90781ffb47d9c7a36ec3172c37ab11af41302636f"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "80331ce1c470c2968c3ace3dc4409989619b937f4846ae0ae40c9cba234c7a3b"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "bc06f148ede49ef7f9bb6a0c1a46d38f89c5f5a6613ee90e0b6905e54110ad42"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "88fa75e4db6bdaea6cb5ef0b4c8fe58bd7d5da64a498e562b8328f3689880a18"
-    sha256 cellar: :any,                 arm64_linux:       "6be25050da1cbcb6ec81a0c80164cbc1bba6321137f1714ff0ac618e3bcf5c2c"
-    sha256 cellar: :any,                 x86_64_linux:      "b640ddf75b2ac27cd0c10496b7ca70551d80b4585cac9dc433321817254f551d"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "cf56676474e87dd5f5791fdca6d53ea37f1d6b3b8d332118377a0cda12bbc585"
   end
 
   depends_on "go" => :build

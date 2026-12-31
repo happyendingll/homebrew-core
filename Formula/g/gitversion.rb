@@ -8,12 +8,8 @@ class Gitversion < Formula
   no_autobump! because: :bumped_by_upstream
 
   bottle do
-    manifest_sha256 "99937b44e38db45c5d4fd7d5c7883ad00f9a4cff453edfd0ceb04056fbf52ad9"
-    sha256 cellar: :any, arm64_golden_gate: "5c4a41e72689ab6e393ea10674a3f9805103f619960275f297db233599cb16ec"
-    sha256 cellar: :any, arm64_tahoe:       "1c55929ea8b6eaa5e6d306383832b26d4242419d70eb6a71401aba07e7fcd918"
-    sha256 cellar: :any, arm64_sequoia:     "b9b1b3a608c797fa9a166e05a57b592954674f0d3bf43706e8ab2dab4b11ac40"
-    sha256 cellar: :any, arm64_linux:       "4f2cdfef2fdbbd74db1ee2211b6605e38cc3be3812bfcf6de8eecda71f6ff5dc"
-    sha256 cellar: :any, x86_64_linux:      "9e66014c788004513ef3f13334789dc4f62c30677f07fc62bd2d6d8b3066d79e"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "b23f9a2f5e14d5559edc7dbc2acb01c7a005059b48f42f04e25f488113c11d01"
   end
 
   depends_on "dotnet"

@@ -6,12 +6,8 @@ class Pint < Formula
   license "Apache-2.0"
 
   bottle do
-    manifest_sha256 "cb29bf16a82f33e320a1b7022159f17f212f2136526c663f8c40383424d8b387"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "6793dfcab2116738138a252e64f12a7b313860e956f899cb2d93b0f34b483169"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "c4c39cb4c4e4c0876def7942f2029043500b39573d6357ca86b2a4c5901f3457"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "b10877a7aaf56c388efeb738f20b1edc600161de0e333bd370b7641a0e9413ac"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "232d5d25f47095893fbdd90bd1badda08511efef1ec380540e38723f9acaa6f9"
-    sha256 cellar: :any,                 x86_64_linux:      "903d31c4e039f8a8ae8f686bbc221bedca7959c394f1185ba886ea87b1461cf9"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "b176d98086967d2a235c306a99829a06650197446618456d0664c6e100309ffd"
   end
 
   depends_on "go" => :build

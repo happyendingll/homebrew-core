@@ -7,12 +7,8 @@ class Rtp2httpd < Formula
   head "https://github.com/stackia/rtp2httpd.git", branch: "main"
 
   bottle do
-    manifest_sha256 "50467c676fdd6ea1c9e36f2d1a328538a8d39f32ba62b751a6bec7774a17ea21"
-    sha256 arm64_golden_gate: "bfaaa29ab3ac999742a5ccb5d9580bccc5e4a4369fb8a946d3bcef750f5adfb7"
-    sha256 arm64_tahoe:       "b47ec31a6ce99b08736fc1f53266416dd291baaa7ce57e96df7dca9fe0e107a3"
-    sha256 arm64_sequoia:     "1d2df1324308004d986e65637c90908b2ee390b23a7bf3e3a5ba0144bd3f6e1e"
-    sha256 arm64_linux:       "68f7a3ecc842fb733b5bbb64009f5771be5eaa734c4761f657ce7fa4b53e6e6c"
-    sha256 x86_64_linux:      "41007351cc64111e202bc6ecb93a2f0c9f406f13998b3c5857f4d8ecfb0a0622"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 sequoia: "95bbd47cf9779a314c222526cfbe36fc543866a806719fae32dafe3c4a555725"
   end
 
   depends_on "cmake" => :build

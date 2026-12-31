@@ -7,12 +7,8 @@ class Sngrep < Formula
   revision 1
 
   bottle do
-    manifest_sha256 "704bd4797a227efbe8934943893e90039c1d15989ebb769bfb3fde3053d5aa2b"
-    sha256 cellar: :any, arm64_golden_gate: "b795c174d160db7f1fd80d7af8832d81bcc3788824aca05a40a85473caf4e59e"
-    sha256 cellar: :any, arm64_tahoe:       "f082a0c167a322716bad85d67f5f7f51792bef22ea2aeb016e2177c490d050c8"
-    sha256 cellar: :any, arm64_sequoia:     "587011888965525f3f15b1b19efba1e5d6325f7ab63bcfdea3229e6f6f05a43f"
-    sha256 cellar: :any, arm64_linux:       "030fd0c622acd6a94fd7201b4a1da898b974cb914023799f39f74e9d959c90e5"
-    sha256 cellar: :any, x86_64_linux:      "24c33b7620c4a3ff0b62838e04549528a04a93cf87c4304d271693dd361ee1be"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 sequoia: "baf47c5395557547b7cdeddb82304bca1614100cde9c2d2ca65a4464043a99ca"
   end
 
   depends_on "autoconf" => :build

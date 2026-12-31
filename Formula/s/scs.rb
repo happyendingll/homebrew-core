@@ -6,12 +6,8 @@ class Scs < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "b3d9abf1b9096f55b169b857b7a4e5667ef68bdaddbdd2f528da2522846400d3"
-    sha256 cellar: :any, arm64_golden_gate: "01a9d8ca4cad1b939fe8e15ea6a09b00adc3fe3fdcdefd0874b0c44e1c44da36"
-    sha256 cellar: :any, arm64_tahoe:       "e47b51be4cbd8c2b0359e5210d77bf7d4ba468ded8a5683071e22abd6e0a0867"
-    sha256 cellar: :any, arm64_sequoia:     "db6b700dbc9615c31253caeb44c25a8543cd1ccdd02a6b6568c4cd14a9919ab0"
-    sha256 cellar: :any, arm64_linux:       "334907d7c9b2cfc192417d03db919fa8658f2fbf72b376aa9ab7ec0d50a946a4"
-    sha256 cellar: :any, x86_64_linux:      "1773221b49a65213f90f6370dc353c768151c9772aa31310c4422a2c8073458c"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "c2639ab6b939a10b620f9dc98f4749cd28ecb997c542a1f650b3869b136daf48"
   end
 
   on_linux do

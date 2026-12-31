@@ -7,12 +7,8 @@ class Tbb < Formula
   compatibility_version 1
 
   bottle do
-    manifest_sha256 "e1222f7c71ce57529dbe3bc4ddbabf952f7febaf6efaf688e035a9ee2e8fb0c9"
-    sha256 cellar: :any, arm64_golden_gate: "0eba2d475191fd415e234942644f48d5a5f3f48a0dee30843f6875dcae94a267"
-    sha256 cellar: :any, arm64_tahoe:       "bb0da2f6a4f2d9360ef732529c401ba9d3b6b3323d6612136a3f5ceb69e52ae8"
-    sha256 cellar: :any, arm64_sequoia:     "9feb932c2415b7086c3ae49cb7dcf9eb994feff07e8b1dc0a78856a71d90712b"
-    sha256 cellar: :any, arm64_linux:       "6a5d614d5f266547e2008f660a4b72712c8ac2963ae1288d6ad069473f2c7d78"
-    sha256 cellar: :any, x86_64_linux:      "5989590e2d23fb9d4423d83fa240d84f11b9ac560528c0a2ed7166d1996c9b76"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "a8d4974590378a6be4c1f9babf27b0fcca390eedf18084b476a1c6f3ba0aacbb"
   end
 
   depends_on "cmake" => :build

@@ -11,12 +11,8 @@ class Netbird < Formula
   end
 
   bottle do
-    manifest_sha256 "71d40d7f290061eda4c8cec4c93448f0fe9a68379b4ef9f871c3ba86499bc1f3"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "8848bc6b146b891d0cf092361b0032eb83c560cd778357e5f6eeddc75cd55d8e"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "8848bc6b146b891d0cf092361b0032eb83c560cd778357e5f6eeddc75cd55d8e"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "8848bc6b146b891d0cf092361b0032eb83c560cd778357e5f6eeddc75cd55d8e"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "79b7fbb7d79eae3a66d650487474b2436856043cbabf0d0d6cead046742969dc"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "81953b218c79ec7272c521f99c98c5d96600a8d24aaeabc71d6f97d2ffbc332e"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any_skip_relocation, sequoia: "8d534198a15e815496bb2e8984f38b8a5076c1ef62eecf53ec4857b828d250ab"
   end
 
   depends_on "go" => :build

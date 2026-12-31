@@ -7,12 +7,8 @@ class Dav1d < Formula
   compatibility_version 1
 
   bottle do
-    manifest_sha256 "97d4dc0ee1d0d730f4a22fb65b878345645eac414f457a737525e3710ec232ad"
-    sha256 cellar: :any, arm64_golden_gate: "8b56d7a8b0c87a6191d02a979bca9c05af385e3c74d469ea4c052f5f68303880"
-    sha256 cellar: :any, arm64_tahoe:       "c601d38310b57ee7d1c116d3f106ae4df260c9369de91935bf966054fd87f385"
-    sha256 cellar: :any, arm64_sequoia:     "124de4128aa6941a5e4b85a0014f09f1653be1ca7a861122a27a6314ef19e902"
-    sha256 cellar: :any, arm64_linux:       "c99b189176e1d27839458d26a693d63644e562cb6fb9a3d381810d3f8115ab20"
-    sha256 cellar: :any, x86_64_linux:      "5274482b739d247539a426d94402677145ccccaeb28e8e2b0ea163405afef4b7"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "9e3f6d38e04959981b490b9e9758e43dc1279178755c13ed93ee59a147913cc3"
   end
 
   depends_on "meson" => :build

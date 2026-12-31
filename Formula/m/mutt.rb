@@ -21,12 +21,8 @@ class Mutt < Formula
   end
 
   bottle do
-    manifest_sha256 "17c4e5bdd0cd556c5f3b5903de58938ea11277c595a929619be4db9870fd183f"
-    sha256 arm64_golden_gate: "6510cf99f149ee23e22c1e01da46e92f897ca9f502fa250f8262a111be569a6e"
-    sha256 arm64_tahoe:       "b158e7c1cdd62728ce0f8d67407145da243014d1d99d3e152009c5768acf605a"
-    sha256 arm64_sequoia:     "9b6120167a11d97cf70e3a80c6859be344890c40f2723bfb75ba05888a452759"
-    sha256 arm64_linux:       "c7c559854b55b5d55d6b509764d0932c541664556c1f07ab73ff0c284d20c251"
-    sha256 x86_64_linux:      "ed596f80de17882745f2c979357cd987664a89cc076b3f93e09ceaf02ad81da1"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 sequoia: "a71736b805e7ef6973e516e3d97339be8b58d46d6e85393455abc4edfbe0898e"
   end
 
   head do
