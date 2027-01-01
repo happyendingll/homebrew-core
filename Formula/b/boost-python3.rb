@@ -1,11 +1,10 @@
 class BoostPython3 < Formula
   desc "C++ library for C++/Python3 interoperability"
   homepage "https://www.boost.org/"
-  url "https://github.com/boostorg/boost/releases/download/boost-1.92.0/boost-1.92.0-b2-nodocs.tar.xz"
-  sha256 "ea7b982002cc9dfbe59b0b217b206f470dc75f3de0bb2973d844118934d82411"
+  url "https://github.com/boostorg/boost/releases/download/boost-1.93.0/boost-1.93.0-b2-nodocs.tar.xz"
+  sha256 "1baff5ff15cf3a36b09711761b2487bab4ad8a32b752419e60ea0c99ee04320f"
   license "BSL-1.0"
-  revision 1
-  compatibility_version 2
+  compatibility_version 3
   head "https://github.com/boostorg/boost.git", branch: "master"
 
   livecheck do
@@ -13,8 +12,12 @@ class BoostPython3 < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-3"
-    sha256 cellar: :any, sequoia: "b498c8a87e465eccbd8e02969f033f45822177a5affa9ef3ad09adefe5bfa216"
+    manifest_sha256 "70b3886a777348a9bdfe5a8cd18c58d74802d9b5e58977c7deac8860eb74479e"
+    sha256 cellar: :any, arm64_golden_gate: "22ef744071c44ba0fdd9af3b21e460375ef7865745a43161e9ff8a0cd574ada4"
+    sha256 cellar: :any, arm64_tahoe:       "c0d170f72eb34ec2b880626be172015e4f9873ca1df1b5722f708e0634cece13"
+    sha256 cellar: :any, arm64_sequoia:     "67b34a42f8ce3f9df3226c2bad929c7df5ffaf2a0c662179012d97663231b09b"
+    sha256 cellar: :any, arm64_linux:       "e1fbb6f798d5db6773d734b177f0516a401d8d5b02d95136480400d81388009e"
+    sha256 cellar: :any, x86_64_linux:      "d38f096ededb297638ca293816aa60b5b3a9f57cd3003a0388ad4e770fc3e35a"
   end
 
   depends_on "numpy" => :build

@@ -4,11 +4,15 @@ class Colmap < Formula
   url "https://github.com/colmap/colmap/archive/refs/tags/4.2.1.tar.gz"
   sha256 "15fb9e333541676e4ee9bc5d8ab95a3ed6e549a20eb13fc5aafd04ca06c76c88"
   license "BSD-3-Clause"
-  revision 5
+  revision 6
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 cellar: :any, sequoia: "dfc62bca46e795cde147af99ca738bd9e3b1b5c72cedf190c45ecc80358dd265"
+    manifest_sha256 "a8bfe5ac9dbe00da13dc7a7493a159b26e41451180740bb861816d97fe52b0d7"
+    sha256 cellar: :any, arm64_golden_gate: "0125283e734acb966c19e844a54ebae3b3f826c758162552a66612e77e05fe45"
+    sha256 cellar: :any, arm64_tahoe:       "6588bbfc793e8820539c2bb191dadfaeb73c122cae4e88d67db70eb61d2bd25a"
+    sha256 cellar: :any, arm64_sequoia:     "bdfd84d7c8af1756be0ee8b8237c4e7de0fcae4aa5407a83e4116460b0bd53b6"
+    sha256 cellar: :any, arm64_linux:       "4e11696faa255ab75acbe207169687568b1324428e61e259b101b074566c285d"
+    sha256 cellar: :any, x86_64_linux:      "7964db85d81be4952c9ebfd68c34fba38e54cf10f59958819168d5cea32b43d1"
   end
 
   depends_on "cgal" => :build

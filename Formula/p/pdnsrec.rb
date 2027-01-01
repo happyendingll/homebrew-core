@@ -4,6 +4,7 @@ class Pdnsrec < Formula
   url "https://downloads.powerdns.com/releases/pdns-recursor-5.4.9.tar.xz"
   sha256 "66feabd86e32d5fb38e50664e79942f64badeb7232d7dec5bc3da268b4e381ff"
   license "GPL-2.0-only" # with OpenSSL Exception (non-SPDX)
+  revision 1
 
   livecheck do
     url "https://downloads.powerdns.com/releases/"
@@ -11,8 +12,12 @@ class Pdnsrec < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-4"
-    sha256 sequoia: "ba5c0b87e7ece47ea7bef380f5c5edfd3e58ee942ca431858d78752dd547081c"
+    manifest_sha256 "5c40a4c3c8bcd969d741b479494399d5bb8a6289eef3fad6751c64662d9ccc27"
+    sha256 arm64_golden_gate: "19447e5248516fa9125df420842fbcf42cfa1ba2cea20643a598793503518b5f"
+    sha256 arm64_tahoe:       "5ff3e883671f26a8a7bef822733c222502bd2b0a5dd3601920d2b863dd7d10b3"
+    sha256 arm64_sequoia:     "24b8dca73262bf508d97492c308e37e3ae3c8d4b33d7105e57762a94b5c5bc55"
+    sha256 arm64_linux:       "41a8e5c0b44229d7a58eb9c9836e68120c84c5e4c7ca3158ba44ffd93c7e4bde"
+    sha256 x86_64_linux:      "8e2fc02262d0a3d7c3145fcc6162e454dfc250e234f090993f4908e1781dd524"
   end
 
   depends_on "pkgconf" => :build

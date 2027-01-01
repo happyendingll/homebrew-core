@@ -5,7 +5,7 @@ class Manticoresearch < Formula
     "GPL-3.0-or-later",
     { any_of: ["Unlicense", "MIT"] }, # uni-algo (our formula is too new)
   ]
-  revision 3
+  revision 4
   version_scheme 1
   head "https://github.com/manticoresoftware/manticoresearch.git", branch: "main"
 
@@ -36,8 +36,12 @@ class Manticoresearch < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
-    sha256 sequoia: "a49311648932f41dd4fccdb896acc6ad31b271a73dcc35b9d85ae1412f1c70cd"
+    manifest_sha256 "19809841e94179fbfee6846e76308b1378ed9c9a7a62ab83414f9091167dbfe0"
+    sha256 arm64_golden_gate: "d04a1bbba988081090659be9e0f5170b691cfb2bdf3091ff894af3a819b9a759"
+    sha256 arm64_tahoe:       "ea270d0ccfde381206d5aefd7ba3682e1af1a4f6db68625445fa01013d6857c2"
+    sha256 arm64_sequoia:     "0c9b2b88e4b7a12df458ff8d5734e9491c9c76d6d08f5021a4c730038201f53f"
+    sha256 arm64_linux:       "be208327e4a46253f68cf2402aa852513636512ec06290c4d03d3a931271c131"
+    sha256 x86_64_linux:      "82354a08239b3d036927a23422e21b3de1ebe17d479a509240fa308438369512"
   end
 
   depends_on "cmake" => :build

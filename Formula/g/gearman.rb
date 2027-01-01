@@ -4,10 +4,15 @@ class Gearman < Formula
   url "https://github.com/gearman/gearmand/releases/download/2.2.0/gearmand-2.2.0.tar.gz"
   sha256 "fec69ec0e893147a9eb8bfa203e173cc5598adc372e307fea12d587d13071d75"
   license "BSD-3-Clause"
+  revision 1
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-3"
-    sha256 cellar: :any, sequoia: "22dc3b86d893a799b52ad98f34e67b78b2b217e46be303ce0d08d58b55074aad"
+    manifest_sha256 "8a8fd19f111a75c884d55ffa659813b4ab25f27df4b6cc9fdd646477c1e10d2e"
+    sha256 cellar: :any, arm64_golden_gate: "bc63fb5d1d3376fb11728d74b1836fa94e0f3f5ca974b0feca4e4df8ba16dc1f"
+    sha256 cellar: :any, arm64_tahoe:       "ab42889a6b05783de808400003ae4c75958f7733732ec520d4746fef75dba0bf"
+    sha256 cellar: :any, arm64_sequoia:     "2713902ed48ba6305f3471d42ed4ca4895830580dac9e1f6b098d1d3a41e6e9f"
+    sha256               arm64_linux:       "8a575f0e59e46bf1b397bf261171f638b156599fedb59c659b0910c91853d6de"
+    sha256               x86_64_linux:      "606ff6e3381f269b88e55efe9bfa76d2bd35786397f3345f67e67adcd9276f23"
   end
 
   depends_on "pkgconf" => :build

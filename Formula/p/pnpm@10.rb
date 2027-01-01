@@ -1,8 +1,8 @@
 class PnpmAT10 < Formula
   desc "Fast, disk space efficient package manager"
   homepage "https://pnpm.io/"
-  url "https://registry.npmjs.org/pnpm/-/pnpm-10.34.10.tgz"
-  sha256 "e1e379211d52c551571212c14ec5def5de6634ca3833e522088ae0ef9b796bc9"
+  url "https://registry.npmjs.org/pnpm/-/pnpm-10.34.11.tgz"
+  sha256 "e7971f0cd4bedfe1f481d2ed9653b63c812de100422277ecc81b012af3e11797"
   license "MIT"
   compatibility_version 1
 
@@ -14,8 +14,12 @@ class PnpmAT10 < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any, sequoia: "85d3238defe9943f245670579e619a0659dda6275d7a3b47d9965ae3eaf4016d"
+    manifest_sha256 "e23e2e76e9d8310f2eccedbabaf72c86bafe989e2d8e7a28d6c3e93ca66ec2a6"
+    sha256 cellar: :any,                 arm64_golden_gate: "fccc15f136492733e74d396725943a48f14f8933d47e45cd57d84654a0063441"
+    sha256 cellar: :any,                 arm64_tahoe:       "fccc15f136492733e74d396725943a48f14f8933d47e45cd57d84654a0063441"
+    sha256 cellar: :any,                 arm64_sequoia:     "fccc15f136492733e74d396725943a48f14f8933d47e45cd57d84654a0063441"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "f6fe22c2679ba54484d7d2ac9a9c5e4b07ba5ca296f269fc7e58c2966ece1549"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "f6fe22c2679ba54484d7d2ac9a9c5e4b07ba5ca296f269fc7e58c2966ece1549"
   end
 
   keg_only :versioned_formula

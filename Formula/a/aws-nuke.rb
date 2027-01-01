@@ -1,14 +1,18 @@
 class AwsNuke < Formula
   desc "Nuke a whole AWS account and delete all its resources"
   homepage "https://aws-nuke.ekristen.dev"
-  url "https://github.com/ekristen/aws-nuke/archive/refs/tags/v3.69.1.tar.gz"
-  sha256 "6b616a95c6e0fd9335e59b618c89501e900a42c1210f9f0b080b90ce1cbbfc1d"
+  url "https://github.com/ekristen/aws-nuke/archive/refs/tags/v3.70.0.tar.gz"
+  sha256 "2c6cd2d730a0d81a318aa10959fdc837e8c3d32f095d99f41f3b5351dbd9f400"
   license "MIT"
   head "https://github.com/ekristen/aws-nuke.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-5"
-    sha256 cellar: :any_skip_relocation, sequoia: "8175d9d6d4f02ae5275f887a17a843dc09e54afbfc16150ceb4738c4c964d764"
+    manifest_sha256 "76a17b3b43c7074dc7ec26be143f4db505d44c1bf9f7d0474003d45fc61d7bf9"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "76abb86f969e0f95d8f41ba0e141311e8e3565c2ed7dd9307d32d24021e56356"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "76abb86f969e0f95d8f41ba0e141311e8e3565c2ed7dd9307d32d24021e56356"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "76abb86f969e0f95d8f41ba0e141311e8e3565c2ed7dd9307d32d24021e56356"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "7278adf97ba1436ae374be99513c761037b8f5bf406b135d1c219674a6cfde86"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "7dfba750750be227e5e532a97c5d801429ff83c117c719fb90abecb04cf4dbf6"
   end
 
   depends_on "go" => :build

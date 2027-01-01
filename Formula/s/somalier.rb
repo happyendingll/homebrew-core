@@ -1,14 +1,18 @@
 class Somalier < Formula
   desc "Relatedness, QC and ancestry checks from BAM/CRAM/VCF"
   homepage "https://github.com/brentp/somalier"
-  url "https://github.com/brentp/somalier/archive/refs/tags/v0.3.7.tar.gz"
-  sha256 "d04c1a7f4fe3483664a6e4fa5403ca81e8cbbe7d8d5d75fa5633df8b0ac83fd6"
+  url "https://github.com/brentp/somalier/archive/refs/tags/v0.4.0.tar.gz"
+  sha256 "937b30fba6ab613ee15543dfaad93071eb81c5be4294d9b6dee5fa4f87eb26c3"
   license "MIT"
   head "https://github.com/brentp/somalier.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-5"
-    sha256 cellar: :any, sequoia: "cd7152703b59cd3efffe0e5979dd2af1211ee5900e4ff845bf1710896f6fe984"
+    manifest_sha256 "2eec0c0320cbc4f54b27f83dab51caf64452b01ed9c95cc119df361ed48cec98"
+    sha256 cellar: :any, arm64_golden_gate: "ce27387741844518d1193bba2b73469900a6fd8b265886ee3d19a527fc086d7d"
+    sha256 cellar: :any, arm64_tahoe:       "ef47eb3d3ac93432ddb2233627f2b2cf510b4b1792edbda42462d145205f7946"
+    sha256 cellar: :any, arm64_sequoia:     "60d35db0cf5e500a8c2415da3ce92a323d611fff5e79bfdf7e481b2cfcbfb159"
+    sha256 cellar: :any, arm64_linux:       "edaa51e402d1b228f1ba7789362920836db9e392ccf3e86c792ca3956ce71220"
+    sha256 cellar: :any, x86_64_linux:      "6de462360ab269ee564721dea5095c2f657c76cb42754f3192e317f90157903f"
   end
 
   depends_on "nim" => :build

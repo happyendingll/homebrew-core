@@ -1,10 +1,10 @@
 class Pkgconf < Formula
   desc "Package compiler and linker metadata toolkit"
   homepage "https://github.com/pkgconf/pkgconf"
-  url "https://distfiles.ariadne.space/pkgconf/pkgconf-3.0.11.tar.xz"
-  mirror "https://github.com/pkgconf/pkgconf/releases/download/pkgconf-3.0.11/pkgconf-3.0.11.tar.xz"
-  mirror "http://fresh-center.net/linux/misc/pkgconf-3.0.11.tar.xz"
-  sha256 "d0cd841bc8e55b9da888106c00dc256d05b7d1d8e5a46f4be4eb4c5125bd2dc4"
+  url "https://distfiles.ariadne.space/pkgconf/pkgconf-3.0.12.tar.xz"
+  mirror "https://github.com/pkgconf/pkgconf/releases/download/pkgconf-3.0.12/pkgconf-3.0.12.tar.xz"
+  mirror "http://fresh-center.net/linux/misc/pkgconf-3.0.12.tar.xz"
+  sha256 "0f97be8a3e716e5fb8b9269dc66585a5904a51e85086c160d37d4d5f7cd1c2df"
   license "ISC"
   compatibility_version 3
 
@@ -14,8 +14,12 @@ class Pkgconf < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 sequoia: "5c77e2d1fbc35b9243e8b562e5cd1fd43f0e46ffc874352e65fa7b3475d9d120"
+    manifest_sha256 "e144694bdf6544690e9c2008b8171da2c4183d5f7ad1465746b6d9820ab24580"
+    sha256 arm64_golden_gate: "2b631e666e6f46b4f7cb94ccca3979356aa6b15c1dc4cfea20c2ed33290b0dd8"
+    sha256 arm64_tahoe:       "232473374f766507330d4abf1dd16e8bdeaab92dbf38369287508bf1ca468378"
+    sha256 arm64_sequoia:     "94658da85dad1f0bc01bcb8f2399c3e2af4f39a1fe0b75362d90af70ae458606"
+    sha256 arm64_linux:       "bd1c626cdc9b8178c3e0baec5664dbf2f8a4bbedba39ecc47f9809d7b1bec1b3"
+    sha256 x86_64_linux:      "2423eaf97bed25baa35b5a84d594447293d2f8ad610ca74dd96ec79f6df6682b"
   end
 
   head do

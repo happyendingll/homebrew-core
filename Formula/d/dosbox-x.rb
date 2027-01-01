@@ -1,8 +1,8 @@
 class DosboxX < Formula
   desc "DOSBox with accurate emulation and wide testing"
   homepage "https://dosbox-x.com/"
-  url "https://github.com/joncampbell123/dosbox-x/archive/refs/tags/dosbox-x-v2026.12.01.tar.gz"
-  sha256 "992444184a171980e7d9b729a6446bacd1ad42003f0314c18587c1fabf6007fe"
+  url "https://github.com/joncampbell123/dosbox-x/archive/refs/tags/dosbox-x-v2027.01.01.tar.gz"
+  sha256 "8295ef9e88ef92d6bcacb90fcb8ce38ca1b1ff6385c026be7e892919d4aca05b"
   license "GPL-2.0-or-later"
   version_scheme 1
   head "https://github.com/joncampbell123/dosbox-x.git", branch: "master"
@@ -19,8 +19,12 @@ class DosboxX < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 sequoia: "a4d003b59c2d4650ffe3820e5f6a6c0d1997413953850976c8c5c9fcf760cd1b"
+    manifest_sha256 "f5492625e0091f340bcb2616172ecde6f6ed828b8e0d15cd66e58fdfeea30079"
+    sha256 arm64_golden_gate: "d2db570a88ea77dfd3d266b19a785f0101d2fc6caa98a9165366052b757d4dbb"
+    sha256 arm64_tahoe:       "180c2dad583c42d77cfaa8b17281338321d861f28a859e55a2ba60469748e31d"
+    sha256 arm64_sequoia:     "b5af9d607be864217b1f18fce1ec5aa0eaf1cc4c3aa4571ef945f543710e6d95"
+    sha256 arm64_linux:       "3a78ac53a1c626b25c6212d795e1e36fc54fce806d67ddfbc666a7144c71ff20"
+    sha256 x86_64_linux:      "a28d870c1e22c258668c8669468427c3c482f9ae210e387f65981686bf5f906a"
   end
 
   depends_on "autoconf" => :build

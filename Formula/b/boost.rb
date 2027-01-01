@@ -1,11 +1,10 @@
 class Boost < Formula
   desc "Collection of portable C++ source libraries"
   homepage "https://www.boost.org/"
-  url "https://github.com/boostorg/boost/releases/download/boost-1.92.0/boost-1.92.0-b2-nodocs.tar.xz"
-  sha256 "ea7b982002cc9dfbe59b0b217b206f470dc75f3de0bb2973d844118934d82411"
+  url "https://github.com/boostorg/boost/releases/download/boost-1.93.0/boost-1.93.0-b2-nodocs.tar.xz"
+  sha256 "1baff5ff15cf3a36b09711761b2487bab4ad8a32b752419e60ea0c99ee04320f"
   license "BSL-1.0"
-  revision 1
-  compatibility_version 2
+  compatibility_version 3
   head "https://github.com/boostorg/boost.git", branch: "master"
 
   livecheck do
@@ -17,8 +16,12 @@ class Boost < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-4"
-    sha256 cellar: :any, sequoia: "83df3d2e7a39c19ac12d3405209bdaa598cacbc3ad0f2f1d869ab7835cf7a3a7"
+    manifest_sha256 "156607f94f751cfd5bcbd6a4577a1f500967b94fbc8836b94636a9abd93361c5"
+    sha256               arm64_golden_gate: "4f58d0255f027ab805c2358873ef467f547456639c55f21b302aca0e6f552f8d"
+    sha256               arm64_tahoe:       "5ca9d5bccc9c2ad91053759bc713ead662fc2e4cc1a7fabde546a0bb21d61474"
+    sha256               arm64_sequoia:     "49145a721e03f6c6b2d6d14a3088931506f6f0384da5a6c47d58890b0e0b79d6"
+    sha256 cellar: :any, arm64_linux:       "3e12f46bad186aa8aab7406a3d7fff32dabce10f71f5b7c29d45be5fdae19638"
+    sha256 cellar: :any, x86_64_linux:      "fa4f6bf22b24d597abe79b95cba5e43ea09f06330ea5957bfd504775e1d964d3"
   end
 
   depends_on "icu4c@79"

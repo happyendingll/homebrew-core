@@ -5,12 +5,16 @@ class Ncmpcpp < Formula
   url "https://github.com/ncmpcpp/ncmpcpp/archive/refs/tags/0.10.1.tar.gz"
   sha256 "ddc89da86595d272282ae8726cc7913867b9517eec6e765e66e6da860b58e2f9"
   license "GPL-2.0-or-later"
-  revision 9
+  revision 10
   head "https://github.com/ncmpcpp/ncmpcpp.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-4"
-    sha256 cellar: :any, sequoia: "ac91a210c74f17ef0b34ed2c581013f101b1d3000fc60bcd296fc69dd11cd388"
+    manifest_sha256 "e7676ac839c7d09f288e011b5a2619c1d2b3f5e38854295b28550f72d770ee2e"
+    sha256 cellar: :any, arm64_golden_gate: "3d79b73a2140f30d8decf768029b3d95389ee33358d01d8612ef2275db9ad00e"
+    sha256 cellar: :any, arm64_tahoe:       "5970b8361606eb1549f0aaf8103c3005f3946ca51ca0310156ea80cf8c5bc6da"
+    sha256 cellar: :any, arm64_sequoia:     "dfb2a82aa1fe9b0afc57588d90b57d5260b3f479dc59ceea4fc9699a5f26f293"
+    sha256 cellar: :any, arm64_linux:       "8864c7382cf39362ed167c839c6c9143aad09655615c8be776f40430c76a6b10"
+    sha256 cellar: :any, x86_64_linux:      "a3dd7c010675cafc9f5574012ea64799ebd9f8c7e681d06ed6b405db28d8b176"
   end
 
   depends_on "autoconf" => :build

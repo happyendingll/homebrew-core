@@ -1,14 +1,18 @@
 class SpirvLlvmTranslator < Formula
   desc "Tool and a library for bi-directional translation between SPIR-V and LLVM IR"
   homepage "https://github.com/KhronosGroup/SPIRV-LLVM-Translator"
-  url "https://github.com/KhronosGroup/SPIRV-LLVM-Translator/archive/refs/tags/v23.1.4.tar.gz"
-  sha256 "8fdf6e9f1991b883af31e7592bb535f7191a1f24438ad8b833099a0989725e86"
+  url "https://github.com/KhronosGroup/SPIRV-LLVM-Translator/archive/refs/tags/v23.1.5.tar.gz"
+  sha256 "0cc0713460a560a8a3504a54eeb50c2816c8a75e4d267357c4411d52f9f12612"
   license "Apache-2.0" => { with: "LLVM-exception" }
   compatibility_version 2
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any, sequoia: "f1e9cbea089642457ebfebf5ad3d92558e462038960c44f1d4b6ef50de9cd822"
+    manifest_sha256 "4a08278e47c441ea131c941e021d3dc631d749cdd397acf8cbabf2898caf401c"
+    sha256 cellar: :any, arm64_golden_gate: "f8f8d2d4bc688a275328619519c68d2c75562dea89998f9d0b47e197ac893310"
+    sha256 cellar: :any, arm64_tahoe:       "2663297ede18b9251edde6777af9cf1f314a59db30232274084c90f5c9c19efc"
+    sha256 cellar: :any, arm64_sequoia:     "a2fb692eb87fc7a87d0350334c0e3fc8239c48f1451acae53c532c804ce3cec4"
+    sha256 cellar: :any, arm64_linux:       "2cb2fe7db42b5aaa205091ddf42759b22472e0107bd21a7422a4fbb842f3fdc0"
+    sha256 cellar: :any, x86_64_linux:      "60bc1ba8f087f28b9a665b46ef4c8d2fe37e39aae1dafd4a825da53451ca2beb"
   end
 
   depends_on "cmake" => :build

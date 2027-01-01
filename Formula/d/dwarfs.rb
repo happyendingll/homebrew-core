@@ -4,6 +4,7 @@ class Dwarfs < Formula
   url "https://github.com/mhx/dwarfs/releases/download/v0.15.10/dwarfs-0.15.10.tar.xz"
   sha256 "036109bc210b5afa593a005f798918aacdd412a3d9dbf703bed2e70477454027"
   license "GPL-3.0-or-later"
+  revision 1
 
   livecheck do
     url :stable
@@ -12,8 +13,12 @@ class Dwarfs < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-6"
-    sha256 cellar: :any, sequoia: "d3fbe75c98a8dc81470e42df450ebe633cb2b5befc353bbe354e22f6332e36da"
+    manifest_sha256 "82465680984c65abccaa67befeff1bc33702b1a3da93f5fa9296e47f376ca412"
+    sha256 cellar: :any, arm64_golden_gate: "d9a760ef278c0945c847b584441a8eb2bc0aa041915a9ef4a47e48ba6164c5f6"
+    sha256 cellar: :any, arm64_tahoe:       "56e4b0d7a56340e034d8a8623407214077b7f1bf5718e5cd66a074e68d20042a"
+    sha256 cellar: :any, arm64_sequoia:     "56d207d34e3e899645916815bfd88e31da516f9e60338f6fcf2952b1b80dd001"
+    sha256 cellar: :any, arm64_linux:       "146064feee37d66641d60b3022412feae4226fe87bbe51c99045617fa3d28c85"
+    sha256 cellar: :any, x86_64_linux:      "e324e3d5d517f57f6481e587ace2ab5ab87cee49cc5dfd98b706f6d99e450ef5"
   end
 
   depends_on "cmake" => :build

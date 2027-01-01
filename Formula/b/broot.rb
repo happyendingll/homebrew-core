@@ -1,14 +1,18 @@
 class Broot < Formula
   desc "New way to see and navigate directory trees"
   homepage "https://dystroy.org/broot/"
-  url "https://github.com/Canop/broot/archive/refs/tags/v1.63.0.tar.gz"
-  sha256 "e3543b9946ec281a30168ff8e5781775b9d5a7be38741ea56bd5edf2a7f2480a"
+  url "https://github.com/Canop/broot/archive/refs/tags/v1.64.0.tar.gz"
+  sha256 "bbe18883071cdef0e227768e89ff1c797450cd97449e02b007aab322ad3d9f44"
   license "MIT"
   head "https://github.com/Canop/broot.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-8"
-    sha256 cellar: :any_skip_relocation, sequoia: "b544c8002728b72861107510dd98f42d53585f8b595daacba05b34ab4540e674"
+    manifest_sha256 "969bbb278a71b676b98b0b6f209e9f04ad669e8014ad52f12741f153ee1058f0"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "d0f9b25be2b5da314b5e89db69e7c61bc58ac823f23ff0cdf184eddcfadd2515"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "02b8ee5c379510feda45837d35cf8fded53e655ec44ed04c20e7e2a1fa565246"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "4c425c6f7238e0f865e05e9dc1115be1f664c8633560aed596108ee91ab11ca1"
+    sha256 cellar: :any,                 arm64_linux:       "9b1ca6b94171c96671900463f1a4a6a2024c1152a1441e983824da6b351a1e9f"
+    sha256 cellar: :any,                 x86_64_linux:      "603979201d7f2c748a04695ce9db581edfe8a08e9ad314e942abccc763e3d2c9"
   end
 
   depends_on "rust" => :build

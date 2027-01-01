@@ -4,10 +4,15 @@ class I2pd < Formula
   url "https://github.com/PurpleI2P/i2pd/archive/refs/tags/3.0.0.1.tar.gz"
   sha256 "e82d4cdcce71180a42f89a753012db9aa303a792afc3e442802761f099ee39e4"
   license "BSD-3-Clause"
+  revision 1
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-4"
-    sha256 cellar: :any, sequoia: "7dab6d665c2df05e700ae1411c5389b9d1ed0f78b07746c76c91691a4f8f1cfd"
+    manifest_sha256 "35bc31b8eef75e50fe4917d30b60c750e2992dcd0d32c1a762d546196f68926c"
+    sha256 cellar: :any, arm64_golden_gate: "e75ef7f9c9c7c18a2a1b659e06c862d27bf5b567240ac9289a78db78c2ee2d83"
+    sha256 cellar: :any, arm64_tahoe:       "4f0c14af065a1ffb6b025dde3ca863a289871beb769a16fd7ceb343003630c02"
+    sha256 cellar: :any, arm64_sequoia:     "4b0a7c67407caa0722e1c7c9e75beaaffac0abc39f066e771d3e71c7fce7430c"
+    sha256 cellar: :any, arm64_linux:       "150d31d4d724a24ce39510fa5b65d1d837e969cd75eb461d733e883dd2b92e5e"
+    sha256 cellar: :any, x86_64_linux:      "ee6ee9ac5f0daab20d2019c18f3f47e2d92f36dc0c1bf01c97ad04c097f80c58"
   end
 
   depends_on "boost"

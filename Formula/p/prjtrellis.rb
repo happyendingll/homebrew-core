@@ -4,11 +4,15 @@ class Prjtrellis < Formula
   url "https://github.com/YosysHQ/prjtrellis/archive/refs/tags/1.4.tar.gz"
   sha256 "46fe9d98676953e0cccf1d6332755d217a0861e420f1a12dabfda74d81ccc147"
   license all_of: ["ISC", "MIT"]
-  revision 10
+  revision 11
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
-    sha256 cellar: :any, sequoia: "e2a8c5631b4077fef5a783d0aed0e5fa1bc794811ee186ed606fad0abba85584"
+    manifest_sha256 "a903b1f6444aa73a39baad6fb57ba39382dd4f913abc0e852e8dbef9a901af0b"
+    sha256 cellar: :any, arm64_golden_gate: "974c66a87e6a5fba1107f82b07a6658ff0f5dd7cec6d0463ab8eff0d105ef2b6"
+    sha256 cellar: :any, arm64_tahoe:       "5fec6e8cac7f92ccc50e62d578b87f332e5dceab1403db2a0f09e6f2700f41b6"
+    sha256 cellar: :any, arm64_sequoia:     "2b5af516e896d3083637fae1b10450075e64a382cc0bab2fa42d5da5172c3535"
+    sha256 cellar: :any, arm64_linux:       "5c4f5209381b72cce14751cfaf09a06ed31ac368e4d2c072a6bb20b462cb9fee"
+    sha256 cellar: :any, x86_64_linux:      "bd44c07ee229be13e090e41d5efa512ed486948eb56fc0cb4a543968c14bc20c"
   end
 
   depends_on "cmake" => :build

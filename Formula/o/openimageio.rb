@@ -1,8 +1,8 @@
 class Openimageio < Formula
   desc "Library for reading, processing and writing images"
   homepage "https://openimageio.readthedocs.io/en/stable/"
-  url "https://github.com/AcademySoftwareFoundation/OpenImageIO/archive/refs/tags/v3.2.3.0.tar.gz"
-  sha256 "c6d1211d3869852032eaaffe9a22f964ff2fe0feeee6b93b115dfb57c50a816e"
+  url "https://github.com/AcademySoftwareFoundation/OpenImageIO/archive/refs/tags/v3.2.4.0.tar.gz"
+  sha256 "0ee2230a820671d15e566fd3d2d62b5a4d271dbbaec56218a6a1374bfedfd217"
   license "Apache-2.0"
   compatibility_version 1
   head "https://github.com/AcademySoftwareFoundation/OpenImageIO.git", branch: "main"
@@ -14,8 +14,12 @@ class Openimageio < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any, sequoia: "55bcc8e45af54de2fd2c5a26dfecafe29e1e27fd66fb9d13ec2e570939da52a1"
+    manifest_sha256 "6b3b40c327c2f2d351bba642d97c98a58a1cf3ae0a60eb88cd62b0e9966e0139"
+    sha256 cellar: :any, arm64_golden_gate: "998a8f1eb911a03be315dbd4a46210c73c4a1ba8e06cd1972942ef9713a904ea"
+    sha256 cellar: :any, arm64_tahoe:       "79dd845f7f82adea14914c29840fe7049a61f6f54e5c3814a276c543c9cc7be9"
+    sha256 cellar: :any, arm64_sequoia:     "7e507f7d3346ca09bc58967a8951e1d3d583f9150cb2240c950eaed16cc36c20"
+    sha256 cellar: :any, arm64_linux:       "34ffe74d2fac4e27e72b195792b8ca17035e391e710716c6866a0717d8eb04b2"
+    sha256 cellar: :any, x86_64_linux:      "80d1fe9fbd27fd63f00a18f90596c12d25aa22304058c389d61ccccfea2111df"
   end
 
   depends_on "cmake" => :build

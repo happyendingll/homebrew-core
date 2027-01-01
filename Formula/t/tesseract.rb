@@ -1,8 +1,8 @@
 class Tesseract < Formula
   desc "OCR (Optical Character Recognition) engine"
   homepage "https://tesseract-ocr.github.io/"
-  url "https://github.com/tesseract-ocr/tesseract/archive/refs/tags/5.5.6.tar.gz"
-  sha256 "0344a7f4dee60cb59aa3898537db71e704657e7ed5d1ab3d4abf21f15c8a6cdd"
+  url "https://github.com/tesseract-ocr/tesseract/archive/refs/tags/5.5.7.tar.gz"
+  sha256 "0894a9a2082a6053a765843bf99802536e3640c8cc859711ae5d4c51bc0b821e"
   license "Apache-2.0"
   compatibility_version 1
   head "https://github.com/tesseract-ocr/tesseract.git", branch: "main"
@@ -13,8 +13,12 @@ class Tesseract < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
-    sha256 cellar: :any, sequoia: "a7baca47c41dd359bec8375d7358aa6d67459c8a471e24525f45a413cef2f410"
+    manifest_sha256 "181cac2bf315ed5405bdd707a75177a5f7e5e04918d9a2bf172b3fece98569b9"
+    sha256 arm64_golden_gate: "2ac237bdebf92276f31cbb1c8eff4c4519e4fd39ef55a2d08c7013efc4447563"
+    sha256 arm64_tahoe:       "d7c30ff904314b24226831e4f3e38fc7a7ddbc2bdfd2c06d31693f9925ad5a0c"
+    sha256 arm64_sequoia:     "1101ff9782db80a11ad59a2532cf66668c52050f80a146922d0c5908b7edbcd3"
+    sha256 arm64_linux:       "87f39b2c09e06065dfe6e3028cad20f72b06e8cc3d7cbf69486409bde6357ef6"
+    sha256 x86_64_linux:      "edb6ea73c5d089e1dd82b62fd605f73380b93ec94718d8829932ff3aeb4f9281"
   end
 
   depends_on "autoconf" => :build

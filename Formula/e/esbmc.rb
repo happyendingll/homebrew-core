@@ -1,8 +1,8 @@
 class Esbmc < Formula
   desc "Efficient SMT-based context-bounded model checker for C, C++, and Python"
   homepage "https://esbmc.github.io/"
-  url "https://github.com/esbmc/esbmc/archive/refs/tags/v9.0.2.tar.gz"
-  sha256 "4db1da6839c1c5cfab132b83694533fe34e0882b4afd329de614dddce55ab0e8"
+  url "https://github.com/esbmc/esbmc/archive/refs/tags/v9.0.3.tar.gz"
+  sha256 "2130167bef1f0f7628961b4a89c15b0315a78f25b2bb0e8d155163d79df5c72a"
   license "Apache-2.0"
   head "https://github.com/esbmc/esbmc.git", branch: "master"
 
@@ -12,12 +12,12 @@ class Esbmc < Formula
   end
 
   bottle do
-    manifest_sha256 "21d1a02d6a034ce9bd936ff7c68c2756b7c208ef14350832463f54c9b6ec45b5"
-    sha256 cellar: :any, arm64_golden_gate: "dbb82fe54e234cf6227fdfbedf43bd5ccf42bf1b1f73cd15ad78a5b5e6f506e1"
-    sha256 cellar: :any, arm64_tahoe:       "5c9940493cd7ad0a9158fc2e965614c519b4bcf83ceac4fee0f3dc1a7df2a604"
-    sha256 cellar: :any, arm64_sequoia:     "99b5a0d3be59fd3906e3e6acd23a70857f07b9b0c5fc84e2a94c1cf3429b3bdb"
-    sha256 cellar: :any, arm64_linux:       "016af25122773825edd8b3d5e102d8c9acca06d07280929282012dbbd254913b"
-    sha256 cellar: :any, x86_64_linux:      "4f6934df64d727960ea860e15145902bf563a8a9b83c476e4027655fc3d177ad"
+    manifest_sha256 "daa84c91cfc84f0aa344240bf82dec88d5ff428ce48662dc57d7f86a20395405"
+    sha256 cellar: :any, arm64_golden_gate: "d53d6fdd7375d1418ec92479547fdf83051281f854cc32e45ea8d210a1968cf0"
+    sha256 cellar: :any, arm64_tahoe:       "2487c778b7b32f27d300ac06b6a877af93b2c00b337de1918021accf2bfe63c8"
+    sha256 cellar: :any, arm64_sequoia:     "4c7ddbe4e0461640435ac3064a1102b073d3d4d00124314b7f778e6cf6a441fe"
+    sha256 cellar: :any, arm64_linux:       "1097398c34fd2d0d619a88c9e3a7d72d73b613b4d3191ea94c99029d030466d7"
+    sha256 cellar: :any, x86_64_linux:      "376f01d905f929ffa956cd8c3211d92c4168fb71debee976f77feacb2c69bcc2"
   end
 
   depends_on "bison" => :build # macOS ships 2.3; esbmc requires >= 2.6.1
@@ -28,7 +28,6 @@ class Esbmc < Formula
   depends_on "bitwuzla"
   depends_on "boost"
   depends_on "fmt"
-  depends_on "gmp"
   depends_on "llvm@22"
   depends_on "python@3.15"
   depends_on "yaml-cpp"
@@ -68,6 +67,8 @@ class Esbmc < Formula
     ]
     args << "-DC2GOTO_SYSROOT=#{MacOS.sdk_path}" if OS.mac?
     args << "-DENABLE_BUNDLE_LIBC_32BIT=OFF" if OS.linux?
+    # Reduce overlinking to gmp, xz and zstd
+    args << "-DCMAKE_EXE_LINKER_FLAGS=-Wl,-dead_strip_dylibs" if OS.mac?
 
     system "cmake", "-S", ".", "-B", "build", *args, *std_cmake_args
     system "cmake", "--build", "build"

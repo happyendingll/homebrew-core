@@ -1,15 +1,19 @@
 class Faac < Formula
   desc "ISO AAC audio encoder and decoder suite with MP4 muxer and resampler"
   homepage "https://freewareadvancedaudio.github.io"
-  url "https://github.com/FreewareAdvancedAudio/faac/archive/refs/tags/faac-3.1.2.tar.gz"
-  sha256 "104049c62240d09cf1c98ebf842488dc2cecfccd510aaba36f7ef4cc0d39e6d9"
+  url "https://github.com/FreewareAdvancedAudio/faac/archive/refs/tags/faac-3.2.tar.gz"
+  sha256 "19688741d3846f87c0e8a2ad6de78536d392db83bfca6f4b6c1bbe01d3655f3c"
   license "LGPL-2.1-or-later"
   compatibility_version 4
   head "https://github.com/FreewareAdvancedAudio/faac.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
-    sha256 cellar: :any, sequoia: "def75fd01f5d4abd1ef4208ec851d4162cf0290c125457a52deffd556aca60be"
+    manifest_sha256 "ea1aa0ae32bdab087ff1d388c56ecb2e03de140d738d6a664e27af4992ce99ed"
+    sha256 cellar: :any, arm64_golden_gate: "e29e6707616dbf38b2a11b9bad1df9fea6fcf5755ef5928ffb2b9ab2b9421568"
+    sha256 cellar: :any, arm64_tahoe:       "35851932ed3d5bec4f1363c396f8927554b31b77641cefdc14e27c51dca72247"
+    sha256 cellar: :any, arm64_sequoia:     "d021a759eec73f539c102d73be0174acc5d959af2150a86363a6878610c1cf7f"
+    sha256 cellar: :any, arm64_linux:       "4f9ead6871aed70a705e6aebc953d3a358dc36ae4153b8ea815c9667a6e98341"
+    sha256 cellar: :any, x86_64_linux:      "6881bd2b0832043f9d4b833cef62302018d33d027f27f58a396a59a609c46aed"
   end
 
   depends_on "meson" => :build

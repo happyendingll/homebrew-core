@@ -3,7 +3,7 @@ class Standardese < Formula
   homepage "https://standardese.github.io"
   # TODO: use resource blocks for vendored deps
   license "MIT"
-  revision 25
+  revision 26
   head "https://github.com/standardese/standardese.git", branch: "master"
 
   # Remove stable block when patch is no longer needed.
@@ -38,8 +38,12 @@ class Standardese < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
-    sha256 sequoia: "c57dba5a40e74e42f1b507a8f33de1d36cae090ade5993b29fa8005d012e346f"
+    manifest_sha256 "7e27028caae39eedea02939ff95842fe419777a2b8452e9fa2336ce00bca49de"
+    sha256 arm64_golden_gate: "9d0da8fac0a94460702efed5072fa709424e16ec590328973d92ab6bb2fe5f8d"
+    sha256 arm64_tahoe:       "e80d608cec3b86e3068bfb8c9f05cce12692913a5cf2cb11450f997e19e39c74"
+    sha256 arm64_sequoia:     "33a59062f97fa2299a9efc9110ebc6bf5ea9bd2d95d9fdb5ec10a531c4a99652"
+    sha256 arm64_linux:       "10b76807f52ec49d33384e9210ea64fb6888fccc01b91b624e5f906a9d04b32d"
+    sha256 x86_64_linux:      "73f029d4a166e171e9fd55ce0bf962ad2f9e5458edd2bc0844144213a7a7282f"
   end
 
   depends_on "cmake" => :build

@@ -2,6 +2,7 @@ class Nzbget < Formula
   desc "Binary newsgrabber for nzb files"
   homepage "https://nzbget.com"
   license "GPL-2.0-or-later"
+  revision 1
   head "https://github.com/nzbgetcom/nzbget.git", branch: "develop"
 
   stable do
@@ -27,8 +28,12 @@ class Nzbget < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
-    sha256 sequoia: "c3366f67ea813bfa90064812187c3ad6b88447282d79bf1e13550639035e5ba5"
+    manifest_sha256 "85880603ab3719de1064747e02b67156f84e437f52c240fa36170b0aea62c4fe"
+    sha256 cellar: :any, arm64_golden_gate: "869cb79aab3bc3bfa23c7b1d0dd113efa15f5eee797549bb0f5405b9b5af7a14"
+    sha256 cellar: :any, arm64_tahoe:       "e7b94e39ca2ef378fe77929a7689aa77affadf512a0b6f1066195af957b06941"
+    sha256 cellar: :any, arm64_sequoia:     "987ada819994b1994a91f6240814395dfef1193ac5e9d5c6bf852bdc102f5b3c"
+    sha256 cellar: :any, arm64_linux:       "480b012c5ce95e910ad821155f4cb69c410f2cf8182ba0831cd65c3bbd02feff"
+    sha256 cellar: :any, x86_64_linux:      "c26b9e91cb7dbb3c6fbcffe8c8dcfefc5e25a01102a569750a3dc3b3a9f315be"
   end
 
   depends_on "cmake" => :build

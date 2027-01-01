@@ -6,7 +6,7 @@ class Simgrid < Formula
   url "https://gitlab.inria.fr/simgrid/simgrid/-/archive/v4.1/simgrid-v4.1.tar.bz2"
   sha256 "a3d02f52cfb9c2e341c380cd8e3b43da4b4885161d8e96f4b033e0d3cc8af611"
   license "LGPL-2.1-only"
-  revision 3
+  revision 4
 
   livecheck do
     url :homepage
@@ -14,8 +14,12 @@ class Simgrid < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-2"
-    sha256 sequoia: "b5b30d87bdad23b5c4e06afcc54e91f3fce3b246bac7778629dc54f94800bd13"
+    manifest_sha256 "d6f5473ccfb2fbde3fa3e8096b26a05872a88d6e859189bbd51ef71d67a7d617"
+    sha256 arm64_golden_gate: "3206d4a5f221817ea71273b0ae6f24cb8860d147990d752bb5fee33f77f068a3"
+    sha256 arm64_tahoe:       "e52eb3762043a8763cd5290ead5276a9be4cc2462ec175d9c046b1ea1f63124d"
+    sha256 arm64_sequoia:     "f3a85ac88a5e945b98c7b431f4374ad7b7fcad431e764491b43ddfc1f6670c5b"
+    sha256 arm64_linux:       "32af11874ee3f901900aef82d6938aa37c7195f8346473cf79a45fa44f32a151"
+    sha256 x86_64_linux:      "d9ff94f5d0e57c75c68dff5a476c65c36f688f3b7a3fa97c43bf231035fc75e1"
   end
 
   depends_on "cmake" => :build

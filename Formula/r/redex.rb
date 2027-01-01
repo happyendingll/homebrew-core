@@ -7,12 +7,16 @@ class Redex < Formula
   url "https://github.com/meta/redex/archive/refs/tags/v2026.09.09.tar.gz"
   sha256 "9bea5953cd1e06f6c32ec913c79c11893624caf621a62f3b4d065a6c77e0988e"
   license "MIT"
-  revision 1
+  revision 2
   head "https://github.com/meta/redex.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-4"
-    sha256 cellar: :any, sequoia: "fd36dee39a2739501a2acb4bf2c542e9d3150d9b7f3f3c01d994b5942e1af18f"
+    manifest_sha256 "e451a067d00544831921a8c61d4b8d07d2fdb2ac636a83769a9479e564e7a4b8"
+    sha256 cellar: :any, arm64_golden_gate: "104d71e81966e385b1f91b1a68f8ebe19c737de9da9028d5edcaf23897c79f47"
+    sha256 cellar: :any, arm64_tahoe:       "1fb1547e5c1587a622c66a45d386389da1688faac9b1d32151b86b6bf3782d99"
+    sha256 cellar: :any, arm64_sequoia:     "9dce871f2bb6429080be5fe920d7723099e954e0036f8824c7ca4c5f69e0e233"
+    sha256 cellar: :any, arm64_linux:       "22b2e7df4a27697d0a2e7a7b24474db419e988603616b8fdac9371a22efd4a31"
+    sha256 cellar: :any, x86_64_linux:      "b909929dc6bdb47ec4c420560133fa14e76c8cc047688a7745b6e68546c2c69a"
   end
 
   depends_on "cmake" => :build
@@ -80,6 +84,8 @@ class Redex < Formula
       -DBUILD_SHARED_LIBS=ON
       -DZLIB_HOME=#{zlib_home}
     ]
+    # Reduce overlinking to xz and zstd
+    args << "-DCMAKE_EXE_LINKER_FLAGS=-Wl,-dead_strip_dylibs" if OS.mac?
 
     system "cmake", "-S", ".", "-B", "build", *args, *std_cmake_args
     system "cmake", "--build", "build"

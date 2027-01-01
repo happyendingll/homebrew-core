@@ -4,12 +4,16 @@ class Apngasm < Formula
   url "https://github.com/apngasm/apngasm/archive/refs/tags/3.1.10.tar.gz"
   sha256 "8171e2c1d37ab231a2061320cb1e5d15cee37642e3ce78e8ab0b8dfc45b80f6c"
   license "Zlib"
-  revision 22
+  revision 23
   head "https://github.com/apngasm/apngasm.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-3"
-    sha256 cellar: :any, sequoia: "942a5f9c83aee8e3280974a3d6267bc6a5c4ebe9d33fa13907e8f2dcb735832a"
+    manifest_sha256 "0fafa9e51505f119d2b25758b484eac04c7d2097ff4a82cf055d3f57b4caf1b4"
+    sha256 cellar: :any, arm64_golden_gate: "7e5b2a6a2e68e95d089002fd5d06b4034b9812d7a5585ca2c4e2295065618398"
+    sha256 cellar: :any, arm64_tahoe:       "c026d62e2d38934ca5d82ec8601b00a0d85d0cc3a2078c9d536cd4f788e9dec8"
+    sha256 cellar: :any, arm64_sequoia:     "ae96502fdef334836095aab486f86d8e56bd921c28aa0b0cbc6ea89f3aea021c"
+    sha256 cellar: :any, arm64_linux:       "3116b574e6a94cfb545ce4f955648473f97217ce15b5c2e707fac65ce7657eb8"
+    sha256 cellar: :any, x86_64_linux:      "2a2e20de2f5601e16f972da27a8cd6026fa0fd5f20871ca223b2e563f0e969f4"
   end
 
   depends_on "cmake" => :build

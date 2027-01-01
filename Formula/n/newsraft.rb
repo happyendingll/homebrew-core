@@ -1,13 +1,17 @@
 class Newsraft < Formula
   desc "Terminal feed reader"
   homepage "https://codeberg.org/newsraft/newsraft"
-  url "https://codeberg.org/newsraft/newsraft/archive/newsraft-0.38.tar.gz"
-  sha256 "60da202448e104687c429a6d7b227ec7d038f7b906001dda594c78847efcc378"
+  url "https://codeberg.org/newsraft/newsraft/archive/newsraft-0.39.tar.gz"
+  sha256 "6ab5b44cb4cce4fd06b5ab4633a49e3d815a4102895a1f15b68d8e8895dcdf5b"
   license "ISC"
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles"
-    sha256 cellar: :any, sequoia: "42af9bc884f548f87209007b742322aeea1c412f4ee5c11ff2e229ea8d811ad9"
+    manifest_sha256 "88b9b3025b69c396aac9920abed5cec7d553fab1e29fa446e6f4b095440f76d9"
+    sha256 cellar: :any, arm64_golden_gate: "db4452da4645c9dc1c202cfee25bac4c59116bda4da87069e5bf19c0d3a323c2"
+    sha256 cellar: :any, arm64_tahoe:       "3242a2601b74b2ffb7162932daa53549e646d4977e264f8469400200f29a3bec"
+    sha256 cellar: :any, arm64_sequoia:     "14a101ec403e6e54e49be865ce0b492eb41b2fa5ded7ba8c5f40d29195380d39"
+    sha256 cellar: :any, arm64_linux:       "ec50ab7fe85ea9fd9c5fbfc64f61b84a056bb7b3e17ea838428cffd1a1c9e41e"
+    sha256 cellar: :any, x86_64_linux:      "867b18a017e6ceeea149ce56070f812b000259a30c8e7a6669a264dfc2946f49"
   end
 
   depends_on "gumbo-parser"

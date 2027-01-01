@@ -1,8 +1,8 @@
 class TyposCli < Formula
   desc "Source code spell checker"
   homepage "https://github.com/crate-ci/typos"
-  url "https://github.com/crate-ci/typos/archive/refs/tags/v1.53.0.tar.gz"
-  sha256 "ff47281e0ca32edd8489910d5e34c74236b65ccb271acc5f92c7d32eff8012a4"
+  url "https://github.com/crate-ci/typos/archive/refs/tags/v1.54.0.tar.gz"
+  sha256 "c0545235ac78ab94a74b5ac3fe41b0b75e0075d4859fd23d31837bd0e5935d0c"
   license any_of: ["Apache-2.0", "MIT"]
 
   livecheck do
@@ -11,8 +11,12 @@ class TyposCli < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-7"
-    sha256 cellar: :any_skip_relocation, sequoia: "cea0addd471ccfc3c73cee8e6a20a1c2897f737468778cd89615bddead83f841"
+    manifest_sha256 "48b48dc565870b6908e1f643aafa02c3ee534a6d345253fbf106508c0e170fa6"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "95c0b03f8447db7a205fdae0312827db3a3c70d83072d1b7d176794c7c8b7cc8"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "ad5475718aa8097c729819bde9ed903fc46792163158041abe6769f54ca26e48"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "b8f4f407660bcb0ac4eb883ccbbb65b1a59148154178ee6cb9f545dc15352d72"
+    sha256 cellar: :any,                 arm64_linux:       "d45e82b49ab02c40049f158d2442b69eab90cc49db0b5b009dacf81ded5abd1c"
+    sha256 cellar: :any,                 x86_64_linux:      "d42b733ce20b99866d5722cf8d96b3b52d0f6d3b031327221d4d61b3a202c442"
   end
 
   depends_on "rust" => :build

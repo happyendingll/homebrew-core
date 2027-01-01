@@ -10,9 +10,9 @@
 class Mutt < Formula
   desc "Mongrel of mail user agents (part elm, pine, mush, mh, etc.)"
   homepage "http://www.mutt.org/"
-  url "https://ftp.osuosl.org/pub/mutt/mutt-2.5.0.tar.gz"
-  mirror "http://ftp.mutt.org/pub/mutt/mutt-2.5.0.tar.gz"
-  sha256 "79f6570357a8b9c85360e60c7729e7df271916781a4f3eb53b01b644dc4faa09"
+  url "https://ftp.osuosl.org/pub/mutt/mutt-2.5.1.tar.gz"
+  mirror "http://ftp.mutt.org/pub/mutt/mutt-2.5.1.tar.gz"
+  sha256 "7df614ae6d25053d864840d62eacfc2c3bab6455c402f7c31a8453443a76a034"
   license "GPL-2.0-or-later"
 
   livecheck do
@@ -21,8 +21,12 @@ class Mutt < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
-    sha256 sequoia: "a71736b805e7ef6973e516e3d97339be8b58d46d6e85393455abc4edfbe0898e"
+    manifest_sha256 "9fd277bc7bbe3855111b316e7cd07076d7ff3f882bad36670ca021fd4ed91208"
+    sha256 arm64_golden_gate: "70ee79cb3e0bc7a45588e0ecee6516e486b873f5dc4cd1002bfd9fdd5684299c"
+    sha256 arm64_tahoe:       "6793a9407a0e57fd1fefc61b4900242415936f3c09a316d6c36dae4f291d2d4d"
+    sha256 arm64_sequoia:     "90d316a4cbc223f31f6022ec5dd61abd53006396c495542e1e926bd4859f9ae6"
+    sha256 arm64_linux:       "6ae5b7e5c213ace51651505c22aa5f71a7a8c557dbb9e13ebbbeb05f3129e59c"
+    sha256 x86_64_linux:      "3094e001ba7e9bc691a07db866997c49f9d0e9c11c1b06df8772bd4ab4916f37"
   end
 
   head do

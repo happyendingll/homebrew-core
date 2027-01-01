@@ -2,7 +2,7 @@ class Povray < Formula
   desc "Persistence Of Vision RAYtracer (POVRAY)"
   homepage "https://www.povray.org/"
   license "AGPL-3.0-or-later"
-  revision 17
+  revision 18
 
   stable do
     url "https://github.com/POV-Ray/povray/archive/refs/tags/v3.7.0.10.tar.gz"
@@ -31,8 +31,12 @@ class Povray < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-warm-2"
-    sha256 sequoia: "047719853a0401b4a0f73d0fd1f50ee6d576bb27302d52cc1faf0b2916a21ae5"
+    manifest_sha256 "eee1e1337a30c2fa47cc95621e924275931295a37f098aea02ad42f27f74f8f0"
+    sha256 arm64_golden_gate: "df94e5314f1863d47e8b5a4396b8aeed0703e53d8989b889344df9ca659e6ff2"
+    sha256 arm64_tahoe:       "7304ce64d155542dc24450da3e7e35d588a12c3b151728531a88820d94fcd9a0"
+    sha256 arm64_sequoia:     "ce35edd7fb5015ecbf32d49b0cf2e15604f98dd9d935d85eed7381a6e5a99d9e"
+    sha256 arm64_linux:       "834fd65bc6e4512911ae63d5a5d8c1cea1d0370dcf0de86ba9d9bc63a6add6ed"
+    sha256 x86_64_linux:      "83e3470ab5cde8e4b6622fe97ed0866c096cf8dba63ccfef9221b27834d8d4f5"
   end
 
   head do

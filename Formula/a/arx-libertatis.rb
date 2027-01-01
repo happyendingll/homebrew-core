@@ -28,12 +28,12 @@ class ArxLibertatis < Formula
   depends_on "cmake" => :build
   depends_on "glm" => :build
   depends_on "freetype"
-  depends_on "glew"
   depends_on "innoextract"
+  depends_on "libepoxy"
   depends_on "sdl2-compat"
 
   on_linux do
-    depends_on "mesa"
+    depends_on "libglvnd"
     depends_on "openal-soft"
     depends_on "zlib-ng-compat"
   end
@@ -46,7 +46,7 @@ class ArxLibertatis < Formula
     args = %w[
       -DBUILD_CRASHREPORTER=OFF
       -DSTRICT_USE=ON
-      -DWITH_OPENGL=glew
+      -DWITH_OPENGL=epoxy
       -DWITH_SDL=2
     ]
     # Install PNG icons: generating the `.icns` needs `iconutil`, which the build sandbox's mach-lookup policy breaks

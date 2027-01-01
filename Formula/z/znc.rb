@@ -5,7 +5,7 @@ class Znc < Formula
   mirror "https://deb.debian.org/debian/pool/main/z/znc/znc_1.10.3.orig.tar.gz"
   sha256 "68f3f6641b480c041010c5596e1234043e05c9137eda06233845017603095f5b"
   license "Apache-2.0"
-  revision 2
+  revision 3
 
   livecheck do
     url "https://znc.in/releases/"
@@ -13,8 +13,12 @@ class Znc < Formula
   end
 
   bottle do
-    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-4"
-    sha256 sequoia: "29c0408c500dcb7be6f6a9cca10aef72ef141dcc1da813120ec6d4b2aac2ae49"
+    manifest_sha256 "6373d24c455dbe51ed9beec95d8e84a60e55a8fa41895d2ede3e28772af12af2"
+    sha256 arm64_golden_gate: "cb54d81b080778d1c969447a23df4c5e351f28cad36f4b8c540fffeffa02afbd"
+    sha256 arm64_tahoe:       "b9c7b43fe8b8fd203dcaaa76754ef2d682fc33fe226964055febf10b90a10b69"
+    sha256 arm64_sequoia:     "90a889fdb39e66ee6f60805936addb3a906f99ef612658431c341bd935991529"
+    sha256 arm64_linux:       "34563117bdf5f3abb50d1fe93b41203948ecb749d41e4f45c82e3c3859f99c58"
+    sha256 x86_64_linux:      "5c28a2d5782c01f7228f1a097ab8814f936f8c11cc1156981e480d70928b9852"
   end
 
   depends_on "cmake" => :build
