@@ -7,12 +7,8 @@ class HopenpgpTools < Formula
   head "https://salsa.debian.org/clint/hOpenPGP.git", branch: "main"
 
   bottle do
-    manifest_sha256 "0aa8dae0b9d71806b6835de6afd08f8ad186eab27cb5aed7f7e6fe9d7d567fa0"
-    sha256 cellar: :any, arm64_golden_gate: "4379019a649b992414da20d3f325d30fa4512b11a9e5bccdd8ab0736219cf156"
-    sha256 cellar: :any, arm64_tahoe:       "a2ee19889e6b6aca5a3615493e4c779cbf2258af0bfcc3b61f06f76396e45aec"
-    sha256 cellar: :any, arm64_sequoia:     "330a50e94bfaab2c4ec42c8df65aaf76417a6f5f6f5f172f60c82cb87c6508ca"
-    sha256 cellar: :any, arm64_linux:       "9e33cf59ad1deaf1d09eea7ffec8113796584d6b5bcbf6a2adad166656a1da5d"
-    sha256 cellar: :any, x86_64_linux:      "931ce7c819c8a181899f24bfb2bdd40692651ff115b6018fa9d65b9245c60133"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "0403b0cf48d21d8636ec9c3dd1e3dc434c29cce118d946df75de2b0e3a65d9dd"
   end
 
   depends_on "cabal-install" => :build
