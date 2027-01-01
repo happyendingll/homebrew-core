@@ -11,12 +11,8 @@ class Oxfmt < Formula
   end
 
   bottle do
-    manifest_sha256 "55b9e0fd4297d72397f8670a959ed6bf6832e9e16f50fb1e39f7e2bfef4aab1c"
-    sha256 cellar: :any, arm64_golden_gate: "e5a073911eb6afb2423195d5e07a44bcba4f97ec96f1dfe92576b253d26e66db"
-    sha256 cellar: :any, arm64_tahoe:       "35617503c17b90ede8d8a51f90fce9b0ecffdc12fc34864f44f097f167d9c431"
-    sha256 cellar: :any, arm64_sequoia:     "6749ce2d5cb4118d07cc85596bdd0b5d65240d2911f367c6ec062f192e6c635a"
-    sha256 cellar: :any, arm64_linux:       "6daf321f66050a2cabd4db9a5a39e1dd5a88c703ecb936356df5cba315fc4ea6"
-    sha256 cellar: :any, x86_64_linux:      "c1275ffee4c84504935c9749b2e1f40afd7fc1ea7a811f3ae961102bfbe2b201"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any, sequoia: "b3aff81ca9f171141e9a5f03a6af95ae3ebb3c4f62714419f20033fb1e51bc63"
   end
 
   depends_on "cmake" => :build # for libmimalloc-sys2

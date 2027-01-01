@@ -7,12 +7,8 @@ class Autobrr < Formula
   head "https://github.com/autobrr/autobrr.git", branch: "develop"
 
   bottle do
-    manifest_sha256 "6109b4a4bf509f7f6f3581f8f18a912af1dd48249db8e2170b7cebf007bbd5bf"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a832d1756beeff2fda213be775ee2813ab900c04ae95902d4bb9ddf4efaecda3"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "08cf86933d74159008756dec5231e1dd0a7db130ad30c8d03ffc180291dfcb23"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "494fe09e0c2198d7d8cca9f2b9d485924f5a93ce7cec9b96ba85ed230f876fe8"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "22e446707c469e9446167c6408d5ba7ff4b78fc2cbdb1a30719b5d3646947d06"
-    sha256 cellar: :any,                 x86_64_linux:      "927c820fee49a8bc7dd94e38e4e4b654327cb86eb940c330346c577cdce5878b"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any_skip_relocation, sequoia: "ccb0491e59079e371ef03e78461592e46a9261687e19c2247ebd6de7be86fbda"
   end
 
   depends_on "go" => :build

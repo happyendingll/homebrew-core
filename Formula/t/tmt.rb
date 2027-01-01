@@ -8,12 +8,8 @@ class Tmt < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "df4ec9a54062b3017f1ac30679b4f669faa1d2a1bb88e92956f8bc4f3116712f"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "acfef2f0513d0845edfdb4902aa7d94bc09ae6a013da3e25aac54a0143152fd3"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "cec42cea8b238159636f77928805fcaf1e394f494d6948511cafb65cb59db89e"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "295d7fccbbbe3f30c66b83e4fa9f66627a2a2a242aed190a5d4d08e92cfc635f"
-    sha256 cellar: :any,                 arm64_linux:       "6871572909cfa2b64832a9bf5f7b63e2e216d08f564f2ea5a206de229eea4a17"
-    sha256 cellar: :any,                 x86_64_linux:      "c9fdb97ba8f91a31282556ae777e35ef5c41900d9240dc2462bf41baac4c21f3"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any_skip_relocation, sequoia: "e3b2b63968f7b278d9a9edca436721718b2ce6dcce842e79723d5543e7ad07ee"
   end
 
   depends_on "rust" => :build # for filelock > python-sbom-backend > uv_build > maturin
