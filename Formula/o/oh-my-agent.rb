@@ -6,12 +6,8 @@ class OhMyAgent < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "48322a4d032f000ea8438fe9373e8f101ffc677ece25276473157119b77ae1fa"
-    sha256 cellar: :any, arm64_golden_gate: "47d67977d037f0c73f66ff686acd4ae07886502e43b7153e96c662bc56ceb7bf"
-    sha256 cellar: :any, arm64_tahoe:       "ac2aca598d2bba204cd62a04523d668cc8d1db5c1205ec0abdc1571a12b20cec"
-    sha256 cellar: :any, arm64_sequoia:     "381328ca5a5e03a19849a7e659b7b83039021ae98cf9d56d9155f667c4122c84"
-    sha256 cellar: :any, arm64_linux:       "281666c8104757eca2ea5cf8f7e8e1c4ee4aba305c5de004300d3f1056b89de5"
-    sha256 cellar: :any, x86_64_linux:      "73c1c3abc6b773be5232bff2e2cb89b3385b4843b6196761034102c37a73af2e"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any, sequoia: "f5af3f2dc85989f8ac58290b4571708cff816d7bf2c79bd8f1abf280062914dc"
   end
 
   depends_on "node"

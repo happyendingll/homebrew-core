@@ -7,12 +7,8 @@ class RustlsFfi < Formula
   head "https://github.com/rustls/rustls-ffi.git", branch: "main"
 
   bottle do
-    manifest_sha256 "058ccc7afad70084a3362f6d29e21e34aeb1f127c2998dcbc51d974c2d72d24e"
-    sha256 cellar: :any, arm64_golden_gate: "fc4d2c09f040e22fada40ac5821ec10ea7d810cc6ede6cac95c0229b4ba6043e"
-    sha256 cellar: :any, arm64_tahoe:       "344769b9b65159985e52decdb0dd42ff664e3376f1827c6df2f37bd5b4b43af7"
-    sha256 cellar: :any, arm64_sequoia:     "ed5980be9bfd5f1258c4ec45274ce80a8d48b9a99bc6f1af61a7161abee0c06c"
-    sha256 cellar: :any, arm64_linux:       "e889ed63629918cbaec0b921cf8cb10d937b7a65483dfa5651381b86d9c6c064"
-    sha256 cellar: :any, x86_64_linux:      "9dacf95b12524fadb05eb086ae12e10a5023c351c7fd076abcce905e72799bee"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any, sequoia: "e4684c9ecb4ef8e064f1c431b7e8c1c7afe16a605a58c0b8520855e2cde4da31"
   end
 
   depends_on "cargo-c" => :build

@@ -11,12 +11,8 @@ class Aube < Formula
   end
 
   bottle do
-    manifest_sha256 "1031ff963b5b1bf8b8437d1693aff63307c4a3f779d4696d69a46a381d41f3f7"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "636be05242a188a7f91a916f49a60864df0ca0bc77e7c11c31b2af016604ba5c"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "849c6746c732e835c5fa52a1707edbb74dba979259b477411f3d0cb4ff179b45"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "e99775759a2a065b690b064a44d5e05161709cba7a7c8c3efba12e5765277505"
-    sha256 cellar: :any,                 arm64_linux:       "c906476df393d0e1a83fb5d150e1f0fc0640c07353e75d12fcdc6783b5d10009"
-    sha256 cellar: :any,                 x86_64_linux:      "1938baf95692f1df076734306461fcff5128a2d7521971af54bd566b658269fd"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any_skip_relocation, sequoia: "cd3bf6e7648a74408b225689723b8f4609e41d3c368aad4e29e01276ff00580a"
   end
 
   depends_on "cmake" => :build

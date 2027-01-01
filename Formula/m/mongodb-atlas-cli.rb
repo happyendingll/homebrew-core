@@ -12,12 +12,8 @@ class MongodbAtlasCli < Formula
   end
 
   bottle do
-    manifest_sha256 "13674cc78faa75d4a03bfb0bb24d04d22750626a4ffa5788c440e8aa93ade2bf"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "4e841d7f30871e3ecd1a6aa49cd3e82eb58c05dad4b393a8f8c7279debb39044"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "d020b926958b44dee735cd5af9903f9bb3f5e0c6fd30b585b2a60253ba2f9512"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "1878e537c9ebd30705246d3925c84f2f745da22c34cde7a64f296cf783fb8301"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "00fe4a0af39379b39608767023f7fb93096aac1c0f30eba317f06a0f8ed546e0"
-    sha256 cellar: :any,                 x86_64_linux:      "463b77f7ee3a153fbac9984e0f2380f68ae70da8412f5ff43fc9bba52f8a8320"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any_skip_relocation, sequoia: "97bc22c88f008bb03d7546d7562d6cd8549f1f73dcf6b5d926764e90c0d3780c"
   end
 
   depends_on "go" => :build

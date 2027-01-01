@@ -6,12 +6,8 @@ class AngularCli < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "6779528f25c82c2e8019c7a034917edc2a72599be9f06b373aea6cb2e30ec0de"
-    sha256 cellar: :any,                 arm64_golden_gate: "4f7c4d84edcabe7535917b8c0fa392a9572e8590b957509c0b63e553c0de6c1b"
-    sha256 cellar: :any,                 arm64_tahoe:       "90f7cebbd3b5fb403cbb99a9ec15acd1debd0840d0277c48a3d92fc9451d9f4d"
-    sha256 cellar: :any,                 arm64_sequoia:     "317f48b3344411e5ef759869960c7eb9df4808cb2dc63d17f98830d5a44bdae9"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "5a7a9b01356d6a45846406536af5bb08a9872238b3731acaae397ed8558e3291"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "965764de1dedb8f9f65c08a3ec8e93d582028dc2569e7c2463cd9a420cf8636f"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any, sequoia: "3ffa6071744e1227df17689c2232b6999866ed384f4e3a396b95b254f0a1a391"
   end
 
   depends_on "node"

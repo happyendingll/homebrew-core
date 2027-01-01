@@ -6,12 +6,8 @@ class Likec4 < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "29a7e5baa7549b02b823e4868bab985b6578242069927b73094fce6d3b2738b6"
-    sha256 cellar: :any,                 arm64_golden_gate: "f0320f11f043ee9d9be9d051d373e5ff624d04692ce2bf567bf96c6b7d981c59"
-    sha256 cellar: :any,                 arm64_tahoe:       "f0320f11f043ee9d9be9d051d373e5ff624d04692ce2bf567bf96c6b7d981c59"
-    sha256 cellar: :any,                 arm64_sequoia:     "f0320f11f043ee9d9be9d051d373e5ff624d04692ce2bf567bf96c6b7d981c59"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "5f972e9c5ab72b970dcfbec7ca37b1929b463784c20ffed6b22c71a6a398211f"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "d2f8ca2c3100f4380918e162bb31351686717af9fb0bbf20385a3a26ad836717"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any, sequoia: "bf593983cf7e8694bf186b1aab145bd784cba4d7a77ffca66e11a65e15a9a61e"
   end
 
   depends_on "graphviz"

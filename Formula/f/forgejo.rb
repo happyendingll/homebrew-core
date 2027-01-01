@@ -7,12 +7,8 @@ class Forgejo < Formula
   head "https://codeberg.org/forgejo/forgejo.git", branch: "forgejo"
 
   bottle do
-    manifest_sha256 "c7cda797ff9daa8594691012748db71c6c30d7e0d1e82064fd3ae91b6ae5b8dc"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "f546ceeb0574966b974c3e2d956105f6a3df351fb014883fdad26c70af76d549"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "2b3ff2b4c1ca4dee92cef3e347e7c5cce34a9b1c93a65fd25d701413da78082a"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "fefffb1b573c94a3873a342c3afeba26b50758731d2f5652006a27bd3eca3616"
-    sha256 cellar: :any,                 arm64_linux:       "a4ccbd984ce8957af4421a13f6d893f116ca9d63f95613388d23ecae9ac2f089"
-    sha256 cellar: :any,                 x86_64_linux:      "c613b1be73657147fb844ffe50e8e6c2544f9caa9bfcfe802bb342fd0f98b948"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any_skip_relocation, sequoia: "6a505f6b99d668a12d1f6bb51484dadf7b771100446085fe062979024b28958d"
   end
 
   depends_on "go" => :build

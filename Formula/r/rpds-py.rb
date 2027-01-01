@@ -7,12 +7,8 @@ class RpdsPy < Formula
   compatibility_version 1
 
   bottle do
-    manifest_sha256 "d4ec92f930884be75559eaf12d47a9c98735b760a082943976badb23704cab21"
-    sha256 cellar: :any, arm64_golden_gate: "a6d661d6dc8cf2d800e1183531ce085234f3cbaaec327eece5c2fa32d466cca6"
-    sha256 cellar: :any, arm64_tahoe:       "084f18026139dd312f0db446a04c92929cbc62f5c0670721266b63a419edfedf"
-    sha256 cellar: :any, arm64_sequoia:     "a0682ee095b031dd23fc58e830e900aad4dd70e058ed7c8f3db548779bc11acf"
-    sha256 cellar: :any, arm64_linux:       "995d585bcdded4787c28a0a4ec8a6784544ab3db8eea8c7aa240903f5e1f2b03"
-    sha256 cellar: :any, x86_64_linux:      "b9d408595526b1259844e2352f2bf07760f464898a5d4363ca4333a308c6a4d4"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any, sequoia: "5d9dd99592bd97aa2786549ce080d17cfebf0eca800965b9b2a85ee9a1f2f439"
   end
 
   depends_on "maturin" => :build
