@@ -8,12 +8,8 @@ class Papilo < Formula
   compatibility_version 1
 
   bottle do
-    manifest_sha256 "dd7062409a0a9695d2918a3b30ff3c22097b096ca5f0c73c08fcad2a6673062e"
-    sha256 cellar: :any, arm64_golden_gate: "ddf9b0987a1cd0d6f3e165a827546368a3af13d9b47ae856143b8f7ad983dc53"
-    sha256 cellar: :any, arm64_tahoe:       "715ab0590a851da635eb4a7edd4566c39c0232d0489912ec8ac9bdcd9e04f309"
-    sha256 cellar: :any, arm64_sequoia:     "4b56c4b8a1597b6f85a0c22875b22401f914c61bd380181dac77e3a57304be1b"
-    sha256 cellar: :any, arm64_linux:       "223ef322481d08ab6738609a48053dc550ee0ed0e6a1c2d05d075c90f13b0f5f"
-    sha256 cellar: :any, x86_64_linux:      "69ac8d0583898390b4040f1e9745f659584b051cece3343aa116d9dea68300b9"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "0f1a4bbc02aeff079e9851d9c8c0a3d749846bafe1ab8ff2c58d30558ab38d31"
   end
 
   depends_on "cmake" => :build

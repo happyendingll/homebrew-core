@@ -18,12 +18,8 @@ class Mariadb < Formula
   end
 
   bottle do
-    manifest_sha256 "f7c66a734cb27df80505d0ec048b1a9eb7d085bc3779218ee3faa9ede3e48f95"
-    sha256 arm64_golden_gate: "8b8f2377eab5ba3fb5ccf5b12167c2eab8fe611730e67acf5f969e2510866873"
-    sha256 arm64_tahoe:       "3815ca54ac42c49f3bd86194ad3f15b44c93d21c74691a7d76ff5f460c7f8185"
-    sha256 arm64_sequoia:     "eba1a9f8c27b432ba3eb8acef835855c9856ee0ad549867265b8dcd91192874a"
-    sha256 arm64_linux:       "fa23327a2f79c2fd412741d20634df412b6e9edcb3a7d6773dba7f9d27dc38a4"
-    sha256 x86_64_linux:      "4f3802219f4e2b8d7cc579731e777bfbf9e8fdf69123fe8b143cc033e11227d6"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 sequoia: "58ec80c6256ec80f5ab9218664fa4dfbbddb065ef301e68eeec715f884f61cad"
   end
 
   depends_on "bison" => :build

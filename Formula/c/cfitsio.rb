@@ -12,12 +12,8 @@ class Cfitsio < Formula
   end
 
   bottle do
-    manifest_sha256 "ed9058dea8d7cd2dd2a3d991ef26f8099708ec319e85b99666b36a10681666cc"
-    sha256 cellar: :any, arm64_golden_gate: "ba85b5c20b00595e5e4e45c7bc41d56ab008be5b74429f4cf0fe3eb8b1ad8390"
-    sha256 cellar: :any, arm64_tahoe:       "161425ee8c13cc33ccd86a161cde53b0fca871acce1f5a5fd671fbb95e5499d2"
-    sha256 cellar: :any, arm64_sequoia:     "1946c974e9fc4f8d551f14259e57d143ed92b1445e493a98ceef6989ff466fe9"
-    sha256 cellar: :any, arm64_linux:       "86ef0c9e41c002c50603175c8d9efcf6a29ef298f903395ba7a659b38bb0585e"
-    sha256 cellar: :any, x86_64_linux:      "805223b8d5b56a6519b663f1e4d43bf7ee515b48db7f2e7360c329d4d97572d6"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "416aec2e92ef80874d6ad2cf32bd77a73e971953321fbe05af57967c93426351"
   end
 
   depends_on "cmake" => :build

@@ -10,12 +10,8 @@ class Numpy < Formula
   head "https://github.com/numpy/numpy.git", branch: "main"
 
   bottle do
-    manifest_sha256 "df126c3d756ef12df49b8b0dcf49ce47c640ec4969823c20163bc6776a5cde46"
-    sha256 cellar: :any, arm64_golden_gate: "d9296ff6dfb6ac98829ef8485938811ae3145179746a6f9776437d8ad24bbb69"
-    sha256 cellar: :any, arm64_tahoe:       "1fdb059f8ebb376d55df1ee2c2696fae3ebbb1bf002ae2adcd195c722046353d"
-    sha256 cellar: :any, arm64_sequoia:     "52b54175c816e1791f22ecbaeaac8c75d8803014f0da5bce9c6dfb6c84aa43a3"
-    sha256 cellar: :any, arm64_linux:       "a6fb2da542889e012f01391e757732e87d36ad0a9ad35c77567d7f8188b4a0c2"
-    sha256 cellar: :any, x86_64_linux:      "1fe74ad5c06f4f170a8bf3694d0ad7b1cecb58381b19ff66433b1850c9d0f353"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "280006176ad6b48da2e9501345eb4a9aea8d79491d750b47e50d66c399e19d39"
   end
 
   depends_on "gcc" => :build # for gfortran

@@ -7,12 +7,8 @@ class Libgsf < Formula
   compatibility_version 1
 
   bottle do
-    manifest_sha256 "e51152956fee97d487350c5751bae3c3348e82c62757ebf9407982e28b843804"
-    sha256 arm64_golden_gate: "00282a64f05e488d907e31bc8a232b02c0308ed9be712ae976652041bf18e85b"
-    sha256 arm64_tahoe:       "7cfb1f91ff4dbc35374f2eac50bc1254ec4c7aa0139e3b435b3e26614bc3aade"
-    sha256 arm64_sequoia:     "d2d5f92c37642e5e88b5d0ededede0fed9c9b895986bb637c9f76d57aff87872"
-    sha256 arm64_linux:       "ed5cadaafddb42599351318fc2322d2eb1d07c293f0ef681b13dc98b3cba2ddd"
-    sha256 x86_64_linux:      "936206ede839719af6ec5797761e36560d11a7d041414f870343f356f0110500"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 sequoia: "c8cc6222c18f82d8aaea07fde18cc36f338c60d7bfbc5dceb75279fdb4ec2cc5"
   end
 
   head do

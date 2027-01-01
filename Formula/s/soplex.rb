@@ -12,12 +12,8 @@ class Soplex < Formula
   end
 
   bottle do
-    manifest_sha256 "441228cb72b96cbfbf1caa8399ebedc8e9af5feaa3556b4bcd12aa21a2f8bc8d"
-    sha256 cellar: :any, arm64_golden_gate: "e172fa76e5f0c6034f246b280de22731ac6a45604f44ccc0ce53c69f657c2532"
-    sha256 cellar: :any, arm64_tahoe:       "77c8c3f71771b671c0bcdf9e9ba97002b652c05462b0aab95e96d3bfe449f353"
-    sha256 cellar: :any, arm64_sequoia:     "8303baa01e0974374455ea9fd50c6982c47ec862335434cdc35e261b0a8711e6"
-    sha256 cellar: :any, arm64_linux:       "6406cd79d0ffb480e3554b9dc085efeb9a8668f9404cbcaa8a550233b3b0d9ba"
-    sha256 cellar: :any, x86_64_linux:      "78457792a6fd98bde26158ae46437d5f9c93106244989ab185cd2e0a45de84fb"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "1e717e2946a21d400d451a6889577b5a34909cdad6ba588526367c62aaf0f900"
   end
 
   depends_on "cmake" => :build

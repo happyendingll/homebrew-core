@@ -8,12 +8,8 @@ class Coreutils < Formula
   compatibility_version 1
 
   bottle do
-    manifest_sha256 "b8d00e5810728dfc8a0a8bff44ffb61c3a9fce8585a00c29a0e86dd62df4b7ac"
-    sha256 arm64_golden_gate: "3626196400717f0d79433fb2adb7f0e222392abaaf8fe6695d2d8c2ee3a5412d"
-    sha256 arm64_tahoe:       "87097060c0d7efb71427c7fbcde94c37b37590bcaf3c7ebb51e50818bcd2596d"
-    sha256 arm64_sequoia:     "dc102476d12a38edea4be40347f64e317680ba921b39f89d2eb668f74023c3b2"
-    sha256 arm64_linux:       "3e60e7401cc583bcfba53dea33a81fadcf25bff3851642d62e5d3d5b5e629f6d"
-    sha256 x86_64_linux:      "5bcb2e334c05c84004a3902e4789c17deca3dbfd6684f23cdcc454788e8ee425"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 sequoia: "9a9da2a0079ece6e2d2aa78fb71abd284aa1fbf09b1c57ae2d9572296961e2c2"
   end
 
   head do

@@ -13,12 +13,8 @@ class Libgit2 < Formula
   end
 
   bottle do
-    manifest_sha256 "a525916117ace9d849cb77a90e74ba8a2b5b9538ee9464f1a621869703e7b0fe"
-    sha256 cellar: :any, arm64_golden_gate: "7694fb25e17e49c1de5ee03a27867430a0a885eef5e4c7f5cdb7e9a63fc3a42d"
-    sha256 cellar: :any, arm64_tahoe:       "7169eb3c90a60b577593e7a0b5bc8b204c47f2d11c8a03635160c420dcefb3a7"
-    sha256 cellar: :any, arm64_sequoia:     "ca35559f10ec34aad6d99fb8240d28d63acd5228f14958185b296cb9ca632f9c"
-    sha256 cellar: :any, arm64_linux:       "5949adf79d81da91940b3a46298f2eef6a453c45b34b51659712cfd54b981ee1"
-    sha256 cellar: :any, x86_64_linux:      "cdf73dd98c561ac81a4825190a944313d9eedacddf4785047c0383bd44a24f8e"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "a5cdec120d89bde13597aa2be0124e019f15998b1cd0003fbc2365cfdc98cfa3"
   end
 
   depends_on "cmake" => :build

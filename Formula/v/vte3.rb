@@ -8,12 +8,8 @@ class Vte3 < Formula
   compatibility_version 1
 
   bottle do
-    manifest_sha256 "76a3e4d66bc473b23214815deb84f3323ea61857e5f80f0bf61f3ed001713c43"
-    sha256 arm64_golden_gate: "85cb1c4f27577cbe1b06643275c7a527115af87a7692aa84abd17e9c30e54c60"
-    sha256 arm64_tahoe:       "0efc6fe179ebffd0808fd8b4dd08e9e1b214a5a9ffb47d3561da7cc57d90b9c8"
-    sha256 arm64_sequoia:     "7ce429bd534279a14084498f8c231761bda26a6a3768c70a55e70c53a33ddca6"
-    sha256 arm64_linux:       "c74b370d7623bb0df6fc2133fc9ade82cc1ecd5d233f830dc872da73ec55a537"
-    sha256 x86_64_linux:      "e06ed7092ea450beaa9d4d2bc5c6eeaaa5eb122ee5b5496748961374cf51f040"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 sequoia: "8ecd9062131007af26d2b835aef817ebe6e0fa5ba2714624bbf386f2f07e1557"
   end
 
   depends_on "fast_float" => :build

@@ -28,12 +28,8 @@ class Ghc < Formula
   end
 
   bottle do
-    manifest_sha256 "1d00ee1c4a9de3ddec22d48b575d01f702809bd030ed901ef6fa8ca2bf9d1560"
-    sha256 cellar: :any, arm64_golden_gate: "8c0b9f25669e2af51e3a8807c719744ec1402dff2e89a77dd7ee9609ace54470"
-    sha256 cellar: :any, arm64_tahoe:       "e650555921421a1ec79c62fe8f2965a36ed945b71f9593ea58ba863b41cb2d45"
-    sha256 cellar: :any, arm64_sequoia:     "2d4c26af2d062768b810b2e58d510a50b298140938d9d097062b6a4305253fd0"
-    sha256               arm64_linux:       "a05459691feb559603ea9db48290863a50a3a837fdb4115e148335fe28b1bce0"
-    sha256               x86_64_linux:      "2b32f0420126b41f2a79779642a6b8f4bd114aa97691b4e4d3a827579b6ed42d"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "e55fa6e785cb0cbbc47582f295581c1959838f86d64801efd13911f7902564fa"
   end
 
   head do

@@ -7,12 +7,8 @@ class Faad2 < Formula
   compatibility_version 2
 
   bottle do
-    manifest_sha256 "328a645557db77160600b377b15da28696553a46f7135737db4ac1ccacff6f01"
-    sha256 cellar: :any, arm64_golden_gate: "348a67ca384fd3df81794edfe24ee1fa57b24eeb2fb141c3cd3b676382f289f0"
-    sha256 cellar: :any, arm64_tahoe:       "11236c5682d6ac45f10c13878b2aadac3ed6c2fb7c24ec856903cca1905f6a87"
-    sha256 cellar: :any, arm64_sequoia:     "fa236dadd3db9f9e4a7924c037bf6a4c8978df306b9d26b912418b9d5b561637"
-    sha256 cellar: :any, arm64_linux:       "20c8efc6843dbf51672325a2f54c3b9c849906cb67d396c521c43e3ada5eab0a"
-    sha256 cellar: :any, x86_64_linux:      "f96b082126ddc434a113f6d804c9a93e869d520b7b68427ae5e8c7c4b2e0d737"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "057c14e442ec6c6018985a61ae8f5a526f85c62157f56f46fbbaa09de5fda514"
   end
 
   depends_on "cmake" => :build

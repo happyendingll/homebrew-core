@@ -12,12 +12,8 @@ class Fastfetch < Formula
   end
 
   bottle do
-    manifest_sha256 "7c06ebeaeab625336930b3374908b98652ee4cd2754922e0b41020ba710d76ea"
-    sha256 arm64_golden_gate: "9c982842a6628af9536e91eeec1a76e5e4403ee2039e60e0bf1fb59f328f9602"
-    sha256 arm64_tahoe:       "4931ceb1e76e605c13183dc63abf4cfea3ad11185e2192db839c309bbd63b3d0"
-    sha256 arm64_sequoia:     "28edcf7895cc4aa4475f35559e0139c4fea6a01f1532c488255f0e1ce7d9e45a"
-    sha256 arm64_linux:       "c673d07c8b6b0c4839a7ae03be5ad9123c6fb69bf194eb79c78dcb076944b82d"
-    sha256 x86_64_linux:      "19e3d94999c84df951ba18f8bdea15ef5ef8b27fa4b9d669d33d9014af157262"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-9"
+    sha256 cellar: :any, sequoia: "b23c4666106919fcf80ca7cdd3a3d873b2cb28d715216813afe7608f1ab6ce8a"
   end
 
   depends_on "chafa" => :build
