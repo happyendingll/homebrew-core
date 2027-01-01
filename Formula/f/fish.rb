@@ -13,13 +13,8 @@ class Fish < Formula
   end
 
   bottle do
-    rebuild 1
-    manifest_sha256 "0b34415eb4ce01024c5f665bf2cf2dff5bd551c798f1f7b1e8a41f9e536fff5f"
-    sha256 cellar: :any, arm64_golden_gate: "ebf6de9fef8e85f9c82a0192b1d7469e8640fba533dc88747e3862b532d20692"
-    sha256 cellar: :any, arm64_tahoe:       "a94f0eebb36e461f51df37faafae759c92d77c052000a5427d89274c4780e95b"
-    sha256 cellar: :any, arm64_sequoia:     "cb017c7a08654c926e0e02ae476707b022e8aea7b75eb74aee5c09109c3d9f74"
-    sha256 cellar: :any, arm64_linux:       "76af18be107ebaeba8f1ea6c88346a2192ba7a3efcb680b2d492385e236f0d3e"
-    sha256               x86_64_linux:      "5be03681629ead3628e1aef5c6c98147783eaa3e7de6b9be1136dfea912a314f"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any, sequoia: "50b7f9f09fa7cb4eb28a774193310c5d8f46356ff3e0a1750e50ea535d8a6597"
   end
 
   depends_on "cmake" => :build

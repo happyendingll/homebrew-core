@@ -9,12 +9,8 @@ class Mypy < Formula
   head "https://github.com/python/mypy.git", branch: "master"
 
   bottle do
-    manifest_sha256 "74fe6f07bd9c517c1b55a67694e69e5ba1ae72d6072507e15218d0281df49186"
-    sha256 cellar: :any, arm64_golden_gate: "ccc2dfcce8561aa291b53ac29cdc5ebc228626050bf7be889de09e4b929e4304"
-    sha256 cellar: :any, arm64_tahoe:       "475f2f835c8fad6aa9f5045cebd88d525a97fcb997a6d58518f22c022e5c181a"
-    sha256 cellar: :any, arm64_sequoia:     "000816a0da8e2ef3aac902ed6fb306c14f0635de83403d7dc29c4c2fa613d198"
-    sha256 cellar: :any, arm64_linux:       "0fb2ab646a902a746b89c4eefb0af9229aea03e652ebfdc9e5d556fb0fb7061e"
-    sha256 cellar: :any, x86_64_linux:      "727e1e95af93da5846beb3f46403486915161bb227779d1e53cb44d497a1305f"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any, sequoia: "3307e5e69e448fa0a4520e4f93d7b01308cbfbfcfa937c6b8cb3ac55ac294ff2"
   end
 
   depends_on "rust" => :build # `ast-serialize`

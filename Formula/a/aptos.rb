@@ -14,12 +14,8 @@ class Aptos < Formula
   no_autobump! because: :bumped_by_upstream
 
   bottle do
-    manifest_sha256 "ed45e161733d792a2acb6985eaff81855742fa1c52479daafd69630fd2b2578d"
-    sha256 cellar: :any, arm64_golden_gate: "1aa785e8b7bdaa782ccf5d65ef7c558d1be7549e58cb3aec6e8b9f8d5e80d0bf"
-    sha256 cellar: :any, arm64_tahoe:       "34f7b1569e2da0813675e51ca7274aa3a23b8cf0928b238b7118415c57eb7b05"
-    sha256 cellar: :any, arm64_sequoia:     "d30a1b0712fa6ff67696fbed2b8d540e36d3cdcda6999257c4f4aa1b337ac75b"
-    sha256 cellar: :any, arm64_linux:       "deb86d85eaa0153731c935cbe23a657152be846758e60ea5b70df10ad2cb4877"
-    sha256 cellar: :any, x86_64_linux:      "ed95c17c995897cd438a9c9713cbca1752c6fefba2a915bb8f3b6977b3660f2f"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any, sequoia: "307ee217459f90731bbeb467fc3767e9a142904000c391ab36f1afafa86b47ce"
   end
 
   depends_on "cmake" => :build

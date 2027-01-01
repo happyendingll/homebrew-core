@@ -9,12 +9,8 @@ class TranslateToolkit < Formula
   head "https://github.com/translate/translate.git", branch: "master"
 
   bottle do
-    manifest_sha256 "c5f011abae9396020983b05850689da56ba5ed2128e10dd57629e0c546c3dfb7"
-    sha256 cellar: :any, arm64_golden_gate: "10d8ba50667277cd0913526566c37f2a2b3adabc9deb0516e7b88a7ca5995891"
-    sha256 cellar: :any, arm64_tahoe:       "0ad1314c1970169c1eb24927aacff95cc4cccbdba2ae0d8fe9c0f3bcf03392df"
-    sha256 cellar: :any, arm64_sequoia:     "053bb16b6723eb2bc5774997b98399da3e2867ff8751a49dd8c61d0c390f24c6"
-    sha256 cellar: :any, arm64_linux:       "a384f15317bf89086391543a5537c296535119af7341de5b6446f370523275d3"
-    sha256 cellar: :any, x86_64_linux:      "c2af99d6ce68a61f09b1484c66cf60b46bd3678abf205da4216bc2ab38c63e4a"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any, sequoia: "e422828aee5cd34464c02b65cf5d84ca548016600b342072b5678bac7d52efdb"
   end
 
   depends_on "rust" => :build # for `unicode_segmentation_py`

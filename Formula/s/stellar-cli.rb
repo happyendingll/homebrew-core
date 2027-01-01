@@ -7,12 +7,8 @@ class StellarCli < Formula
   head "https://github.com/stellar/stellar-cli.git", branch: "main"
 
   bottle do
-    manifest_sha256 "32f23ccfdea5b5db2d98e6dbc622db3a649cff5af452a42e8e55c702edebd928"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "62826dc1e570cb4cc9c45b7b39d42f217ae0ccb860dd331b7785dffa7915711e"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "1c040d492b64abf4ead9a67cebe2a0827e3ac68a83f5bbbcf87efefbbf03a75e"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "61e3f3e758b0943354c275477a43b855e060b1e6bbac0d57004b88fbf31af901"
-    sha256 cellar: :any,                 arm64_linux:       "1c70f0ff11fb8f5721e397eaedff35b9714689a2a1c9ac2632334f9603d086e2"
-    sha256 cellar: :any,                 x86_64_linux:      "4de2fe32928fcd6c01f5d19b329aa30221c80e668a4266f2f150493a73fe36e9"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any_skip_relocation, sequoia: "5d29969e01763fab813a3313861b4f03275358d5979b9bbac14150e3138f6ddf"
   end
 
   depends_on "rust" => :build

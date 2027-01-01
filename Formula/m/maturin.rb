@@ -8,12 +8,8 @@ class Maturin < Formula
   head "https://github.com/PyO3/maturin.git", branch: "main"
 
   bottle do
-    manifest_sha256 "ec9882e8636491758bb571d1f3b132d97cbdc0e701e28d55bd0a2486869cc11c"
-    sha256 cellar: :any, arm64_golden_gate: "94941f44cb4a06588cf4adea84aa39073f577b7fbc22c9b7701fde0253963bc0"
-    sha256 cellar: :any, arm64_tahoe:       "f9ad9e8b38cc8ce221e51f83f1c6e22b91d1d877b8b63c3932b37f1c872fbaee"
-    sha256 cellar: :any, arm64_sequoia:     "2e9429cd5166120ccc8e8f61d7f7fd97ddffcd775ca2d96cdf1a2c5d0831aeb1"
-    sha256 cellar: :any, arm64_linux:       "b24be75e921f7a34cd5373b81fec7f54e053cb8e0f55e41d93905e43d883e781"
-    sha256 cellar: :any, x86_64_linux:      "2157ef68f0d58f1f9f748efd9dc00f07dd9639b66a3ee2168b98a683a5ddcabf"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any, sequoia: "2ae4a7a516f5f48d1d92d009b25af6c0bcd11fbb792e68808845291d921e1d6f"
   end
 
   depends_on "pkgconf" => :build

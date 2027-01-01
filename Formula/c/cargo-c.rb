@@ -12,12 +12,8 @@ class CargoC < Formula
   end
 
   bottle do
-    manifest_sha256 "6f3bca38e340f148aa0c5e136a850db4a22453c5c92379c601c579af6d691f87"
-    sha256 cellar: :any, arm64_golden_gate: "514fed14f5dd240a9bf80ccf221b8bb814bb302552fe10bb21e14f14bc60210c"
-    sha256 cellar: :any, arm64_tahoe:       "11d7a5af1ccc88cf8a3298f72c953aca6b5bc3d26973893807772ff1c844b87e"
-    sha256 cellar: :any, arm64_sequoia:     "eb66348ce7753a6c994ba90adfecd9c93ebc989d52a3fde851bdea7fc22a0bbb"
-    sha256 cellar: :any, arm64_linux:       "794aa0a6f26f3201af9b622dba6dfee7258538edad452ca2ec73364426f2f4f2"
-    sha256 cellar: :any, x86_64_linux:      "8ecba119bff845fd8dcc24565cf543024d6c9245005e489f9ce839dad7e0639d"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any, sequoia: "58769c766a03d82d6b8bae03967c42114a6e199f8a4b67d75a0018d54e46676b"
   end
 
   depends_on "pkgconf" => :build

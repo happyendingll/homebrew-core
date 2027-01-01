@@ -6,12 +6,8 @@ class MdTui < Formula
   license "AGPL-3.0-or-later"
 
   bottle do
-    manifest_sha256 "d883d3f39c9dd22783c60a0fb870d5fc51ab0a328ae444c2fe81d2a4c417cb92"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "375a4937808f7956d31bdbfccffa6525a721af635bed5288e57bc267bb71bf48"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "6a6ad230cb8eb198dedcefde69fdf7c70c71e1a867000c342602aaba4f188bfb"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "34d5a0aa1f8b023d97992dea28763835e3bef983b38c186976ff26a7e47987d8"
-    sha256 cellar: :any,                 arm64_linux:       "8fdd1128d69146c606dccae45e35ad9070146db04e2d9123a7caae5e4fa60aff"
-    sha256 cellar: :any,                 x86_64_linux:      "5f892cb4fec1ee9cd08a3e0a5131362199c91ce9ce595b26d1d422b3697cb797"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any_skip_relocation, sequoia: "cbf5dcab72d1703c2671c79b3a3f98e182f95016c647d2aada42e04393ee4457"
   end
 
   depends_on "rust" => :build

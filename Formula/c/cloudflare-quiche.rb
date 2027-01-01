@@ -13,12 +13,8 @@ class CloudflareQuiche < Formula
   end
 
   bottle do
-    manifest_sha256 "cb8a382d7eefa6f3c92fa9b1167be389ffbdc388cd48b7610a1c9662896341e0"
-    sha256 cellar: :any, arm64_golden_gate: "6804d8150f78d5c910eed2c1b5412d739866c99c78615c66b14957c01ff6bcab"
-    sha256 cellar: :any, arm64_tahoe:       "2b608748c2ec8f2ee133b425882a880f86fca5bfacb728600faeb7b2d5810198"
-    sha256 cellar: :any, arm64_sequoia:     "ccfae4d7f48d4f9acf562d6120ce125b76857ab473bd4cf60218048e9aaf33fa"
-    sha256 cellar: :any, arm64_linux:       "e290da58b9e2abb13cc08b899d8f236a327431e47e6f7b75f657ac4dbaa49365"
-    sha256 cellar: :any, x86_64_linux:      "11b96591504d07d1153edadec931e8b6e8beee088bf67a1ef089f379e7454885"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any, sequoia: "3e8e90d74baa635d51e045717d8bf8ac6ac175086586a1e9ef88acd9fb779793"
   end
 
   depends_on "cmake" => :build

@@ -7,12 +7,8 @@ class Splitrail < Formula
   head "https://github.com/Piebald-AI/splitrail.git", branch: "main"
 
   bottle do
-    manifest_sha256 "6a7c40a414f390275fb9fee9f7962eb72120a4e5ddfcbb9183f649dfa2eb33a5"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "6e40793874208c4d608d01332c7045ef348b154e86d4900d77057b6ee51f239a"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "d8460c555ae8c03fffbcf6c62f400ee8dbf2e6bd021a4cdcc86bd78701856530"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "b4b2344a1b88aec6318a0d6d9cd5f74ee60030003e558e8fbd9511593bcdb2ce"
-    sha256 cellar: :any,                 arm64_linux:       "19bcb3a893cfb2295c2e591650deb7017318ff3dd0a721f133934079cb4ce703"
-    sha256 cellar: :any,                 x86_64_linux:      "ed714a241391beece9f36e4eb96be36317cabe4cedccb299acd5ac97cec6db97"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any_skip_relocation, sequoia: "9088df7676265f7eb43ebb859602748045aaa87bddf3a5da8afb7c705e499560"
   end
 
   depends_on "rust" => :build

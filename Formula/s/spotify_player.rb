@@ -7,12 +7,8 @@ class SpotifyPlayer < Formula
   head "https://github.com/aome510/spotify-player.git", branch: "master"
 
   bottle do
-    manifest_sha256 "7b60046d195aa346e7f294ae53bf61af3254f30fafc53e2a0e5b1107746cf8a9"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "3972f3a64d0f205e48fdce0150d758b3bbf26a3a00fb88d5e54f2316516cf161"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "fe06fc2f241fd0498361daa7b477a83e19af0bfa7a8721a74a187b657b12a8fa"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "a3a25a9b3ec9cbcab6e7d967a18c005b21d88c09ea13c586c57ad756c9c5c6b5"
-    sha256 cellar: :any,                 arm64_linux:       "10ce6bd9035f8383ea28eec38e0d9629ec518d98a49c2d70c4b02e9c742c6661"
-    sha256 cellar: :any,                 x86_64_linux:      "0f5549409e2a0a73ebc0b9584ad0f208909b178d7fec6f96c1ac566edaebcf36"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any_skip_relocation, sequoia: "ed6d218e54acadffb63bb4142540ad5c8773e798c6a286d4394180d04270148c"
   end
 
   depends_on "pkgconf" => :build

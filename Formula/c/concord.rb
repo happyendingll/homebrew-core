@@ -6,12 +6,8 @@ class Concord < Formula
   license "GPL-3.0-only"
 
   bottle do
-    manifest_sha256 "91975d6a602b5aee400db76d39aac7111e4b3fce2c7ea911ab25f9afdb27fef2"
-    sha256 cellar: :any, arm64_golden_gate: "41427bccfd2e4c03d368403496e4ec384414927ac2bf554f111068b4c9d758e7"
-    sha256 cellar: :any, arm64_tahoe:       "032b53003996e5f9538a957642fb15a4285be4028faea7173f7fe963c868da30"
-    sha256 cellar: :any, arm64_sequoia:     "c20f829ab820e27ca95ebab1b0381fa7a6fbaf4649f184748dc9fb3f6c7b2fe5"
-    sha256 cellar: :any, arm64_linux:       "fc2f4d9d623ab045385fee5fd97af815848dfebef5ef8bff4dc70848dc9300ad"
-    sha256 cellar: :any, x86_64_linux:      "292fcdaff8e5b04b62ff13e008f28d086468b58d192d73f68767b03e51e59a61"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any, sequoia: "11087a2c3288b819698c7ec4621f61213b8f928f76ed00bb657e693d79509d58"
   end
 
   depends_on "cmake" => :build

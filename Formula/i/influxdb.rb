@@ -16,12 +16,8 @@ class Influxdb < Formula
   end
 
   bottle do
-    manifest_sha256 "d382d27a5e635bd8f23a2ccdf6c23c70852649ecf579e0e1f1e3c99ac3af5317"
-    sha256 cellar: :any, arm64_golden_gate: "63469de3a9b0ae1554700a2147470fed06a2d870ed3f885c4cbf4208fe72741a"
-    sha256 cellar: :any, arm64_tahoe:       "6e38c6cbda24fc9ac7624bf5536d5f7adf9971caaaca982eb7dc5f57d5e4ab25"
-    sha256 cellar: :any, arm64_sequoia:     "56864f140345ea4a1c594903a30af2e82039131e987a6b2e10b3d9a202eaad3c"
-    sha256 cellar: :any, arm64_linux:       "3c95a257b3ef9e17410c542dfa590ff9efad8e5b3a6c7f1d9c36bc9a9b21630f"
-    sha256 cellar: :any, x86_64_linux:      "4d727f8256ccdcfeaa202af80adfc75d2389cc345eee4446bc9da3f8f1696986"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any, sequoia: "10b233ad4feddf8627555d12f681201a2f6e26e5952396da6d8672dc2fe4708f"
   end
 
   depends_on "pkgconf" => :build

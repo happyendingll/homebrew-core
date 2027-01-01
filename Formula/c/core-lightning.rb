@@ -29,12 +29,8 @@ class CoreLightning < Formula
   end
 
   bottle do
-    manifest_sha256 "67c2efb82e78dd012a3f8bfa9d1836472f28837890dbe0f91715fcb053b6b194"
-    sha256 arm64_golden_gate: "31148ec07b8610f7cb818c03faed1639e54f76755bf7b98509d7d31abde12b5b"
-    sha256 arm64_tahoe:       "7bb64acb253237c533433dc52502ede918321c29a07a5bfa25ae656d4e0dfae4"
-    sha256 arm64_sequoia:     "c0ae420c97b553ab69110880441f5584944e69f8bf2193a081df4268d0e324b4"
-    sha256 arm64_linux:       "a12aed8aad5250abce055e060524d1e9f745b8e7807dc4a842cf96c0043df426"
-    sha256 x86_64_linux:      "83c18243274953dfc31f43842e5fbd2303e4b3c6d63f229a322458a130a3429e"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 sequoia: "c884ce49112e3f9fc2a1785beaf5b6f0c5d3f656eef82bcd396a8792f0836db7"
   end
 
   depends_on "autoconf" => :build

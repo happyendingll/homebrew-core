@@ -8,12 +8,8 @@ class Usage < Formula
   head "https://github.com/jdx/usage.git", branch: "main"
 
   bottle do
-    manifest_sha256 "898d68ed2fe1e7e3d3a7c035ade3b6c9009bf65d473b36c5c9423b4bfa8e1ffb"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "41e3305917c6e199bd9197abb5eda7f83065abad61f6be57118e4ef7d050ed71"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "a24d10cf992a27cc1548c4683ccc4fd944db263b5e53cc28ba31af72a83aec24"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "dae3d0d8f7cd25a1a8fb9a314cac24d5ccba16b5c5be47c2487a2cf046479a43"
-    sha256 cellar: :any,                 arm64_linux:       "ae3fcc0f73efeecb9ac60b6ee831894afee57a4d2094d7260628a25481577042"
-    sha256 cellar: :any,                 x86_64_linux:      "7d15031a88d13cbfd740ab7645ca80ebeefdb06211f36e3817b44e31e69ff5b3"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any_skip_relocation, sequoia: "adae6feff87f6f981a346adacac2790baf3af5e43abae67421e83320d97568ad"
   end
 
   depends_on "rust" => :build

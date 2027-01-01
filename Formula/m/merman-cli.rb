@@ -6,12 +6,8 @@ class MermanCli < Formula
   license any_of: ["MIT", "Apache-2.0"]
 
   bottle do
-    manifest_sha256 "45b6214afa3b2fcf676fca890c43cfd76f07a7f3943b31144a76df5dd83a3a84"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "012818dbaadcfc00e2e48625fe1040eeb66ade85e54c16cf8d7a598b4305005b"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "98fdba2bba8ad98ed96b3366205a4e59e8914dff2c1459776293e7aacca9aef1"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "4ce3ab6b6f1657aedbf93165ce357b6ee89af899e2fb7eb001cc180cda622e51"
-    sha256 cellar: :any,                 arm64_linux:       "917b4fae16c01797fcb8a752d4997e6bbbeb849e8c24b2d982d05e5bc9296bf6"
-    sha256 cellar: :any,                 x86_64_linux:      "e5a912271705085d04389ab26da5abb9301f22c5d060c9b0f6fe3bcc305facc6"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any_skip_relocation, sequoia: "a0a3bca4669493d526894913d9c904ee2cef18024166c72612c979a8841a5564"
   end
 
   depends_on "rust" => :build

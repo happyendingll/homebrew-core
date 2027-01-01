@@ -14,12 +14,8 @@ class Rustup < Formula
   end
 
   bottle do
-    manifest_sha256 "6b1a008043dce1b9df6130350b898b21e1be17d30ebc4ec82f64dbebfb2a4ade"
-    sha256 cellar: :any, arm64_golden_gate: "d2219bb26dc64bda8f5cd376a5982d8c104d2d2481612badff11110ab50f02e0"
-    sha256 cellar: :any, arm64_tahoe:       "f139152a752c60c690a5023ef7dca72df4769ce668b3e4275d6824cea26fc2ef"
-    sha256 cellar: :any, arm64_sequoia:     "ea8c8d085e4306b28ada33c178e584ee5d643282ced63e3fd36d1e68bb5c5b5f"
-    sha256 cellar: :any, arm64_linux:       "dc88164dea8edc1143ec1749875d9944058a343d1aa33219ed3e9e508289c7ac"
-    sha256 cellar: :any, x86_64_linux:      "a2f0d18b2fbac602713235f7b04438da65dbf9a02d0819eee628f6ec6dc40be7"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any, sequoia: "199060f254d3fbc5b9b2aad71eeb0efdb46c2b3c5cefb0d6c02f11bc1f75c1c6"
   end
 
   keg_only "it conflicts with rust"

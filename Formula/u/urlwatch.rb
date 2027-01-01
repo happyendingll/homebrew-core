@@ -8,12 +8,8 @@ class Urlwatch < Formula
   license "BSD-3-Clause"
 
   bottle do
-    manifest_sha256 "4d265f43c30ca4f5b67c2bcbc0aaefb1684e722187a85f5cbeb82ba744410074"
-    sha256 cellar: :any, arm64_golden_gate: "a44f59df86eb08947a7cfdae45637f7df9f891a327d71fd03989edc840994bd7"
-    sha256 cellar: :any, arm64_tahoe:       "4021f4288a4a43ee184d750c85b8414a86126ceef4fb47657b825d97be425374"
-    sha256 cellar: :any, arm64_sequoia:     "3984cd5ed3850000005dbf81535b519923dae4e09e1e25881d082a370940139c"
-    sha256 cellar: :any, arm64_linux:       "a873281aebd8d336f122b91f2bfe5dd8795c04f20c33c9a4ef81a92942e1d121"
-    sha256 cellar: :any, x86_64_linux:      "75aa2b3e573b5d0e8aae9df7e6eb893fac14594608947a0049cb8910a09973d6"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any, sequoia: "71e091c3ff835931a6faa460912d0d8cf570d8f220cafa204c88f46183d180b1"
   end
 
   depends_on "rust" => :build # for platformdirs

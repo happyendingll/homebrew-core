@@ -14,12 +14,8 @@ class Node < Formula
   end
 
   bottle do
-    manifest_sha256 "0e207befb9ca2bbec0900bb1f1ef62b2f29a438ec47e30715b0ca7a020557d7f"
-    sha256 arm64_golden_gate: "d419a73e31c4484ece35795dbf3d5c1fd983d36f0da14eab092298712e54dc04"
-    sha256 arm64_tahoe:       "e41291163ab2000af16a4699573f148ee66f2aa901fa72b0607c5222d23a06e8"
-    sha256 arm64_sequoia:     "cf4cae0c721cfe3c475fd53c0ee1563ff77540683d87bcaa49b3e4f9b2e46e07"
-    sha256 arm64_linux:       "866479fc3a8a51c30e59bde064d4160f29022f82e4a3fc5106ad9a9d78cdea96"
-    sha256 x86_64_linux:      "b0af37fa6fc8d9d35b6d4e2e3d96ba3c44bb270b1576c68abcc45b6f32392c1f"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 sequoia: "8d805062c684c65ebdca42357f588972a5c4c9c0dbeec5a33ec649e30a56c0a5"
   end
 
   depends_on "highway" => :build

@@ -8,12 +8,8 @@ class GitDelta < Formula
   head "https://github.com/dandavison/delta.git", branch: "main"
 
   bottle do
-    manifest_sha256 "e56ec3b2174798592dd6320dfb4c095c7556abd988370e83c134e642f2b180eb"
-    sha256 cellar: :any, arm64_golden_gate: "9ce2eaaafc08a32e90405b7a652a8622840d33d442605aaed53b3bea759d72c7"
-    sha256 cellar: :any, arm64_tahoe:       "256c692d71d329b6fcb66d11636d5d8cd90f42ec1c615668354d7a58f6ede188"
-    sha256 cellar: :any, arm64_sequoia:     "c54e65bb8e5e96a1d73d301107d9b7312cc7eb42a78b8a71b77c5d1ca7887293"
-    sha256 cellar: :any, arm64_linux:       "16c73e386543430bc3060de181e5c04a65320490e6cc0a04ca6f6f6596de7f90"
-    sha256 cellar: :any, x86_64_linux:      "29a7477e5bb76fc1ba2580cdeb1f6c05ad1a7718be5abc4c99cf093b852afd82"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any, sequoia: "af1020f78014803b64464e45669d2c11eca06b7b5e962419b82d36aaf7b9a5e7"
   end
 
   depends_on "pkgconf" => :build

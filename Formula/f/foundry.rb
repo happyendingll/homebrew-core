@@ -15,12 +15,8 @@ class Foundry < Formula
   end
 
   bottle do
-    manifest_sha256 "949f69bae80ff68281a366edd6564c07d55f1b1e0d9a5a9b8a94fc253e338775"
-    sha256 cellar: :any, arm64_golden_gate: "9e5d5f30de5644b68ef16e41ebc38fc46fcdd0334b4e0705edc57b615b837474"
-    sha256 cellar: :any, arm64_tahoe:       "31620de626bf83e67809896a760d33b0d4e8a606a411b1fc0bad01ad7dd58723"
-    sha256 cellar: :any, arm64_sequoia:     "764639c9ca55aadb21cb006517824a70164caa44355f6a6868f405a57e4a7c38"
-    sha256 cellar: :any, arm64_linux:       "f819e84da8831dfad416c60ca30f793d6cb3928148caa79a4096c6d725463138"
-    sha256 cellar: :any, x86_64_linux:      "615ed435b2b98367b53528676e4833f4aef9494df5c67305d9220837302b4af4"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any, sequoia: "2a35074b0677d8bea66206b825d63258ec4bdbda2435259af92bc9f8ac1ce208"
   end
 
   depends_on "help2man" => :build

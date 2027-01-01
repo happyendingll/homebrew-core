@@ -12,12 +12,8 @@ class Netdata < Formula
   end
 
   bottle do
-    manifest_sha256 "f952800862f5541c8541017ad73f339ed7bc7def16bc41f80444c7f7b65d51db"
-    sha256 arm64_golden_gate: "4874730c24c041ffdf4af5a2d0eaf9bc5200cb6d861effcaed4af2cca6d9e192"
-    sha256 arm64_tahoe:       "8ae1bfe0b0da8c6f305f3031d6e814a4d0bf39f3e54db4a2f5710bc9af95c524"
-    sha256 arm64_sequoia:     "eefe6b5c6397eace0e76f5a317bddd19c355ab125119506c0db1b16421c4c249"
-    sha256 arm64_linux:       "7dc03fb2b64afa29f22356d6f68d2def8de7ba2fee2714bfac5a95a83d818c94"
-    sha256 x86_64_linux:      "557627da592db8759b6e87e7fa209dbce82b5dd0bfa714811d831a7b11f5e60a"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 sequoia: "42f86e87bb71cae80b90e33e6a8970fe76d68009938c3b93345c1751d34dbc0d"
   end
 
   depends_on "cmake" => :build
