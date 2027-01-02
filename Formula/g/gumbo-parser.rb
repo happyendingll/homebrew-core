@@ -7,12 +7,8 @@ class GumboParser < Formula
   compatibility_version 2
 
   bottle do
-    manifest_sha256 "5713ce60b2ca4ae481d53e2a8364c409aa89c1875921ec3f851a1632c9551eb0"
-    sha256 cellar: :any, arm64_golden_gate: "161e33e42046cccbcb4722034fafb1c5fd689bb1f70d11db8d834d13fa95a04f"
-    sha256 cellar: :any, arm64_tahoe:       "b772e0f6114041b5689a2d7b2ee9a7242f702b5bd0a55c16c5ab296adcd5ece4"
-    sha256 cellar: :any, arm64_sequoia:     "cab9b7604c7e9a5916590d2d8bd05f6f8ba344fbd406ecd4e4fb7b87099a0d6e"
-    sha256 cellar: :any, arm64_linux:       "b52f72adddd0d729a3d4b33d67aac21d11ad251fa4e9829192fe821c43d11d51"
-    sha256 cellar: :any, x86_64_linux:      "82a04990ef9647b64c0276f1741d21b9f3cb4de8ea760495c3c41027f6882b08"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any, sequoia: "64275d9185f12bbeb964b6a4d97d86123551c1f0c7f497d12569d0b813779b30"
   end
 
   depends_on "autoconf" => :build

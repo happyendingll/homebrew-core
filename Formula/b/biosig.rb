@@ -11,12 +11,8 @@ class Biosig < Formula
   end
 
   bottle do
-    manifest_sha256 "c0c27e3c3aefac5929677aad96764f8670eb86860cef70d741ba8aa90df71579"
-    sha256 cellar: :any, arm64_golden_gate: "801a9e5fc062dc2097a9322e899856317b0ff3bb4e81a60bc1ec207eb491aa4a"
-    sha256 cellar: :any, arm64_tahoe:       "16b95e33b03e5326dcb5b647cfc630cc7f410a0715ea5505542378cb58b0cfe3"
-    sha256 cellar: :any, arm64_sequoia:     "638b7b7c1859bdf19e4a22896925aa3819e8ad01717c66a1368010a6681c820f"
-    sha256 cellar: :any, arm64_linux:       "fba06a28311af7853e46b696d11baf3d9dbb40d6e7eab51632d023668e47d0a7"
-    sha256 cellar: :any, x86_64_linux:      "3a5cc1d0337c78b0bbfddb3957a1a214f1103885f29d8f63b839afe2ba883d31"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any, sequoia: "e713dea41337f1313417b59fae35c8eb7d5d2a48f4fb02d644df9625c32958f1"
   end
 
   depends_on "gawk" => :build

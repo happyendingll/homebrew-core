@@ -8,12 +8,8 @@ class Copier < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "2f6ef296abedad8fe7cccc7d5d76fa8ff4ae9d1f12727d3bb2450eaed15bda12"
-    sha256 cellar: :any, arm64_golden_gate: "7a721489f0a7daf230a19466f6e6debc8bc14d0ff110de3d4bbe27b85be8e173"
-    sha256 cellar: :any, arm64_tahoe:       "355e6c087b2e7ace71d51b712b9c8ed0ae31d957d96c9ff3ac24b5d0e3d4b5db"
-    sha256 cellar: :any, arm64_sequoia:     "83824b98277c42cd4c7348c683d5a8dc11d95744d94fe65294a712fc38bfcecb"
-    sha256 cellar: :any, arm64_linux:       "11d29da05b7cdaa716e1ce8c3742ec4896ea4a34300cb3f773f254c5ae9f8144"
-    sha256 cellar: :any, x86_64_linux:      "ef6d276fc1b40058f33aa767053fe3854736d553953ca51a9dc205f2926464d8"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any, sequoia: "0823ff477b582cd7c379948ce16161f58a2db18605bd27292806595443776e2f"
   end
 
   depends_on "libyaml"

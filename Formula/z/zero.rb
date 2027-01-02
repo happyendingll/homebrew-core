@@ -7,12 +7,8 @@ class Zero < Formula
   head "https://github.com/Twigpine/zero.git", branch: "main"
 
   bottle do
-    manifest_sha256 "21e024b06f62fe30e1ee9dc7c4c7b7696d7bf8a3137ebd75d2e311be0fabe624"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "f11ea42e0737f98dce7511d937911bb71db099a3c241778ef7613de9c8f68c34"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "f11ea42e0737f98dce7511d937911bb71db099a3c241778ef7613de9c8f68c34"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "f11ea42e0737f98dce7511d937911bb71db099a3c241778ef7613de9c8f68c34"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "8cb238223f16bb1516ddfed59d28650cd6d74713cba1419a8b63af9ee311410a"
-    sha256 cellar: :any,                 x86_64_linux:      "0129b6bc3dc610f7f26e4ae50e96239ebf989fe76f2489bba7e1122476a1f6b8"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any_skip_relocation, sequoia: "1963c42b95f13de4d8fb3890be3624bafbb414da4efef313dd1cb7ad0750e5fc"
   end
 
   depends_on "go" => :build

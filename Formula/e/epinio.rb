@@ -14,12 +14,8 @@ class Epinio < Formula
   end
 
   bottle do
-    manifest_sha256 "2834e39fe7a92f1eba04c263a0f442c6b48e4dc5579b84bf9494b5bec5cc7508"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "0689c9fd386c1fbddba63ad04ba5f89f487c607862379a8ec065bcd50b224a5f"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "c967269d58e0638216e3979778cf1a401ec79d0828286a50bdbe0374a77eca17"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "40df0d2231a00bb9ae0b77f7aaa1982969d46a40cb2b144a9a004b988be2bd8f"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "6cbc2da81a4742d2c88a69da530a5f4760c582b2dcb7cafe5271cfad8d372056"
-    sha256 cellar: :any,                 x86_64_linux:      "b2d0dcc8f241f0e2d0b7b597583259b7a9b4ac84710950a73841431a4ef3a32a"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any_skip_relocation, sequoia: "364fef7e929f55287be410b171c6b69ed39d571aa669cb3dfa8cdd41bd948c50"
   end
 
   depends_on "go" => :build

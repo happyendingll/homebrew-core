@@ -8,12 +8,8 @@ class Simdjson < Formula
   head "https://github.com/simdjson/simdjson.git", branch: "master"
 
   bottle do
-    manifest_sha256 "7d8fd5e85a27703adb37472759a07b33a0f0fb1cd549d4ef1a09379dd57e4da4"
-    sha256 cellar: :any, arm64_golden_gate: "8dc187d0836728f2b5854b6eb0e605497f062a0da62a26ab178104b590f36992"
-    sha256 cellar: :any, arm64_tahoe:       "26c42599eb33e0771c14ce18a1f70ca5793c6736713c1b35e57003195b6be289"
-    sha256 cellar: :any, arm64_sequoia:     "fddad40b73da6b1c663f2fd531c7c5b9e0de273e8007cafd58db733f6e443f8a"
-    sha256 cellar: :any, arm64_linux:       "9eb8b7f42019047acd9c6be444408891c0df289568cb8527b18f8ae3b4f15d11"
-    sha256 cellar: :any, x86_64_linux:      "95d929101ae29d1a964a03ece5c91a79c1596f55a70d3c3f7df5b0879ae36642"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any, sequoia: "a548279e6a379eabd119388445892fd138bb12ff565ed9088b4d2faa8d830636"
   end
 
   depends_on "cmake" => :build

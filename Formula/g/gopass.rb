@@ -8,12 +8,8 @@ class Gopass < Formula
   head "https://github.com/gopasspw/gopass.git", branch: "master"
 
   bottle do
-    manifest_sha256 "07b2a41fc8049e4cad33deafb3b776e6e8460d33c17c16557c9db6599a635f3d"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "1f0f145f1e3e741c578bdb4ca4fc35168765340a3f01c88b26b728e9cbf98a07"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "fa3af1375d7f381efcac2d651bfab62472f6de7fe98aad8f38885f965ad9ffc9"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "8969cfe413ee0b1541390eb14125ba457cf6a039036200a40ad7f4512b10a0cb"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "547520961afa8a9a863916a66d91a1893b88e8f3ad11140bfd41a419c03d745c"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "1de780f2d3d494a07d9c52a3328c987015d2980bc4a8976f60f06e2fdcaedd98"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any_skip_relocation, sequoia: "9e88b202954ad654a611d6ff0d0419197ca6d55eb3270c7c26b62291fee34b20"
   end
 
   depends_on "go" => :build

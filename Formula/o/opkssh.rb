@@ -7,12 +7,8 @@ class Opkssh < Formula
   head "https://github.com/openpubkey/opkssh.git", branch: "main"
 
   bottle do
-    manifest_sha256 "c16216f0b269340e89ac52926a8dce64d8a142ff633af077b12203546da78309"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "cdb4e4bb841e9b91317f8f03bf61e58c95af5af873a0de2eb85ae8ae4fbc12e0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "cdb4e4bb841e9b91317f8f03bf61e58c95af5af873a0de2eb85ae8ae4fbc12e0"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "cdb4e4bb841e9b91317f8f03bf61e58c95af5af873a0de2eb85ae8ae4fbc12e0"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "75367aa261858007ffe31603aa5c0ff6e7bb204f6cff0bfe64da9f8eecf765c7"
-    sha256 cellar: :any,                 x86_64_linux:      "6ca0cc03a4654ed1dc491be9a11f7159543ee12b3587faf00afbd8b4d33bfb9d"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any_skip_relocation, sequoia: "9eb6fe4e60e1aa919b2a10c86f54313579107d895157ef30e30a85c998517558"
   end
 
   depends_on "go" => :build

@@ -7,12 +7,8 @@ class Engram < Formula
   head "https://github.com/Gentleman-Programming/engram.git", branch: "main"
 
   bottle do
-    manifest_sha256 "333461cd009866b0bf751ef82e582fb582d84d62f8c61e4b3d3824668fd71868"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a3d4b32aaef7443b3f146030e03cbbbc19c864b4a0755315132cd671b1e9df57"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "a3d4b32aaef7443b3f146030e03cbbbc19c864b4a0755315132cd671b1e9df57"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "a3d4b32aaef7443b3f146030e03cbbbc19c864b4a0755315132cd671b1e9df57"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "ccce6e7f83304af3312ccbd5294f65f9c37e4ca088bbbfbafc82e50f9ddb50fc"
-    sha256 cellar: :any,                 x86_64_linux:      "9fff20246115926bf8873b9adf8372f72a9f1d08407330dda94b43d2a859f846"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any_skip_relocation, sequoia: "a54836ff6cce3e296f7bcc2124ffc2f15d0e3b58468a0ba85316ea2820efd421"
   end
 
   depends_on "go" => :build

@@ -7,12 +7,8 @@ class Containerd < Formula
   compatibility_version 1
 
   bottle do
-    manifest_sha256 "f9a2bc7627eb0a3d55f43f8df5e1e8bf24106037fa14666a9fc8ea9ca7c5ce72"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a60d0930a0dca17d9749ebd8de8d8313020247cafb3f82ca9ec2106d061e5b0c"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "ecefde37f15fffdacd0e51fb5cb96bfe39b17a64ed66eef8f2d01ecaa914605b"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "c272864a3cda5dcf87ff015cdba001fd0b5edbce55e9664841da7b2ee3222301"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "7557ef1724eeedb33c7e6069875dc5f0ccbfb3ac0b1f65eb1e1523fcda004a52"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "ca452bcd3ad0d1d6a183a4de5527160edaf8d90094d7b6b4738916614cef01f9"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any_skip_relocation, sequoia: "8813fa789b67750e3b737b36de0bf05981f6313038a318b743e7a5e92dcfa394"
   end
 
   depends_on "go" => :build

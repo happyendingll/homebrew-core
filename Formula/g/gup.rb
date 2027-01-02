@@ -7,12 +7,8 @@ class Gup < Formula
   head "https://github.com/nao1215/gup.git", branch: "main"
 
   bottle do
-    manifest_sha256 "c956989a346eb9be9466880fde6617a077dcf38cdcb74582583991de259ca070"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "4e6cc07d5d3b275729c8a1c9e6a281fa6533914632a74335c409bdda7a1dc630"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "68a7013068a2808961555cd42454bf1ac473b6db1223155eb9f02a82d09aff32"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "edf5350814261051d65aa073ae485b13d67a73c7b5a713eef8ee4e34e3dbeb49"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "b95a020a9713259a45bb7a7b5d4014e1e8f75e9e05e4b2d1127512261c0f3129"
-    sha256 cellar: :any,                 x86_64_linux:      "7e27caf810516d6d70db2da95f46cfa648fab06449010005bbebae5ca01ce95f"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any_skip_relocation, sequoia: "01fb3db43e95231863fa071ace23d8d1991de87c5d0299bd716683ae8933d0ea"
   end
 
   depends_on "go"

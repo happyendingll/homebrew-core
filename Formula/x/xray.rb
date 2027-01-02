@@ -12,12 +12,8 @@ class Xray < Formula
   end
 
   bottle do
-    manifest_sha256 "8bfdc0d449cf1bb4b2c580fe8c8509a43d1516a02d121a3f57442e708eb7ceec"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "102f3ba48997fe8224dd87310cc22011a83f9451a78d64c8d911cc7760847cae"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "102f3ba48997fe8224dd87310cc22011a83f9451a78d64c8d911cc7760847cae"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "102f3ba48997fe8224dd87310cc22011a83f9451a78d64c8d911cc7760847cae"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "e2e4de28afd8aa64113ce1ecfd8a1c30d8f747312790f6b1c4b9082b13803f71"
-    sha256 cellar: :any,                 x86_64_linux:      "9ffd9f6c4c16101399109aee3923ab8f6fcf7313ae82117e58b5ac81151f75a3"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any_skip_relocation, sequoia: "312ccfaf1c895ab8809683c71616459c07e0d64fb35d775cb10b77c43b069c18"
   end
 
   depends_on "go" => :build

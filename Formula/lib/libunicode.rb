@@ -6,12 +6,8 @@ class Libunicode < Formula
   license "Apache-2.0"
 
   bottle do
-    manifest_sha256 "80560b501a7f39e50f988ee9d8b54eaa59b3c3cd92e9462dcda880188219a339"
-    sha256 cellar: :any, arm64_golden_gate: "067f1b6dc1664be51cfa81e5c2570185987ac15469661860be9802bc9136958b"
-    sha256 cellar: :any, arm64_tahoe:       "14665e65d56ef2a0f809c204d1b123bf53397edc2d7a902d9de88f8f1a60bd6e"
-    sha256 cellar: :any, arm64_sequoia:     "ff491c884c3c13eab0119b91fa43005e35915fbd2ce9ecf09f6b723652bd8677"
-    sha256 cellar: :any, arm64_linux:       "29f51f37598019420bce0f02593b5f45d7860f33b4f8c9fe0960970e895ad172"
-    sha256 cellar: :any, x86_64_linux:      "001008191c5fdc06ec239890f06d92618ca794d4350bddd893cc8b94cc784bff"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any, sequoia: "de2015eb0ffd3712afa31ac53af059dfa04853ffd69abaf1578516db0d7656c9"
   end
 
   depends_on "cmake" => :build

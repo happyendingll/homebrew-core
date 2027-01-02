@@ -8,12 +8,8 @@ class Revive < Formula
   head "https://github.com/mgechev/revive.git", branch: "master"
 
   bottle do
-    manifest_sha256 "d5dd6c36d019f9af831b50a9108974ec0efd713165b32c1ad87bb85f7810fe78"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "97eaa3fb3d66c3960610f7c76565afa755b933966fc63ddaeab425404eecae35"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "97eaa3fb3d66c3960610f7c76565afa755b933966fc63ddaeab425404eecae35"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "97eaa3fb3d66c3960610f7c76565afa755b933966fc63ddaeab425404eecae35"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "d320b5e560f24e80017691faedea023c76a785a59dec0d730c71b09c86299aaf"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "04fb1b991490f35c3992eaabb089bbf9356b9cf92431de70ad934ac72284ea97"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any_skip_relocation, sequoia: "a0f7b367f08ca5ac1968f9b693b060780d50c034f0b7aa426e0d61beb6555a21"
   end
 
   depends_on "go" => [:build, :test]

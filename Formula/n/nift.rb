@@ -11,12 +11,8 @@ class Nift < Formula
   end
 
   bottle do
-    manifest_sha256 "89241d41df6d492973ea3a455fae6b499d949e7d983fa19326d0db966f9fff0d"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "6c3f5bce42062e808b692fb355e71ef013df7e825a753363ce556f4d1f309862"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "ecb0c1f7e0da777030c08f7cbea3dc97d314f324ecd2c9f4e90baf610cc935bf"
-    sha256 cellar: :any,                 arm64_sequoia:     "10bff7ceec428a3d104f6a120b68c748cc6dc507a582d6f21338aa19d40449df"
-    sha256 cellar: :any,                 arm64_linux:       "be8fa18efb381e5e9bdc63d930f301062266b7e96812d0946d69eeb25ca918c6"
-    sha256 cellar: :any,                 x86_64_linux:      "b97c93bf00e6fa712ea9d8ad6ddf26f8e2698b15f63ce852cbae244f3855f913"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any, sequoia: "a0fbe02a93ff03ef25385fdfd4d9011abf253fdd39b76983e26032bdabe8d149"
   end
 
   uses_from_macos "python" => :build

@@ -7,12 +7,8 @@ class Streamvbyte < Formula
   head "https://github.com/fast-pack/streamvbyte.git", branch: "master"
 
   bottle do
-    manifest_sha256 "ced162a8adb9f95c991a4ff9cee9fabd1e7507652e9c6bbea59954d5c2fcef06"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "20fe9bc0323cb3f4b91a66008e674a9454c34018904f0ad0c119e058fff46ba6"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "dd61af282823a066e2bc927faf40095df4e111280a263f89afd1abef005f5dcc"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "212a0a1f95e1a1263eea46b2a8ae4552dc9490469378f9af3129c366937b86af"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "6904b09bc134aaaac03633082c7150a9bf8bef9ba80a3f2d3d491834ce47c9bf"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "86c6cee7256316b0f052688fe0f66c1ba28138caf7c08b5bd9031d6dfde3a5b1"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any_skip_relocation, sequoia: "97b1ef8a576ab40694b12e3dc901c91a58136377ade4e02b200e2ab6a41a2f9c"
   end
 
   depends_on "cmake" => :build

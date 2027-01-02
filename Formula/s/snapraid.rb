@@ -6,12 +6,8 @@ class Snapraid < Formula
   license "GPL-3.0-or-later"
 
   bottle do
-    manifest_sha256 "1e984de6330d64ea74f2561aed4911ab9e25ef8a2beab683ca26b6efa7257961"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "ca171a91dfd9fa884008e7effccaa1b84dc48ea9e0146eba917b94220ac241de"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "acf49f0933c4c725d4ac707ad11aa1d6abf1d252f641a42a780cb384b4c23d48"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "63f28685bdda6c40fe4d141d4a7e977325e7130df4edb87866b08a41740109f4"
-    sha256 cellar: :any,                 arm64_linux:       "04532f6326d477cec59322847334f3ff30181ed0c8e491bf331786fcbfbb999f"
-    sha256 cellar: :any,                 x86_64_linux:      "b411241692ffcfd45337f5f1cf386b09dbc1b147495a80e1388bdf6fc7806194"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any_skip_relocation, sequoia: "4d5ba18ca038d649e71eee80cbf88340c30f1817454d8de9f726eb5fc4e0810a"
   end
 
   head do

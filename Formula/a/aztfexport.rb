@@ -8,12 +8,8 @@ class Aztfexport < Formula
   head "https://github.com/Azure/aztfexport.git", branch: "main"
 
   bottle do
-    manifest_sha256 "26120d060a18fb8c9f8455239b25485d0640f824eb66df1392e262f9855bdf54"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "86cb1554fbb0f412f40e034dadb72f625c820260417a1cc25414e8ee8e92f649"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "86cb1554fbb0f412f40e034dadb72f625c820260417a1cc25414e8ee8e92f649"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "86cb1554fbb0f412f40e034dadb72f625c820260417a1cc25414e8ee8e92f649"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "c4492f9bdc91e05b7c5efa3257e5b836198e0f880402975c887dfb03a3e7966e"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "0fa704f013889fa8c11ff0663e2142b3cd1cf318cf0040cd0688484af6186b37"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any_skip_relocation, sequoia: "f02a0618e22955d0b02f351d8e50dcc7cf883710d5285c6be2cb8af8946b357a"
   end
 
   depends_on "go" => :build

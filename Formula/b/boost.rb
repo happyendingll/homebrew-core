@@ -16,12 +16,8 @@ class Boost < Formula
   end
 
   bottle do
-    manifest_sha256 "156607f94f751cfd5bcbd6a4577a1f500967b94fbc8836b94636a9abd93361c5"
-    sha256               arm64_golden_gate: "4f58d0255f027ab805c2358873ef467f547456639c55f21b302aca0e6f552f8d"
-    sha256               arm64_tahoe:       "5ca9d5bccc9c2ad91053759bc713ead662fc2e4cc1a7fabde546a0bb21d61474"
-    sha256               arm64_sequoia:     "49145a721e03f6c6b2d6d14a3088931506f6f0384da5a6c47d58890b0e0b79d6"
-    sha256 cellar: :any, arm64_linux:       "3e12f46bad186aa8aab7406a3d7fff32dabce10f71f5b7c29d45be5fdae19638"
-    sha256 cellar: :any, x86_64_linux:      "fa4f6bf22b24d597abe79b95cba5e43ea09f06330ea5957bfd504775e1d964d3"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any, sequoia: "dacf4fd67c18eb3611253e0c1c83cebb25f3a94d07b4f30e64718abc4776d53f"
   end
 
   depends_on "icu4c@79"

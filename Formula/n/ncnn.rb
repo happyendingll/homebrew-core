@@ -8,12 +8,8 @@ class Ncnn < Formula
   head "https://github.com/Tencent/ncnn.git", branch: "master"
 
   bottle do
-    manifest_sha256 "669f23e98e96d9d17be425ba2d8dd1e20fce8bf9686eb6f1260ea84f30635a3f"
-    sha256 cellar: :any, arm64_golden_gate: "567f922424ebeeba4f86d53de8b5d814112996b9512ca11e34bb3206b0025d55"
-    sha256 cellar: :any, arm64_tahoe:       "16b700c7e7ffced08629cd96d822919ed85b7188e9d5de708b294f9be86940a1"
-    sha256 cellar: :any, arm64_sequoia:     "3c77c08dd856fd4c50c3ffd37ace1fa98834911282150d3ab9af453b838c06ba"
-    sha256               arm64_linux:       "6ead4df9867f1b615755687e92b50eb4ac91f19ccc05406250c05c56ac94b5c9"
-    sha256               x86_64_linux:      "d433776bc5cbecd3251c1650bf0ff89fc13c5e8040d8d7912be308794e6adad1"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any, sequoia: "31bc29e70a0d043dfdb56e45f0f2363743620333671bcd3145755721fcfdafd8"
   end
 
   depends_on "cmake" => :build

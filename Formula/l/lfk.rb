@@ -6,12 +6,8 @@ class Lfk < Formula
   license "Apache-2.0"
 
   bottle do
-    manifest_sha256 "6ece301fc651a7935dba868f3ad72fd014baf899627af1644d854735c3d4005b"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "43cd9cb61d75e4c8a6dc372272881e6fabab193030eb3bf09d32f85778a91a81"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "43cd9cb61d75e4c8a6dc372272881e6fabab193030eb3bf09d32f85778a91a81"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "43cd9cb61d75e4c8a6dc372272881e6fabab193030eb3bf09d32f85778a91a81"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "e18cd135c7d6ad2d2ae8905a4f3f54ab90c204dbe5734eeaf4d53a6c719c842f"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "1ce8c16c15e40074c4f67a1347b554ed123e7f5b65288aa87a5e1671d75754ee"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any_skip_relocation, sequoia: "321dd8af87b1a4a4f0e56f4e8806ba1433d5618a9a18d7de05b9ff7b9dff8c14"
   end
 
   depends_on "go" => :build

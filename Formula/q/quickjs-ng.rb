@@ -8,12 +8,8 @@ class QuickjsNg < Formula
   head "https://github.com/quickjs-ng/quickjs.git", branch: "master"
 
   bottle do
-    manifest_sha256 "d111cd88b3a987776b508440d6661f245c5e5f6c81e126130e9c33e307f17288"
-    sha256 cellar: :any, arm64_golden_gate: "ffa8e58c01868783002b13870b3646524d237b8926e5d224b6869ff8cbb51636"
-    sha256 cellar: :any, arm64_tahoe:       "e1b7743ebc0902fc7d8a5bd1ed71b682c093e77121ab3c040f6bc5082b556f93"
-    sha256 cellar: :any, arm64_sequoia:     "bbda12b303546e96d4bdcecedfab6bbd35964307ec70d4a261741caaaf236dd0"
-    sha256 cellar: :any, arm64_linux:       "6bb9396df6108c163c0bdd658958d70dcb78702455e26f73e9dd463cd129b119"
-    sha256 cellar: :any, x86_64_linux:      "e1b5c6d6ff9831d14e87d883aaa97b1e66506feb0f8e1049fcbc5af9509dfecc"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any, sequoia: "ccc141169f0387e193a7ec359ef2f9f810f57d7ae9bf34a18fa934b10d829ab1"
   end
 
   depends_on "cmake" => :build

@@ -12,12 +12,8 @@ class Bqlog < Formula
   end
 
   bottle do
-    manifest_sha256 "cefbd11efd4d20896b885d7af043a60f7f05ab16670388b089dd9bec873f1d87"
-    sha256 cellar: :any, arm64_golden_gate: "29b84bf10634c13b040ad3d1ecec97ed50bd152f95d055fa0e442445793bcec6"
-    sha256 cellar: :any, arm64_tahoe:       "e2aace6cc32f105c975c9cc44338c1ade66111de2db01349e335aeaf1011656c"
-    sha256 cellar: :any, arm64_sequoia:     "194f1bf2222039d463709c9193e59fef0a00c256dcc610a25acc9ef7bcae3b17"
-    sha256 cellar: :any, arm64_linux:       "27e91404876bca43dddf7dcbee7cd10796010e8052d9f87327cc820fc7dae488"
-    sha256 cellar: :any, x86_64_linux:      "19c401e02fad4d7239a75fe2224949efff62916ec498055b91fe020c2179e8ca"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any, sequoia: "b625bd41ce34621c25d1012a4b78040835d4946428893bfa758a65c022e7a80c"
   end
 
   depends_on "cmake" => :build

@@ -6,12 +6,8 @@ class Libaegis < Formula
   license "MIT"
 
   bottle do
-    manifest_sha256 "61261900ee6d99b5dbe75833a8e054f4112355c85e8a8fc142a0fe6b6cd6680f"
-    sha256 cellar: :any, arm64_golden_gate: "29a0e1ca8f5b175237294b09464c56b71b59212f643df80b46edfd418c076a66"
-    sha256 cellar: :any, arm64_tahoe:       "11275d31a64dae2d5c6238d614f94286f90d8090effb2e07ca0b872dde69f973"
-    sha256 cellar: :any, arm64_sequoia:     "3f5499fb1247233deabbf7168c43bcbd815f4b190421833f5758c9d43b85fc38"
-    sha256 cellar: :any, arm64_linux:       "6749237e4713aaa821d47bce6d493422bc877d4c89d4f073cb31ad7f2f8abe0e"
-    sha256 cellar: :any, x86_64_linux:      "039002f9d7b578479a8a355a02403942604924bc6a25750e4d50249ebaea7184"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any, sequoia: "bcd9fbac6749c812e11eaa749c2f3448533cba851eef3f36b62bd3ea758d789d"
   end
 
   depends_on "cmake" => :build
