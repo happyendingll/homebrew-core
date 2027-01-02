@@ -12,12 +12,8 @@ class Clp < Formula
   end
 
   bottle do
-    manifest_sha256 "4678bf9b2cd0b35da6f6d8470d78666dee75152b23e50c5110f1b6a476186141"
-    sha256 cellar: :any, arm64_golden_gate: "e9f537b8e95a837b83c550f34a3b8529af2de201df53729b7614b4a669b986ea"
-    sha256 cellar: :any, arm64_tahoe:       "14536c0a5e0b9d0e6d9f92c01b230eb1e540fa3d5a7f5e6001092b1595f87be8"
-    sha256 cellar: :any, arm64_sequoia:     "9f05cac820ac5a26b5dd918f57532cd05e6eff25d884b43b4240ecc6349e5303"
-    sha256 cellar: :any, arm64_linux:       "f6a65389a379c77854e50d52c023308eae4fa5d8e67d9124bd8babc3f9520e51"
-    sha256 cellar: :any, x86_64_linux:      "eb07dee54d75c3ae7b6b58b07350f5ec2413841faf75a887622b9207f0188217"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any, sequoia: "90beb92b496953d82e04b5e1d405bf807f4ca08d9de8c44fe9eedf2dfa563fe9"
   end
 
   depends_on "pkgconf" => [:build, :test]

@@ -9,12 +9,8 @@ class Pymupdf < Formula
   compatibility_version 1
 
   bottle do
-    manifest_sha256 "155adbea8b444197e3949be0b7fbc1fd24bb42c405af12f0e3f3cdf24367cdd5"
-    sha256 cellar: :any, arm64_golden_gate: "d8c8681761e59666783970fb78f0dca1aff623c1e4b7411167588dce8d2349fa"
-    sha256 cellar: :any, arm64_tahoe:       "2d1f0e83845613b4044cd99cb1b6a71e4a236d6f3b6a1f9630ac37f42d395b70"
-    sha256 cellar: :any, arm64_sequoia:     "a2b7e45a95518171264061f0457e103e4b97d2f5844e6c0db99e4c43b7fa1165"
-    sha256 cellar: :any, arm64_linux:       "8ae04a2bb61ec6cef9bbd1db87ec637a15831cb865fc19701dbc3f5449d14dab"
-    sha256 cellar: :any, x86_64_linux:      "0f9937c59086de0bce0ba7d6e7c00ae51ee5feb2798fd6643ae39307862a07e1"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any, sequoia: "a8b25cb86ff9e3b76bbaf0dfceb3babe8d8c8f09179bd0e495c8d9302b2ef01a"
   end
 
   depends_on "freetype" => :build
