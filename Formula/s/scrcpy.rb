@@ -12,12 +12,8 @@ class Scrcpy < Formula
   end
 
   bottle do
-    manifest_sha256 "cf4b27d9c6fcbd043b60ac9efb93286c47a90e40802a14e189ad168aece002eb"
-    sha256 arm64_golden_gate: "a9aef02aae6223ff029b503ce5fb75828ca3aa05d921d161aeefdfc076e52cee"
-    sha256 arm64_tahoe:       "ba058a167b03a99878ffb523a09472be6da61197b97629e6b473fc6fe283dc54"
-    sha256 arm64_sequoia:     "84d779905412d9d83d2aa92eef249d8a7cdbb532fae4ef7065602049ff38eac3"
-    sha256 arm64_linux:       "73d1c873c401ab1a6377765c81f73115e177803745540d5b68ca1fbd461141b8"
-    sha256 x86_64_linux:      "72407b6804194d7b45052030a1dfce5be100e0591678238f28408ffccf937bf0"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 sequoia: "ed2b92f5515f1a15d63c6279ae4076fa5d7fb852f11dabde37f914ae97ca3b68"
   end
 
   depends_on "meson" => :build

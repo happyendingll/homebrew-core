@@ -6,12 +6,8 @@ class Near < Formula
   license any_of: ["MIT", "Apache-2.0"]
 
   bottle do
-    manifest_sha256 "5db7367a3118d4ed4395a26b79b27544a3e0270b9099d3273f15cc0f5b3dd7b9"
-    sha256 cellar: :any, arm64_golden_gate: "d1975f7a645338dab757103b9fcb10d9743ce42730801735d5f4817ab8c8b62c"
-    sha256 cellar: :any, arm64_tahoe:       "d3d03912cfb95a9f9add398b49c0e05f89279064b2bc9c36bd44d66add1b4d7e"
-    sha256 cellar: :any, arm64_sequoia:     "40d7cc7af7c45df5b886e1cbafb7be8c269809e70e044a096d78f3367654f640"
-    sha256 cellar: :any, arm64_linux:       "4556194ac023524abe323a08bfc17994fff87704426b00928538375d05f8b7b1"
-    sha256 cellar: :any, x86_64_linux:      "d6b49caa370ce2ae290e1fdd7589e483ac7ac5e57550ee59be37d6a091e889d5"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any, sequoia: "8aa0e0068047961dd49f10f865739c078ec06f439e22dfc282b9b97038b13cad"
   end
 
   depends_on "cmake" => :build

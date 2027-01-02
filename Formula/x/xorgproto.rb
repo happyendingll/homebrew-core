@@ -12,12 +12,8 @@ class Xorgproto < Formula
   end
 
   bottle do
-    manifest_sha256 "2c703a233af0dc6b8e1217dbc0acab9e33d275e74f895430f93bcf6b1f1f9288"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "92609863a6febb610fde4a9dcf9f19d1771d239e17217932c455667337de9be2"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "92609863a6febb610fde4a9dcf9f19d1771d239e17217932c455667337de9be2"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "92609863a6febb610fde4a9dcf9f19d1771d239e17217932c455667337de9be2"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "c008bfb35bd7a9f0cc37bae7e3b8bb1febb94b91dae4fd2249f3fd1ee4483557"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "c008bfb35bd7a9f0cc37bae7e3b8bb1febb94b91dae4fd2249f3fd1ee4483557"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any_skip_relocation, sequoia: "fe0b462fdad5ef5e2188789609c61807eee31ab4e7357d7b02c812f30970a456"
   end
 
   depends_on "pkgconf" => [:build, :test]

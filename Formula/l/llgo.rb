@@ -12,12 +12,8 @@ class Llgo < Formula
   end
 
   bottle do
-    manifest_sha256 "a6bd6d18850bfc0c28ff0394e55866538e9bffa34eb8f0da5c29f5029d7a4e03"
-    sha256 cellar: :any, arm64_golden_gate: "c216ee427822a72b2b743696f8eeb7a6826cb69a4d52d483ef5fb33e3dd53f8b"
-    sha256 cellar: :any, arm64_tahoe:       "4a300c8efaca94d1ac59f309e1e0292cf0318a64fc1c30cb2beba4e7e611e2a2"
-    sha256 cellar: :any, arm64_sequoia:     "b20ca0a81db672ef100d8a4e2832880b042371ca625b631123c68fa86030aaf7"
-    sha256               arm64_linux:       "acd7217dc84a5c7900571dfdf78addedc78b7a23b2bcea7211268a2a3a6b5f41"
-    sha256               x86_64_linux:      "fcb6b53c3c79446e527868a12fb7f011808e5517f5e8bb851fdc47a5d05d3062"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any, sequoia: "aca387afd90fb9b0a177a961ce354520f9c1d37b1c0946244958b49e76f534d9"
   end
 
   depends_on "bdw-gc" => :no_linkage

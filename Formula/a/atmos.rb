@@ -14,12 +14,8 @@ class Atmos < Formula
   no_autobump! because: :bumped_by_upstream
 
   bottle do
-    manifest_sha256 "6c3a63e70cc961443c78c70f8d520e6f9ef7d05620a0eb1f235ab545c5ac1b11"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "7bd19b122e4395a35ffdb24721ea4b0056e5ab632e3a7f73e38acd993f227a92"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "287eb71d9f36207611dfbdf0750eb1508e8c5a65f45324e69fc98dfd8188cb43"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "e61643cf9130a4fff1c9d04eb66cc7dac2ad32ae2f72b04c8d3ae1a5ffe3d190"
-    sha256 cellar: :any,                 arm64_linux:       "6c153c9a5877906384e541d86c1d5d2e57407c3b02691ee1f873debff5ecba9c"
-    sha256 cellar: :any,                 x86_64_linux:      "a1e7805f38a73bef8a254eaa565bc55e29a6f5bfc11695cc4f1511822743f56d"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any_skip_relocation, sequoia: "b75bcaca3897773705699c30c68da252fbe1025434dfe8f3f0b70318f1a50ff4"
   end
 
   depends_on "go" => :build

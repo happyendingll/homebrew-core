@@ -6,13 +6,8 @@ class Docuum < Formula
   license "MIT"
 
   bottle do
-    rebuild 1
-    manifest_sha256 "2673beff82be276f82010216b0bbb177d7825bd52239b84f049cd41ce746bbf8"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "30fbb232fcb0a051ee8fb0c97640fd64df220ba32f0bc367d39eb8fb8b94a9fd"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "50115aff27fe7c06e33770e38dc1c05b18b0d491e38579bc7de3de92ef76a345"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "e22b394e58933a2b5bc053b65bca23fb5d491239dca5f65f70bcf0bcb98b5b1e"
-    sha256 cellar: :any,                 arm64_linux:       "7e784600c24866efe65705acc33e8319ff20a338e28cba2d93d6ee4b500f6daf"
-    sha256 cellar: :any,                 x86_64_linux:      "3f8b23261bb869e84960394f53981a4f653a8351590f98af6beb4316a58b7b49"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any_skip_relocation, sequoia: "12bdaaab935fbeb72c3d50736311f05c38e5cdb3b423e22f8cea9d225a3c09e4"
   end
 
   depends_on "rust" => :build

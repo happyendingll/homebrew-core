@@ -8,12 +8,8 @@ class Libplist < Formula
   head "https://github.com/libimobiledevice/libplist.git", branch: "master"
 
   bottle do
-    manifest_sha256 "ff6f1cd39a6c491b532517d12cdbd065353e5960187825bc3bac7f1a7a36179b"
-    sha256 cellar: :any, arm64_golden_gate: "ac11c03095c147ae098c44d7465c90191517de44079ff171cd80f9ee9e400946"
-    sha256 cellar: :any, arm64_tahoe:       "68edea04d09fa1579155b20bb3cc4392ff21f44efa84d3eb98c88b74a60103c5"
-    sha256 cellar: :any, arm64_sequoia:     "9f9c83f70c79b328b54b1a2bb67b203d6b5d8a3a5f7f75132df3277a47f03a45"
-    sha256 cellar: :any, arm64_linux:       "0d8b46b30564192307d1d78d026af0568c0c55802349b5c084329d2aab3f7db7"
-    sha256 cellar: :any, x86_64_linux:      "2739be1a121b4fec9ed1d5ae2d00e901ff97cc760f0c2bbf7f8c9bbe9472eefc"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any, sequoia: "f087e9777dc9a97daedb84220bd119e0166aee92a8c93d12a6fd30134b7554df"
   end
 
   depends_on "autoconf" => :build

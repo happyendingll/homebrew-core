@@ -7,12 +7,8 @@ class Dagu < Formula
   head "https://github.com/dagucloud/dagu.git", branch: "main"
 
   bottle do
-    manifest_sha256 "b1b51375921598871a5d9df7ce18acaeb2d7ef9be3330d5a4db107cd6a378788"
-    sha256                               arm64_golden_gate: "e70c11344c6aa549879f774a1bf009c08c4c589a069da1d7abe1ce4f774c9343"
-    sha256                               arm64_tahoe:       "57dd30ded40541f7d2a30dd43fc97bf52c3a9a613f78774d73130dcec871d248"
-    sha256                               arm64_sequoia:     "ae6038811a7b7d8dd968adb1747aa1d3a851c3f2e2add42272a47d94aca6d895"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "da63bb92c5c011d791c431539e5e65dd8df0d169777d223eb947f0f85687fbf2"
-    sha256 cellar: :any,                 x86_64_linux:      "59044ae2c886f578e7f2b3fb50860d7367edeec664ff0cb8189dacdf9b9889d1"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any_skip_relocation, sequoia: "6c95f3d181f3cd2e063a11b26d6775e967a2a6b53a8872be7d11f5abe2f98803"
   end
 
   depends_on "go" => :build

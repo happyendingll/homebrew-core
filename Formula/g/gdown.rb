@@ -9,12 +9,8 @@ class Gdown < Formula
   head "https://github.com/wkentaro/gdown.git", branch: "main"
 
   bottle do
-    manifest_sha256 "b23e0cf77445f4f6b4fdf4a5d6e5c73cbefdab7364a35ff807f3ddb0f3240f8c"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "2562dad251fbc046919773d415814d2eb6959c44984addff3cdd1992129a78f5"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "2562dad251fbc046919773d415814d2eb6959c44984addff3cdd1992129a78f5"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "2562dad251fbc046919773d415814d2eb6959c44984addff3cdd1992129a78f5"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "5ff3a9f750edd5cbe161259c305e55eb082b9291e4881184001c18d046be6736"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "5ff3a9f750edd5cbe161259c305e55eb082b9291e4881184001c18d046be6736"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any_skip_relocation, sequoia: "a5fa20f3443b518c18fb4d48a855041506568abe3fb64a87b86973769a4a160f"
   end
 
   depends_on "rust" => :build # for filelock > python-sbom-backend > uv_build > maturin

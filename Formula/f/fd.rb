@@ -8,13 +8,8 @@ class Fd < Formula
   head "https://github.com/sharkdp/fd.git", branch: "master"
 
   bottle do
-    rebuild 1
-    manifest_sha256 "43ad4e640b7c188a7cd9edc0ede6c37147cff7f197d0722d2facbc6b1db20fa2"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "c6734f09393b9d176fb30249539158ffb64da12fa5931ac4eb2a66f1887285ae"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "69f9dca716c226f0f803c45887c3458ad4aecb87ab44e6af3905ef8cab3c046d"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "49ab0e32ea8d08da7d558b9bf824ee014bf27c41a08a4483f4957f258d26a1b7"
-    sha256 cellar: :any,                 arm64_linux:       "194cd10d31b8be138503b07544133419a4446ae88fa5de219950c1fa930fb73c"
-    sha256 cellar: :any,                 x86_64_linux:      "e8665a20395f69dd2c8dd89d17860e56dfd0e69e1a65458be2340268f5381928"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any_skip_relocation, sequoia: "a6d526661aecb3a1789d894006f6e84247330c7acc40a7c5aeed3d8fe59003c0"
   end
 
   depends_on "rust" => :build

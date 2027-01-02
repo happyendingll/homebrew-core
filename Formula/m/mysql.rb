@@ -15,12 +15,8 @@ class Mysql < Formula
   end
 
   bottle do
-    manifest_sha256 "85b84fb2774b86684ed5e097a916aaa753887eedefc6927712502e4b101b96cb"
-    sha256 arm64_golden_gate: "b2ce50c8508c8c06446398b3a3aee5bea2b98b2a32c5e39c166ef9dc082904fd"
-    sha256 arm64_tahoe:       "aedc840fb55d4b1a19f395ac69e1e22c000621a2732ea0b83dcbc8c410a4fa0a"
-    sha256 arm64_sequoia:     "0fcf953d3d53faaedc065002780af83fadc9212519a3e6b7c105b769466fb8ce"
-    sha256 arm64_linux:       "3db900d57be9cd93604a7e45e4fa4381db9a893c767272302a013e1a5c083a15"
-    sha256 x86_64_linux:      "b1ccdab3b3cbec96c6c8561baf7a6978cbb5dc8258528720baf249c8cd8e475c"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 sequoia: "3a8c94d65801b218de2970e7013aa54b6fc847ce87d79b5f2389bbf50806526a"
   end
 
   depends_on "bison" => :build

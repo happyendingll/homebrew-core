@@ -9,12 +9,8 @@ class CodecovCli < Formula
   head "https://github.com/codecov/codecov-cli.git", branch: "main"
 
   bottle do
-    manifest_sha256 "3163b3791bcdffa6d3bec6ae3629593d6bb9cb8b2e0317344615b0ae5d750a13"
-    sha256 cellar: :any, arm64_golden_gate: "da6eb033d590797b0e2508771ddbcd2034f208747c33f37784d38b991fb7161d"
-    sha256 cellar: :any, arm64_tahoe:       "68f920bb9b75b8b6a42b5c67b39c5a74ca4a24438d8aa84f97629a5a5b537caf"
-    sha256 cellar: :any, arm64_sequoia:     "e188b53d7abbea7d63ed4797f61a5e486d5f48aa714a1be4504a896564026cb4"
-    sha256 cellar: :any, arm64_linux:       "4df982603b0f6d5ec73b300640d2557592226c60594ecb278cd5ad00ccbfb228"
-    sha256 cellar: :any, x86_64_linux:      "c54395a415689bfcbd4c332ab348ee0a6384953da975b4646aaa121ca67fed39"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any, sequoia: "382e442589c6409bad953013cac5345a49ee9b448f68cb271d3c91d3918d4eb4"
   end
 
   depends_on "rust" => :build

@@ -7,12 +7,8 @@ class Termframe < Formula
   head "https://github.com/pamburus/termframe.git", branch: "main"
 
   bottle do
-    manifest_sha256 "5ec91d248e411a3089bae23662295725dd4668d760bdf36abb2b9c6a6106bbc2"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "7992eee3a7c7e5e2ad5335fc4eeb0b01388a729c062e835cbfeabd3d66d7923c"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "d32f36792a3fbd74ac8b9e7a38469610477046e372a3db9776821af7b6611c26"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "188243cff949ff714f15062f29ef54cdd8507ba0c904c770f7435c32b38a0d3e"
-    sha256 cellar: :any,                 arm64_linux:       "68e430635c3f036daf4ca82179798070fe55a3dbab089e611bf126f5603b8dae"
-    sha256 cellar: :any,                 x86_64_linux:      "8e5f33bc4807b6f044a3ca3bf736cd12964f7bc464b46d173b34357e915ea3d8"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any_skip_relocation, sequoia: "ec4b3c14c18cc6dbabc51038e1073467defd50cb7d41c88ca3767ab0bdcc0628"
   end
 
   depends_on "rust" => :build

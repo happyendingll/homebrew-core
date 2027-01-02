@@ -7,12 +7,8 @@ class Onefetch < Formula
   head "https://github.com/o2sh/onefetch.git", branch: "main"
 
   bottle do
-    manifest_sha256 "1753c8b1549b399c2d77e6d6073727fff68583f842cd4ee8bd86d78a6add8977"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "31669ed3874511d4ac08005eb7f9d796157aaa098fc51c3ddc34cec619b70d4c"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "d5df01cb08de3e6ee7654b326e23676b097a8733795daf48c822d995a3fa1f33"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "48dca969eea360a51a182bd4fc6d3c5744747983619b7eee3b0eb1a6789de7bc"
-    sha256 cellar: :any,                 arm64_linux:       "4669c42ae4f2914266cf445f32ee616f46ea29ea3a6faff7e4d21e70987390b9"
-    sha256 cellar: :any,                 x86_64_linux:      "30153cac3abaea9952b56dd9a1c5c03e63c486d43a9357947ef95e372d981f85"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any_skip_relocation, sequoia: "7e359d255a0dfcd1eeed1c7f89a23321856d2c0827994859c4071d5511dc06dd"
   end
 
   # `cmake` is used to build `zlib`.

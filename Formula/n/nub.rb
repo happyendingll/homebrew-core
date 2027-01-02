@@ -11,12 +11,8 @@ class Nub < Formula
   end
 
   bottle do
-    manifest_sha256 "07112250068f8e16619562fe28bdf12379043204ae2d7865bc5f712fad3c4010"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "0a48584b8b4b7e75530e0da162d67c29738b70e1e59f7e8eb0e70e3f9dc7fa80"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "6142fc5bbb48372b4c7392c2733c62e83b5c97f6d621384d33f62389e6bbd594"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "d2dc4a7a17a725be7ec9990013666a51bd8febaa1f672e1915f924cffa75dffa"
-    sha256 cellar: :any,                 arm64_linux:       "a7bfb5176b6af28cad8a9ccdd8451f6d4802ab584cde2fd991bbbd6aa7825331"
-    sha256 cellar: :any,                 x86_64_linux:      "1036a299683fc3260008e90a84a52d51557a9a79d6dda3d5eb83c400821793ae"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any_skip_relocation, sequoia: "ce6b34704a5ea88e1a719c445085f456a341f0734c35cc2f21e880fb6050f88c"
   end
 
   depends_on "cmake" => :build

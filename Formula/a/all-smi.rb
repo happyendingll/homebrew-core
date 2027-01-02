@@ -15,12 +15,8 @@ class AllSmi < Formula
   end
 
   bottle do
-    manifest_sha256 "57b56b2e86efc37ba540775ee6bf6315d4d84aed6ce05814924112ab40d111f7"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "294bc2c4697ed464bfc77175f7c69baba5dbc985c033d7b6d4605d4e6dfcbb5d"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "aa554e4d37471633a4e747e0a3b59b5d3d1f4eb122c528c6cad727dfb42fcd00"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "c984f1c05ebd3875863064d97f008dbfe5d9c15c5a4c6d62c8ebd5fff59fae3c"
-    sha256 cellar: :any,                 arm64_linux:       "1c5dc167191ddcaabb80c97d4bcc0cea9a179222c07477faa3016b7aa8a410d6"
-    sha256 cellar: :any,                 x86_64_linux:      "b740de71f845068ff0d5655808180681f3fa7cc1830c13ca34f73778c38e8a41"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any_skip_relocation, sequoia: "6712047afc60a1c48dd3ab99d64b48cdb71d7cd31fc50979904eaa9eaceed5ff"
   end
 
   depends_on "rust" => :build

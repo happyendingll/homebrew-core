@@ -7,12 +7,8 @@ class Navidrome < Formula
   head "https://github.com/navidrome/navidrome.git", branch: "master"
 
   bottle do
-    manifest_sha256 "9e75b852a907afaf03bba5868b495dba97f6ee2e5008a1bf04447fd6ab26580a"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "0e5951360b8361db50d17470cdad05e512e7de7565edcdae63a856268c1be847"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "ecd548917a9a3c98e02c61db5b97093a93a95d1eeb27f7ffe9c1744d5e381467"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "d879e1e69813c1f8cbb7367e6cc770b6a498d127eba3d0b32c7d4a7739111cb2"
-    sha256 cellar: :any,                 arm64_linux:       "fbe766ee71e980228f9e494288b2cf8b75f85972ebb7bee72babe2c6ff5498ef"
-    sha256 cellar: :any,                 x86_64_linux:      "96528c892c41bf9be0cec18c5c52ab011210c830ada8b44c2feaefb52160eaf5"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any_skip_relocation, sequoia: "190013bf808da1ffadaa41e5f3544fd1433f6535eabe9239f257bf4495c8bc66"
   end
 
   depends_on "go" => :build

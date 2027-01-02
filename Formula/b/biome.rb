@@ -12,12 +12,8 @@ class Biome < Formula
   end
 
   bottle do
-    manifest_sha256 "6bcf856d276312f426f585945bd945e6d4e13de623249842b2fca3c5a63a9640"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "125fd3a71a11c8c6e326786c8ac6d366c1d72525baed1d7631e65ba769983a4d"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "5fc0a8449bf308da4f2bcac7f91c88333c9c4d658df3480a820fb611dfbb0d8f"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "69b64e1cc2a5d912e47a59aef67fba1caba19dec721d175a9d4ec473c71acec7"
-    sha256 cellar: :any,                 arm64_linux:       "a2fc1b4b9d4b1b0954404624a794445133935b61ec6427b448ef9dbd392d506c"
-    sha256 cellar: :any,                 x86_64_linux:      "d4b3c240aae5271a6c6cdb98c0ba2bf55c6a1610eb2fbe13dd50315ebcd27e74"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any_skip_relocation, sequoia: "c201c28796ae6fad2e4c0a8738fa8cd4b5a6c7db0cb4bf84743c4f6127c20bfc"
   end
 
   depends_on "rust" => :build

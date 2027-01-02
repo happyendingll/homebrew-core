@@ -7,12 +7,8 @@ class Maki < Formula
   head "https://github.com/tontinton/maki.git", branch: "main"
 
   bottle do
-    manifest_sha256 "bce7c1a8c94042dbb08e360ae02f5b4f586c1a4b27e32f1c0dee6391f92e5f46"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "1a731766c5649d95cd21500d93f96757d449acdddb43da9f661ec2fc35a1cc0f"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "80439f73e3a93405ceee9776b8adb9485e43e372900259b51aafaa67e0a63343"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "551741a425d4cc9af71e657c1ecf5e1a49e53ef7fe25af22a8bb707ad61bc988"
-    sha256 cellar: :any,                 arm64_linux:       "7bab290e51d35dfbeaee51f6cbe815e4930ae552350a82c403c9dd40fa3cddf6"
-    sha256 cellar: :any,                 x86_64_linux:      "10b45e61cd4c6c5b28bb7f3516c594aecca8e66140dbfb669ecd96d6a104174e"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any_skip_relocation, sequoia: "f6536ecaeb68809f05223a041d8192eab0ad5a2ea427484a9ff2f14030c7e6e6"
   end
 
   depends_on "cmake" => :build

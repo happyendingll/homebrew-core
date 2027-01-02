@@ -13,12 +13,8 @@ class Coinutils < Formula
   end
 
   bottle do
-    manifest_sha256 "daee72861dd2a2507721976e2d1fc1df72f39a9bb952dfb5a628dc3f958fa463"
-    sha256 cellar: :any, arm64_golden_gate: "7b4a08394fca0678d97256b3fe68b00af7a8b92d0041dea9fe3ec0bb095c764f"
-    sha256 cellar: :any, arm64_tahoe:       "de1ea6c353f8e23c3619af818bb134626230bda4c011bd7e2c666001058b19fd"
-    sha256 cellar: :any, arm64_sequoia:     "a3eaa2a5ec1ae3cc0bf09515f87fc9d624968e2c3ec1698104e765014b8a677e"
-    sha256 cellar: :any, arm64_linux:       "f3eec3b362f96351ba530e64c78729f97f641f14c06f438b2eac3ebfa6562cfe"
-    sha256 cellar: :any, x86_64_linux:      "73e516358df14152e1cbc39707eac8e42fc488e70d9fab463dd044b7e1ac8834"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any, sequoia: "259273532bd9e0b12f389a9374f019eb6564cafdb6d1d9ed2f18647d61b034c0"
   end
 
   depends_on "pkgconf" => :build

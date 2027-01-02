@@ -8,12 +8,8 @@ class Deno < Formula
   head "https://github.com/denoland/deno.git", branch: "main"
 
   bottle do
-    manifest_sha256 "926ffd787747f759df486710d1929c1f0164554d75dd686cae0c3be98ed2b003"
-    sha256 cellar: :any, arm64_golden_gate: "f09093394ba182b1657bec9fc23762b4b90e11bc469d3ff2effa2e25410114b2"
-    sha256 cellar: :any, arm64_tahoe:       "eed7e3f98fc80b0dae8437ff2fd942f06218343a9075a2b1db136c88df8272ee"
-    sha256 cellar: :any, arm64_sequoia:     "4661ac8a9b95174106182b9515453b70c3d9c515ce5481f0a71da44551fdaa0d"
-    sha256 cellar: :any, arm64_linux:       "aa795dfa62c9f877753d05bef7c01a150aac44ee2eea0a5ff334da58a055e1e2"
-    sha256 cellar: :any, x86_64_linux:      "a1edce88478c146290c191aca6cf151333bb15e24c045804d03e157bf9b3face"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any, sequoia: "ef85da5d248fec24646128a2db657481ae558ff203bfd0881c10b76273821bc6"
   end
 
   depends_on "cmake" => :build

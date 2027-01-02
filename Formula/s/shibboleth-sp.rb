@@ -11,12 +11,8 @@ class ShibbolethSp < Formula
   end
 
   bottle do
-    manifest_sha256 "dea9109915add8cb371f5cf5cdbd7df65eb73b63782709600e49834473dc40dc"
-    sha256 arm64_golden_gate: "fd14038b78affd239e7e6d720727047bc982a9ce74690aaa32915aad140f34f5"
-    sha256 arm64_tahoe:       "fac796c36c6d379b56d3471d9f55b6a7b814b05898d2f5eefd097d4a6072429b"
-    sha256 arm64_sequoia:     "ee854568b66e2f4397874b6cd989cbeb728d04644f156696541812a59bfcd3f1"
-    sha256 arm64_linux:       "25a871ea05ce53796dbbc62ab30a785a7cb458b3a31319d5030449ab7806e749"
-    sha256 x86_64_linux:      "d0494eab08da0b0701e92287dd823275af6273351a035706f82d869276f4194d"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 sequoia: "7894a1d528a3f0b85a9d6326d8cb684a2812914447c539de3c884ad8ccffb513"
   end
 
   depends_on "pkgconf" => :build

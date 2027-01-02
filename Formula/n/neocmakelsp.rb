@@ -7,12 +7,8 @@ class Neocmakelsp < Formula
   head "https://github.com/neocmakelsp/neocmakelsp.git", branch: "master"
 
   bottle do
-    manifest_sha256 "ba0a87efb1277964606b57130910a105d2a8a561dcc91f4da893a95c578a0cfa"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "7b85655ad4c4207eeba7669dc54b675ef468009caef436029a6f587a0d980345"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "14d670093b0d116c9f5974bd8d20a211a1abdfecc93133e0e2bc6e424505fd37"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "e42cb738d475f015fd9e1fb16694476c5fe64ae9bd3035f4acc4689220337e0a"
-    sha256 cellar: :any,                 arm64_linux:       "2387d8b1cc1adb4327bce0c183f3af5e69c3902758da6c6138e791d1020643b6"
-    sha256 cellar: :any,                 x86_64_linux:      "2023ac9f5d7befebbbfd7f2e335b806fef6a7c51f706da2439434ecb530d9bb3"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any_skip_relocation, sequoia: "9c360cf33fc03343994214ed877aedf70bf7cef9f3d9c132015d1e501e2dbc6e"
   end
 
   depends_on "rust" => :build

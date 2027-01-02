@@ -7,12 +7,8 @@ class Librcsc < Formula
   revision 8
 
   bottle do
-    manifest_sha256 "49712439987ab887fbb940ec4d3b7a3f9bf26c2002761a9db8071851707e3cee"
-    sha256 cellar: :any, arm64_golden_gate: "518c90a0a8879753b9679b72443a7a5ba28a1a615db84098153c285a689a15e4"
-    sha256 cellar: :any, arm64_tahoe:       "0e50c1fa464775e313f1aa2f17bf31260479d9dfba7cb412add0f379dd11f9e3"
-    sha256 cellar: :any, arm64_sequoia:     "df29343a8fb3988c2eb7f4e942e826af3ab6abc04d6d6312efe0e19b97888929"
-    sha256 cellar: :any, arm64_linux:       "713d4294050728a6927043718652092d32a0206a6d2648117a85a3ee48c4f663"
-    sha256 cellar: :any, x86_64_linux:      "8ff6224f2c983f81e6c3e23c7d64763cbe7279162f259b1e58be23812ab714a3"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any, sequoia: "5ae9e9d13444e3936fda48a03d07b6c78c9660f14088b3bb57c1b0de858dcd54"
   end
 
   depends_on "autoconf" => :build

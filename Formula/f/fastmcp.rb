@@ -9,12 +9,8 @@ class Fastmcp < Formula
   head "https://github.com/jlowin/fastmcp.git", branch: "main"
 
   bottle do
-    manifest_sha256 "75aae68e516ca4ae6a7d7520c2e04819d62a482c6db4175a46fdb5c0a12bdb01"
-    sha256 cellar: :any, arm64_golden_gate: "24888901464e7f7226b1b0ca2b35089b6b3b7e7ba4168999724935d00b218f16"
-    sha256 cellar: :any, arm64_tahoe:       "bda80df703a3b19b648f759bfa038fb0f93b1182b979a6723f914719ae5fd08c"
-    sha256 cellar: :any, arm64_sequoia:     "6d8d188133006a35bbee7f3ca8a011036d73eb22b43eb8c6b4dafc11e2a08419"
-    sha256 cellar: :any, arm64_linux:       "c032a36dda56f53f0e4d334a6cc7803db8e297f7069b3d0f8d923c82c1c2957d"
-    sha256 cellar: :any, x86_64_linux:      "0a94eeec467e7e0cf8ed49cd2b73e747de7781380bd0059247efc5ccf8eb85ad"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any, sequoia: "80ff3de26a94463588c9bf4cb39f33e36a6785efe392a475ac02532e797a8052"
   end
 
   depends_on "rust" => :build # for py_key_value_aio

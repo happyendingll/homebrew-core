@@ -11,12 +11,8 @@ class GitCredentialLibsecret < Formula
   end
 
   bottle do
-    manifest_sha256 "99ce3d1cb3b24558e845508bdf1b6e3c54c565e6645b4d1411c3ba9d992af7c9"
-    sha256 cellar: :any, arm64_golden_gate: "9a39eb19a4836bc84d7502fa905bee2b5d1aecf5f22610963148b4b539a4b888"
-    sha256 cellar: :any, arm64_tahoe:       "dba20d14e83c35ab967f0e54cc1d578f2fb678c64db1b8d186caa98196a543b1"
-    sha256 cellar: :any, arm64_sequoia:     "655cb6d72fcaaadabe999e74ff2740e3075e26121b86355428662e2b3d04b37c"
-    sha256 cellar: :any, arm64_linux:       "29a184d86efa1a41d37b0b262d6d0c02a453ce229d04bdc27ecbdd41d86ea3b6"
-    sha256 cellar: :any, x86_64_linux:      "c5d47ec8e9bfb4fb4424659393e6a42abe89bf83bb1c36f9ad4a5567ede36aa8"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any, sequoia: "9e5c1ece566074a0a5cce91a39dfd2690589fbb04577ebce6a970bc6f4ebd81d"
   end
 
   depends_on "pkgconf" => :build

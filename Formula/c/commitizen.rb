@@ -9,12 +9,8 @@ class Commitizen < Formula
   head "https://github.com/commitizen-tools/commitizen.git", branch: "master"
 
   bottle do
-    manifest_sha256 "7195f5114d65a041bad4ef0281a3408b164f40439dc9d7130ab9c4ca6a1c8a51"
-    sha256 cellar: :any, arm64_golden_gate: "b51b00943c6de5e2dfa56f5b4a2ab5fb8ef851469351b2f60e4c3965a732bfd2"
-    sha256 cellar: :any, arm64_tahoe:       "6f9b6ae078223eb3dd33e6717992e8e1e63ff57c85546088ab5e29586ec88e01"
-    sha256 cellar: :any, arm64_sequoia:     "17b6df873a5db42b6a482a2b59a7faa5ce6cb96d98e5d5a15a9fc11a72028890"
-    sha256 cellar: :any, arm64_linux:       "5406b2e1cd5a7e9aa6bd99bd07f6a5cefa479655d7b9e0c8317420eb52548c3e"
-    sha256 cellar: :any, x86_64_linux:      "a0ec78bcf737e7e9be77de2dc83775c52940c3367fe8284742f2c70b1f1fd5a3"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any, sequoia: "052f3ca2e7e870e8112a14424c4bb1925a2adc7af35c69be4b4baf75a3c0ff9a"
   end
 
   depends_on "rust" => :build

@@ -11,12 +11,8 @@ class Pachi < Formula
   head "https://github.com/pasky/pachi.git", branch: "master"
 
   bottle do
-    manifest_sha256 "337703f4a4fe66c34dda07bbe25ddd8588587cd44a26f156b75fe0f68955e045"
-    sha256 arm64_golden_gate: "ce6c4f1717f9ca14d2d2bf71cc877aa03b95516867447af5f3aab565f516a291"
-    sha256 arm64_tahoe:       "5ee82a31fa761a20c0673da8451d8fa703dbadc7711ef98c4455b3700efbfec3"
-    sha256 arm64_sequoia:     "5fb4e21fa4cab47747485e5d34e27a1ee2bf4a63709a281829ff982cc428b8e1"
-    sha256 arm64_linux:       "b3edc3c295b6f33e343ffafebe68119584bc5c7a0914f2ce8dc225d34e4d8eaa"
-    sha256 x86_64_linux:      "9c4e22abe54f588eef068153a0b3c5e00a78359e22046ac3cd73e372b84fed0b"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 sequoia: "1e4b9e3d0808fedc419ccf05054960294b61c7efc84a609bd927928831f0aeb2"
   end
 
   depends_on "cmake" => :build
