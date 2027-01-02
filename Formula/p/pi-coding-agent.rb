@@ -6,13 +6,8 @@ class PiCodingAgent < Formula
   license "MIT"
 
   bottle do
-    rebuild 1
-    manifest_sha256 "676c7fc60dcd069f1f8dac0e752d878b3f74f450d1bd03a8a368b238e6c36c2c"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "265a3ca3c8c5a905b7c1f9a18509a160c8a82f4ba5841cae6c1b6e31ff6de3a1"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "265a3ca3c8c5a905b7c1f9a18509a160c8a82f4ba5841cae6c1b6e31ff6de3a1"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "265a3ca3c8c5a905b7c1f9a18509a160c8a82f4ba5841cae6c1b6e31ff6de3a1"
-    sha256 cellar: :any,                 arm64_linux:       "bf3336b43fc9ff0f582c67e0a55c1c7f21236cca834a8cc0d3e0553ee829224a"
-    sha256 cellar: :any,                 x86_64_linux:      "7ddbde916f0a373cb2ca39a6b0020700eccf8812b5f685681ece06f087e99eed"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any_skip_relocation, sequoia: "ef99c94aed6fd24ad32f331a51a5138e16418cf0b64ddb87519b331c7d8609c4"
   end
 
   depends_on "fd"

@@ -6,12 +6,8 @@ class Pake < Formula
   license "GPL-3.0-or-later"
 
   bottle do
-    manifest_sha256 "8580227f52e6d41aa3577afb9c3f792144a3d04185af0ad16b41711e5f15efba"
-    sha256 cellar: :any, arm64_golden_gate: "b8ddaaab55b4d2a0ca344534ce378d4a4145778a25c55482371462e2ac9f4e73"
-    sha256 cellar: :any, arm64_tahoe:       "26ec7eaa781340cbe3eae2f791ead999ec9599b3f4af10a88347079f54b255c8"
-    sha256 cellar: :any, arm64_sequoia:     "db45c5a26f9fc965c080aaf6968817710b57f70fe57372fc113c1f3c9c50bc33"
-    sha256 cellar: :any, arm64_linux:       "b64990cbf61cce8dce4f12cb032c3afb740c2bc6c24e398398176876aa36f8ab"
-    sha256 cellar: :any, x86_64_linux:      "d20c600d37e4b361737250089443cc9a374db776df0a237604eb10bf2f7ac975"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any, sequoia: "68e18c25658110d274b544a25445df4dff4695c21eeadd01acd19dbe5babc343"
   end
 
   depends_on "pkgconf" => :build

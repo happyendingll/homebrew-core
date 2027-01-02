@@ -8,12 +8,8 @@ class Opensearch < Formula
   compatibility_version 1
 
   bottle do
-    manifest_sha256 "f24ac1e31001dd225799a4b8275042fd5186dda8675b69d4c5bc828ae504a4f6"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "d5e966d1dc0af2e08d7e5ffd25cf3786103f23e87fb22aedf4629364d30a2daa"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "4d65215427f7732e51a418f704de7cae35f2a4a62ecbca3b0e3689f81b125363"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "2aec53381ea372fe440bd82537e894c59d852a1a644f283e9a97712db437a90a"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "8220f6b16426ec5722a178112288d243139bb09542d9d395b13084ddfd106b9e"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "b4af1c7cc1f01ffbb3d268e82b3ad1bad60cbb25249ada97af0ce3027dab63e9"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any_skip_relocation, sequoia: "ba32a8a65a64a51e3b6df362314774138e15a158d96a1f51e4cded99a03112f4"
   end
 
   # TODO: Use the vendored Gradle wrapper until its minor version matches Homebrew's `gradle`.

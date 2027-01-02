@@ -8,12 +8,8 @@ class Libtatsu < Formula
   head "https://github.com/libimobiledevice/libtatsu.git", branch: "master"
 
   bottle do
-    manifest_sha256 "4e298c8c850ad285e5e287e3cd7e076d26cc2aa53eb390a515497c883eefd69b"
-    sha256 cellar: :any, arm64_golden_gate: "a197b2d100891a3f95a92c01d622a6b4496343a92062ea20dc64a226a6e43dfa"
-    sha256 cellar: :any, arm64_tahoe:       "bb46fc1094a0b88f1d0c5eae24ae937dbcfb34e8f5c4a39646ae03a94e4fa9c1"
-    sha256 cellar: :any, arm64_sequoia:     "d2241749ccbdb19ca1bbd9c183fead1431007a8a66251ac219447121709fe56a"
-    sha256 cellar: :any, arm64_linux:       "77fa43de13dff5fffbc616a91e1ea5c0f05effcc8eb4dabeb359169a876422f1"
-    sha256 cellar: :any, x86_64_linux:      "977115fbbdd2a2847a5ed03280e4effe31076e1c33dcfe6bd53b292836b05e23"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any, sequoia: "c422ecb32a993ac22c749020f3e99619486631c8de1cce5ed42dd284a55a3c03"
   end
 
   depends_on "autoconf" => :build

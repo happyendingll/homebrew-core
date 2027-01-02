@@ -9,12 +9,8 @@ class GalleryDl < Formula
   head "https://codeberg.org/mikf/gallery-dl.git", branch: "master"
 
   bottle do
-    manifest_sha256 "69f5b770c9c970ee254d962c180661b896c6e50e365e101abe2123de81212f7b"
-    sha256 cellar: :any, arm64_golden_gate: "501c5a5c91cc86acfb27f8436ee4af28efdc98700b34d658531c1554e893481a"
-    sha256 cellar: :any, arm64_tahoe:       "09d518366f0acc11a289067582f35c82203904e7307c6a99ff1873936fac8e4d"
-    sha256 cellar: :any, arm64_sequoia:     "d459300a795281a1cf616e061dccdb0dda126c0bf54ed5d41e439b41d29ffd38"
-    sha256 cellar: :any, arm64_linux:       "0b0c2de88d7a34a21dd13e82a62be77d6a8694ce962094d0efc4091d5c0a150f"
-    sha256 cellar: :any, x86_64_linux:      "28b61b350082b7b3fb3a9df9c48e2abc915e2f87eee2a6560438e77bb472f10c"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any, sequoia: "11c23e531e024ae4d8b014bded530509c8c853c0f9c0ab22b2fd1246925d6e46"
   end
 
   depends_on "certifi" => :no_linkage

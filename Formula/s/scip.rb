@@ -18,12 +18,8 @@ class Scip < Formula
   end
 
   bottle do
-    manifest_sha256 "bc99a68905ef4c9881d076ef2282024a99f091379cd4be2dc0c5767a8151ba0d"
-    sha256 cellar: :any, arm64_golden_gate: "5e989703020c0e871de9367d68e98f2e6bcbdbf0c19277daff0cab5246ac2067"
-    sha256 cellar: :any, arm64_tahoe:       "b6896da89aad5333b5af830b07437e6cd1d449e6b2da64926bfbf7943dc13753"
-    sha256 cellar: :any, arm64_sequoia:     "e2af0bab9e6ff4dfd0520b823f807cb0df744cfe0bd26f7e0f827ec16ee6f9d7"
-    sha256 cellar: :any, arm64_linux:       "6368259ea341b3439c4b920ee1a544935e22b4d26babf403d4935b373ca0b018"
-    sha256 cellar: :any, x86_64_linux:      "b5ee899ac69a3f2450ce3e652b6e502ce89582242394bb5c42b8f123cc60260b"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any, sequoia: "9d0248d8d193086adc1981d9f960e9067e09205e54353413dc3cc99736d265f4"
   end
 
   depends_on "cmake" => :build

@@ -7,12 +7,8 @@ class Appstream < Formula
   compatibility_version 1
 
   bottle do
-    manifest_sha256 "6f33ddedd0475c027af3ca847229064182087458301859f67fc6d1d74e07b3c4"
-    sha256 arm64_golden_gate: "dcc299339a5672c3b80959e35f3a3fb7cf22c118e04d972a414a1ec071af54f0"
-    sha256 arm64_tahoe:       "a5db98dd3b1b27847faa291ba1d1c9c84e151f4b4a1cfa77b869e1cb24f6b1a0"
-    sha256 arm64_sequoia:     "046ab6af69d58c78a70313e5b9daa7a9b165522330783fac3611370cd80d662f"
-    sha256 arm64_linux:       "d36123693e7aa3da9896bd66986d207fe04265e0ad2054fb9265e31a53266d2b"
-    sha256 x86_64_linux:      "79ed722dfa4a68447973704d0eef21db3e3074445941faa09acb0056a63169c1"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 sequoia: "7cb2f0f6dde654306dd6cfafdef8002e4a700c32c8d319f041f801b8241da3e8"
   end
 
   depends_on "docbook-xsl" => :build
