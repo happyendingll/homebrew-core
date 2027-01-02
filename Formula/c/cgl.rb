@@ -12,12 +12,8 @@ class Cgl < Formula
   end
 
   bottle do
-    manifest_sha256 "89f40a7d30341c4945dc795915a2cbea58bcf13991b430ee387f4ec6db0becbf"
-    sha256 cellar: :any, arm64_golden_gate: "2789a5d8fb428f02de10516fa5526e747cbe6b8ff2c99546fe9a52fdbd3fb913"
-    sha256 cellar: :any, arm64_tahoe:       "73418eaaba23209a24443324cdcd6b12c42bb28db9f99bcfc76aee10c894d5b8"
-    sha256 cellar: :any, arm64_sequoia:     "0308bdaaf8e37309b15f32552f92fb4875aad63e421d3d3b5ccf80669a26d73d"
-    sha256 cellar: :any, arm64_linux:       "fc60108af9d98ef59557bc4a1361ba64aed1c572f77f928716afcc4080cedae0"
-    sha256 cellar: :any, x86_64_linux:      "bc2b0d6045bfa89e11e12816194dcafd460779fe75e8c0065d67625956ab609d"
+    root_url "https://github.com/happyendingll/intel-bottles/releases/download/bottles-10"
+    sha256 cellar: :any, sequoia: "1184f2b590f8ddac78d5d756bb499029f201555fbed720e30538b8105a88dc94"
   end
 
   depends_on "pkgconf" => [:build, :test]
